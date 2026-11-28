@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T23:31:23Z",
+ "updated": "2026-11-28T17:37:53Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -377,6 +377,19 @@
    "via": "bing-valleylink",
    "seen": "2026-11-20T11:51:44Z",
    "story": "cer-open-house-for-transmission-line-project-amid-opposition"
+  },
+  {
+   "id": "eng-news-mezha-0555dc725d328dd4037a3059-david-marcus-west",
+   "d": "2026-11-19T14:33:00Z",
+   "title": "David Marcus: West Virginians challenge power line planned for Virginia data centers",
+   "url": "https://mezha.net/eng/news/mezha-0555dc725d328dd4037a3059_david_marcus-_west/",
+   "source": "Mezha",
+   "summary": "Residents in Ranson, West Virginia, protested a proposed transmission line that opponents say would carry electricity to data centers in Northern Virginia. At issue is not only the project’s route, ...",
+   "projects": [],
+   "energy": true,
+   "via": "bing-valleylink",
+   "seen": "2026-11-28T17:37:53Z",
+   "story": "video-6408613468112"
   },
   {
    "id": "proposed-tri-state-valley-link-transmission-line-vi-aa2hntz6",
@@ -852,6 +865,21 @@
    "story": "-power-potomac-edison-plan-for-gas-fired-plant-in-maidsville"
   },
   {
+   "id": "tomac-edison-plan-for-gas-fired-plant-in-maidsville-approved",
+   "d": "2026-11-17T16:00:00Z",
+   "title": "Mon Power/Potomac Edison plan for gas-fired plant in Maidsville approved",
+   "url": "https://www.theintermountain.com/news/local-news/2026/11/mon-power-potomac-edison-plan-for-gas-fired-plant-in-maidsville-approved/",
+   "source": "The Inter-Mountain",
+   "summary": "The Public Service Commission has given Mon Power and Potomac Edison the OK to build a 1,200-megawatt combined-cycle natural gas power plant at its Fort Martin site in Maidsville, along the ...",
+   "projects": [
+    "fortmartin"
+   ],
+   "energy": true,
+   "via": "bing-fortmartin",
+   "seen": "2026-11-28T17:37:53Z",
+   "story": "-power-potomac-edison-plan-for-gas-fired-plant-in-maidsville"
+  },
+  {
    "id": "p-public-comment-4da",
    "d": "2026-11-17T15:34:39Z",
    "title": "PUBLIC COMMENT:",
@@ -1009,6 +1037,20 @@
    "via": "wsaz",
    "seen": "2026-11-14T01:29:10Z",
    "story": "2026-11-13-davis-v-goliath-small-town-fight-against-big-data"
+  },
+  {
+   "id": "nscale-says-it-needs-more-cash-after-debt-jumps-ahead-of-ipo",
+   "d": "2026-11-13T15:00:00Z",
+   "title": "Nscale Says It Needs More Cash After Debt Jumps Ahead Of IPO",
+   "url": "https://www.briefs.co/news/nscale-says-it-needs-more-cash-after-debt-jumps-ahead-of-ipo/",
+   "source": "briefs",
+   "summary": "Nscale reports $5.5B debt surge, Nvidia ups pledge to $2B; needs more financing to fulfill AI data center contracts and Anthropic obligations.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-11-28T17:37:53Z",
+   "story": "news-nscale-ipo-filing-debt-nvidia-anthropic"
   },
   {
    "id": "news-investments-in-energy-headed-to-west-virginia",
@@ -2513,6 +2555,20 @@
    "story": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report"
   },
   {
+   "id": "s-for-45-billion-cloud-computing-deal-bloomberg-news-reports",
+   "d": "2026-10-20T00:35:00Z",
+   "title": "Nvidia-backed Nscale, Anthropic in talks for new $45 billion AI cloud deal, source says",
+   "url": "https://www.thestar.com.my/tech/tech-news/2026/10/20/nscale-anthropic-in-talks-for-45-billion-cloud-computing-deal-bloomberg-news-reports",
+   "source": "The Star",
+   "summary": "FILE PHOTO: Anthropic's logo is seen in this illustration created on May 20, 2024. REUTERS/Dado Ruvic/Illustration/File Photo Oct 19 (Reuters) - Nscale is in ⁠talks to sell AI computing power to ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-11-28T17:37:53Z",
+   "story": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report"
+  },
+  {
    "id": "news-other-psc-modifies-coal-fired-plant-mandate-ar-aa2fcusk",
    "d": "2026-10-19T19:32:03Z",
    "title": "PSC modifies coal-fired plant mandate",
@@ -3375,19 +3431,6 @@
    "via": "bing-coalplant",
    "seen": "2026-11-06T15:12:47Z",
    "story": "cles-new-coal-plants-win-trumps-backing-but-questions-remain"
-  },
-  {
-   "id": "ia-files-testimony-in-mon-powers-2-48-billion-gas-plant-cpcn",
-   "d": "2026-06-01T16:57:00Z",
-   "title": "Sierra Club West Virginia Files Testimony in Mon Power’s $2.48 Billion Gas Plant CPCN",
-   "url": "https://cleantechnica.com/2026/06/01/sierra-club-west-virginia-files-testimony-in-mon-powers-2-48-billion-gas-plant-cpcn/",
-   "source": "cleantechnica",
-   "summary": "CHARLESTON, W.Va. — Sierra Club submitted Direct Testimony on Friday in the Certificate of Public Convenience and Necessity (CPCN) case for Mon Power’s proposed $2.48 billion, 1,200 MW combined cycle ...",
-   "projects": [],
-   "energy": true,
-   "via": "bing-fortmartin",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "ia-files-testimony-in-mon-powers-2-48-billion-gas-plant-cpcn"
   }
  ]
 }
