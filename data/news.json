@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T17:37:53Z",
+ "updated": "2026-11-29T07:39:05Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -19,6 +19,19 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "illion-gas-plant-that-ratepayer-advocates-fought-ar-aa2is5px",
+   "d": "2026-11-28T17:30:00Z",
+   "title": "West Virginia approved a $2.48 billion gas plant that ratepayer advocates fought",
+   "url": "https://www.msn.com/en-us/news/other/west-virginia-approved-a-248-billion-gas-plant-that-ratepayer-advocates-fought/ar-AA2is5pX",
+   "source": "Morning Overview on MSN",
+   "summary": "Next to a coal plant that has burned since 1968 in Monongalia County, West Virginia’s two FirstEnergy utilities now have permission to build something new. The state Public Service Commission has ...",
+   "projects": [],
+   "energy": true,
+   "via": "bing-coalplant",
+   "seen": "2026-11-29T07:39:05Z",
+   "story": "illion-gas-plant-that-ratepayer-advocates-fought-ar-aa2is5px"
+  },
   {
    "id": "bzyxm0v2x4bnhwv3r5n2vfcvd3nvb6mldwrnawtg95c3o3d0d3whnmaetscq",
    "d": "2026-11-27T19:30:00Z",
@@ -1664,6 +1677,20 @@
    "via": "bing-nscale",
    "seen": "2026-11-05T20:04:00Z",
    "story": "nvidia-credit-guarantees-nscale-west-virginia"
+  },
+  {
+   "id": "y-ai-articles-microsoft-just-walked-away-huge-171341855-html",
+   "d": "2026-11-05T09:13:00Z",
+   "title": "Microsoft Just Walked Away From a Huge AI Deal",
+   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-just-walked-away-huge-171341855.html",
+   "source": "Yahoo Finance",
+   "summary": "Microsoft previously pulled out of plans to anchor Nscale's flagship data-center project in Essex after power-connection delays pushed expected supply into the 2030s. Nscale is also developing a ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-11-29T07:39:05Z",
+   "story": "y-ai-articles-microsoft-just-walked-away-huge-171341855-html"
   },
   {
    "id": "-deals-fresh-blow-to-nscale-s-35bn-ipo-ambitions-ar-aa2gp5yp",
