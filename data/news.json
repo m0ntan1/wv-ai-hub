@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T07:39:05Z",
+ "updated": "2026-11-29T17:57:12Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -19,6 +19,19 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "ld-more-facilities-after-monongalia-county-plant-is-approved",
+   "d": "2026-11-29T17:35:25Z",
+   "title": "FirstEnergy expects to build more facilities after Monongalia County plant is approved",
+   "url": "https://wvmetronews.com/2026/11/29/firstenergy-expects-to-build-more-facilities-after-monongalia-county-plant-is-approved/",
+   "source": "WV MetroNews",
+   "summary": "MAIDSVILLE, W.Va – FirstEnergy is preparing to move forward with its new gas-fired power plant in Monongalia County after receiving approval from the state Public Service Commission, but that may not be all. Chris Beam, FirstEnergy President for West Virginia and Maryland, said t",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-11-29T17:57:12Z",
+   "story": "ld-more-facilities-after-monongalia-county-plant-is-approved"
+  },
   {
    "id": "illion-gas-plant-that-ratepayer-advocates-fought-ar-aa2is5px",
    "d": "2026-11-28T17:30:00Z",
