@@ -79,7 +79,7 @@ body.receipts .rx-banner { display: block; }
 .ticker .live::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #000; margin-right: 8px; animation: blink 1.4s infinite; }
 @keyframes blink { 50% { opacity: .2; } }
 .ticker .lane { flex: 1; overflow: hidden; display: flex; }
-.ticker .run { display: flex; animation: tick 70s linear infinite; }
+.ticker .run { display: flex; animation: tick 140s linear infinite; }
 .ticker:hover .run { animation-play-state: paused; }
 @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-50%); } }
 .ticker .item { padding: 0 22px; border-right: 1px solid var(--rule); color: var(--fg-2); display: flex; align-items: center; text-decoration: none; }

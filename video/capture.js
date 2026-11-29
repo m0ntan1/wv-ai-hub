@@ -106,7 +106,7 @@ const want = n => !ONLY || ONLY.has(n);
     const dir = path.join(OUT, name); fs.mkdirSync(dir, { recursive: true });
     const n = Math.round(secs * SCROLL_FPS);
     for (let i = 0; i < n; i++) {
-      // Shooting takes longer than real time per frame, so CSS animations (the top ticker scrolls over 70s) would run
+      // Shooting takes longer than real time per frame, so CSS animations (the top ticker scrolls over 140s) would run
       // several times too fast on playback. Drive every animation from the frame number instead: real-time speed.
       await page.evaluate(([y, t]) => { window.scrollTo(0, y); document.getAnimations().forEach(a => { a.pause(); a.currentTime = t; }); },
         [Math.round(dist * ease(i / (n - 1))), (i * 1000) / SCROLL_FPS]);
