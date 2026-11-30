@@ -1,0 +1,101 @@
+{
+ "id": "2026-11-30",
+ "model": "eleven_v4",
+ "voice_id": "u1vKrnJxYEQ6x1XJDwJt",
+ "script": "audio/rook/2026-11-30.script.md",
+ "characters": 5301,
+ "duration_s": 366.4,
+ "sections": [
+  {
+   "section": "intro",
+   "chars": 77,
+   "takes": 1,
+   "match": 0.929,
+   "missed_quotes": []
+  },
+  {
+   "section": "p0",
+   "chars": 737,
+   "takes": 1,
+   "match": 0.984,
+   "missed_quotes": []
+  },
+  {
+   "section": "p1a",
+   "chars": 515,
+   "takes": 1,
+   "match": 0.956,
+   "missed_quotes": []
+  },
+  {
+   "section": "p1b",
+   "chars": 544,
+   "takes": 1,
+   "match": 0.968,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2a",
+   "chars": 586,
+   "takes": 1,
+   "match": 0.944,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2b",
+   "chars": 536,
+   "takes": 1,
+   "match": 1.0,
+   "missed_quotes": []
+  },
+  {
+   "section": "p3",
+   "chars": 288,
+   "takes": 1,
+   "match": 0.981,
+   "missed_quotes": []
+  },
+  {
+   "section": "p4",
+   "chars": 622,
+   "takes": 3,
+   "match": 0.888,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5a",
+   "chars": 546,
+   "takes": 1,
+   "match": 0.923,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5b",
+   "chars": 545,
+   "takes": 3,
+   "match": 0.882,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "chars": 305,
+   "takes": 1,
+   "match": 0.933,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [
+  {
+   "section": "p4",
+   "match": 0.888,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5b",
+   "match": 0.882,
+   "missed_quotes": []
+  }
+ ],
+ "credits_used": 3520,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}
