@@ -146,7 +146,7 @@
   "stage": "briefing",
   "stamp": "Decision due Mar 6, 2027",
   "tone": "cyan",
-  "summary": "About 58.9 WV miles through Monongalia, Preston, Mineral, and Hampshire. On Aug 19 PSC Staff moved to make NextEra toll the case or have it dismissed. The Commission denied that on Sep 4, kept the Mar 6, 2027 decision date, and ordered NextEra to study using the existing Gore–Hampshire right-of-way instead. Staff witness <strong>Daniel Egnatoff</strong> recommended denial. The Jefferson County Commission, Hampshire, Mineral, and Harrison County Commissions, Friends of the Cheat, and the Hampshire County Farmland Protection Board weighed in. More than 2,000 protest signatures and letters were filed Aug–Nov. The evidentiary hearing ran five days, Oct 26–30, and ended a day early. It was live-streamed. Between Nov 2 and Nov 6 the docket added hearing transcripts and exhibits, two petitions to protest (199 and 72 signatures), 28 protest letters, three support letters, and one set of comments. Between Nov 9 and Nov 13 the docket added post-hearing exhibits filed by NextEra's counsel, a petition to protest with 513 signatures, four more protest letters, one support letter, and comments from the Hampshire County Commission's counsel, the Preston County Commission, and one individual. PSC Chair <strong>Charlotte Lane</strong> said at the close of testimony that the Commission would try to rule by the end of 2026; the statutory deadline is Mar 6, 2027. WBOY reports the Preston County Commission adopted a second resolution opposing the line Nov 9. Between Nov 18 and Nov 20 the docket added six briefs (three labeled initial briefs and three post-hearing briefs), two protest letters, and a petition to protest with 27 signatures.",
+  "summary": "About 58.9 WV miles through Monongalia, Preston, Mineral, and Hampshire. On Aug 19 PSC Staff moved to make NextEra toll the case or have it dismissed. The Commission denied that on Sep 4, kept the Mar 6, 2027 decision date, and ordered NextEra to study using the existing Gore–Hampshire right-of-way instead. Staff witness <strong>Daniel Egnatoff</strong> recommended denial. The Jefferson County Commission, Hampshire, Mineral, and Harrison County Commissions, Friends of the Cheat, and the Hampshire County Farmland Protection Board weighed in. More than 2,000 protest signatures and letters were filed Aug–Nov. The evidentiary hearing ran five days, Oct 26–30, and ended a day early. It was live-streamed. Between Nov 2 and Nov 6 the docket added hearing transcripts and exhibits, two petitions to protest (199 and 72 signatures), 28 protest letters, three support letters, and one set of comments. Between Nov 9 and Nov 13 the docket added post-hearing exhibits filed by NextEra's counsel, a petition to protest with 513 signatures, four more protest letters, one support letter, and comments from the Hampshire County Commission's counsel, the Preston County Commission, and one individual. PSC Chair <strong>Charlotte Lane</strong> said at the close of testimony that the Commission would try to rule by the end of 2026; the statutory deadline is Mar 6, 2027. WBOY reports the Preston County Commission adopted a second resolution opposing the line Nov 9. Between Nov 18 and Nov 20 the docket added six briefs (three labeled initial briefs and three post-hearing briefs), two protest letters, and a petition to protest with 27 signatures. Between Nov 23 and Nov 24 the docket added (our tally of the PSC digests) 32 initial briefs (including ones from PSC Staff, the Consumer Advocate Division, NextEra's counsel, and counsel for county commissions), 45 protest letters, three support letters, five sets of comments, and a motion by one intervenor to withdraw. The docket logged a third route revision supplement from NextEra's counsel on Nov 24; WV News reports it would reduce the affected West Virginia landowners from seven to six and add $844,297 to construction costs.",
   "projects": [
    "marl"
   ],
@@ -251,9 +251,41 @@
    {
     "label": "PSC docket activity, Nov 20 (joint initial brief)",
     "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674514&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Nov 23 (Staff initial brief)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674655&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Nov 24 (briefs, protest and support letters, comments)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675087&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Nov 24 (third route revision supplement)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675064&NotType=WebDocket"
+   },
+   {
+    "label": "WV News: new MARL route revision",
+    "url": "https://www.wvnews.com/news/wvnews/new-marl-route-revision-would-reduce-affected-landowners-add-844k-in-costs-according-to-psc/article_b105dab6-3bfc-4dc9-9f6f-c50b5f2348d7.html"
+   },
+   {
+    "label": "PSC docket activity, 32 protest letters, Nov 23",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674654&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, two protest letters, Nov 23",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674656&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, two support letters, Nov 23",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674664&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, intervenor withdrawal motion, Nov 23",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674682&NotType=WebDocket"
    }
   ],
-  "checked": "2026-11-23",
+  "checked": "2026-11-30",
   "verify": "The Preston second resolution comes from one report (WBOY)."
  },
  {

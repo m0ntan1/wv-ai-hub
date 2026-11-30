@@ -1020,5 +1020,30 @@
    }
   ],
   "flag": "WTRF is the one report we opened for this; The Intelligencer also reported it, but we have not reopened that story."
+ },
+ {
+  "id": "apco-manilla-open-house",
+  "date": "2026-12-09",
+  "type": "developer",
+  "title": "Appalachian Power open house: Manilla Ridge transmission project",
+  "desc": "Appalachian Power hosts an open house on a new transmission project in Putnam and Mason counties tied to Google's planned Buffalo data center: a 765 kV Manilla Ridge Substation and two 4-mile lines connecting north of Buffalo. No formal presentations; drop in any time. APCo plans to file with the PSC in early 2027.",
+  "county": "Putnam",
+  "host": "Appalachian Power Company",
+  "how": "Drop in any time. Project staff answer questions and show detailed maps. A virtual tour is on the project website. This is a developer event, not a PSC hearing. AEP says the data center project will not be addressed at the event.",
+  "project": "google",
+  "sources": [
+   {
+    "label": "Gazette-Mail, Nov 27, 2026",
+    "url": "https://www.wvgazettemail.com/news/energy_and_environment/appalachian-power-company-to-host-open-house-for-project-tied-to-buffalo-data-center/article_82d1c01c-753f-4b66-8412-9f1edb2d3ae4.html"
+   },
+   {
+    "label": "AEP Transmission: Manilla Ridge project",
+    "url": "https://www.aeptransmission.com/westvirginia/ManillaRidge/"
+   }
+  ],
+  "start": "17:00",
+  "endt": "19:00",
+  "venue": "Faith Christian Fellowship",
+  "address": "54 Krystal Lane, Buffalo, WV 25033"
  }
 ]
