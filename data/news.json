@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T17:57:12Z",
+ "updated": "2026-11-30T00:25:44Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -2513,6 +2513,20 @@
    "via": "bing-nscale",
    "seen": "2026-11-05T11:07:12Z",
    "story": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report"
+  },
+  {
+   "id": "technology-anthropic-45b-nscale-expansion-microsoft-site",
+   "d": "2026-10-20T07:07:00Z",
+   "title": "Anthropic may double down on the site Microsoft walked away from",
+   "url": "https://www.thestreet.com/technology/anthropic-45b-nscale-expansion-microsoft-site",
+   "source": "TheStreet",
+   "summary": "Microsoft Corp. (MSFT) walked away this summer from Monarch, a planned data center campus in Mason County, West Virginia, Bloomberg reported. The software giant had signed a letter of intent for the ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-11-30T00:25:44Z",
+   "story": "technology-anthropic-45b-nscale-expansion-microsoft-site"
   },
   {
    "id": "dm5aaljnoevfwhl0ugdkzugzb0rnajhns1oynkd5zggyrtdwofnktu1qt21n",
