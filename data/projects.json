@@ -152,6 +152,12 @@
     "src": "https://dep.wv.gov/news/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus.aspx"
    },
    {
+    "d": "2026-11-27",
+    "t": "A Sierra Club report ranks Monarch among the most polluting proposed data centers in the US. The state Office of Energy says its figures are the maximums allowed under the draft air permit, not actual operations.",
+    "kind": "media",
+    "src": "https://westvirginiawatch.com/2026/11/27/mason-county-data-center-named-one-of-biggest-potential-polluters-in-the-us/"
+   },
+   {
     "t": "DEP final decision on air permit R14-0042.",
     "kind": "permit",
     "next": true
@@ -161,7 +167,7 @@
     "kind": "company",
     "next": true,
     "src": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-    "verify": "The end date is our count of 60 days from Sep 29. The S-1/A does not say whether these are calendar days, and the window can be extended by mutual agreement."
+    "verify": "The end date is our count of 60 days from Sep 29. The S-1/A does not say whether these are calendar days, and the window can be extended by mutual agreement. As of Nov 30, EDGAR shows no Nscale filing after Nov 12, so no outcome is reported."
    }
   ],
   "sources": [
@@ -206,7 +212,7 @@
     "url": "https://wvcag.org/?p=16377"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-11-30",
   "scale": {
    "n": 864,
    "unit": "reciprocating gas engines",
@@ -438,6 +444,12 @@
     "src": "https://wvmetronews.com/2026/09/29/putnam-county-commission-approves-data-center-resolution-developers-must-comply-with-county-rules-going-forward/"
    },
    {
+    "d": "2026-11-25",
+    "t": "Appalachian Power announces the Manilla Ridge transmission project in Putnam and Mason counties (a 765 kV substation and two 4-mile lines north of Buffalo), saying Google agreed to pay for the redundant infrastructure to serve its facility. Open house Dec 9; PSC application planned for early 2027, construction early 2028 to mid-2029 if approved.",
+    "kind": "company",
+    "src": "https://www.wvgazettemail.com/news/energy_and_environment/appalachian-power-company-to-host-open-house-for-project-tied-to-buffalo-data-center/article_82d1c01c-753f-4b66-8412-9f1edb2d3ae4.html"
+   },
+   {
     "t": "DEP preliminary determination and public comment period on air permit application R13-3782 (none posted yet).",
     "kind": "permit",
     "next": true,
@@ -470,7 +482,7 @@
     "url": "https://wvmetronews.com/2026/09/29/putnam-county-commission-approves-data-center-resolution-developers-must-comply-with-county-rules-going-forward/"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-11-30",
   "scale": {
    "n": 288,
    "unit": "diesel emergency generators",
