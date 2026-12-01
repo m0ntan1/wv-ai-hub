@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:56:11Z",
+ "updated": "2026-12-01T05:52:37Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -20,6 +20,19 @@
  ],
  "items": [
   {
+   "id": "vy1tourjvfpsefnuytlkyzm4wle0edb0wgs3vgzhuxh4mgszs2t2s1e3oulj",
+   "d": "2026-11-30T17:26:00Z",
+   "title": "FERC approves $503 million Mountain Valley Pipeline expansion in West Virginia",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQV3BnZUlRajZZMlpCYmpMNWRDNTFqOE5wak9RRzNaTnlOR2toVXkxbXlIdEFiQ0EtaWhoaDFVMVBqT1RqTHZNckk2Y21oaXJuU2YtUkFCRnJqRjdFcGxvRHg5VUdkaWtXVndaSjJUbEpTc3ZpRjVtUlVGbmpRbnhfMGlLdDZKTTlmaGJqVl84MXBpazBoeUdWUmlxWnRLU3Vod2pGVWQ2djlWWU5NZ19ldzhRQ0I3N3VXUm1FdnhvemExV194anliVy1tOURjVFpseFNUYTlkYzM4WlE0eDB0WGs3VGZHUXh4MGszS2t2S1E3OUlj?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-01T05:52:37Z",
+   "story": "vy1tourjvfpsefnuytlkyzm4wle0edb0wgs3vgzhuxh4mgszs2t2s1e3oulj"
+  },
+  {
    "id": "2026-11-30-metronews-this-morning-11-30-26",
    "d": "2026-11-30T12:11:51Z",
    "title": "MetroNews This Morning 11-30-26",
@@ -31,6 +44,21 @@
    "via": "metronews",
    "seen": "2026-11-30T13:56:11Z",
    "story": "2026-11-30-metronews-this-morning-11-30-26"
+  },
+  {
+   "id": "updated-transmission-line-proposals-before-early-2027-filing",
+   "d": "2026-11-30T07:00:00Z",
+   "title": "Valley Link unveils updated transmission line proposals before early 2027 filing",
+   "url": "https://cardinalnews.org/2026/11/30/valley-link-unveils-updated-transmission-line-proposals-before-early-2027-filing/",
+   "source": "Cardinal News",
+   "summary": "The four proposed routes for the 765-kilovolt line, which would affect about 600 parcels, come after the joint venture received 4,000 public comments about the project.",
+   "projects": [
+    "valleylink"
+   ],
+   "energy": true,
+   "via": "bing-valleylink",
+   "seen": "2026-12-01T05:52:37Z",
+   "story": "updated-transmission-line-proposals-before-early-2027-filing"
   },
   {
    "id": "ld-more-facilities-after-monongalia-county-plant-is-approved",
