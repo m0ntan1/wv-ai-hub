@@ -67,7 +67,7 @@ export function eventCard(e) {
         ${e.project ? `<a href="${D.projLink(e.project)}">${esc(D.projName(e.project))} →</a>` : ''}
         ${e.company && D.coById[e.company] ? `<a href="#/company/${esc(e.company)}">${esc(D.coById[e.company].name)} on the Money tab →</a>` : ''}
         ${(e.sources || []).map(s => srcLink(s)).join('')}
-        ${canIcs(e) && !past ? `<button type="button" class="cx-ics" data-ics="${esc(e.id)}">+ Add to calendar</button>` : ''}
+        ${canIcs(e) && !past ? `<label class="cx-pick"><input type="checkbox" data-pick="${esc(e.id)}"> Pick</label><button type="button" class="cx-ics" data-ics="${esc(e.id)}">+ Add just this one</button>` : ''}
       </div>
     </div>
   </article>`;
@@ -91,7 +91,7 @@ export function standingCard(s) {
 export function wireIcs(root, icsDownload) {
   root.addEventListener('click', ev => {
     const b = ev.target.closest('[data-ics]'); if (!b) return;
-    const e = D.events.find(x => x.id === b.dataset.ics); if (e) icsDownload([e], 'wv-ai-watch-' + e.id + '.ics');
+    const e = D.events.find(x => x.id === b.dataset.ics); if (e) icsDownload([e], 'wv-ai-hub-' + e.id + '.ics');
   });
 }
 
