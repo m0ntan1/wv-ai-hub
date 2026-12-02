@@ -156,9 +156,10 @@ def github_card(variant):
         d.text((252, H - BAR + 20), "Rook's Read, weekdays", font=big, fill=WHITE)
         d.text((253, H - BAR + 70), "By Rook Calloway, AI columnist  ·  Edited by Rick Thomas",
                font=sub, fill=ROOK_SILVER)
-        url = font("JetBrainsMono-Regular.ttf", 22)
+        # Big enough to read when the card shows at phone width (about a quarter of full size).
+        url = font("DMSans-Medium.ttf", 42)
         url_w = d.textlength("wvaihub.com", font=url)
-        d.text((W - 64 - url_w, H - BAR + 30), "wvaihub.com", font=url, fill=(0, 212, 255, 230))
+        d.text((W - 56 - url_w, H - BAR // 2), "wvaihub.com", font=url, fill=CYAN + (255,), anchor="lm")
     return img
 
 
