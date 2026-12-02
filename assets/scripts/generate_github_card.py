@@ -99,7 +99,10 @@ def wordmark(img, x, y, size, line2_dy):
     d = ImageDraw.Draw(img)
     d.text((x, y), "WV", font=serif, fill=WHITE)
     wv_w = d.textlength("WV ", font=serif)
-    img = glow_text(img, (x + wv_w, y), "AI Hub", italic, AI_BLUE)
+    # Only "AI" is blue, as in the site's header logo (WV <b>AI</b> HUB).
+    img = glow_text(img, (x + wv_w, y), "AI", italic, AI_BLUE)
+    ai_w = ImageDraw.Draw(img).textlength("AI ", font=italic)
+    ImageDraw.Draw(img).text((x + wv_w + ai_w, y), "Hub", font=serif, fill=WHITE)
     return img
 
 
