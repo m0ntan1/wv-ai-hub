@@ -14,7 +14,7 @@ assets/sitemap.xml, which is deterministic (dates come from the data, not the cl
   counties.html, counties/index.html, counties/<slug>.html
   companies/<id>.html, reads.html, reads/index.html, reads/<id>.html
   desk.html, desk/index.html, desk/rook.html, desk/mercer.html
-  cases.html, calendar.html, map.html, people.html, news.html, money.html, hubs.html, receipts.html, contact.html
+  cases.html, calendar.html, map.html, people.html, news.html, money.html, hubs.html, receipts.html, contact.html, about.html
   404.html                the app shell, marked noindex; Netlify serves it for unknown paths
   assets/sitemap.xml      every page above, with lastmod from the data
 
@@ -263,6 +263,19 @@ SECTIONS = [
 for path, title, desc, body, ld in SECTIONS:
     name = re.sub(r'<[^>]+>', '', body.split('</h1>')[0]).replace('&amp;', '&')
     page(path, title, clip(desc, 155), body, UPDATED, ld, [('Home', '/'), (name, path)])
+
+# ---------------------------------------------------------------- about
+# The text lives once, in assets/js/views/about.js (ABOUT_HTML); the static page reuses it word for word.
+about_src = (ROOT / 'assets' / 'js' / 'views' / 'about.js').read_text()
+ABOUT_HTML = re.search(r'export const ABOUT_HTML = `(.*?)`;', about_src, re.S).group(1)
+assert '${' not in ABOUT_HTML, 'ABOUT_HTML must be a plain string'
+page('/about', 'About WV AI Hub: who runs it and where I stand',
+     "Who runs WV AI Hub, why it exists, the editor's stake (AI work, MARL land, Anthropic and Monarch) and the house rules every page follows.",
+     ABOUT_HTML, UPDATED,
+     {'@type': 'AboutPage', 'name': 'About WV AI Hub', 'url': SITE + '/about',
+      'author': {'@type': 'Person', 'name': 'Rick Thomas', 'jobTitle': 'Editor', 'url': SITE + '/about'},
+      'publisher': {'@type': 'Organization', 'name': 'WV AI Hub', 'url': SITE + '/'}},
+     [('Home', '/'), ('About', '/about')])
 
 # ---------------------------------------------------------------- sitemap
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
