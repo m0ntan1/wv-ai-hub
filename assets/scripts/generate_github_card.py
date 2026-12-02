@@ -152,17 +152,17 @@ def github_card(variant):
         img.alpha_composite(bar, (0, H - BAR))
         d = ImageDraw.Draw(img)
         d.line([(0, H - BAR), (W, H - BAR)], fill=(58, 64, 74, 255), width=1)
-        img = avatar(img, (148, H - BAR - 18), 150)
+        img = avatar(img, (148, H - BAR + 30), 150)
         d = ImageDraw.Draw(img)
         big = font("DMSans-Medium.ttf", 34)
         sub = font("DMSans-Regular.ttf", 24)
-        d.text((252, H - BAR + 20), "Rook's Read, weekdays", font=big, fill=WHITE)
-        d.text((253, H - BAR + 70), "By Rook Calloway, AI columnist  ·  Edited by Rick Thomas",
+        d.text((252, H - BAR + 6), "Rook's Read, weekdays", font=big, fill=WHITE)
+        d.text((253, H - BAR + 52), "By Rook Calloway, AI columnist  ·  Edited by Rick Thomas",
                font=sub, fill=ROOK_SILVER)
         # Big enough to read when the card shows at phone width (about a quarter of full size).
         url = font("DMSans-Medium.ttf", 42)
         url_w = d.textlength("wvaihub.com", font=url)
-        d.text((W - 56 - url_w, H - BAR // 2), "wvaihub.com", font=url, fill=CYAN + (255,), anchor="lm")
+        d.text((W - 56 - url_w, H - BAR + 38), "wvaihub.com", font=url, fill=CYAN + (255,), anchor="lm")
     return img
 
 
