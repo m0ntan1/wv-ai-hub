@@ -72,7 +72,7 @@ export function front(main) {
         <div class="fp-blk fp-b-reads">
           <div class="fp-rbanner">
             <a class="fp-av" href="#/desk/rook"><img src="assets/rook-avatar.webp" width="112" height="112" alt="Rook Calloway, illustrated"></a>
-            <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="#/desk/rook">Rook Calloway</a> · AI columnist · checked by <a href="#/desk/mercer">Mercer Lang</a></div></div>
+            <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="#/desk/rook">Rook Calloway</a><br><span class="brand-mark">M<span class="slash">Ø</span>NTAN1</span> AI columnist<br>checked by <a href="#/desk/mercer">Mercer Lang</a></div></div>
             <div class="fp-acts"><span class="fut" title="Planned">Podcast</span><span class="fut" title="Planned">RSS</span></div>
           </div>
           <div class="fp-allr"><a href="#/rook">All Reads →</a></div>
