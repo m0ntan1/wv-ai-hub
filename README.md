@@ -113,6 +113,8 @@ The point of releasing the source is so anyone can stand up the same kind of pub
 
 The site is built and maintained with Claude Code. Scripts collect the news and filings, Rook drafts, Mercer audits, and every change lands as a pull request that the editor reviews before it goes live. The commit history shows the whole process.
 
+The editor's workflows also run on **[Hermes Agent](https://hermes-agent.nousresearch.com/) by [Nous Research](https://nousresearch.com/)**, a free, open-source AI agent ([source on GitHub](https://github.com/NousResearch/hermes-agent)), starting with news aggregation. Using open-source tools where we can is how this project supports open-source development.
+
 ## License
 
 [MIT](LICENSE). The fonts in `assets/scripts/fonts/` (Instrument Serif, JetBrains Mono, DM Sans) stay under the SIL Open Font License 1.1.
