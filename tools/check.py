@@ -379,6 +379,16 @@ with _tf.TemporaryDirectory() as _tmp:
             print(f'follow feeds: {_nf} county and project pages, each with a calendar and an RSS feed')
 
 # ---------------------------------------------------------------- optional link check
+# ---------------------------------------------------------------- county sheet QR codes
+# Every county with a printable sheet needs assets/qr/<county>.svg; the sheet hides a missing code
+# silently, so say so here. Same county list as tools/build_feeds.py, which writes the codes.
+qr_counties = {c for p in P for c in p['counties']} | {c for l in LINES for c in l.get('counties', [])} | {s['county'] for s in ST}
+qr_counties |= {e['county'] for e in EV if e.get('county') and e['county'] != 'Statewide'}
+for c in sorted(qr_counties):
+    q = re.sub(r'[^a-z0-9]+', '-', c.lower()).strip('-')
+    if not (ROOT / 'assets' / 'qr' / f'{q}.svg').exists():
+        warn(f'assets/qr/{q}.svg is missing, so the {c} County sheet prints without a QR code. Run: pip install segno && python3 -I tools/build_feeds.py')
+
 if a.links:
     urls = set()
     if CO:
