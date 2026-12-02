@@ -352,6 +352,32 @@
   ]
  },
  {
+  "id": "boone-town-hall-dec3",
+  "date": "2026-12-03",
+  "start": "18:00",
+  "endt": "20:00",
+  "type": "community",
+  "title": "Community town hall on data center development (Danville)",
+  "desc": "A public town hall in Danville on the proposed data center campus at the former Hobet mine (Project Country Roads). Organizers say panelists will be announced and residents can bring questions.",
+  "venue": "Danville Community Center / City Hall",
+  "address": "731 Hopkins Ave, Danville, WV 25053",
+  "county": "Boone",
+  "host": "Boone County chapter of WVFDW and the Boone County Democratic Executive Committee",
+  "how": "Open to the public. Bring questions.",
+  "project": "country-roads",
+  "sources": [
+   {
+    "label": "Facebook event listing",
+    "url": "https://www.facebook.com/events/danville-community-center-city-hall/community-town-hall-on-data-center-development/2134035120579851/"
+   },
+   {
+    "label": "Facebook post (WVFDW)",
+    "url": "https://www.facebook.com/WVFDW/posts/communitytown-hall-meetingregarding-the-proposeddata-centertopic-discussionwe-th/1595404139282217/"
+   }
+  ],
+  "flag": "From the organizers' Facebook listings, seen in search results; the pages need a login, so we could not open them. Confirm before you go."
+ },
+ {
   "id": "marl-reply",
   "date": "2026-12-04",
   "type": "psc",

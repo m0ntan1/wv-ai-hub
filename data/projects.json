@@ -163,11 +163,11 @@
     "next": true
    },
    {
-    "t": "Building 2: Nscale and Anthropic sign an agreement, extend the 60-day window (which by our count runs out around Nov 28), or let it lapse. Nscale would then be free to contract Building 2 with someone else.",
+    "t": "Building 2: whether Nscale and Anthropic announce an agreement. By our count the 60-day negotiating window ran out around Nov 28 unless both sides extended it; if it lapsed, Nscale is free to contract Building 2 with someone else.",
     "kind": "company",
     "next": true,
     "src": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-    "verify": "The end date is our count of 60 days from Sep 29. The S-1/A does not say whether these are calendar days, and the window can be extended by mutual agreement. As of Nov 30, EDGAR shows no Nscale filing after Nov 12, so no outcome is reported."
+    "verify": "The end date is our count of 60 days from Sep 29. The S-1/A does not say whether these are calendar days, and the window can be extended by mutual agreement. As of Dec 2, the site's SEC check shows no Nscale filing after Nov 12, and we found no announcement, so no outcome is reported."
    }
   ],
   "sources": [
@@ -384,7 +384,7 @@
    },
    {
     "k": "Power",
-    "v": "Grid. Google says it pays for power and for water/sewer upgrades. 288 diesel emergency generators and 128 cooling towers in the DEP air application (Jul 22)."
+    "v": "Grid. Google says it pays for power and for water/sewer upgrades. 288 diesel emergency generators and 128 cooling towers in the DEP air application (Jul 22). In September, MN8 Energy said its Mammoth Solar project on a reclaimed mine in Kanawha County (86 MW of solar plus 80 MW of battery storage, about $350M) will supply the campus through the regional grid, starting around 2028."
    },
    {
     "k": "Impacts",
@@ -480,6 +480,10 @@
    {
     "label": "WV MetroNews, Sep 29, 2026 (county resolution)",
     "url": "https://wvmetronews.com/2026/09/29/putnam-county-commission-approves-data-center-resolution-developers-must-comply-with-county-rules-going-forward/"
+   },
+   {
+    "label": "WVPB, Sep 3, 2026",
+    "url": "https://wvpublic.org/story/energy-environment/google-to-source-solar-power-for-planned-putnam-data-center/"
    }
   ],
   "checked": "2026-11-30",
@@ -1832,5 +1836,614 @@
    }
   ],
   "checked": "2026-11-18"
+ },
+ {
+  "id": "noaa-fairmont",
+  "short": "NOAA Fairmont",
+  "name": "NOAA Environmental Security Computing Center",
+  "status": "operating",
+  "place": "Marion Co. · I-79 Technology Park, Fairmont",
+  "counties": [
+   "Marion"
+  ],
+  "lat": 39.468,
+  "lng": -80.176,
+  "developer": "NOAA (federal), in a building leased at the I-79 Technology Park.",
+  "facts": [
+   {
+    "k": "What it is",
+    "v": "NOAA's research supercomputing center. It runs the Hera system, listed on the TOP500 list of the world's largest computers."
+   },
+   {
+    "k": "Growth",
+    "v": "NOAA announced a $30M expansion in 2023 to more than double computing capacity, then a $99–100M award in 2024 for a new system, Rhea, and a 20-year lease.",
+    "verify": "We could not confirm that Rhea is installed and running."
+   }
+  ],
+  "latest": {
+   "d": "Sep 2024",
+   "t": "NOAA signs a 20-year lease and announces the Rhea supercomputer for Fairmont."
+  },
+  "history": [
+   {
+    "d": "2011",
+    "status": "operating",
+    "t": "Running at the I-79 Technology Park"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2023-12",
+    "t": "NOAA and the WV High Technology Foundation announce a $30M expansion that more than doubles capacity.",
+    "kind": "context",
+    "src": "https://shinnstonnews.com/west-virginia-high-tech-foundation-and-noaa-announce-major-expansion-in-fairmont/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "TOP500: NOAA Fairmont",
+    "url": "https://top500.org/site/50371/"
+   },
+   {
+    "label": "Shinnston News",
+    "url": "https://shinnstonnews.com/west-virginia-high-tech-foundation-and-noaa-announce-major-expansion-in-fairmont/"
+   }
+  ],
+  "verify": "Opening year (2011) is approximate. Rhea installation is unconfirmed.",
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "fbi-cjis",
+  "short": "FBI CJIS",
+  "name": "FBI Criminal Justice Information Services Data Center",
+  "status": "operating",
+  "place": "Harrison Co. · Clarksburg",
+  "counties": [
+   "Harrison"
+  ],
+  "lat": 39.3,
+  "lng": -80.41,
+  "developer": "FBI (federal).",
+  "facts": [
+   {
+    "k": "What it is",
+    "v": "The FBI's CJIS Division campus: about 986 acres and a 500,000-square-foot main building with a data center that serves law enforcement nationwide (fingerprints, background checks, the National Crime Information Center)."
+   },
+   {
+    "k": "Growth",
+    "v": "The FBI's FY 2027 budget request describes consolidating leased data center space into the Clarksburg data center."
+   }
+  ],
+  "latest": {
+   "d": "2026",
+   "t": "FBI's FY 2027 budget request plans to consolidate more computing into Clarksburg."
+  },
+  "history": [
+   {
+    "d": "1995-07",
+    "status": "operating",
+    "t": "Complex completed"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "1995-07",
+    "t": "Construction of the CJIS complex finishes (started Oct 1991).",
+    "kind": "context",
+    "src": "https://www.fbi.gov/services/cjis"
+   }
+  ],
+  "sources": [
+   {
+    "label": "FBI: CJIS",
+    "url": "https://www.fbi.gov/services/cjis"
+   },
+   {
+    "label": "DOJ: FBI FY 2027 budget request",
+    "url": "https://www.justice.gov/jmd/media/1435001/dl?inline"
+   }
+  ],
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "irs-ecc",
+  "short": "IRS Kearneysville",
+  "name": "IRS Enterprise Computing Center",
+  "status": "operating",
+  "place": "Jefferson Co. · Kearneysville",
+  "counties": [
+   "Jefferson"
+  ],
+  "lat": 39.388,
+  "lng": -77.865,
+  "developer": "IRS (federal), in a GSA-managed building.",
+  "facts": [
+   {
+    "k": "What it is",
+    "v": "One of the IRS's main computing centers (called ECC-Martinsburg), at 250 Murall Drive. The main building opened in 1999 and is about 379,000 square feet."
+   },
+   {
+    "k": "Upkeep",
+    "v": "GSA asked Congress for $23.1M in FY 2024 to replace about 200,000 square feet of roof."
+   }
+  ],
+  "latest": {
+   "d": "FY 2024",
+   "t": "GSA requests $23.1M for roof replacement."
+  },
+  "history": [
+   {
+    "d": "1999",
+    "status": "operating",
+    "t": "Main building occupied"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "1999",
+    "t": "IRS occupies the main building.",
+    "kind": "context",
+    "src": "https://www.irs.gov/pub/irs-procure/techexhibit1_general_loc_site_info.doc"
+   }
+  ],
+  "sources": [
+   {
+    "label": "IRS: ECC-Martinsburg",
+    "url": "https://www.irs.gov/irm/part2/irm_02-007-009"
+   },
+   {
+    "label": "IRS site information",
+    "url": "https://www.irs.gov/pub/irs-procure/techexhibit1_general_loc_site_info.doc"
+   },
+   {
+    "label": "GSA FY 2024 budget",
+    "url": "https://www.gsa.gov/system/files/GSA_FY_2024_Congressional_Justification_Final-1.pdf"
+   }
+  ],
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "uscg-osc",
+  "short": "Coast Guard OSC",
+  "name": "U.S. Coast Guard Operations Systems Center",
+  "status": "operating",
+  "place": "Jefferson Co. · Kearneysville",
+  "counties": [
+   "Jefferson"
+  ],
+  "lat": 39.405,
+  "lng": -77.895,
+  "developer": "U.S. Coast Guard (federal).",
+  "facts": [
+   {
+    "k": "What it is",
+    "v": "The Coast Guard's IT center. It builds and runs the service's operational systems and databases, such as ship arrival notices."
+   }
+  ],
+  "latest": {
+   "d": "—",
+   "t": "Operating. No new construction reported."
+  },
+  "history": [
+   {
+    "d": "2015",
+    "status": "operating",
+    "t": "Named as a system location in the Federal Register"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2015-11-27",
+    "t": "Federal Register notice lists the OSC in Kearneysville as the home of a Coast Guard records system.",
+    "kind": "context",
+    "src": "https://www.federalregister.gov/documents/2015/11/27/2015-30303/privacy-act-of-1974-department-of-homeland-securityunited-states-coast-guard-029-notice-of-arrival"
+   }
+  ],
+  "sources": [
+   {
+    "label": "U.S. Coast Guard: OSC",
+    "url": "https://www.dcms.uscg.mil/Our-Organization/Assistant-Commandant-for-C4IT-CG-6/Operations-Systems-Center-OSC/"
+   }
+  ],
+  "verify": "Opening date not found; 2015 is the earliest record we cite, not the start date.",
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "blockchain-power",
+  "short": "Blockchain Power",
+  "name": "Blockchain Power Bitcoin Mines",
+  "kind": "bitcoin",
+  "status": "operating",
+  "place": "Monongalia, Preston & Tyler Cos. · five former coal mine sites",
+  "counties": [
+   "Monongalia",
+   "Preston",
+   "Tyler"
+  ],
+  "lat": 39.72,
+  "lng": -80.21,
+  "developer": "Blockchain Power Corp.",
+  "facts": [
+   {
+    "k": "Sites",
+    "v": "Five bitcoin mines on former coal mine sites: Hazelton, Tunnelton, Blacksville, Miracle Run and Ben's Run. The marker sits at Blacksville."
+   },
+   {
+    "k": "Scale",
+    "v": "107 MW across the five sites, about 1 MW per container. 44 employees."
+   },
+   {
+    "k": "Cooling",
+    "v": "Four sites use fans. Blacksville uses water cooling with about 200,000 gallons, which the company says it recycles."
+   }
+  ],
+  "latest": {
+   "d": "Dec 4, 2025",
+   "t": "WBOY tours the Blacksville and Miracle Run sites."
+  },
+  "history": [
+   {
+    "d": "2025-12",
+    "status": "operating",
+    "t": "Five sites operating, per WBOY"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2025-12-04",
+    "t": "WBOY reports five operating sites totaling 107 MW.",
+    "kind": "media",
+    "src": "https://www.wboy.com/news/west-virginia/bitcoin-mining-data-centers-set-up-shop-in-abandoned-west-virginia-coal-mines/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WBOY, Dec 4, 2025",
+    "url": "https://www.wboy.com/news/west-virginia/bitcoin-mining-data-centers-set-up-shop-in-abandoned-west-virginia-coal-mines/"
+   }
+  ],
+  "verify": "Figures come from the company, as reported by WBOY.",
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "netl-csec",
+  "short": "NETL computing center",
+  "name": "NETL Computational Science & Engineering Center",
+  "status": "construction",
+  "place": "Monongalia Co. · Morgantown",
+  "counties": [
+   "Monongalia"
+  ],
+  "lat": 39.665,
+  "lng": -79.975,
+  "developer": "U.S. Department of Energy, National Energy Technology Laboratory.",
+  "facts": [
+   {
+    "k": "What it is",
+    "v": "A new federal research computing building at NETL's Morgantown campus."
+   }
+  ],
+  "latest": {
+   "d": "May 22, 2025",
+   "t": "NETL reports the building under construction."
+  },
+  "history": [
+   {
+    "d": "2025-05",
+    "status": "construction",
+    "t": "Under construction, per NETL"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2025-05-22",
+    "t": "NETL describes the center as under construction.",
+    "kind": "government",
+    "src": "https://netl.doe.gov/node/14819"
+   }
+  ],
+  "sources": [
+   {
+    "label": "NETL",
+    "url": "https://netl.doe.gov/node/14819"
+   }
+  ],
+  "verify": "No completion date found. Check whether it has opened.",
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "wolfsummit",
+  "short": "Wolf Summit",
+  "name": "Wolf Summit Energy",
+  "status": "grid",
+  "place": "Harrison Co. · Wolf Summit",
+  "counties": [
+   "Harrison"
+  ],
+  "lat": 39.283,
+  "lng": -80.459,
+  "developer": "Kindle Energy, backed by Blackstone Energy Transition Partners.",
+  "facts": [
+   {
+    "k": "Scale",
+    "v": "600 MW combined-cycle gas plant, $1.2B, about 500 construction jobs. Billed as the first combined-cycle gas plant in West Virginia."
+   },
+   {
+    "k": "Buyer",
+    "v": "Output is fully contracted to Old Dominion Electric Cooperative, which serves about 1.5 million people in Virginia, Maryland and Delaware."
+   }
+  ],
+  "latest": {
+   "d": "Apr 22, 2026",
+   "t": "Groundbreaking with Gov. Morrisey."
+  },
+  "history": [
+   {
+    "d": "2026-04-22",
+    "status": "grid",
+    "t": "Construction begins"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2026-04-22",
+    "t": "Groundbreaking.",
+    "kind": "company",
+    "src": "https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Governor",
+    "url": "https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west"
+   },
+   {
+    "label": "Blackstone",
+    "url": "https://www.blackstone.com/news/press/kindle-energy-breaks-ground-on-blackstone-backed-1-2-billion-natural-gas-power-generation-facility-in-west-virginia/"
+   }
+  ],
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "cpvshay",
+  "short": "CPV Shay",
+  "name": "CPV Shay Energy Center",
+  "status": "grid",
+  "place": "Doddridge Co. · near West Union",
+  "counties": [
+   "Doddridge"
+  ],
+  "lat": 39.27,
+  "lng": -80.74,
+  "developer": "Competitive Power Ventures (CPV).",
+  "facts": [
+   {
+    "k": "Scale",
+    "v": "About 2,060–2,100 MW combined-cycle gas, about $3B, with carbon capture planned. Sells into the wholesale market rather than to a single utility."
+   },
+   {
+    "k": "Permits",
+    "v": "PSC siting certificate Apr 29, 2024. DEP air permit application R14-0041 received Jan 9, 2026."
+   },
+   {
+    "k": "Fuel",
+    "v": "Aug 2026: 10-year gas supply deal with EQT, priced off power sales (a \"netback\")."
+   }
+  ],
+  "latest": {
+   "d": "Aug 12, 2026",
+   "t": "CPV announces the EQT gas supply deal."
+  },
+  "history": [
+   {
+    "d": "2024-04-29",
+    "status": "grid",
+    "t": "PSC grants siting certificate"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2024-04-29",
+    "t": "PSC approves the plant.",
+    "kind": "psc",
+    "src": "https://wvpublic.org/story/energy-environment/psc-approves-construction-of-gas-power-plant-in-doddridge-county/"
+   },
+   {
+    "d": "2026-01-09",
+    "t": "DEP receives the air permit application (R14-0041).",
+    "kind": "permit",
+    "src": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026_01_09_CPV_Shay_Energy_Center_R14-0041Applicat_801b8593.pdf"
+   },
+   {
+    "d": "2026-08-12",
+    "t": "CPV signs a 10-year gas netback deal with EQT.",
+    "kind": "money",
+    "src": "https://cpv.com/2026/08/12/cpv-secures-10-year-gas-netback-with-eqt-to-supply-2-gw-cpv-shay-energy-center/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WVPB",
+    "url": "https://wvpublic.org/story/energy-environment/psc-approves-construction-of-gas-power-plant-in-doddridge-county/"
+   },
+   {
+    "label": "CPV",
+    "url": "https://cpv.com/2026/08/12/cpv-secures-10-year-gas-netback-with-eqt-to-supply-2-gw-cpv-shay-energy-center/"
+   }
+  ],
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "mtnstate-clean",
+  "short": "Mountain State Clean Energy",
+  "name": "Mountain State Clean Energy Center",
+  "status": "grid",
+  "place": "Monongalia Co. · Maidsville (Longview site)",
+  "counties": [
+   "Monongalia"
+  ],
+  "lat": 39.7,
+  "lng": -79.96,
+  "developer": "Mountain State Clean Energy LLC (Longview Power). AEP has agreed to buy the site.",
+  "facts": [
+   {
+    "k": "Scale",
+    "v": "1,200 MW combined-cycle gas plant planned next to the Longview coal plant, plus solar."
+   },
+   {
+    "k": "Owner",
+    "v": "American Electric Power has agreed to buy both the Longview plant and this development site, to be run by AEP's competitive generation business."
+   },
+   {
+    "k": "Not the same as",
+    "v": "FirstEnergy's Fort Martin gas addition, also near Maidsville."
+   }
+  ],
+  "latest": {
+   "d": "Aug 2026",
+   "t": "AEP agrees to buy Longview and the gas plant site."
+  },
+  "history": [
+   {
+    "d": "2026-08",
+    "status": "grid",
+    "t": "AEP agrees to buy the site"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2026-08",
+    "t": "AEP reaches agreements to buy the Longview plant and the Mountain State Clean Energy site.",
+    "kind": "company",
+    "src": "https://wvpublic.org/story/energy-environment/aep-to-buy-longview-power-plant/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WVPB",
+    "url": "https://wvpublic.org/story/energy-environment/aep-to-buy-longview-power-plant/"
+   },
+   {
+    "label": "Gazette-Mail",
+    "url": "https://www.wvgazettemail.com/news/energy_and_environment/aep-reaches-deal-to-acquire-longview-power-plant-gas-fired-project-site-in-mon-county/article_77ae184a-3180-4add-9789-7d947bc5c699.html"
+   }
+  ],
+  "verify": "A secondary registry says the PSC extended the siting certificate to start by Apr 2029; we have not opened the PSC order.",
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "shadyspring",
+  "short": "Shady Spring",
+  "name": "Shady Spring Data Center (rezoning)",
+  "status": "proposed",
+  "place": "Raleigh Co. · Shady Spring",
+  "counties": [
+   "Raleigh"
+  ],
+  "lat": 37.7,
+  "lng": -81.1,
+  "developer": "Greenbrier Land Company sought the rezoning for an unnamed company.",
+  "facts": [
+   {
+    "k": "Request",
+    "v": "Rezone more than 700 acres of residential land to business so an unnamed company could build a data center campus."
+   },
+   {
+    "k": "County",
+    "v": "The commission tabled the rezoning unanimously on Jan 9, 2024, asking for traffic and utility information first. Commissioners said they would consider it again if the information came in."
+   }
+  ],
+  "latest": {
+   "d": "Jan 9, 2024",
+   "t": "Raleigh County Commission tables the rezoning."
+  },
+  "history": [
+   {
+    "d": "2023-12",
+    "status": "proposed",
+    "t": "Rezoning request becomes public"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2023-12-22",
+    "t": "Residents organize against the proposed rezoning.",
+    "kind": "protest",
+    "src": "https://www.wvva.com/2023/12/22/shady-spring-residents-up-arms-over-proposed-rezoning-wooded-area-bordering-their-neighborhoods/"
+   },
+   {
+    "d": "2024-01-09",
+    "t": "Commission tables the rezoning, 3–0.",
+    "kind": "hearing",
+    "src": "https://www.wvva.com/2024/01/09/residents-say-they-are-filled-with-relief-after-raleigh-county-commission-officially-tables-shady-spring-rezoning/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "WVVA, Jan 9, 2024",
+    "url": "https://www.wvva.com/2024/01/09/residents-say-they-are-filled-with-relief-after-raleigh-county-commission-officially-tables-shady-spring-rezoning/"
+   },
+   {
+    "label": "DCD",
+    "url": "https://www.datacenterdynamics.com/en/news/west-virginias-raleigh-county-suspends-data-center-proposal-indefinitely/"
+   }
+  ],
+  "verify": "No action found since Jan 2024. Under HB 2014, a certified microgrid district may not need county rezoning, so a revived project could take another route.",
+  "checked": "2026-12-02"
+ },
+ {
+  "id": "bitari",
+  "short": "Bitari",
+  "name": "Bitari Bitcoin Mine (planned)",
+  "kind": "bitcoin",
+  "status": "proposed",
+  "place": "Pleasants Co. · at the Pleasants Power Station",
+  "counties": [
+   "Pleasants"
+  ],
+  "lat": 39.37,
+  "lng": -81.29,
+  "developer": "Bitari Inc. (Texas), a bitcoin mining host.",
+  "facts": [
+   {
+    "k": "Plan",
+    "v": "Bitari's SEC registration says it plans to operate in Pleasants County under a lease still to be signed. It agreed to buy up to 100 MW at 4.8¢/kWh for 10 years."
+   },
+   {
+    "k": "Power",
+    "v": "From the Pleasants Power Station, which was sold for $422M in bankruptcy court; the new owners still face obstacles to running it."
+   }
+  ],
+  "latest": {
+   "d": "2026",
+   "t": "Plan disclosed in an amended IPO filing; outcome uncertain."
+  },
+  "history": [
+   {
+    "d": "2026",
+    "status": "proposed",
+    "t": "Disclosed in SEC filing"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2026",
+    "t": "Bitari files an amended S-1 describing the Pleasants County plan.",
+    "kind": "company",
+    "src": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526004746/bitaris1a3101326.htm"
+   }
+  ],
+  "sources": [
+   {
+    "label": "SEC: Bitari S-1/A",
+    "url": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526004746/bitaris1a3101326.htm"
+   },
+   {
+    "label": "Gazette-Mail",
+    "url": "https://www.wvgazettemail.com/news/legal_affairs/pleasants-power-plant-operation-obstacles-linger-after-bankruptcy-court-oks-422m-sale/article_ecf27448-6fbc-47fb-9513-b98cf50a0c21.html"
+   }
+  ],
+  "verify": "The 100 MW and 4.8¢ figures are from the Gazette-Mail; we could not open the SEC filing from here to confirm them. Filing month not confirmed.",
+  "checked": "2026-12-02"
  }
 ]
