@@ -56,13 +56,13 @@ for e in events + catalyst_events:
     loc = ', '.join(x for x in [e.get('venue'), e.get('address'), e.get('virtual')] if x)
     if loc: L.append('LOCATION:' + ics_esc(loc))
     desc = '\n'.join(x for x in [e.get('desc'), e.get('how') and 'How to take part: ' + e['how'], e.get('flag') and 'Note: ' + e['flag'],
-                                 *[f"{s['label']}: {s['url']}" for s in e.get('sources', [])], f"Via WV AI Watch: {SITE}/#/calendar?e={e['id']}"] if x)
+                                 *[f"{s['label']}: {s['url']}" for s in e.get('sources', [])], f"Via WV AI Hub: {SITE}/#/calendar?e={e['id']}"] if x)
     L.append('DESCRIPTION:' + ics_esc(desc))
     if e.get('sources'): L.append('URL:' + e['sources'][0]['url'])
     L.append('END:VEVENT')
     vevents.append('\r\n'.join(fold(x) for x in L))
-ics = '\r\n'.join(['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//WV AI Watch//Calendar//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
-                   'X-WR-CALNAME:WV AI Watch', 'X-WR-CALDESC:Hearings\\, meetings\\, deadlines\\, and protests in West Virginia\'s data center and grid fights.',
+ics = '\r\n'.join(['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//WV AI Hub//Calendar//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+                   'X-WR-CALNAME:WV AI Hub', 'X-WR-CALDESC:Hearings\\, meetings\\, deadlines\\, and protests in West Virginia\'s data center and grid fights.',
                    'X-WR-TIMEZONE:America/New_York', 'REFRESH-INTERVAL;VALUE=DURATION:PT12H', 'X-PUBLISHED-TTL:PT12H', *VTZ, *vevents, 'END:VCALENDAR']) + '\r\n'
 (ROOT / 'calendar.ics').write_text(ics, newline='')
 print(f'calendar.ics: {len(vevents)} events')
@@ -75,7 +75,7 @@ for x in sorted(desk, key=lambda x: x['d'], reverse=True):
     items.append({'id': f"{x['d']}-{slug(x['t'])[:48]}", 'url': f"{SITE}/#/project/{pid}" if pid in by else SITE + '/',
                   'external_url': x['src'], 'title': x['t'], 'content_text': x['t'] + ' Source: ' + x['src'],
                   'date_published': x['d'] + 'T12:00:00-05:00', 'tags': [pid] if pid else []})
-feed = {'version': 'https://jsonfeed.org/version/1.1', 'title': 'WV AI Watch: on the desk', 'home_page_url': SITE + '/', 'feed_url': SITE + '/feed.json',
+feed = {'version': 'https://jsonfeed.org/version/1.1', 'title': 'WV AI Hub: on the desk', 'home_page_url': SITE + '/', 'feed_url': SITE + '/feed.json',
         'description': "Dated, sourced updates on West Virginia's data center and AI power projects.", 'language': 'en-US', 'items': items}
 (ROOT / 'feed.json').write_text(json.dumps(feed, indent=1, ensure_ascii=False) + '\n')
 print(f'feed.json: {len(items)} items')
@@ -104,7 +104,7 @@ urls = [('/', '1.0', 'weekly'), ('/calendar.ics', '0.6', 'daily'), ('/feed.json'
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
 for u, pr, cf in urls:
     sm.append(f'  <url><loc>{escape(SITE + u)}</loc><lastmod>{lm}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority>'
-              + ('<image:image><image:loc>' + SITE + '/assets/og-image.png</image:loc><image:title>West Virginia\'s AI Watch</image:title></image:image>' if u == '/' else '') + '</url>')
+              + ('<image:image><image:loc>' + SITE + '/assets/og-image.png</image:loc><image:title>West Virginia\'s AI Hub</image:title></image:image>' if u == '/' else '') + '</url>')
 sm.append('</urlset>')
 (ROOT / 'assets' / 'sitemap.xml').write_text('\n'.join(sm) + '\n')
 print('assets/sitemap.xml written')

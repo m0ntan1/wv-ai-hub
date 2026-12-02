@@ -1,4 +1,4 @@
-// Shared helpers for WV AI Watch. No dependencies.
+// Shared helpers for WV AI Hub. No dependencies.
 
 export const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 // Only http(s) links may reach an href. Data files are edited by people and by automated feeds, so this is the last gate.
@@ -65,23 +65,26 @@ export function timeRange(e) {
 
 // ---------------------------------------------------------------- vocab
 export const STATUS = {
-  construction: { label: 'Under construction', short: 'Construction', tone: 'alarm' },
+  construction: { label: 'Under construction', short: 'Construction', tone: 'signal' },
   certified: { label: 'State-certified', short: 'Certified', tone: 'cyan' },
   contested: { label: 'Permitted · contested', short: 'Contested', tone: 'legal' },
   proposed: { label: 'Proposed', short: 'Proposed', tone: 'dim' },
   rumored: { label: 'Rumored', short: 'Rumored', tone: 'dim' },
-  grid: { label: 'Power plant', short: 'Power', tone: 'gas' },
+  grid: { label: 'Power plant', short: 'Power', tone: 'dim' },
+  operating: { label: 'Already operating', short: 'Operating', tone: 'quiet' },
 };
-export const STATUS_ORDER = ['construction', 'certified', 'contested', 'proposed', 'rumored', 'grid'];
-export const toneVar = t => ({ alarm: 'var(--alarm)', cyan: 'var(--cyan)', legal: 'var(--legal)', dim: 'var(--fg-2)', gas: 'var(--gas)', grid: 'var(--grid)', signal: 'var(--signal)', ok: 'var(--ok)' }[t] || 'var(--fg-2)');
+export const STATUS_ORDER = ['construction', 'certified', 'contested', 'proposed', 'rumored', 'grid', 'operating'];
+export const toneVar = t => ({ alarm: 'var(--alarm)', cyan: 'var(--cyan)', legal: 'var(--legal)', dim: 'var(--fg-2)', quiet: 'var(--fg-3)', gas: 'var(--gas)', grid: 'var(--grid)', signal: 'var(--signal)', ok: 'var(--ok)' }[t] || 'var(--fg-2)');
 export const statusColor = st => st === 'rumored' ? 'var(--fg-3)' : toneVar(STATUS[st]?.tone);
+/** Bitcoin mines keep their normal status; projects.json marks them with "kind": "bitcoin". */
+export const isBitcoin = p => p && p.kind === 'bitcoin';
 
 export const EV_TYPES = {
   hearing: { label: 'DEP hearing / comment', color: 'var(--signal)' },
   psc: { label: 'PSC', color: 'var(--ok)' },
   court: { label: 'Court', color: 'var(--legal)' },
   legislature: { label: 'Legislature', color: 'var(--grid)' },
-  protest: { label: 'Protest / rally', color: 'var(--alarm)' },
+  protest: { label: 'Protest / rally', color: 'var(--fg-2)' },
   community: { label: 'Town hall / community', color: 'var(--cyan)' },
   government: { label: 'Government', color: 'var(--fg-2)' },
   developer: { label: 'Developer open house', color: 'var(--fg-3)' },
@@ -132,14 +135,14 @@ export function icsEvent(e) {
   L.push('SUMMARY:' + icsEsc(e.title));
   const loc = [e.venue, e.address, e.virtual].filter(Boolean).join(', ');
   if (loc) L.push('LOCATION:' + icsEsc(loc));
-  const desc = [e.desc, e.how && 'How to take part: ' + e.how, e.flag && 'Note: ' + e.flag, ...(e.sources || []).map(s => s.label + ': ' + s.url), 'Via WV AI Watch: https://wvaihub.com/#/calendar'].filter(Boolean).join('\n');
+  const desc = [e.desc, e.how && 'How to take part: ' + e.how, e.flag && 'Note: ' + e.flag, ...(e.sources || []).map(s => s.label + ': ' + s.url), 'Via WV AI Hub: https://wvaihub.com/#/calendar'].filter(Boolean).join('\n');
   L.push('DESCRIPTION:' + icsEsc(desc));
   if (e.sources && e.sources[0]) L.push('URL:' + e.sources[0].url);
   L.push('END:VEVENT');
   return L.map(icsFold).join('\r\n');
 }
 export function icsDownload(evs, name) {
-  const body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//WV AI Watch//Calendar//EN', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:WV AI Watch', 'X-WR-TIMEZONE:America/New_York', ...VTZ].join('\r\n')
+  const body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//WV AI Hub//Calendar//EN', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:WV AI Hub', 'X-WR-TIMEZONE:America/New_York', ...VTZ].join('\r\n')
     + '\r\n' + evs.map(icsEvent).join('\r\n') + '\r\nEND:VCALENDAR\r\n';
   try {
     const url = URL.createObjectURL(new Blob([body], { type: 'text/calendar;charset=utf-8' }));

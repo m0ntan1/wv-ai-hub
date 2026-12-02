@@ -30,3 +30,6 @@ npm-debug.log*
 
 # Logs
 *.log
+
+# Written at deploy time by tools/stamp.py
+data/stamp.json

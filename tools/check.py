@@ -346,7 +346,7 @@ if a.links:
         for s in h['stories']: urls.update(x['url'] for x in s['sources'])
     def fetch(u):
         try:
-            req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (WV AI Watch link check)'}, method='GET')
+            req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (WV AI Hub link check)'}, method='GET')
             with urllib.request.urlopen(req, timeout=20) as r: return u, r.status
         except Exception as ex: return u, getattr(ex, 'code', None) or type(ex).__name__
     with concurrent.futures.ThreadPoolExecutor(8) as pool:

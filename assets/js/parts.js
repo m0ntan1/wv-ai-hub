@@ -15,7 +15,7 @@ export function countdownItems(limit = 5) {
       const all = up.filter(x => x.title.split(':')[0] === series);
       const names = sameDay.map(x => x.title.split(':')[1].trim());
       if (items.some(it => it.series === series)) continue;
-      items.push({ d: e.date, series, what: `${series}s: ${names.join(' & ')}`, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: false })}${all.length > sameDay.length ? ' · then ' + (all.length - sameDay.length) + ' more' : ''}`, href: '#/calendar', tone: 'alarm', verify: e.flag });
+      items.push({ d: e.date, series, what: `${series}s: ${names.join(' & ')}`, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: false })}${all.length > sameDay.length ? ' · then ' + (all.length - sameDay.length) + ' more' : ''}`, href: '#/calendar', tone: 'signal', verify: e.flag });
       continue;
     }
     if (items.some(it => it.title === e.title)) continue;
@@ -26,7 +26,7 @@ export function countdownItems(limit = 5) {
   if (big && !items.some(it => it.d === big.next.d)) items.push({ d: big.next.d, what: `${big.next.t}: ${big.title.split('(')[0].trim()}`, when: `${fmtDate(big.next.d)} · ${big.case}`, href: '#/docket', tone: 'grid', verify: big.next.verify ? big.verify : null });
   return items.slice(0, limit);
 }
-const EV_TONE = { hearing: 'signal', psc: 'ok', court: 'legal', legislature: 'legal', protest: 'alarm', community: 'cyan', government: 'cyan', developer: 'dim' };
+const EV_TONE = { hearing: 'signal', psc: 'ok', court: 'legal', legislature: 'legal', protest: 'dim', community: 'cyan', government: 'cyan', developer: 'dim' };
 export function chipsHTML(items) {
   return items.map(it => {
     const days = D.daysTo(it.d), c = countdown(days), hot = days <= 2;

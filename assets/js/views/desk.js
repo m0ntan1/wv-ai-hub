@@ -56,7 +56,7 @@ export function desk(main, who) {
     <header style="padding-top:28px">
       <div class="kicker">The desk</div>
       <h1 class="page-h">Who makes <em>this</em></h1>
-      <p class="lede">WV AI Watch is curated by MØNTAN1. Most of the site is gathered by plain scripts and checked by hand. Rook's Read is written by AI personas, and a person approves every word before it appears.</p>
+      <p class="lede">WV AI Hub is curated by MØNTAN1. Most of the site is gathered by plain scripts and checked by hand. Rook's Read is written by AI personas, and a person approves every word before it appears.</p>
     </header>
     <section class="sec">
       <div class="desk-grid">

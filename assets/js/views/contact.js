@@ -16,7 +16,7 @@ export function contact(main, q) {
     <section class="sec">
       <form class="cform" name="contact" method="POST" netlify-honeypot="bot-field" novalidate>
         <input type="hidden" name="form-name" value="contact">
-        <input type="hidden" name="subject" value="WV AI Watch: new message (%{submissionId})">
+        <input type="hidden" name="subject" value="WV AI Hub: new message (%{submissionId})">
         <p class="hp" aria-hidden="true"><label>Leave this empty <input name="bot-field" tabindex="-1" autocomplete="off"></label></p>
         <fieldset>
           <legend>What's this about?</legend>
