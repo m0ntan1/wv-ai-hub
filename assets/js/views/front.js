@@ -73,7 +73,7 @@ export function front(main) {
           <div class="fp-rbanner">
             <a class="fp-av" href="#/desk/rook"><img src="assets/rook-avatar.webp" width="112" height="112" alt="Rook Calloway, illustrated"></a>
             <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="#/desk/rook">Rook Calloway</a><br><span class="brand-mark">M<span class="slash">Ø</span>NTAN1</span> AI columnist<br>checked by <a href="#/desk/mercer">Mercer Lang</a></div></div>
-            <div class="fp-acts"><span class="fut" title="Planned">Podcast</span><span class="fut" title="Planned">RSS</span></div>
+            <div class="fp-acts"><span class="fut" title="Planned">Podcast</span><a class="fp-rss" href="rook.xml" title="RSS feed of Rook's Read">RSS</a></div>
           </div>
           <div class="fp-allr"><a href="#/rook">All Reads →</a></div>
           ${reads.length ? reads.map(readHTML).join('') : '<p class="fp-note">No Reads yet.</p>'}
@@ -102,7 +102,7 @@ export function front(main) {
   </div></section>
 
   <div class="wrap fp-nl">
-    <div><h2>A weekly email, starting January 2027</h2><p class="fp-note">One message a week: what changed, and what's coming in your county. Sign-up opens in January.</p></div>
+    <div><h2>Email updates coming soon</h2><p class="fp-note">One message a week: what changed, and what's coming in your county. Until then, follow along by <a href="feed.xml">RSS</a> or the <a href="calendar.ics">calendar feed</a>.</p></div>
   </div>`;
 
   const map = mountMap(main.querySelector('#fpMap'), { mode: 'front', layers: ['projects', 'lines'], onCounty: name => setCounty(county === name ? 'All' : name) });
