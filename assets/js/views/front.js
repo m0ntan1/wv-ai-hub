@@ -8,7 +8,6 @@ import { stories } from './news.js';
 // Short labels for the date tags in "Coming up".
 const TYPE = { hearing: 'Hearing', psc: 'PSC', court: 'Court', legislature: 'Legislature', protest: 'Rally', community: 'Town hall', government: 'Government', developer: 'Developer open house', money: 'Money' };
 const STAGE_COLOR = { prefiling: 'var(--fg-3)', open: 'var(--cyan)', briefing: 'var(--legal)', awaiting: 'var(--signal)', closed: 'var(--fg-2)' };
-const ROOK_SVG = '<svg viewBox="0 0 100 100" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path fill="currentColor" fill-opacity=".22" stroke-width="2" d="M70 22c-1-4-4-6-6-7 1-2 0-4-2-5-2 1-3 0-4-1-3-2-6-1-8 0-2-2-5-2-8-1-2 1-4 0-6 1-3 1-4 3-5 5-3 0-5 2-6 5-2 2-1 5-2 7-2 2-3 5-2 8-2 2-3 5-2 8 1 2 0 5 0 7 1 3 3 4 3 7 0 3 2 6 5 7 2 1 4 0 6 0-2-3-2-6 0-9 1-2 4-3 5-6 1-2 0-5 2-7 2-3 6-3 9-5 3-1 5-3 8-4 4-2 7-4 9-6z"/><path stroke-width="1.2" d="M26 26c6-8 15-11 25-10M24 36c4-9 12-14 22-14M21 47c2-9 8-15 16-18M22 58c0-8 4-14 10-18M27 68c-2-6 0-12 5-16M38 15c6-3 13-3 19 0M52 12c6 1 11 4 15 9"/><path stroke-width="1.2" d="M44 8c-2-2-5-3-8-2M58 9c2-3 5-4 8-3M28 18c-3-1-6 0-8 2M17 40c-3 0-5 2-5 4M18 60c-3 1-4 4-3 6M31 74c-1 2-3 3-5 3"/><path stroke-width="2.4" d="M70 22c3 2 5 6 6 10l2 6c1 2 3 3 5 5 1 1 1 3-1 3l-4 1c1 2 0 3-2 4"/><path stroke-width="1.8" d="M62 28c3-1 7-1 10 1"/><path stroke-width="1.8" d="M63 34c2-2 5-2 7 0-2 1-5 1-7 0z"/><circle cx="67.3" cy="33.6" r="1.1" fill="currentColor" stroke="none"/><path stroke-width="1.2" d="M60 38c2 2 5 3 8 3"/><path stroke-width="1.8" d="M50 38c-3-1-5 2-4 5 0 3 3 5 5 4"/><path fill="currentColor" fill-opacity=".3" stroke-width="2" d="M50 47c0 8 4 15 10 19 5 3 11 3 15-1 3-3 3-7 2-11l-2-2c-1 1-3 2-5 2l-3-1c-3 0-5-2-6-4l-3-1c-3 0-5-1-8-1z"/><path stroke-width="1" d="M54 52l1 4M58 56l1 4M62 59v4M66 60l-1 4M70 60l-1 3M74 57l-2 3M56 61l2 3M64 64v3"/><path stroke-width="1.6" d="M70 51c2 0 4 0 6-1"/><path stroke-width="2" d="M56 66l-2 11M70 66l1 10"/><path stroke-width="2.2" d="M54 77l-7 9 9 5 5-11M71 76l6 9-9 6-3-11"/><path stroke-width="2.4" d="M47 86c-10 2-17 7-20 14M77 85c9 2 15 7 18 15"/></svg>';
 
 /** First sentence of a Read, without its [n] source markers. */
 const dek = r => { const p = String((r.body || [])[0] || '').replace(/\s*(\[\d+\])+/g, ''); return (p.match(/^.*?[.!?](\s|$)/) || [p])[0].trim().slice(0, 240); };
@@ -72,7 +71,7 @@ export function front(main) {
       <aside class="fp-rail" aria-label="Rook's Read and coming up">
         <div class="fp-blk fp-b-reads">
           <div class="fp-rbanner">
-            <a class="fp-av" href="#/desk/rook" aria-label="About Rook Calloway">${ROOK_SVG}</a>
+            <a class="fp-av" href="#/desk/rook"><img src="assets/rook-avatar.webp" width="112" height="112" alt="Rook Calloway, illustrated"></a>
             <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="#/desk/rook">Rook Calloway</a> · AI columnist · checked by <a href="#/desk/mercer">Mercer Lang</a></div></div>
             <div class="fp-acts"><span class="fut" title="Planned">Podcast</span><span class="fut" title="Planned">RSS</span></div>
           </div>
