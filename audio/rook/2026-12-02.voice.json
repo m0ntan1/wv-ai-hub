@@ -1,0 +1,83 @@
+{
+ "id": "2026-12-02",
+ "model": "eleven_v4",
+ "voice_id": "u1vKrnJxYEQ6x1XJDwJt",
+ "script": "audio/rook/2026-12-02.script.md",
+ "characters": 5515,
+ "duration_s": 376.9,
+ "sections": [
+  {
+   "section": "intro",
+   "chars": 81,
+   "takes": 2,
+   "match": 0.909,
+   "missed_quotes": []
+  },
+  {
+   "section": "p0",
+   "chars": 471,
+   "takes": 1,
+   "match": 0.954,
+   "missed_quotes": []
+  },
+  {
+   "section": "p1",
+   "chars": 866,
+   "takes": 1,
+   "match": 0.954,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2",
+   "chars": 832,
+   "takes": 1,
+   "match": 0.921,
+   "missed_quotes": []
+  },
+  {
+   "section": "p3",
+   "chars": 968,
+   "takes": 1,
+   "match": 0.975,
+   "missed_quotes": []
+  },
+  {
+   "section": "p4",
+   "chars": 238,
+   "takes": 1,
+   "match": 1.0,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5",
+   "chars": 551,
+   "takes": 1,
+   "match": 0.946,
+   "missed_quotes": []
+  },
+  {
+   "section": "p6",
+   "chars": 905,
+   "takes": 1,
+   "match": 0.966,
+   "missed_quotes": []
+  },
+  {
+   "section": "p7",
+   "chars": 298,
+   "takes": 1,
+   "match": 0.931,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "chars": 305,
+   "takes": 1,
+   "match": 0.933,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [],
+ "credits_used": 2281,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}
