@@ -23,8 +23,8 @@ export function mapPage(main) {
   main.innerHTML = `<div class="wrap">
     <header style="padding-top:28px">
       <div class="kicker">Map · place × time</div>
-      <h1 class="page-h">Watch it <em>happen</em></h1>
-      <p class="lede">Press play, or drag the slider, to see projects appear, get certified, go under construction, and get contested, from the day HB 2014 became law to the decisions still ahead. Click a project for its case file, or a county for its sheet.</p>
+      <h1 class="page-h">See it <em>unfold</em></h1>
+      <p class="lede">Press play, or drag the slider, to see projects appear, get certified, start construction, and face legal challenges, from the day HB 2014 became law to the decisions still ahead. Click a project for its case file, or a county for its sheet.</p>
     </header>
     <section class="sec" style="padding-top:18px"><div id="bigMap"></div>
       <div class="legend" style="margin-top:12px">${STATUS_ORDER.map(st => `<span><i style="background:${statusColor(st)}"></i>${esc(STATUS[st].label)}</span>`).join('')}<span><i style="background:var(--grid);border-radius:1px;height:3px;width:14px;vertical-align:3px"></i>Transmission line</span><span><i style="background:var(--signal)"></i>Upcoming public dates (count)</span></div>

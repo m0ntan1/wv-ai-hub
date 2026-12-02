@@ -7,7 +7,7 @@ export function docket(main, q) {
   main.innerHTML = `<div class="wrap">
     <header style="padding-top:28px">
       <div class="kicker">Docket · Courts, PSC, DEP, Legislature</div>
-      <h1 class="page-h">Where every <em>fight</em> stands</h1>
+      <h1 class="page-h">Where each <em>case</em> stands</h1>
       <p class="lede">${D.docket.length} matters, from cases not yet filed to decisions already in effect. Each card carries its case number and a stamp with its current state. Dates come from PSC docket notices, court reporting, and the agencies; anything we could not confirm wears ⚠ Verify.</p>
       <div class="pills" role="group" aria-label="Filter by body" style="margin-top:16px">
         ${[['all', 'All'], ...Object.entries(BODIES)].map(([k, l]) => `<button type="button" class="pill" data-body="${k}" aria-pressed="${k === body}">${l} · ${k === 'all' ? D.docket.length : D.docket.filter(x => x.body === k).length}</button>`).join('')}

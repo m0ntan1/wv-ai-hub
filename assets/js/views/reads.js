@@ -65,7 +65,7 @@ export function rook(main, id) {
     <header style="padding-top:28px">
       <div class="kicker">Rook's Read · ${all.length} ${all.length === 1 ? 'Read' : 'Reads'}</div>
       <h1 class="page-h">Rook's <em>Read</em></h1>
-      <p class="lede">A daily take on the news and the money behind West Virginia's data centers, by <a href="#/desk/rook">Rook Calloway</a>. Critical, but he calls balls and strikes. Every Read is checked by <a href="#/desk/mercer">Mercer Lang</a> for sourcing, quotes, investment-advice framing, and fairness, then approved by the editor before it appears here.</p>
+      <p class="lede">A daily take on the news and the money behind West Virginia's data centers, by <a href="#/desk/rook">Rook Calloway</a>. Skeptical, and he calls balls and strikes. Every Read is checked by <a href="#/desk/mercer">Mercer Lang</a> for sourcing, quotes, investment-advice framing, and fairness, then approved by the editor before it appears here.</p>
       <p class="dim" style="font-size:13.5px;margin-top:10px">Rook and Mercer are AI personas. <a href="#/desk">How the desk works</a></p>
     </header>
     <section class="sec">${all.length ? all.map(r => readCard(r, { compact: true })).join('') : `<div class="card"><p><b>The first Read is on its way.</b> Rook drafts each weekday morning; nothing appears here until Mercer clears it and the editor approves it.</p></div>`}</section>

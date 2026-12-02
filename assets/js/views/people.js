@@ -65,8 +65,8 @@ export function people(main, q) {
   main.innerHTML = `<div class="wrap">
     <header style="padding-top:28px">
       <div class="kicker">People · ${D.people.length} entries · ${D.network.edges.length} sourced connections</div>
-      <h1 class="page-h">Who shows up <em>where</em></h1>
-      <p class="lede">Officials, companies, lawyers, judges, and the residents and groups pushing back. Click any name in the web to see every connection it has and the source for each one.</p>
+      <h1 class="page-h">Who's <em>involved</em></h1>
+      <p class="lede">Officials, companies, lawyers, judges, and the residents and community groups taking part. Click any name in the web to see every connection it has and the source for each one.</p>
     </header>
     <section class="sec">
       <div class="web-wrap">

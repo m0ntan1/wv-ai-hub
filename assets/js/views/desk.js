@@ -10,7 +10,7 @@ const PERSONA = `<aside class="persona-note"><b>A character, not a person.</b> T
 const BIOS = {
   rook: {
     name: 'Rook Calloway', role: 'Head of Communications and Brand, MØNTAN1', byline: 'Byline: Daily Vibe Check WV', call: 'Rook', color: 'var(--rook)', tone: 'rook',
-    lede: 'Writes Rook\'s Read: a daily take on the news and the money behind West Virginia\'s data centers. Critical, but he calls balls and strikes.',
+    lede: 'Writes Rook\'s Read: a daily take on the news and the money behind West Virginia\'s data centers. Skeptical, and he calls balls and strikes.',
     story: [
       'Rook started broadcasting at fourteen from a barn loft in Pike County, Kentucky, on an old FM transmitter his grandfather left in a box of radio gear. He called the station WHLR, "The Holler," and ran it every Friday night through high school: music, local news overheard at the gas station, and interviews with anyone who would sit still. The signal barely cleared the ridge. The habit stuck: find the story, find a way to tell it, and don\'t wait for permission.',
       'Two semesters of community college convinced him he learned more by doing. He worked his way between Lexington, Nashville, and Morgantown delivering pizzas, working warehouse shifts, and hauling gear for a bluegrass band, recording conversations the whole time. In 2014 he started a podcast, "Signal from the Holler," about Appalachian people building businesses, art, technology, and community without waiting for anyone on the coasts to notice. It grew by word of mouth.',
