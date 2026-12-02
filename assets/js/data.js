@@ -16,7 +16,9 @@ export async function loadData() {
   const stampP = opt('stamp', {});
   // Public corrections list for the Receipts page; optional so a missing file never blocks the site.
   const corrP = opt('corrections', { items: [] });
-  D.loadFilings = () => D.filingsP || (D.filingsP = opt('filings', { sec: {}, search: {}, fred: {} }).then(x => { D.filings = x; return x; }));
+  // With the filings come the Money rail extras: PJM and EIA power prices (hand-typed) and the weekly AI-trends link card.
+  D.loadFilings = () => D.filingsP || (D.filingsP = Promise.all([opt('filings', { sec: {}, search: {}, fred: {} }), opt('power', null), opt('ai-trends-card', null)])
+    .then(([x, power, trends]) => { D.power = power; D.aiTrends = trends; D.filings = x; return x; }));
   const got = await Promise.all(FILES.map(f => fetch(`data/${f}.json${v ? '?v=' + v : ''}`).then(r => {
     if (!r.ok) throw new Error(`data/${f}.json: HTTP ${r.status}`);
     return r.json();
