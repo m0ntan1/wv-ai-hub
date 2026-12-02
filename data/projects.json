@@ -163,11 +163,11 @@
     "next": true
    },
    {
-    "t": "Building 2: Nscale and Anthropic sign an agreement, extend the 60-day window (which by our count runs out around Nov 28), or let it lapse. Nscale would then be free to contract Building 2 with someone else.",
+    "t": "Building 2: whether Nscale and Anthropic announce an agreement. By our count the 60-day negotiating window ran out around Nov 28 unless both sides extended it; if it lapsed, Nscale is free to contract Building 2 with someone else.",
     "kind": "company",
     "next": true,
     "src": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
-    "verify": "The end date is our count of 60 days from Sep 29. The S-1/A does not say whether these are calendar days, and the window can be extended by mutual agreement. As of Nov 30, EDGAR shows no Nscale filing after Nov 12, so no outcome is reported."
+    "verify": "The end date is our count of 60 days from Sep 29. The S-1/A does not say whether these are calendar days, and the window can be extended by mutual agreement. As of Dec 2, the site's SEC check shows no Nscale filing after Nov 12, and we found no announcement, so no outcome is reported."
    }
   ],
   "sources": [
