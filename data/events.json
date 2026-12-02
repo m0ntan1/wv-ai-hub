@@ -1007,8 +1007,8 @@
   "id": "wheeling-datacenter-vote",
   "date": "2026-12-01",
   "type": "government",
-  "title": "Wheeling City Council vote on data center ordinance",
-  "desc": "Council took up the first reading on Nov 17. WTRF reports the ordinance, which regulates data centers in industrial districts, is to be voted on at the Dec. 1 meeting.",
+  "title": "Wheeling City Council approves data center ordinance",
+  "desc": "After a Nov 17 first reading, council approved the ordinance regulating data centers on Dec 1. It requires closed-loop water cooling and a special use permit granted only after a public hearing, and applies to Silicon Foundation's Warwood project.",
   "county": "Ohio",
   "host": "Wheeling City Council",
   "project": "warwood",
@@ -1017,9 +1017,12 @@
    {
     "label": "WTRF, Nov 17, 2026",
     "url": "https://www.wtrf.com/top-stories/wheeling-city-council-reads-first-ordinance-on-data-centers/"
+   },
+   {
+    "label": "WV MetroNews, Dec 1, 2026",
+    "url": "https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/"
    }
-  ],
-  "flag": "WTRF is the one report we opened for this; The Intelligencer also reported it, but we have not reopened that story."
+  ]
  },
  {
   "id": "apco-manilla-open-house",
