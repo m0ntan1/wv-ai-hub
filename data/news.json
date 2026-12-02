@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T05:52:37Z",
+ "updated": "2026-12-02T02:55:55Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -19,6 +19,87 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "news-wheeling-city-council-approves-new-data-center-rules",
+   "d": "2026-12-02T01:55:04Z",
+   "title": "Wheeling City Council approves new data center rules",
+   "url": "https://www.wtrf.com/news/wheeling-city-council-approves-new-data-center-rules/",
+   "source": "WTRF 7",
+   "summary": "WHEELING, W.Va. (WTRF) - Wheeling City Council voted unanimously Tuesday to enact Article 1365, a new section of the city’s planning and zoning code that creates permanent rules for data centers in industrial districts. The vote followed a first reading Nov. 17. Council members w",
+   "projects": [],
+   "via": "wtrf",
+   "seen": "2026-12-02T02:55:55Z",
+   "story": "-city-council-approves-ordinance-on-data-center-developments"
+  },
+  {
+   "id": "4-billion-firstenergy-monongalia-county-project-solar-arrays",
+   "d": "2026-12-02T01:01:03Z",
+   "title": "Industry group calls for the PSC to reconsider $2.4 billion FirstEnergy Monongalia County project, solar arrays",
+   "url": "https://wvmetronews.com/2026/12/01/industry-group-calls-for-the-psc-to-reconsider-the-2-4-billion-firstenergy-monongalia-county-project-solar-arrays/",
+   "source": "WV MetroNews",
+   "summary": "The West Virginia Energy Users Group says the approved surcharge is unreasonable. The post Industry group calls for the PSC to reconsider $2.4 billion FirstEnergy Monongalia County project, solar arrays appeared first on WV MetroNews .",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-02T02:55:55Z",
+   "story": "4-billion-firstenergy-monongalia-county-project-solar-arrays"
+  },
+  {
+   "id": "-city-council-approves-ordinance-on-data-center-developments",
+   "d": "2026-12-02T00:55:15Z",
+   "title": "Wheeling City Council approves ordinance on data center developments",
+   "url": "https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/",
+   "source": "WV MetroNews",
+   "summary": "The ordinance comes after data center plans were announced in June at the former Centre Foundry. The post Wheeling City Council approves ordinance on data center developments appeared first on WV MetroNews .",
+   "projects": [
+    "warwood"
+   ],
+   "via": "metronews",
+   "seen": "2026-12-02T02:55:55Z",
+   "story": "-city-council-approves-ordinance-on-data-center-developments"
+  },
+  {
+   "id": "-12-01-west-virginia-deserves-the-full-story-on-data-centers",
+   "d": "2026-12-02T00:06:41Z",
+   "title": "West Virginia Deserves the Full Story on Data Centers",
+   "url": "https://wvmetronews.com/2026/12/01/west-virginia-deserves-the-full-story-on-data-centers/",
+   "source": "WV MetroNews",
+   "summary": "Listen to “West Virginia Deserves the Full Story on Data Centers” on Spreaker. The Sierra Club says Nscale’s Monarch Compute Campus could be one of the biggest data center polluters in the country. That’s a simple claim that leaves out some of the variables at play, including the",
+   "projects": [
+    "monarch"
+   ],
+   "via": "metronews",
+   "seen": "2026-12-02T02:55:55Z",
+   "story": "-12-01-west-virginia-deserves-the-full-story-on-data-centers"
+  },
+  {
+   "id": "sc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin",
+   "d": "2026-12-01T23:05:09Z",
+   "title": "PSC asked to reconsider OK for gas-fired plant at Fort Martin",
+   "url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/",
+   "source": "The Dominion Post",
+   "summary": "MORGANTOWN – The West Virginia Coal Association, the United Mine Workers of America and the West Virginia Energy Users Group have all petitioned the Public Service Commission to reconsider its approval for Mon Power and Potomac Edison to build a 1,200-megawatt combined-cycle natu",
+   "projects": [
+    "fortmartin"
+   ],
+   "energy": true,
+   "via": "dompost",
+   "seen": "2026-12-02T02:55:55Z",
+   "story": "sc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin"
+  },
+  {
+   "id": "-marfork-coal-to-close-two-southern-west-virginia-coal-mines",
+   "d": "2026-12-01T15:34:53Z",
+   "title": "Marfork Coal to close two southern West Virginia coal mines",
+   "url": "https://wvmetronews.com/2026/12/01/marfork-coal-to-close-two-southern-west-virginia-coal-mines/",
+   "source": "WV MetroNews",
+   "summary": "Operations are on the Boone-Raleigh county line. The post Marfork Coal to close two southern West Virginia coal mines appeared first on WV MetroNews .",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-02T02:55:55Z",
+   "story": "-marfork-coal-to-close-two-southern-west-virginia-coal-mines"
+  },
   {
    "id": "vy1tourjvfpsefnuytlkyzm4wle0edb0wgs3vgzhuxh4mgszs2t2s1e3oulj",
    "d": "2026-11-30T17:26:00Z",
@@ -3513,19 +3594,6 @@
    "via": "bing-coalplant",
    "seen": "2026-11-06T15:12:47Z",
    "story": "babcock-wilcox-support-terraspark-development-103000867-html"
-  },
-  {
-   "id": "cles-new-coal-plants-win-trumps-backing-but-questions-remain",
-   "d": "2026-06-04T10:31:00Z",
-   "title": "New coal plants win Trump’s backing, but questions remain",
-   "url": "https://www.eenews.net/articles/new-coal-plants-win-trumps-backing-but-questions-remain/",
-   "source": "E&E",
-   "summary": "President Donald Trump is slated to unveil millions of dollars Thursday to build the nation’s first new coal plants since 2013 in West Virginia and Alaska And yet the fate of those projects — like the ...",
-   "projects": [],
-   "energy": true,
-   "via": "bing-coalplant",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "cles-new-coal-plants-win-trumps-backing-but-questions-remain"
   }
  ]
 }
