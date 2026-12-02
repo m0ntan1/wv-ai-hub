@@ -1,5 +1,5 @@
 // Loads /data/*.json once and builds the lookups every view uses.
-import { today, toDate, daysBetween, slug } from './lib.js';
+import { today, toDate, daysBetween, slug, fmtDate } from './lib.js';
 
 const FILES = ['meta', 'projects', 'lines', 'docket', 'events', 'standing', 'people', 'network', 'hubs', 'desk', 'receipts', 'geo'];
 export const D = {};
@@ -12,6 +12,10 @@ export async function loadData() {
   // The Money Desk roster and Rook's Reads are small and optional; the filings file is larger, so it loads on demand.
   const coP = opt('companies', { tranches: [], signals: [], secSearch: [], companies: [] });
   const readsP = opt('reads', { reads: [] });
+  // Written at deploy time by tools/stamp.py; absent locally unless you run it.
+  const stampP = opt('stamp', {});
+  // Public corrections list for the Receipts page; optional so a missing file never blocks the site.
+  const corrP = opt('corrections', { items: [] });
   // With the filings come the Money rail extras: PJM and EIA power prices (hand-typed) and the weekly AI-trends link card.
   D.loadFilings = () => D.filingsP || (D.filingsP = Promise.all([opt('filings', { sec: {}, search: {}, fred: {} }), opt('power', null), opt('ai-trends-card', null)])
     .then(([x, power, trends]) => { D.power = power; D.aiTrends = trends; D.filings = x; return x; }));
@@ -22,6 +26,8 @@ export async function loadData() {
   FILES.forEach((f, i) => { D[f] = got[i]; });
   D.news = await newsP;
   D.companies = await coP;
+  D.stamp = await stampP;
+  D.corrections = await corrP;
   D.reads = ((await readsP).reads || []).filter(r => r.mercer && r.mercer.status === 'CLEARED').sort((x, y) => x.d < y.d ? 1 : -1);
   derive();
   return D;
@@ -34,7 +40,7 @@ function derive() {
   D.lineById = Object.fromEntries(D.lines.map(l => [l.id, l]));
   D.extraNames = { marl: 'MARL 500 kV line', valleylink: 'Valley Link 765 kV line', hb2014: 'Statewide / HB 2014' };
   D.projName = id => D.byId[id]?.short || D.extraNames[id] || id;
-  D.projLink = id => D.byId[id] ? '#/project/' + id : id === 'marl' || id === 'valleylink' ? '#/map' : '#/docket';
+  D.projLink = id => D.byId[id] ? '/projects/' + id : id === 'marl' || id === 'valleylink' ? '/map' : '/cases';
 
   // Events: past/upcoming relative to the viewer's date.
   D.isPast = e => !e.tbd && (e.end || e.date) < T;
@@ -82,4 +88,14 @@ function derive() {
     desc: "A Money Desk catalyst: an event that could change this company's condition or a West Virginia project, for better or worse.",
     sources: [x.src], flag: x.verify || null }));
   D.monthsTo = d => (toDate(d) - toDate(T)) / (86400000 * 30.4);
+}
+
+/** "Dec 2, 9:48 a.m. ET" when the deploy recorded the time of the last data change; otherwise just the date. */
+export function updatedLine() {
+  const iso = D.stamp && D.stamp.data_updated;
+  const d = iso ? new Date(iso) : null;
+  if (!d || isNaN(d)) return fmtDate(D.meta.updated);
+  const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }).formatToParts(d);
+  const g = k => (parts.find(p => p.type === k) || {}).value;
+  return `${g('month')} ${g('day')}, ${g('hour')}:${g('minute')} ${g('dayPeriod') === 'AM' ? 'a.m.' : 'p.m.'} ET`;
 }

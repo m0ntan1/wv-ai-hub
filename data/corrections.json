@@ -1,0 +1,35 @@
+{
+  "_about": "Public corrections list, shown on the Receipts page (/receipts#corrections). Newest first. Add one entry per published fact that changed: d = date fixed (YYYY-MM-DD), what = what was wrong and what it says now, link = where it lives on the site (optional), log = anchor in the verification log with the full detail (optional). Never name a tipster or a reader who sent the correction.",
+  "log": "research/2026-11-verification-log.md",
+  "items": [
+    {
+      "d": "2026-11-05",
+      "what": "44 of 62 stories in the Other AI stories feed said more than their sources do: a plan reported as done, a \"critics say\" line the article does not contain, a vendor's own claim stated as fact. Each was rewritten from its source, and one story was removed because its source never mentioned the place.",
+      "link": "/hubs",
+      "log": "hub-feed-dates-places-topics-added-nov-5-2026"
+    },
+    {
+      "d": "2026-11-03",
+      "what": "Monarch air permit R14-0042: written comments were due Nov 13, 2026, not Oct 30. The earlier date came from news coverage; DEP's own notice has Nov 13. The application date is Apr 17, not Apr 20.",
+      "link": "/projects/monarch",
+      "log": "corrections-made"
+    },
+    {
+      "d": "2026-11-03",
+      "what": "Front page: \"public dates on the calendar, with addresses\" now reads \"with addresses where we have them\". Only about half the entries carry an address.",
+      "link": "/",
+      "log": "corrections-made"
+    },
+    {
+      "d": "2026-11-03",
+      "what": "Desk page: new SEC filings are gathered for each company on the Money page that files with the SEC, not for every company. Fifteen of the 40 do not file.",
+      "link": "/desk",
+      "log": "corrections-made"
+    },
+    {
+      "d": "2026-11-03",
+      "what": "First full source check of the site: about 15 items corrected (among them the FBI Clarksburg acreage and staff count, the Fort Martin hearing date, and the Hog Lick acreage) and 5 stories removed because their sources could not support them.",
+      "log": "corrections-made"
+    }
+  ]
+}

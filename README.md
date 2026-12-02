@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/readme-banner.png" alt="WV-AI-HUB: Mountain State AI Watch" width="100%">
+  <img src="assets/readme-banner.png" alt="WV AI Hub: West Virginia citizen journalism" width="100%">
 </p>
 
 # WV-AI-HUB
 
-> **West Virginia AI Watch.** Mapping AI across the Mountain State: every data center and AI power project, the PSC filings, DEP permits, lawsuits, hearings, protests, and town halls around them, and the people and companies involved. Plus twelve AI innovation hubs. Open source, fork-friendly, and built to be adapted for any state, county, school, or community.
+> **West Virginia citizen journalism: the tech and power buildout, with receipts.** Mapping AI across the Mountain State: every data center and AI power project, the PSC filings, DEP permits, lawsuits, hearings, protests, and town halls around them, and the people and companies involved. Plus twelve AI innovation hubs. Open source, fork-friendly, and built to be adapted for any state, county, school, or community.
 
 **🌐 Live: [wvaihub.com](https://wvaihub.com)** &nbsp;·&nbsp; Curated by [MØNTAN1.com](https://montaniai.com).
 
@@ -16,7 +16,7 @@ The site is static: plain HTML, CSS, and JavaScript modules, with all content in
 
 - **Front page.** Live countdowns to the next times you can show up (computed from your date), the headline numbers, a dated desk log, "this week near you" for the county you pick, where every docket fight stands, and the map.
 - **Map with a time slider.** 55 counties, 13 projects colored by status, the MARL and Valley Link corridors, and upcoming-date badges by county. Press play to watch projects appear, get certified, go under construction, and get contested, from HB 2014 (Apr 30, 2025) to the decisions still ahead.
-- **Case files.** One page and one shareable link per project (`#/project/monarch`): facts, scale made physical (Monarch's 864 gas engines as 864 dots), a dated timeline with a source on every entry, permits and court cases, people and connections, how to take part, redactions where the law withholds information, and receipts.
+- **Case files.** One page and one shareable link per project (`/projects/monarch`): facts, scale made physical (Monarch's 864 gas engines as 864 dots), a dated timeline with a source on every entry, permits and court cases, people and connections, how to take part, redactions where the law withholds information, and receipts.
 - **Docket stage board.** 19 court, PSC, DEP, and legislative matters in five columns, from not yet filed to decided, each with its case number, a rubber stamp, and its next date.
 - **Calendar.** About 50 public dates (hearings, comment deadlines, PSC and court dates, legislative meetings, protests, town halls, developer open houses) plus 17 standing county meetings. Agenda and month views, filters, and `.ics` downloads. Subscribe to everything at `/calendar.ics`.
 - **People.** A connections web of 49 people, firms, companies, projects, and cases with 54 sourced links (click any name to focus it), plus a 52-entry directory.

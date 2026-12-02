@@ -33,7 +33,7 @@ if errors:
 
 DATE = re.compile(r'^\d{4}(-\d{2}(-\d{2})?)?$')
 TIME = re.compile(r'^\d{2}:\d{2}$')
-STATUSES = {'construction', 'certified', 'contested', 'proposed', 'rumored', 'grid'}
+STATUSES = {'construction', 'certified', 'contested', 'proposed', 'rumored', 'grid', 'operating'}
 STAGES = {'prefiling', 'open', 'briefing', 'awaiting', 'closed'}
 EVTYPES = {'hearing', 'psc', 'court', 'legislature', 'protest', 'community', 'government', 'developer'}
 COUNTIES = {c['name'] for c in GEO['counties']}
@@ -333,7 +333,62 @@ if rp.exists():
     except Exception as ex:
         err(f'data/reads.json: cannot parse ({ex})')
 
+# ---------------------------------------------------------------- pages (PR 3: real URLs, one HTML file per page)
+import html as _html, re as _re, subprocess as _sp, tempfile as _tf
+_root = pathlib.Path(__file__).resolve().parent.parent
+_js = '\n'.join(f.read_text() for f in (_root / 'assets' / 'js').rglob('*.js') if f.name != 'main.js') + (_root / 'index.html').read_text()
+for _m in sorted(set(_re.findall(r'["\'`]#/[a-z]*', _js))): err(f'old hash link {_m[1:]} in assets/js or index.html; use the real path (see PATHS in assets/js/main.js)')
+with _tf.TemporaryDirectory() as _tmp:
+    _r = _sp.run([sys.executable, '-I', str(_root / 'tools' / 'build_pages.py'), '--out', _tmp], capture_output=True, text=True)
+    if _r.returncode: err('build_pages.py failed: ' + (_r.stderr.strip().splitlines() or ['?'])[-1])
+    else:
+        _out = pathlib.Path(_tmp); _titles = {}
+        for _f in sorted(_out.rglob('*.html')):
+            _d = _f.read_text(); _rel = str(_f.relative_to(_out))
+            _t = _html.unescape(_re.search(r'<title>(.*?)</title>', _d, _re.S).group(1))
+            _desc = _html.unescape(_re.search(r'<meta name="description" content="([^"]*)"', _d).group(1))
+            _canon = _re.search(r'<link rel="canonical" href="([^"]*)"', _d).group(1)
+            if _rel.endswith('index.html'): continue  # same page as the .html beside its folder
+            if _t in _titles and _rel != '404.html': err(f'page title used twice: "{_t}" ({_titles[_t]}, {_rel})')
+            _titles[_t] = _rel
+            if len(_t) > 70: warn(f'{_rel}: title is {len(_t)} characters; search results show about 60')
+            if not 50 <= len(_desc) <= 160: warn(f'{_rel}: description is {len(_desc)} characters (aim for 50 to 155)')
+            if _rel != '404.html' and not _canon.endswith('/' + _rel[:-5]): err(f'{_rel}: canonical {_canon} does not match its address')
+        _sm = (_out / 'assets' / 'sitemap.xml').read_text()
+        for _loc in _re.findall(r'<loc>https://wvaihub\.com(/[^<]*)</loc>', _sm):
+            if _loc != '/' and not (_out / (_loc.strip('/') + '.html')).exists(): err(f'sitemap lists {_loc} but no page was built for it')
+        print(f'pages: {len(_titles)} built, {len(_re.findall("<loc>", _sm))} in the sitemap')
+        # PR 5: every county and project page has its Follow feeds, and each one reads back.
+        import xml.etree.ElementTree as _ET
+        _r = _sp.run([sys.executable, '-I', str(_root / 'tools' / 'build_follow.py'), '--out', _tmp], capture_output=True, text=True)
+        if _r.returncode: err('build_follow.py failed: ' + (_r.stderr.strip().splitlines() or ['?'])[-1])
+        else:
+            _nf = 0
+            for _kind in ('counties', 'projects'):
+                for _f in sorted((_out / _kind).glob('*.html')):
+                    if _f.name == 'index.html': continue
+                    _base = _out / 'feeds' / _kind / _f.stem
+                    _ics, _xml = _base.with_suffix('.ics'), _base.with_suffix('.xml')
+                    if not _ics.exists() or not _xml.exists(): err(f'{_kind}/{_f.stem}: Follow feed missing (feeds/{_kind}/{_f.stem}.ics or .xml)'); continue
+                    _c = _ics.read_text()
+                    if not (_c.startswith('BEGIN:VCALENDAR') and _c.rstrip().endswith('END:VCALENDAR') and _c.count('BEGIN:VEVENT') == _c.count('END:VEVENT')):
+                        err(f'feeds/{_kind}/{_f.stem}.ics is not a well-formed calendar')
+                    try: _ET.parse(_xml)
+                    except _ET.ParseError as _e: err(f'feeds/{_kind}/{_f.stem}.xml does not parse: {_e}')
+                    _nf += 1
+            print(f'follow feeds: {_nf} county and project pages, each with a calendar and an RSS feed')
+
 # ---------------------------------------------------------------- optional link check
+# ---------------------------------------------------------------- county sheet QR codes
+# Every county with a printable sheet needs assets/qr/<county>.svg; the sheet hides a missing code
+# silently, so say so here. Same county list as tools/build_feeds.py, which writes the codes.
+qr_counties = {c for p in P for c in p['counties']} | {c for l in LINES for c in l.get('counties', [])} | {s['county'] for s in ST}
+qr_counties |= {e['county'] for e in EV if e.get('county') and e['county'] != 'Statewide'}
+for c in sorted(qr_counties):
+    q = re.sub(r'[^a-z0-9]+', '-', c.lower()).strip('-')
+    if not (ROOT / 'assets' / 'qr' / f'{q}.svg').exists():
+        warn(f'assets/qr/{q}.svg is missing, so the {c} County sheet prints without a QR code. Run: pip install segno && python3 -I tools/build_feeds.py')
+
 if a.links:
     urls = set()
     if CO:
@@ -346,7 +401,7 @@ if a.links:
         for s in h['stories']: urls.update(x['url'] for x in s['sources'])
     def fetch(u):
         try:
-            req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (WV AI Watch link check)'}, method='GET')
+            req = urllib.request.Request(u, headers={'User-Agent': 'Mozilla/5.0 (WV AI Hub link check)'}, method='GET')
             with urllib.request.urlopen(req, timeout=20) as r: return u, r.status
         except Exception as ex: return u, getattr(ex, 'code', None) or type(ex).__name__
     with concurrent.futures.ThreadPoolExecutor(8) as pool:

@@ -1,5 +1,5 @@
 // Hubs: one news feed of West Virginia's AI-skills, research, business and energy stories (data/hubs.json),
-// tagged by place and topic so it can be sorted and filtered. Filters live in the URL: #/hubs?topic=research&region=North+Central
+// tagged by place and topic so it can be sorted and filtered. Filters live in the URL: /hubs?topic=research&region=North+Central
 import { D } from '../data.js';
 import { esc, fmtDate, srcLinks } from '../lib.js';
 
@@ -103,7 +103,7 @@ export function hubs(main, q = new URLSearchParams()) {
     if (st.kind) p.set(st.kind, st.value);
     if (st.topics.size) p.set('topic', [...st.topics].join(','));
     if (st.sort !== 'new') p.set('sort', st.sort);
-    history.replaceState(null, '', '#/hubs' + (p.toString() ? '?' + p : ''));
+    history.replaceState(null, '', '/hubs' + (p.toString() ? '?' + p : ''));
   };
   const render = () => {
     const rows = items.filter(matches).sort(sorters[st.sort]);

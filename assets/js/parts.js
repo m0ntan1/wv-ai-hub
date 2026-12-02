@@ -1,6 +1,6 @@
 // Reusable pieces of markup shared by several views.
 import { D } from './data.js';
-import { esc, toDate, fmtDate, timeRange, DOW, MON, EV_TYPES, STATUS, statusColor, toneVar, stamp, vfy, srcLink, srcLinks, rx, countdown, canIcs, countyHref, projectHref, BODIES, plural } from './lib.js';
+import { esc, toDate, fmtDate, timeRange, DOW, MON, EV_TYPES, STATUS, statusColor, toneVar, stamp, vfy, srcLink, srcLinks, rx, countdown, canIcs, gcalUrl, countyHref, projectHref, BODIES, plural } from './lib.js';
 
 // ---------------------------------------------------------------- countdown chips
 /** Next few things to show up for, grouped so a run of open houses is one chip. */
@@ -15,18 +15,18 @@ export function countdownItems(limit = 5) {
       const all = up.filter(x => x.title.split(':')[0] === series);
       const names = sameDay.map(x => x.title.split(':')[1].trim());
       if (items.some(it => it.series === series)) continue;
-      items.push({ d: e.date, series, what: `${series}s: ${names.join(' & ')}`, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: false })}${all.length > sameDay.length ? ' · then ' + (all.length - sameDay.length) + ' more' : ''}`, href: '#/calendar', tone: 'alarm', verify: e.flag });
+      items.push({ d: e.date, series, what: `${series}s: ${names.join(' & ')}`, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: false })}${all.length > sameDay.length ? ' · then ' + (all.length - sameDay.length) + ' more' : ''}`, href: '/calendar', tone: 'signal', verify: e.flag });
       continue;
     }
     if (items.some(it => it.title === e.title)) continue;
-    items.push({ d: e.date, title: e.title, what: e.title, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: e.date.slice(0, 4) !== D.today.slice(0, 4) })}${e.county && e.county !== 'Statewide' ? ' · ' + e.county + ' Co.' : ''}`, href: '#/calendar?e=' + e.id, tone: EV_TONE[e.type] || 'cyan', verify: e.flag });
+    items.push({ d: e.date, title: e.title, what: e.title, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: e.date.slice(0, 4) !== D.today.slice(0, 4) })}${e.county && e.county !== 'Statewide' ? ' · ' + e.county + ' Co.' : ''}`, href: '/calendar?e=' + e.id, tone: EV_TONE[e.type] || 'cyan', verify: e.flag });
   }
   // The anchor chip: the next big decision on the docket.
   const big = D.docketNext.find(k => (k.stage === 'briefing' || k.stage === 'awaiting') && k.next.d.length === 10);
-  if (big && !items.some(it => it.d === big.next.d)) items.push({ d: big.next.d, what: `${big.next.t}: ${big.title.split('(')[0].trim()}`, when: `${fmtDate(big.next.d)} · ${big.case}`, href: '#/docket', tone: 'grid', verify: big.next.verify ? big.verify : null });
+  if (big && !items.some(it => it.d === big.next.d)) items.push({ d: big.next.d, what: `${big.next.t}: ${big.title.split('(')[0].trim()}`, when: `${fmtDate(big.next.d)} · ${big.case}`, href: '/cases', tone: 'grid', verify: big.next.verify ? big.verify : null });
   return items.slice(0, limit);
 }
-const EV_TONE = { hearing: 'signal', psc: 'ok', court: 'legal', legislature: 'legal', protest: 'alarm', community: 'cyan', government: 'cyan', developer: 'dim' };
+const EV_TONE = { hearing: 'signal', psc: 'ok', court: 'legal', legislature: 'legal', protest: 'dim', community: 'cyan', government: 'cyan', developer: 'dim' };
 export function chipsHTML(items) {
   return items.map(it => {
     const days = D.daysTo(it.d), c = countdown(days), hot = days <= 2;
@@ -65,16 +65,16 @@ export function eventCard(e) {
       ${e.flag ? `<p class="cx-line"><b>Note</b>${esc(e.flag)}</p>` : ''}
       <div class="cx-links">
         ${e.project ? `<a href="${D.projLink(e.project)}">${esc(D.projName(e.project))} →</a>` : ''}
-        ${e.company && D.coById[e.company] ? `<a href="#/company/${esc(e.company)}">${esc(D.coById[e.company].name)} on the Money tab →</a>` : ''}
+        ${e.company && D.coById[e.company] ? `<a href="/companies/${esc(e.company)}">${esc(D.coById[e.company].name)} on the Money tab →</a>` : ''}
         ${(e.sources || []).map(s => srcLink(s)).join('')}
-        ${canIcs(e) && !past ? `<button type="button" class="cx-ics" data-ics="${esc(e.id)}">+ Add to calendar</button>` : ''}
+        ${canIcs(e) && !past ? `<label class="cx-pick"><input type="checkbox" data-pick="${esc(e.id)}"> Pick</label><button type="button" class="cx-ics" data-ics="${esc(e.id)}">+ Add just this one</button><a class="cx-ics" href="${esc(gcalUrl(e))}" target="_blank" rel="noopener">+ Google Calendar</a>` : ''}
       </div>
     </div>
   </article>`;
 }
 export function eventRow(e) {
   const d = toDate(e.date);
-  return `<a class="ev-row" href="#/calendar?e=${esc(e.id)}">
+  return `<a class="ev-row" href="/calendar?e=${esc(e.id)}">
     <div class="d">${e.tbd || !e.date ? '<span>TBD</span><b>·</b>' : `<span>${DOW[d.getDay()].toUpperCase()}</span><b>${d.getDate()}</b><span style="color:var(--fg-3)">${MON[d.getMonth()].toUpperCase()}</span>`}</div>
     <div><div class="t">${esc(e.title)} ${vfy(e.flag)}</div><div class="w">${esc([timeRange(e), e.venue, e.county && e.county !== 'Statewide' ? e.county + ' Co.' : e.county].filter(Boolean).join(' · '))}</div></div></a>`;
 }
@@ -91,7 +91,7 @@ export function standingCard(s) {
 export function wireIcs(root, icsDownload) {
   root.addEventListener('click', ev => {
     const b = ev.target.closest('[data-ics]'); if (!b) return;
-    const e = D.events.find(x => x.id === b.dataset.ics); if (e) icsDownload([e], 'wv-ai-watch-' + e.id + '.ics');
+    const e = D.events.find(x => x.id === b.dataset.ics); if (e) icsDownload([e], 'wv-ai-hub-' + e.id + '.ics');
   });
 }
 
@@ -118,3 +118,20 @@ export function projectCard(p) {
 }
 export const statusStamp = (p, big) => stamp(STATUS[p.status].label, STATUS[p.status].tone === 'dim' ? 'dim' : STATUS[p.status].tone, big);
 export { rx };
+
+// "Follow" box for a county or project page. The files under /feeds/ are written at deploy by tools/build_follow.py.
+// kind: 'counties' | 'projects'; key: county slug or project id. Links use this site's own host so deploy previews work too.
+export function followBox(kind, key, name) {
+  const ics = `${location.host}/feeds/${kind}/${key}.ics`;
+  const gcal = 'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent('webcal://' + ics);
+  return `<div class="side-box follow" id="follow">
+    <h4>Follow ${esc(name)}</h4>
+    <p>Get new hearings and deadlines for ${esc(name)} in your own calendar as we add them. No sign-up, and we never see who follows.</p>
+    <div class="follow-acts">
+      <a class="btn pri" href="webcal://${esc(ics)}">Add to my calendar</a>
+      <a class="btn" href="${esc(gcal)}" target="_blank" rel="noopener">Google Calendar</a>
+      <a class="btn" href="/feeds/${esc(kind)}/${esc(key)}.xml" type="application/rss+xml">RSS</a>
+    </div>
+    <p class="follow-note">Calendars check for new dates about twice a day; Google Calendar can take up to a day. RSS lists the latest updates for feed readers.</p>
+  </div>`;
+}

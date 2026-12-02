@@ -15,5 +15,7 @@ jobs:
       - run: pip install segno
       - run: python3 -I tools/check.py
       - run: python3 -I tools/build_feeds.py
+      - run: python3 -I tools/build_pages.py
+      - run: python3 -I tools/build_follow.py
       - name: Published files up to date?
         run: git diff --stat -- calendar.ics assets/qr assets/sitemap.xml

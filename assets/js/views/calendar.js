@@ -1,5 +1,5 @@
 import { D } from '../data.js';
-import { esc, toDate, ymd, MONTHS, DOW, EV_TYPES, store, icsDownload, canIcs } from '../lib.js';
+import { esc, toDate, ymd, MONTHS, DOW, EV_TYPES, store, icsDownload, canIcs, GCAL_SUBSCRIBE } from '../lib.js';
 import { eventCard, standingCard, wireIcs } from '../parts.js';
 
 export function calendar(main, q) {
@@ -14,23 +14,28 @@ export function calendar(main, q) {
   main.innerHTML = `<div class="wrap">
     <header style="padding-top:28px">
       <div class="kicker">Calendar · All times Eastern</div>
-      <h1 class="page-h">Meetings, hearings, <em>protests</em> &amp; town halls</h1>
-      <p class="lede">Every public date in West Virginia's data center and grid fights, plus the standing county meetings where residents can speak. Past events archive themselves. Developer open houses are labeled; they are not official hearings.</p>
+      <h1 class="page-h">Meetings, hearings &amp; <em>public comment</em></h1>
+      <p class="lede">Every public date on West Virginia's data center, power plant and power line decisions, plus the standing county meetings where residents can speak. Past events archive themselves. Developer open houses are labeled; they are not official hearings.</p>
     </header>
     <div class="cx-toolbar">
       <div class="toggle" role="group" aria-label="Calendar view"><button type="button" data-view="agenda" aria-pressed="${cx.view === 'agenda'}">Agenda</button><button type="button" data-view="month" aria-pressed="${cx.view === 'month'}">Month</button></div>
       <label>County <select id="cxCounty"><option value="all">All counties</option>${counties.map(c => `<option value="${esc(c)}"${c === cx.county ? ' selected' : ''}>${esc(c === 'Statewide' ? c : c + ' Co.')}</option>`).join('')}</select></label>
       <label>Project <select id="cxProject"><option value="all">All projects</option>${pids.map(p => `<option value="${p}"${p === cx.project ? ' selected' : ''}>${esc(D.projName(p))}</option>`).join('')}</select></label>
       <label><input type="checkbox" id="cxPast"> Show past</label>
-      <span style="flex:1"></span>
-      <a class="btn" href="calendar.ics" title="Subscribe in Google, Apple, or Outlook calendar with this link">Subscribe (.ics)</a>
-      <button type="button" class="btn" id="cxIcsAll">Download upcoming</button>
+    </div>
+    <div class="cx-get">
+      <div><b>All of them</b><p>Subscribe once and your calendar app keeps the dates current as we add or move them.</p>
+        <div class="cx-get-acts"><a class="btn pri" href="webcal://wvaihub.com/calendar.ics">Subscribe</a><a class="btn ghost" href="${GCAL_SUBSCRIBE}" target="_blank" rel="noopener">Google Calendar</a><button type="button" class="btn ghost" id="cxCopy">Copy link</button></div>
+        <p class="cx-get-note">Subscribe works in Apple Calendar and Outlook. Use Google Calendar if that's your calendar, including on Android.</p></div>
+      <div><b>Just the ones you want</b><p>Tick <i>Pick</i> on any dates below, then add them in one go. This is a one-time copy, so it won't change if a date moves.</p>
+        <div class="cx-get-acts"><button type="button" class="btn pri" id="cxPickGo" disabled>Add picked dates</button><button type="button" class="btn ghost" id="cxPickClear" hidden>Clear</button><button type="button" class="btn ghost" id="cxIcsAll">Add every date shown</button></div></div>
     </div>
     <div class="pills" id="cxTypes" role="group" aria-label="Filter by event type">
       <button type="button" class="pill" data-t="all" aria-pressed="true">All types · ${EV.length}</button>
       ${Object.keys(EV_TYPES).filter(k => counts[k]).map(k => `<button type="button" class="pill" data-t="${k}" aria-pressed="false"><i style="background:${EV_TYPES[k].color}"></i>${EV_TYPES[k].label} · ${counts[k]}</button>`).join('')}
     </div>
     <div id="cxBody"></div>
+    <div class="cx-pickbar" id="cxPickBar" hidden><span id="cxPickN"></span><button type="button" class="btn pri" data-pick-go>Add to my calendar</button></div>
     <section class="sec">
       <div class="sec-h">Standing public meetings</div>
       <p class="dim" style="font-size:14px;max-width:820px">Regular county commission, city council, and development authority meetings in every county with a mapped project. Most include public comment. Schedules are as each body publishes them, so confirm the agenda before you go.</p>
@@ -74,8 +79,29 @@ export function calendar(main, q) {
       <p class="dim" style="font-size:12.5px;margin-top:10px">Select a day to list its events. Items without an exact date appear in Agenda view.</p>
       <div id="cxDay">${cx.sel ? (sel.length ? `<div class="cx-group"><div class="cx-group-h">${MONTHS[toDate(cx.sel).getMonth()]} ${toDate(cx.sel).getDate()}</div>${sel.map(eventCard).join('')}</div>` : '<p class="empty">No events that day.</p>') : ''}</div>`;
   }
+  // Picked dates live in this browser only, so a visitor can build a list across filters and come back to it.
+  const picked = new Set((store.get('calpick') || '').split(',').filter(id => EV.some(e => e.id === id && canIcs(e) && !D.isPast(e))));
+  function syncPick() {
+    store.set('calpick', [...picked].join(','));
+    main.querySelectorAll('[data-pick]').forEach(b => { b.checked = picked.has(b.dataset.pick); b.closest('.cx-ev')?.classList.toggle('picked', b.checked); });
+    const go = main.querySelector('#cxPickGo'), n = picked.size;
+    go.disabled = !n; go.textContent = n ? `Add ${n} picked date${n > 1 ? 's' : ''}` : 'Add picked dates';
+    main.querySelector('#cxPickClear').hidden = !n;
+    main.querySelector('#cxPickBar').hidden = !n;
+    main.querySelector('#cxPickN').textContent = `${n} date${n > 1 ? 's' : ''} picked`;
+  }
+  main.querySelector('#cxBody').addEventListener('change', ev => { const b = ev.target.closest('[data-pick]'); if (!b) return; b.checked ? picked.add(b.dataset.pick) : picked.delete(b.dataset.pick); syncPick(); });
+  main.querySelector('#cxPickBar [data-pick-go]').addEventListener('click', () => main.querySelector('#cxPickGo').click());
+  main.querySelector('#cxPickGo').addEventListener('click', () => { const evs = EV.filter(e => picked.has(e.id)); if (evs.length) icsDownload(evs, 'wv-ai-hub-picked.ics'); });
+  main.querySelector('#cxPickClear').addEventListener('click', () => { picked.clear(); syncPick(); });
+  main.querySelector('#cxCopy').addEventListener('click', async ev => {
+    const btn = ev.currentTarget;
+    try { await navigator.clipboard.writeText('https://wvaihub.com/calendar.ics'); btn.textContent = 'Link copied'; }
+    catch { btn.textContent = 'wvaihub.com/calendar.ics'; }
+  });
   function render() {
     main.querySelector('#cxBody').innerHTML = cx.view === 'month' ? month() : agenda();
+    syncPick();
     const st = D.standing.filter(s => (cx.county === 'all' || s.county === cx.county) && (cx.project === 'all' || s.projects.includes(cx.project)));
     main.querySelector('#cxStanding').innerHTML = st.length ? st.map(standingCard).join('') : '<p class="empty">No standing meetings match these filters.</p>';
   }
@@ -84,7 +110,7 @@ export function calendar(main, q) {
   main.querySelector('#cxCounty').addEventListener('change', ev => { cx.county = ev.target.value; render(); });
   main.querySelector('#cxProject').addEventListener('change', ev => { cx.project = ev.target.value; render(); });
   main.querySelector('#cxPast').addEventListener('change', ev => { cx.showPast = ev.target.checked; render(); });
-  main.querySelector('#cxIcsAll').addEventListener('click', () => { const evs = EV.filter(e => canIcs(e) && !D.isPast(e) && match(e)); if (evs.length) icsDownload(evs, 'wv-ai-watch-upcoming.ics'); });
+  main.querySelector('#cxIcsAll').addEventListener('click', () => { const evs = EV.filter(e => canIcs(e) && !D.isPast(e) && match(e)); if (evs.length) icsDownload(evs, 'wv-ai-hub-dates.ics'); });
   main.querySelector('#cxBody').addEventListener('click', ev => {
     const nav = ev.target.closest('[data-nav]');
     if (nav) { cx.month = new Date(cx.month.getFullYear(), cx.month.getMonth() + Number(nav.dataset.nav), 1, 12); cx.sel = null; render(); return; }

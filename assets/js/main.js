@@ -1,5 +1,5 @@
-// WV AI Watch: boot, router, header controls.
-import { loadData, D } from './data.js';
+// WV AI Hub: boot, router, header controls.
+import { loadData, D, updatedLine } from './data.js';
 import { esc, fmtDate, store, $, $$ } from './lib.js';
 import { front } from './views/front.js';
 import { project } from './views/project.js';
@@ -14,34 +14,52 @@ import { news } from './views/news.js';
 import { money, company } from './views/money.js';
 import { rook } from './views/reads.js';
 import { desk } from './views/desk.js';
+import { about } from './views/about.js';
 
-const NAV = [['', 'Front'], ['map', 'Map'], ['news', 'News'], ['money', 'Money'], ['projects', 'Projects'], ['docket', 'Docket'], ['calendar', 'Calendar'], ['people', 'People'], ['counties', 'Counties'], ['hubs', 'Hubs'], ['receipts', 'Receipts']];
-// Old single-page anchors keep working.
-const LEGACY = { projects: 'projects', docket: 'docket', calendar: 'calendar', people: 'people', hero: '', watch: 'map' };
-
-function parse() {
-  let h = decodeURIComponent(location.hash.replace(/^#/, ''));
-  if (!h.startsWith('/')) {
-    if (h.startsWith('proj-')) return { redirect: '#/project/' + h.slice(5) };
-    if (h.startsWith('sec-')) return { redirect: '#/hubs' };
-    if (h in LEGACY) return { redirect: '#/' + LEGACY[h] };
-    if (h) return { redirect: '#/' };
-    h = '/';
+// Five main sections, the rest under "More". Keys are page paths (see PATHS below).
+const NAV = [['projects', 'Projects'], ['counties', 'Counties'], ['calendar', 'Calendar'], ['cases', 'Cases'], ['news', 'News & Reads']];
+const MORE = [['map', 'Map'], ['money', 'The money'], ['people', 'People'], ['hubs', 'Other AI stories'], ['receipts', 'How we check'], ['about', 'About'], ['contact', 'Contact']];
+// Real page paths (PR 3). The first segment maps to the view that draws it;
+// tools/build_pages.py writes a static HTML file for each so search engines see real pages.
+const PATHS = { projects: 'projects', counties: 'counties', cases: 'docket', calendar: 'calendar', people: 'people', map: 'map',
+  hubs: 'hubs', receipts: 'receipts', contact: 'contact', news: 'news', money: 'money', companies: 'company', reads: 'rook', desk: 'desk', about: 'about' };
+const DETAIL = { projects: 'project', counties: 'county' };  // /projects/monarch draws one project
+// Old addresses: the single-page anchors (#watch) and the hash routes (#/project/monarch) forward to the real paths.
+const LEGACY = { projects: '/projects', docket: '/cases', calendar: '/calendar', people: '/people', hero: '/', watch: '/map' };
+const OLD_SEG = { project: 'projects', county: 'counties', docket: 'cases', company: 'companies', rook: 'reads' };
+export function fromHash(h) {
+  h = decodeURIComponent(h.replace(/^#/, ''));
+  if (h.startsWith('/')) {
+    const [path, ...rest] = h.split('#');
+    const parts = path.split('/'); if (OLD_SEG[parts[1]?.split('?')[0]]) parts[1] = parts[1].replace(/^[a-z]+/, m => OLD_SEG[m]);
+    return parts.join('/') + (rest.length ? '#' + rest.join('#') : '');
   }
-  const [path, qs] = h.split('?');
-  const parts = path.split('/').filter(Boolean);
-  return { parts, q: new URLSearchParams(qs || '') };
+  if (h.startsWith('proj-')) return '/projects/' + h.slice(5);
+  if (h.startsWith('sec-')) return '/hubs';
+  if (h in LEGACY) return LEGACY[h];
+  return null;  // a plain in-page anchor such as #app
 }
 
+function parse() {
+  const parts = location.pathname.replace(/\.html$/, '').replace(/\/index$/, '').split('/').filter(Boolean);
+  return { parts, q: new URLSearchParams(location.search) };
+}
+
+const PRERENDERED = !!document.querySelector('.prerender');
+let firstRender = true;
 function render() {
+  if (location.hash.startsWith('#/') || (location.hash && fromHash(location.hash) && location.pathname === '/')) {
+    const to = fromHash(location.hash); if (to) { history.replaceState(null, '', to); return render(); }
+  }
   const r = parse();
-  if (r.redirect) { history.replaceState(null, '', r.redirect); return render(); }
-  const [a = '', b] = r.parts;
+  const [seg = '', b] = r.parts;
+  const a = seg === '' ? '' : b && DETAIL[seg] ? DETAIL[seg] : PATHS[seg];
+  dispatchEvent(new Event('routechange'));
   const main = $('#app');
   // The filings file loads on first visit to the Money pages.
   if ((a === 'money' || a === 'company') && !D.filings) {
     main.innerHTML = '<div class="wrap loading">Loading the filings…</div>';
-    D.loadFilings().then(() => { if (parse().parts[0] === a) render(); });
+    D.loadFilings().then(() => { if (parse().parts[0] === seg) render(); });
     return;
   }
   let title;
@@ -64,50 +82,76 @@ function render() {
     case 'company': title = company(main, b); break;
     case 'rook': title = rook(main, b); break;
     case 'desk': title = desk(main, b); break;
+    case 'about': title = about(main); break;
   }
   if (!title) title = notFound(main);
-  document.title = title === 'West Virginia AI Watch' ? 'West Virginia AI Watch: Data Centers, PSC Filings, Lawsuits, and Hearings Mapped' : `${title} · WV AI Watch`;
-  const cur = a === 'project' ? 'projects' : a === 'county' ? 'counties' : a === 'company' ? 'money' : a === 'rook' ? 'news' : a;
+  // On the first load the static page (tools/build_pages.py) already carries the search-ready title; keep it.
+  if (firstRender && PRERENDERED) firstRender = false;
+  else document.title = title === 'West Virginia AI Hub' ? 'West Virginia AI Hub: data centers and hearings, mapped' : `${title} · WV AI Hub`;
+  firstRender = false;
+  const cur = seg === 'companies' ? 'money' : seg === 'reads' || seg === 'desk' ? 'news' : seg;
   $$('[data-nav]').forEach(x => x.toggleAttribute('aria-current', false));
   $$(`[data-nav="${cur}"]`).forEach(x => x.setAttribute('aria-current', 'page'));
+  $$('details.more').forEach(d => { d.open = false; d.classList.toggle('on', MORE.some(([k]) => k === cur)); });
   $('#drawer').classList.remove('open');
   $('#menuBtn').setAttribute('aria-expanded', 'false');
-  // In-page anchors like #/docket#dk-marl
-  const anchor = location.hash.split('#')[2];
+  // In-page anchors like /cases#dk-marl
+  const anchor = location.hash.slice(1);
   if (anchor) setTimeout(() => document.getElementById(anchor)?.scrollIntoView({ block: 'center' }), 60);
   main.focus({ preventScroll: true });
 }
 
 function header() {
-  const links = NAV.map(([k, l]) => `<a href="#/${k}" data-nav="${k}">${l}</a>`).join('');
-  $('#nav').innerHTML = links;
-  $('#drawerLinks').innerHTML = links;
-  const theme = store.get('theme') === 'news' ? 'news' : 'ink';
-  const rxOn = store.get('receipts') === '1';
-  setTheme(theme); setReceipts(rxOn);
+  const link = ([k, l]) => `<a href="/${k}" data-nav="${k}">${esc(l)}</a>`;
+  const rxBtn = '<button type="button" class="rx-tg" data-rx-toggle>Show sources inline</button>';
+  $('#nav').innerHTML = NAV.map(link).join('') + `<details class="more"><summary>More</summary><div class="more-menu">${MORE.map(link).join('')}${rxBtn}</div></details>`;
+  $('#drawerLinks').innerHTML = '<a href="/" data-nav="">Home</a>' + NAV.concat(MORE).map(link).join('') + rxBtn;
+  setReceipts(store.get('receipts') === '1');
+  syncTheme();
+  // Follow the system setting until the visitor picks a theme themselves.
+  matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (!store.get('theme')) { document.documentElement.dataset.theme = systemTheme(); syncTheme(); } });
+  $('#thmBtn').addEventListener('click', () => { const t = document.documentElement.dataset.theme === 'news' ? 'ink' : 'news'; store.set('theme', t); document.documentElement.dataset.theme = t; syncTheme(); });
   document.addEventListener('click', ev => {
-    const t = ev.target.closest('[data-theme-set]'); if (t) setTheme(t.dataset.themeSet);
     const x = ev.target.closest('[data-rx-set]'); if (x) setReceipts(x.dataset.rxSet === '1');
+    if (ev.target.closest('[data-rx-toggle]')) setReceipts(!document.body.classList.contains('receipts'));
+    // Close the More menu when clicking anywhere else, or on one of its links.
+    $$('details.more[open]').forEach(d => { if (!d.contains(ev.target) || ev.target.closest('a')) d.open = false; });
   });
-  $('#menuBtn').addEventListener('click', () => { const o = $('#drawer').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', o); });
-  // Ticker from the desk log (duplicated for a seamless loop).
-  const items = D.desk.map(x => `<a class="item" href="${x.project && D.byId[x.project] ? '#/project/' + x.project : '#/'}"><b>${esc(fmtDate(x.d, { year: false }).toUpperCase())}</b>${esc(x.t)}</a>`).join('');
-  $('#ticker').innerHTML = `<span class="live">LATEST</span><div class="lane"><div class="run">${items}${items}</div></div>`;
-  $('#updated').textContent = fmtDate(D.meta.updated);
+  const toggleDrawer = () => { const o = $('#drawer').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', o); };
+  $('#menuBtn').addEventListener('click', toggleDrawer);
+  $('#tabMore')?.addEventListener('click', toggleDrawer);
+  $('#updated').textContent = updatedLine();
 }
-function setTheme(t) {
-  document.documentElement.dataset.theme = t; store.set('theme', t);
-  $$('[data-theme-set]').forEach(b => b.setAttribute('aria-pressed', b.dataset.themeSet === t));
-  document.querySelector('meta[name=theme-color]').setAttribute('content', t === 'news' ? '#F3EFE6' : '#0B0D10');
+const systemTheme = () => matchMedia('(prefers-color-scheme: dark)').matches ? 'ink' : 'news';
+function syncTheme() {
+  const t = document.documentElement.dataset.theme === 'news' ? 'news' : 'ink';
+  $('#thmBtn').textContent = t === 'news' ? 'Dark' : 'Light';
+  document.querySelector('meta[name=theme-color]').setAttribute('content', t === 'news' ? '#E6E0D3' : '#0E1013');
+  document.dispatchEvent(new CustomEvent('themechange'));
 }
 function setReceipts(on) {
   document.body.classList.toggle('receipts', on); store.set('receipts', on ? '1' : '0');
-  $$('[data-rx-set]').forEach(b => b.setAttribute('aria-pressed', (b.dataset.rxSet === '1') === on));
+  $$('[data-rx-toggle]').forEach(b => { b.textContent = on ? 'Hide sources' : 'Show sources inline'; b.setAttribute('aria-pressed', on); });
 }
 
 loadData().then(() => {
   header();
-  window.addEventListener('hashchange', render);
+  // Same-site links change the page without a reload; old #/ links still work.
+  document.addEventListener('click', ev => {
+    if (ev.defaultPrevented || ev.button || ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) return;
+    const a = ev.target.closest('a[href]'); if (!a || a.target || a.hasAttribute('download')) return;
+    const raw = a.getAttribute('href');
+    // Plain in-page anchors (the skip link): the <base href="/"> tag would otherwise send them to the home page.
+    if (raw.startsWith('#') && !raw.startsWith('#/')) { ev.preventDefault(); const t = document.getElementById(raw.slice(1)); if (t) { t.scrollIntoView(); t.focus?.({ preventScroll: true }); } return; }
+    const u = new URL(a.getAttribute('href'), location.href);
+    if (u.origin !== location.origin || /\.(json|xml|ics|png|svg|mp3|pdf|txt|webmanifest)$/.test(u.pathname)) return;
+    if (u.pathname === location.pathname && u.search === location.search && u.hash && !u.hash.startsWith('#/')) return;  // in-page anchor
+    ev.preventDefault();
+    if (u.href !== location.href) history.pushState(null, '', u.href);
+    render();
+  });
+  addEventListener('popstate', render);
+  addEventListener('hashchange', () => { if (location.hash.startsWith('#/')) render(); });
   render();
 }).catch(err => {
   console.error(err);

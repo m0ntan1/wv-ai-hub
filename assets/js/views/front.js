@@ -1,95 +1,171 @@
-import { D } from '../data.js';
-import { esc, fmtDate, toDate, DAYS, MONTHS, STAGES, store, srcLink, rx, ymd } from '../lib.js';
+// Front page: map and news on the left, Rook's three latest Reads and "Coming up" in the right rail,
+// then projects by status and where each case stands. Design: /design (Dec 2026 mockup, version 20).
+import { D, updatedLine } from '../data.js';
+import { esc, safeUrl, toDate, DAYS, MONTHS, MON, DOW, STAGES, STATUS, STATUS_ORDER, statusColor, store, timeRange, isBitcoin, go } from '../lib.js';
 import { mountMap } from '../map.js';
-import { countdownItems, chipsHTML, eventRow, projectCard } from '../parts.js';
-import { stories, storyHTML, newsNote } from './news.js';
-import { readCard, latestRead } from './reads.js';
+import { stories } from './news.js';
+import { notifyHTML, wireNotify } from './notify.js';
+
+// Short labels for the date tags in "Coming up".
+const TYPE = { hearing: 'Hearing', psc: 'PSC', court: 'Court', legislature: 'Legislature', protest: 'Rally', community: 'Town hall', government: 'Government', developer: 'Developer open house', money: 'Money' };
+const STAGE_COLOR = { prefiling: 'var(--fg-3)', open: 'var(--cyan)', briefing: 'var(--legal)', awaiting: 'var(--signal)', closed: 'var(--fg-2)' };
+
+/** First sentence of a Read, without its [n] source markers. */
+const dek = r => { const p = String((r.body || [])[0] || '').replace(/\s*(\[\d+\])+/g, ''); return (p.match(/^.*?[.!?](\s|$)/) || [p])[0].trim().slice(0, 240); };
+function readTags(r) {
+  const pj = (r.projects || []).map(id => D.byId[id]).filter(Boolean);
+  const cos = Object.fromEntries((D.companies.companies || []).map(c => [c.id, c.name.split(' (')[0]]));
+  const counties = [...new Set(pj.flatMap(p => p.counties))].sort();
+  return [...counties.map(c => ['county', c + ' Co.', '/counties/' + c.toLowerCase().replace(/[^a-z0-9]+/g, '-')]),
+    ...pj.map(p => ['project', p.short, '/projects/' + p.id]),
+    ...(r.companies || []).map(id => ['company', cos[id] || id, '/companies/' + id])];
+}
+function readHTML(r, i) {
+  const d = toDate(r.d), tags = readTags(r), shown = tags.slice(0, i ? 5 : 8);
+  return `<article class="fp-read">
+    <time datetime="${esc(r.d)}">${DOW[d.getDay()]}, ${MON[d.getMonth()]} ${d.getDate()}</time>
+    <h3><a href="/reads/${esc(r.id)}">${esc(r.title)}</a></h3>
+    <p>${esc(dek(r))}</p>
+    <div class="fp-btns"><a class="fp-read-btn" href="/reads/${esc(r.id)}">Read</a>${r.audio ? `<button type="button" class="fp-play" data-audio="${esc(safeUrl(r.audio))}"><span aria-hidden="true">▶</span>Listen</button><span class="fut" title="Planned">Follow podcast</span>` : ''}</div>
+    <div class="fp-tags">${shown.map(([k, v, h]) => `<a class="fp-tg ${k}" href="${esc(h)}">${esc(v)}</a>`).join('')}${tags.length > shown.length ? `<span class="fp-tg">+${tags.length - shown.length}</span>` : ''}</div>
+  </article>`;
+}
 
 export function front(main) {
   const T = D.today, td = toDate(T);
-  const todayEv = D.events.find(e => e.date === T && e.type === 'government');
-  const certN = D.certified.length;
-  const stats = D.meta.stats || [];
-  const stageCount = id => D.docket.filter(k => k.stage === id).length;
-  const county = store.get('county') || 'Mason';
+  const counties = [...new Set(D.counties.map(c => c.name))].sort();
+  let county = store.get('fpCounty') || 'All';
+  if (county !== 'All' && !counties.includes(county)) county = 'All';
+  const tracked = D.projects.filter(p => p.status !== 'operating');
+  const operating = D.projects.filter(p => p.status === 'operating');
+  const used = STATUS_ORDER.filter(k => D.projects.some(p => p.status === k && !isBitcoin(p)));
+  const reads = (D.reads || []).slice(0, 3);
+  const allStories = stories();
+  const stageN = id => D.docket.filter(k => k.stage === id).length;
+  const stageTot = STAGES.reduce((a, s) => a + stageN(s.id), 0) || 1;
 
   main.innerHTML = `
-  <div class="topo">
-  <div class="wrap">
-    <header class="mast">
-      <div>
-        <div class="kicker">${DAYS[td.getDay()]}, ${MONTHS[td.getMonth()]} ${td.getDate()}, ${td.getFullYear()}${todayEv ? ` · <b>${esc(todayEv.title)}</b>` : ''} · Data updated ${esc(fmtDate(D.meta.updated))}</div>
-        <h1>West Virginia's<br><em>AI Watch</em></h1>
-      </div>
-      <div class="sub"><b>Mapping AI Across the Mountain State</b>${D.projects.length} projects · ${D.docket.filter(k => k.body === 'psc').length} PSC dockets · ${D.docket.filter(k => k.body === 'courts' && k.id !== 'county-challenge').length} court cases<br>Every claim sourced · ⚠ marks the unconfirmed</div>
+  <div class="wrap fp">
+    <div class="fp-date">${DAYS[td.getDay()]}, ${MONTHS[td.getMonth()]} ${td.getDate()}, ${td.getFullYear()} · Data updated ${esc(updatedLine())}</div>
+    <header class="fp-mast">
+      <h1>West Virginia's <span class="ai">AI</span> Hub</h1>
+      <p>The public record on West Virginia's data centers, power plants and power lines. A source on every line; ⚠ marks what we couldn't confirm.</p>
     </header>
-    <div class="rule2"></div>
 
-    <section class="sec" style="padding-top:18px">
-      <div class="sec-h">Next times you can show up <a class="src act" href="calendar.ics">Subscribe to every date (.ics)</a></div>
-      <div class="chips">${chipsHTML(countdownItems(5))}</div>
-    </section>
-
-    <div class="fp-body">
-      <div>
-        <h2 class="fp-hed">${D.projects.length} projects. ${certN} certified by the state. <span>For those ${certN}, no county zoning vote.</span></h2>
-        <p class="lede" style="font-size:15.5px;margin-top:12px">HB 2014 lets certified data centers and their microgrids skip county and city zoning. This is everything that has been announced, permitted, protested, or sued over since, with a source on every line.</p>
-        ${rx([{ label: 'HB 2014 bill history', url: 'https://bills.wvlegislature.gov/bill/history/2025/rs/HB2014' }, { label: 'WVCBP on local control', url: 'https://wvpolicy.org/five-ways-hb-2014-harms-communities-local-governments-and-schools/' }], { checked: D.meta.updated })}
-        <div class="stats">${stats.map(s => `<div><b>${esc(String(s.v).replace('{events}', D.events.length))}</b><span>${esc(s.l)}</span>${rx([s.src && { label: s.srcLabel || 'Source', url: s.src }])}</div>`).join('')}</div>
-        <div class="sec-h" style="margin-top:26px">On the desk <a class="src act" href="#/receipts">How we check</a></div>
-        <ul class="desk">${D.desk.slice(0, 5).map(x => `<li><time>${esc(fmtDate(x.d, { year: false }))}</time><span>${esc(x.t)} ${srcLink({ label: 'source', url: x.src })}</span></li>`).join('')}</ul>
+    <section class="fp-lead">
+      <div class="fp-colL">
+        <div class="fp-blk fp-b-map">
+          <div class="fp-sh"><h2 class="quiet">${tracked.length} projects, ${D.lines.length} power lines</h2><a href="/projects">All projects →</a></div>
+          <div id="fpMap"></div>
+          <div class="fp-legend">${used.map(k => `<span><i class="lg lg-${k}" style="--c:${statusColor(k)}"></i>${esc(STATUS[k].label)} · ${D.projects.filter(p => p.status === k && !isBitcoin(p)).length}</span>`).join('')}
+            <span><i class="lg lg-line"></i>Proposed power line</span>
+            ${D.projects.some(isBitcoin) ? '<span><b class="btc">₿</b> Bitcoin mine</span>' : ''}</div>
+          <p class="fp-note">Markers are approximate (town or road level). Lines are illustrative corridors. Click a county to see its dates.</p>
+        </div>
+        <div class="fp-blk fp-b-news">
+          <div class="fp-sh"><h2>In the news</h2><a href="/news">All ${allStories.length} stories →</a></div>
+          <div id="fpNews">${allStories.slice(0, 30).map(s => `<div class="fp-story"><a href="${esc(safeUrl(s.lead.url))}" target="_blank" rel="noopener">${esc(s.lead.title)}</a>
+            <div class="m">${esc(s.lead.source)}${s.also.length ? ` + ${s.also.length} more outlet${s.also.length > 1 ? 's' : ''}` : ''} · ${esc(fmtShort(s.latest))}</div></div>`).join('')}</div>
+        </div>
       </div>
-      <div id="fpMap"></div>
-    </div>
-  </div>
-  </div>
 
-  <div class="wrap">
-    <section class="sec">
-      <div class="near">
-        <div>
-          <div class="sec-h">This week near you
-            <label class="act" style="display:flex;gap:8px;align-items:center;font-size:12px;color:var(--fg-2)">County
-              <select id="nearCounty">${D.counties.map(c => `<option${c.name === county ? ' selected' : ''}>${esc(c.name)}</option>`).join('')}</select></label>
+      <aside class="fp-rail" aria-label="Rook's Read and coming up">
+        <div class="fp-blk fp-b-reads">
+          <div class="fp-rbanner">
+            <a class="fp-av" href="/desk/rook"><img src="assets/rook-avatar.webp" width="112" height="112" alt="Rook Calloway, illustrated"></a>
+            <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="/desk/rook">Rook Calloway</a><br><span class="brand-mark">M<span class="slash">Ø</span>NTAN1</span> AI columnist<br>checked by <a href="/desk/mercer">Mercer Lang</a></div></div>
+            <div class="fp-acts"><span class="fut" title="Planned">Podcast</span><a class="fp-rss" href="rook.xml" title="RSS feed of Rook's Read">RSS</a></div>
           </div>
-          <div id="nearList"></div>
+          <div class="fp-allr"><a href="/reads">All Reads →</a></div>
+          ${reads.length ? reads.map(readHTML).join('') : '<p class="fp-note">No Reads yet.</p>'}
+          <p class="fp-note">Rook is an AI persona; every Read is approved by the editor before it appears. Dashed buttons are planned, not built yet.</p>
         </div>
-        <div>
-          <div class="sec-h">Where every fight stands <a class="src act" href="#/docket">Docket →</a></div>
-          <div class="stage-strip">${STAGES.map(s => `<a href="#/docket?stage=${s.id}"><b>${stageCount(s.id)}</b><span>${esc(s.label)}</span></a>`).join('')}</div>
-          <div style="margin-top:14px">${D.docketNext.slice(0, 4).map(k => `<a class="ev-row" href="#/docket#dk-${esc(k.id)}"><div class="d"><span>${esc(k.next.d.length === 10 ? fmtDate(k.next.d, { year: false }).toUpperCase() : fmtDate(k.next.d).toUpperCase())}</span></div><div><div class="t">${esc(k.next.t)}</div><div class="w">${esc(k.title)}</div></div></a>`).join('')}</div>
+        <div class="fp-blk fp-b-coming">
+          <div class="fp-sh"><h2>Coming up</h2><a href="/calendar">Full calendar →</a></div>
+          <div class="fp-ctl"><label for="fpCounty">Show</label><select id="fpCounty"><option value="All">Everything</option>${counties.map(c => `<option${c === county ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select><span class="fut" title="Planned">+ Follow</span></div>
+          <div id="fpComing"></div>
         </div>
-      </div>
+      </aside>
     </section>
+  </div>
 
-    ${D.news.items && D.news.items.length ? `<section class="sec">
-      <div class="sec-h">In the news <a class="src act" href="#/news">All news →</a></div>
-      ${latestRead() ? readCard(latestRead(), { compact: true }) : ''}
-      <div class="news-grid">${stories().slice(0, 8).map(s => storyHTML(s)).join('')}</div>
-      <p class="dim" style="font-size:12.5px;margin-top:12px">${esc(newsNote())}</p>
-    </section>` : ''}
+  <section class="fp-band"><div class="wrap fp-glance">
+    <div>
+      <div class="fp-sh"><h2>Projects by status</h2><a href="/projects">Projects →</a></div>
+      <div class="fp-counts">${STATUS_ORDER.map(k => [k, D.projects.filter(p => p.status === k).length]).filter(x => x[1]).map(([k, n]) => `<a href="/projects"><b style="color:${statusColor(k)}">${n}</b><span>${esc(STATUS[k].label)}</span></a>`).join('')}</div>
+      <p class="fp-note">Under HB 2014, state-certified sites skip county zoning. ${D.certified.length} projects have been certified.</p>
+    </div>
+    <div>
+      <div class="fp-sh"><h2>Where each case stands</h2><a href="/cases">Cases →</a></div>
+      <div class="fp-stack" role="img" aria-label="${STAGES.map(s => stageN(s.id) + ' ' + s.label).join(', ')}">${STAGES.map(s => `<i style="width:${stageN(s.id) / stageTot * 100}%;background:${STAGE_COLOR[s.id]}"></i>`).join('')}</div>
+      <div class="fp-keys">${STAGES.map(s => `<a href="/cases?stage=${s.id}"><b style="color:${STAGE_COLOR[s.id]}">${stageN(s.id)}</b> ${esc(s.label)}</a>`).join('')}</div>
+    </div>
+  </div></section>
 
-    <section class="sec">
-      <div class="sec-h">Every project · open a case file <a class="src act" href="#/projects">All projects →</a></div>
-      <div class="pcards">${D.projects.map(projectCard).join('')}</div>
-    </section>
-  </div>`;
+  ${notifyHTML()}`;
 
-  mountMap(main.querySelector('#fpMap'), { mode: 'front', scrubber: true, autoplay: true, layerPills: true,
-    note: 'Markers are approximate (town or road level). Lines are illustrative corridors; Valley Link has no approved route. Click a county for its sheet.' });
+  const map = mountMap(main.querySelector('#fpMap'), { mode: 'front', layers: ['projects', 'lines'], onCounty: name => setCounty(county === name ? 'All' : name) });
+  if (county !== 'All') map.select(county);
+  const sel = main.querySelector('#fpCounty');
+  function setCounty(name) {
+    county = name; sel.value = name; store.set('fpCounty', name);
+    map.select(name === 'All' ? null : name);
+    drawComing(); fitNews();
+  }
+  sel.addEventListener('change', () => setCounty(sel.value));
 
-  const renderNear = () => {
-    const name = main.querySelector('#nearCounty').value;
-    store.set('county', name);
-    const c = D.counties.find(x => x.name === name);
-    const end = toDate(T); end.setDate(end.getDate() + 14);
-    const evs = D.upcoming.filter(e => e.date <= ymd(end) && (e.county === name || e.county === 'Statewide'));
-    main.querySelector('#nearList').innerHTML = `
-      ${evs.length ? evs.map(eventRow).join('') : `<p class="empty">No dated events in ${esc(name)} County in the next two weeks.</p>`}
-      ${c.standing.map(s => `<div class="ev-row"><div class="d"><span>↻</span></div><div><div class="t">${esc(s.body)}</div><div class="w">${esc(s.rule)} · ${esc(s.where)}</div></div></div>`).join('')}
-      <p style="margin-top:12px"><a class="btn" href="#/county/${esc(c.slug)}">${esc(name)} County sheet →</a></p>`;
-  };
-  main.querySelector('#nearCounty').addEventListener('change', renderNear);
-  renderNear();
-  return 'West Virginia AI Watch';
+  function drawComing() {
+    const all = D.upcoming.filter(e => county === 'All' || e.county === county || e.county === 'Statewide');
+    const list = county === 'All' ? all.slice(0, 6) : all;
+    let html = '', mo = -1, lastDay = '';
+    list.forEach(e => {
+      const d = toDate(e.date), m = d.getFullYear() * 12 + d.getMonth(), n = D.daysTo(e.date);
+      if (m !== mo) { html += `<div class="fp-mo">${MONTHS[d.getMonth()]} ${d.getFullYear()}</div>`; mo = m; }
+      const same = e.date === lastDay; lastDay = e.date;
+      const where = [timeRange(e), e.venue, e.county && e.county !== 'Statewide' ? e.county + ' County' : 'Statewide'].filter(Boolean).join(' · ');
+      html += `<a class="fp-ev${n <= 2 ? ' soon' : ''}" href="/calendar?e=${encodeURIComponent(e.id)}"><div class="d">${same ? '' : `${e.approx ? '~' : ''}${d.getDate()}<small>${n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n < 14 ? 'in ' + n + ' days' : DOW[d.getDay()]}</small>`}</div>
+        <div><div class="t"><span class="fp-tag">${esc(TYPE[e.type] || e.type)}</span>${esc(e.title)}${e.flag ? ' <span title="Not fully confirmed">⚠</span>' : ''}</div><div class="w">${esc(where)}</div></div></a>`;
+    });
+    const c = county === 'All' ? null : D.counties.find(x => x.name === county);
+    if (c) html += c.standing.map(s => `<div class="fp-std"><b>${esc(s.body)}</b>: ${esc(s.rule)}. ${esc(s.where)}</div>`).join('') + `<p class="fp-note"><a href="/counties/${esc(c.slug)}">${esc(county)} County sheet →</a></p>`;
+    if (list.length < all.length) html += `<p class="fp-note"><a href="/calendar">${all.length - list.length} more dates in the calendar →</a> Pick a county to see everything near you.</p>`;
+    if (!list.length && !(c && c.standing.length)) html = '<p class="fp-note">Nothing dated yet for this county.</p>';
+    main.querySelector('#fpComing').innerHTML = html;
+  }
+
+  // On a laptop the news list runs until it ends level with "Coming up"; on a phone it shows 8.
+  const newsEl = main.querySelector('#fpNews');
+  function fitNews() {
+    if (!newsEl.isConnected) return;
+    const items = [...newsEl.children];
+    items.forEach((it, i) => { it.hidden = i >= 8; });
+    if (innerWidth <= 860) return;
+    const target = main.querySelector('#fpComing').getBoundingClientRect().bottom;
+    for (let i = 8; i < items.length; i++) {
+      const before = target - newsEl.getBoundingClientRect().bottom;
+      items[i].hidden = false;
+      const over = newsEl.getBoundingClientRect().bottom - target;
+      if (over > 4) { if (over > before) items[i].hidden = true; break; }
+    }
+  }
+
+  // Listen buttons play the Read's audio in place.
+  let audio = null, playing = null;
+  main.addEventListener('click', ev => {
+    const b = ev.target.closest('.fp-play'); if (!b) return;
+    if (playing === b) { audio.pause(); b.firstChild.textContent = '▶'; playing = null; return; }
+    if (audio) { audio.pause(); if (playing) playing.firstChild.textContent = '▶'; }
+    audio = new Audio(b.dataset.audio); audio.play().catch(() => { go('/news'); });
+    audio.addEventListener('ended', () => { b.firstChild.textContent = '▶'; playing = null; });
+    b.firstChild.textContent = '❚❚'; playing = b;
+  });
+
+  drawComing(); fitNews(); wireNotify(main);
+  const ro = new ResizeObserver(() => fitNews());
+  ro.observe(main.querySelector('.fp-rail'));
+  document.fonts?.ready.then(fitNews);
+  window.addEventListener('routechange', () => { ro.disconnect(); if (audio) audio.pause(); }, { once: true });
+  return 'West Virginia AI Hub';
 }
+
+function fmtShort(iso) { const d = new Date(iso); return isNaN(d) ? '' : MON[d.getMonth()] + ' ' + d.getDate(); }

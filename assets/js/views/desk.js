@@ -10,7 +10,7 @@ const PERSONA = `<aside class="persona-note"><b>A character, not a person.</b> T
 const BIOS = {
   rook: {
     name: 'Rook Calloway', role: 'Head of Communications and Brand, MØNTAN1', byline: 'Byline: Daily Vibe Check WV', call: 'Rook', color: 'var(--rook)', tone: 'rook',
-    lede: 'Writes Rook\'s Read: a daily take on the news and the money behind West Virginia\'s data centers. Critical, but he calls balls and strikes.',
+    lede: 'Writes Rook\'s Read: a daily take on the news and the money behind West Virginia\'s data centers. Skeptical, and he calls balls and strikes.',
     story: [
       'Rook started broadcasting at fourteen from a barn loft in Pike County, Kentucky, on an old FM transmitter his grandfather left in a box of radio gear. He called the station WHLR, "The Holler," and ran it every Friday night through high school: music, local news overheard at the gas station, and interviews with anyone who would sit still. The signal barely cleared the ridge. The habit stuck: find the story, find a way to tell it, and don\'t wait for permission.',
       'Two semesters of community college convinced him he learned more by doing. He worked his way between Lexington, Nashville, and Morgantown delivering pizzas, working warehouse shifts, and hauling gear for a bluegrass band, recording conversations the whole time. In 2014 he started a podcast, "Signal from the Holler," about Appalachian people building businesses, art, technology, and community without waiting for anyone on the coasts to notice. It grew by word of mouth.',
@@ -56,19 +56,19 @@ export function desk(main, who) {
     <header style="padding-top:28px">
       <div class="kicker">The desk</div>
       <h1 class="page-h">Who makes <em>this</em></h1>
-      <p class="lede">WV AI Watch is curated by MØNTAN1. Most of the site is gathered by plain scripts and checked by hand. Rook's Read is written by AI personas, and a person approves every word before it appears.</p>
+      <p class="lede">WV AI Hub is curated by MØNTAN1. Most of the site is gathered by plain scripts and checked by hand. Rook's Read is written by AI personas, and a person approves every word before it appears.</p>
     </header>
     <section class="sec">
       <div class="desk-grid">
-        <a class="card staff" href="#/desk/rook" style="--who:var(--rook)"><div class="kicker">AI persona · writer</div><h2>Rook Calloway</h2><p>${esc(BIOS.rook.lede)}</p><span class="src">Read his bio →</span></a>
-        <a class="card staff" href="#/desk/mercer" style="--who:var(--copper)"><div class="kicker">AI persona · compliance</div><h2>Mercer Lang</h2><p>${esc(BIOS.mercer.lede)}</p><span class="src">Read his bio →</span></a>
-        <div class="card staff" style="--who:var(--fg)"><div class="kicker">Person · editor</div><h2>Rick Thomas</h2><p>Founder of MØNTAN1. Approves every Rook's Read, every health read on the Money tab, and every change to the company roster. <a class="src" href="#/contact">Contact</a></p></div>
+        <a class="card staff" href="/desk/rook" style="--who:var(--rook)"><div class="kicker">AI persona · writer</div><h2>Rook Calloway</h2><p>${esc(BIOS.rook.lede)}</p><span class="src">Read his bio →</span></a>
+        <a class="card staff" href="/desk/mercer" style="--who:var(--copper)"><div class="kicker">AI persona · compliance</div><h2>Mercer Lang</h2><p>${esc(BIOS.mercer.lede)}</p><span class="src">Read his bio →</span></a>
+        <div class="card staff" style="--who:var(--fg)"><div class="kicker">Person · editor</div><h2>Rick Thomas</h2><p>Founder of MØNTAN1. Approves every Rook's Read, every health read on the Money tab, and every change to the company roster. <a class="src" href="/contact">Contact</a></p></div>
       </div>
     </section>
     <section class="sec">
       <div class="sec-h">How a Read gets made</div>
       <ol class="steps">
-        <li><b>Every three hours.</b> Two scripts, with no AI involved, gather headlines from local and national outlets, and new SEC filings for every company on the <a href="#/money">Money</a> tab that files with the SEC.</li>
+        <li><b>Every three hours.</b> Two scripts, with no AI involved, gather headlines from local and national outlets, and new SEC filings for every company on the <a href="/money">Money</a> tab that files with the SEC.</li>
         <li><b>Weekday mornings.</b> Rook reads the past day's headlines and filings and the site's own case files, then drafts a Read of up to 850 words, with a numbered source for every fact.</li>
         <li><b>Same run.</b> Mercer audits the draft (every claim checked against its source, then a second, independent auditor) and applies his four duties. He stamps it CLEARED, CONDITIONAL, or HOLD.</li>
         <li><b>The editor.</b> The draft arrives as a pull request with Mercer's review attached. Nothing publishes until Rick Thomas reads it and merges it. A HOLD never ships.</li>
@@ -85,7 +85,7 @@ function bio(main, who) {
   if (!b) return null;
   const reads = (D.reads || []).slice(0, 3);
   main.innerHTML = `<div class="wrap" style="max-width:960px">
-    <div class="crumb"><a href="#/desk">The desk</a> / ${esc(b.name)}</div>
+    <div class="crumb"><a href="/desk">The desk</a> / ${esc(b.name)}</div>
     <header class="bio-head" style="--who:${b.color}">
       <div class="kicker">${esc(b.role)}</div>
       <h1 class="page-h">${esc(b.name)}</h1>
@@ -96,8 +96,8 @@ function bio(main, who) {
     <section class="cf-sec" style="margin-top:22px"><div class="sec-h">The story</div>${b.story.map(p => `<p class="bio-p">${esc(p)}</p>`).join('')}</section>
     <section class="cf-sec"><div class="sec-h">${who === 'rook' ? 'How he writes here' : 'How he reviews'}</div><ul class="bul">${b.how.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>
     <section class="cf-sec"><div class="sec-h">What he never does</div><ul class="bul">${b.never.map(x => `<li>${esc(x)}</li>`).join('')}</ul></section>
-    ${reads.length ? `<section class="cf-sec"><div class="sec-h">${who === 'rook' ? 'Latest Reads' : 'Latest Reads he cleared'} <a class="src act" href="#/rook">All →</a></div>${reads.map(r => readCard(r, { compact: true })).join('')}</section>` : `<p class="dim">${who === 'rook' ? 'His first Read' : 'The first Read he clears'} will appear on the <a href="#/rook">Rook's Read</a> page.</p>`}
-    <p style="margin-top:24px"><a class="btn" href="#/desk/${who === 'rook' ? 'mercer' : 'rook'}">Meet ${who === 'rook' ? 'Mercer Lang' : 'Rook Calloway'} →</a></p>
+    ${reads.length ? `<section class="cf-sec"><div class="sec-h">${who === 'rook' ? 'Latest Reads' : 'Latest Reads he cleared'} <a class="src act" href="/reads">All →</a></div>${reads.map(r => readCard(r, { compact: true })).join('')}</section>` : `<p class="dim">${who === 'rook' ? 'His first Read' : 'The first Read he clears'} will appear on the <a href="/reads">Rook's Read</a> page.</p>`}
+    <p style="margin-top:24px"><a class="btn" href="/desk/${who === 'rook' ? 'mercer' : 'rook'}">Meet ${who === 'rook' ? 'Mercer Lang' : 'Rook Calloway'} →</a></p>
   </div>`;
   return b.name;
 }

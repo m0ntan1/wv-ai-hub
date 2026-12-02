@@ -30,3 +30,18 @@ npm-debug.log*
 
 # Logs
 *.log
+
+# Written at deploy time by tools/stamp.py
+data/stamp.json
+
+# Written at deploy time by tools/build_pages.py (one HTML file per page; index.html stays hand-written)
+/*.html
+!/index.html
+/projects/
+/counties/
+/companies/
+/reads/
+/desk/
+
+# Written at deploy time by tools/build_follow.py (a calendar and RSS feed per county and project)
+/feeds/

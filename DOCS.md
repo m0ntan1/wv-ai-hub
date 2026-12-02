@@ -15,16 +15,16 @@ assets/js/
   lib.js                   Helpers: escaping, dates (with ?today= override), status and event vocab, stamps, ⚠ Verify chips, .ics export.
   map.js                   SVG map: 55 counties, state border, projects, transmission lines, upcoming-date badges, time slider.
   parts.js                 Shared markup: countdown chips, event cards and rows, docket cards, project cards, standing meetings.
-  views/front.js           #/            masthead, countdowns, headline numbers, desk log, map, "this week near you", docket strip, projects
-  views/project.js         #/project/:id case file: facts, scale art, timeline, permits and cases, people and connections, take part, receipts
-  views/docket.js          #/docket      stage board (not yet filed → open → briefing → awaiting decision → decided)
-  views/calendar.js        #/calendar    agenda and month views, filters, .ics, standing meetings
-  views/people.js          #/people      connections web (deterministic force layout) and directory
-  views/county.js          #/counties, #/county/:slug   county index and printable field sheet
-  views/misc.js            #/projects, #/map, #/receipts, 404
-  views/hubs.js            #/hubs: one feed tagged by place and topic (filters live in the URL)
-  views/contact.js         #/contact     contact form (Netlify Forms; the hidden copy in index.html registers it at deploy)
-  views/news.js            #/news        news aggregator, plus the front-page "In the news" section and each case file's news
+  views/front.js           /            masthead, countdowns, headline numbers, desk log, map, "this week near you", docket strip, projects
+  views/project.js         /projects/:id case file: facts, scale art, timeline, permits and cases, people and connections, take part, receipts
+  views/docket.js          /cases        stage board (not yet filed → open → briefing → awaiting decision → decided)
+  views/calendar.js        /calendar    agenda and month views, filters, .ics, standing meetings
+  views/people.js          /people      connections web (deterministic force layout) and directory
+  views/county.js          /counties, /counties/:slug   county index and printable field sheet
+  views/misc.js            /projects, /map, /receipts, 404
+  views/hubs.js            /hubs: one feed tagged by place and topic (filters live in the URL)
+  views/contact.js         /contact     contact form (Netlify Forms; the hidden copy in index.html registers it at deploy)
+  views/news.js            /news        news aggregator, plus the front-page "In the news" section and each case file's news
 data/*.json                The content. Edit these to update the site.
 calendar.ics, feed.json    Built by tools/build_feeds.py from data/.
 assets/qr/*.svg            County-sheet QR codes, built by tools/build_feeds.py.
@@ -42,15 +42,26 @@ docs/update-plan.md        How the site is kept current.
 ```
 
 ### Routes
-Hash routes, so any static host works: `#/`, `#/map`, `#/projects`, `#/project/:id`, `#/docket`, `#/calendar`, `#/people`, `#/counties`, `#/county/:slug`, `#/hubs`, `#/receipts`, `#/contact`, `#/news`, `#/money`, `#/company/:id`, `#/rook`, `#/rook/:id`, `#/desk`, `#/desk/rook`, `#/desk/mercer`.
-Query strings work after the route: `#/people?focus=bowles-rice`, `#/calendar?county=Mason`, `#/calendar?e=<event id>`, `#/docket?body=psc`, `#/contact?topic=correction&about=<project>`.
+Real page paths (since PR 3): `/`, `/map`, `/projects`, `/projects/:id`, `/cases`, `/calendar`, `/people`, `/counties`, `/counties/:slug`, `/hubs`, `/receipts`, `/contact`, `/news`, `/money`, `/companies/:id`, `/reads`, `/reads/:id`, `/desk`, `/desk/rook`, `/desk/mercer`. The table is `PATHS` in `assets/js/main.js`.
+Query strings work as usual: `/people?focus=bowles-rice`, `/calendar?county=Mason`, `/calendar?e=<event id>`, `/cases?body=psc`, `/contact?topic=correction&about=<project>`.
+Old hash addresses (`/project/monarch`, `/docket`, `/rook/<id>`, and so on) forward to the real paths, so old links, bookmarks and printed QR codes keep working.
+
+**Static pages for search engines.** `tools/build_pages.py` runs at deploy (`netlify.toml`) and writes one HTML file per page (`projects/monarch.html` and so on): a copy of `index.html` with that page's title, description, canonical address, share preview, structured data and key facts as plain text. The app draws the full page over it. These files are not committed (`.gitignore`); `assets/sitemap.xml` is, and lists every page. To preview locally, run `python3 -I tools/build_pages.py`, then serve the folder with a server that maps `/projects/monarch` to `projects/monarch.html` (Netlify does this itself). `tools/check.py` builds the pages into a temporary folder and checks titles, descriptions, canonicals and the sitemap.
+
+**Follow feeds for each county and project.** `tools/build_follow.py` also runs at deploy and writes `feeds/counties/<slug>.ics|.xml` and `feeds/projects/<id>.ics|.xml`, which the Follow box on each county and project page links to. A county calendar holds events in that county plus statewide dates and PSC steps for any project or power line that crosses it; local events elsewhere on a line stay in their own county. RSS carries the desk-log entries for the same projects and lines. Standing commission meetings are left out on purpose (several schedules are inferred). Not committed; the shared calendar and RSS code lives in `tools/feedlib.py`, used by `build_feeds.py` too. `tools/check.py` confirms every county and project page has both files and that each reads back.
 
 ### Contact form
-`#/contact` posts to Netlify Forms (form name `contact`). Netlify finds the form by reading the hidden copy at the bottom of `index.html` when it deploys, so if you add or rename a field, change both places. Submissions land in the Netlify dashboard under Forms, behind Akismet spam filtering and a honeypot field. To get them by email, add a notification there (Forms > Submission notifications); the address stays private to Netlify.
+`/contact` posts to Netlify Forms (form name `contact`). Netlify finds the form by reading the hidden copy at the bottom of `index.html` when it deploys, so if you add or rename a field, change both places. Submissions land in the Netlify dashboard under Forms, behind Akismet spam filtering and a honeypot field. To get them by email, add a notification there (Forms > Submission notifications); the address stays private to Netlify.
+
+### Email waitlist form
+The front page's Get notifications box posts to a second Netlify form, `waitlist` (fields: `want` checkboxes, `counties`, `email`), registered by its own hidden copy in `index.html`. Email is not running yet, so this only collects addresses and what each reader would like. Promise on the page: one message when email starts, asking them to confirm, and deletion on request. Code: `assets/js/views/notify.js`.
+
+### Corrections list
+`data/corrections.json` feeds the Corrections section on `/receipts`. Newest first is not required (the page sorts). Each item: `d` (date fixed), `what`, optional `link` (site path) and `log` (anchor in the verification log).
 Links from the old one-page site (`#projects`, `#docket`, `#calendar`, `#people`, `#proj-<id>`, `#sec-<city>`) redirect to their new homes.
 
 ### Time travel
-Add `?today=YYYY-MM-DD` before the hash (for example `/?today=2027-03-01#/`) to see the site as of another day. Countdowns, past/upcoming events, and the checker's warnings all follow it. Use it to test updates and to check what readers will see next week.
+Add `?today=YYYY-MM-DD` to any address (for example `/?today=2027-03-01`) to see the site as of another day. Countdowns, past/upcoming events, and the checker's warnings all follow it. Use it to test updates and to check what readers will see next week.
 
 ### Run locally
 ```bash
@@ -67,8 +78,9 @@ All dates are `YYYY-MM-DD`, or `YYYY-MM` / `YYYY` when only the month or year is
 ### `projects.json`
 | Field | Notes |
 |---|---|
-| `id`, `short`, `name` | `id` is used in URLs (`#/project/monarch`) and every cross-reference |
-| `status` | `construction` · `certified` · `contested` · `proposed` · `rumored` · `grid` (editorial; see the update plan) |
+| `id`, `short`, `name` | `id` is used in URLs (`/projects/monarch`) and every cross-reference |
+| `status` | `construction` · `certified` · `contested` · `proposed` · `rumored` · `grid` · `operating` (editorial; `operating` is existing compute such as federal data centers and running bitcoin mines, shown with a small muted marker; see the update plan) |
+| `kind` | Optional. `bitcoin` marks a bitcoin mine (small ₿ on the map) |
 | `place`, `counties[]` | Display place, and county names exactly as in `geo.json` |
 | `lat`, `lng` | Town or road level. The checker confirms the point falls in a listed county |
 | `developer`, `facts[]` | Facts are `{k, v}` with optional `verify` (a reason; shows ⚠ Verify) |
@@ -107,7 +119,7 @@ All dates are `YYYY-MM-DD`, or `YYYY-MM` / `YYYY` when only the month or year is
 ### Other files
 - `lines.json`: transmission corridors `{id, name, short, note, pts[[lng,lat]], appears, appears_note, counties[], sources[]}`
 - `desk.json`: dated desk log for the ticker, front page, and feed `{d, t, project?, src}`
-- `hubs.json`: the "other AI story" feed. Hubs are the place list: `{id, name, label, tag, region, county, pop?, major, lat?, lng?, stories[]}`. Each story: `{title, html, sources[], d, dnote?, place, county, region, topics[]}`. `d` is the date of the story's newest dated source (YYYY, YYYY-MM or YYYY-MM-DD), or null with a `dnote` saying why (a profile page). `place` is a hub id, `"statewide"` for laws and programs that apply everywhere, or null for a county with no hub. `county` is a county name or null. `region` is the hub's region, `"Statewide"`, or one of `meta.hubRegions`. `topics` come from `meta.hubTopics`. Stories stay nested under the hub they were first filed in; `place` is what the feed uses. A story's `title` must match its Receipts row (`tools/check.py` fails the build if not). Feed URLs: `#/hubs?topic=research,grants&county=Cabell&sort=place&q=text` (`place`, `county`, or `region` takes one value)
+- `hubs.json`: the "other AI story" feed. Hubs are the place list: `{id, name, label, tag, region, county, pop?, major, lat?, lng?, stories[]}`. Each story: `{title, html, sources[], d, dnote?, place, county, region, topics[]}`. `d` is the date of the story's newest dated source (YYYY, YYYY-MM or YYYY-MM-DD), or null with a `dnote` saying why (a profile page). `place` is a hub id, `"statewide"` for laws and programs that apply everywhere, or null for a county with no hub. `county` is a county name or null. `region` is the hub's region, `"Statewide"`, or one of `meta.hubRegions`. `topics` come from `meta.hubTopics`. Stories stay nested under the hub they were first filed in; `place` is what the feed uses. A story's `title` must match its Receipts row (`tools/check.py` fails the build if not). Feed URLs: `/hubs?topic=research,grants&county=Cabell&sort=place&q=text` (`place`, `county`, or `region` takes one value)
 - `receipts.json`: results of the Nov 2026 verification pass (`rows[]` with `sec`, `title`, `status`, `urls`, `note`)
 - `news.json`: built by `tools/fetch_news.py`; don't edit by hand. `{updated, sources[], items[{id, d, title, url, source, summary, projects[], energy?, via, seen, story}]}`. `energy: true` marks the energy side of the beat (coal, gas, plants, utilities, PJM); the News page shows it as an Energy tag. `story` groups coverage of the same story (the item whose `id` equals `story` leads)
 - `news-sources.json`: the collector's settings: `feeds` (outlet RSS), `searches` (Bing News RSS, whose links are unwrapped to the publisher, and Google News RSS limited to one outlet with `site:`, whose links redirect through news.google.com; `wvOutlet: true` means a West Virginia outlet, so its items need not name the state), `match` (beat terms), `energyMatch` (energy-side terms; matching items are kept and tagged `energy`), `wv` (West Virginia terms; all 55 county names are added automatically), `projects` (tagging words per project), `preferred` and `syndicators` (which copy leads a story), and `block` (URLs, hosts, or phrases to drop)

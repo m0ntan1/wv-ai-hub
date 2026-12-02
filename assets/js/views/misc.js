@@ -23,8 +23,8 @@ export function mapPage(main) {
   main.innerHTML = `<div class="wrap">
     <header style="padding-top:28px">
       <div class="kicker">Map · place × time</div>
-      <h1 class="page-h">Watch it <em>happen</em></h1>
-      <p class="lede">Press play, or drag the slider, to see projects appear, get certified, go under construction, and get contested, from the day HB 2014 became law to the decisions still ahead. Click a project for its case file, or a county for its sheet.</p>
+      <h1 class="page-h">See it <em>unfold</em></h1>
+      <p class="lede">Press play, or drag the slider, to see projects appear, get certified, start construction, and face legal challenges, from the day HB 2014 became law to the decisions still ahead. Click a project for its case file, or a county for its sheet.</p>
     </header>
     <section class="sec" style="padding-top:18px"><div id="bigMap"></div>
       <div class="legend" style="margin-top:12px">${STATUS_ORDER.map(st => `<span><i style="background:${statusColor(st)}"></i>${esc(STATUS[st].label)}</span>`).join('')}<span><i style="background:var(--grid);border-radius:1px;height:3px;width:14px;vertical-align:3px"></i>Transmission line</span><span><i style="background:var(--signal)"></i>Upcoming public dates (count)</span></div>
@@ -52,8 +52,10 @@ export function receipts(main, q) {
       <div><b style="color:var(--signal)">${S.verify || 0}</b><span>shown with ⚠ Verify and the reason</span></div>
       <div><b>${S.gap || 0}</b><span>unresolved gaps</span></div>
     </div>
-    <p class="dim" style="font-size:14px">Full method, corrections, and every check: <a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/${esc(R.log)}" target="_blank" rel="noopener">verification log ↗</a> · How the site stays current: <a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/docs/update-plan.md" target="_blank" rel="noopener">update plan ↗</a> · Turn on <b>Receipts mode</b> in the header to see sources inline across the site. Spot an error? <a class="src" href="#/contact?topic=correction">Send a correction</a>.</p>
+    <p class="dim" style="font-size:14px">Full method and every check: <a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/${esc(R.log)}" target="_blank" rel="noopener">verification log ↗</a> · How the site stays current: <a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/docs/update-plan.md" target="_blank" rel="noopener">update plan ↗</a> · Turn on <b>Receipts mode</b> in the header to see sources inline across the site. Spot an error? <a class="src" href="/contact?topic=correction">Send a correction</a>. Fixes are listed under <a class="src" href="#corrections">Corrections</a>.</p>
+    ${correctionsHTML(R.log)}
     <section class="sec">
+      <div class="sec-h">Every item, checked</div>
       <div class="cx-toolbar" style="margin-top:0">
         <input class="rc-search" id="rcQ" type="search" placeholder="Search items or sources" aria-label="Search receipts">
         <label>Status <select id="rcS"><option value="all">All</option>${Object.keys(LBL).filter(k => S[k]).map(k => `<option value="${k}"${q.get('status') === k ? ' selected' : ''}>${LBL[k]}</option>`).join('')}</select></label>
@@ -74,10 +76,24 @@ export function receipts(main, q) {
   };
   ['rcQ', 'rcS', 'rcSec'].forEach(id => main.querySelector('#' + id).addEventListener('input', render));
   render();
+  // The page draws after the data loads, so a direct link to #corrections needs a nudge.
+  if (location.hash === '#corrections') requestAnimationFrame(() => main.querySelector('#corrections')?.scrollIntoView());
   return 'Receipts';
 }
 
+// Public corrections list (data/corrections.json), newest first. Each row: date, what changed, where it lives, and the log entry.
+function correctionsHTML(fallbackLog) {
+  const C = D.corrections || { items: [] }, log = C.log || fallbackLog;
+  const items = (C.items || []).slice().sort((a, b) => a.d < b.d ? 1 : -1);
+  const logUrl = a => `https://github.com/m0ntan1/WV-AI-HUB/blob/main/${esc(log)}${a ? '#' + esc(a) : ''}`;
+  return `<section class="sec" id="corrections">
+      <div class="sec-h">Corrections</div>
+      <p class="dim" style="font-size:14px;max-width:760px">When we get something wrong, we fix it on the page and list it here: the date, what was wrong, and what it says now. Who reported an error is never shown.</p>
+      ${items.length ? `<ul class="cr-list">${items.map(c => `<li><span class="mono cr-d">${esc(fmtDate(c.d))}</span><div>${esc(c.what)}<div class="cr-links">${c.link ? `<a href="${esc(c.link)}">See the page</a>` : ''}${c.log ? `<a class="src" href="${logUrl(c.log)}" target="_blank" rel="noopener">Details in the log ↗</a>` : ''}</div></div></li>`).join('')}</ul>` : '<p class="dim">No corrections yet.</p>'}
+    </section>`;
+}
+
 export function notFound(main) {
-  main.innerHTML = `<div class="wrap" style="padding:80px var(--gutter)"><div class="kicker">404</div><h1 class="page-h">Nothing on the record <em>here</em></h1><p class="lede">That page does not exist. Try the <a href="#/">front page</a>, the <a href="#/map">map</a>, or the <a href="#/projects">projects</a>.</p></div>`;
+  main.innerHTML = `<div class="wrap" style="padding:80px var(--gutter)"><div class="kicker">404</div><h1 class="page-h">Nothing on the record <em>here</em></h1><p class="lede">That page does not exist. Try the <a href="/">front page</a>, the <a href="/map">map</a>, or the <a href="/projects">projects</a>.</p></div>`;
   return 'Not found';
 }

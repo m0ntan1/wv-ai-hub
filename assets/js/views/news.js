@@ -50,7 +50,7 @@ export function news(main, q) {
     <header style="padding-top:28px">
       <div class="kicker">News · ${all.length} stories</div>
       <h1 class="page-h">In the <em>news</em></h1>
-      <p class="lede">Coverage of West Virginia's data centers, microgrids, and power lines, and the energy fight behind them (coal and the miners, gas, power plants, utilities and rates; tagged Energy), from local papers, TV stations, newsletters, and national outlets. When several outlets cover the same story, it appears once, with the others listed under it.</p>
+      <p class="lede">Coverage of West Virginia's data centers, microgrids, and power lines, and the energy questions behind them (coal and the miners, gas, power plants, utilities and rates; tagged Energy), from local papers, TV stations, newsletters, and national outlets. When several outlets cover the same story, it appears once, with the others listed under it.</p>
       <p class="dim" style="font-size:13.5px;margin-top:10px;max-width:820px">${esc(newsNote())}</p>
     </header>
     <div class="cx-toolbar">
@@ -59,7 +59,7 @@ export function news(main, q) {
       <label>Outlet <select id="nwS"><option value="">All</option>${outlets.map(o => `<option${o === q.get('source') ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select></label>
       <span class="dim mono" id="nwN" style="font-size:12px"></span>
     </div>
-    ${latestRead() ? `<section style="max-width:860px;margin-top:18px">${readCard(latestRead(), { compact: true })}<p class="dim" style="font-size:13px;margin-top:-6px"><a href="#/rook">Every Rook's Read →</a></p></section>` : ''}
+    ${latestRead() ? `<section style="max-width:860px;margin-top:18px">${readCard(latestRead(), { compact: true })}<p class="dim" style="font-size:13px;margin-top:-6px"><a href="/reads">Every Rook's Read →</a></p></section>` : ''}
     <section class="news-list" id="nwList"></section>
   </div>`;
   const render = () => {

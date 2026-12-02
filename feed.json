@@ -1,14 +1,36 @@
 {
  "version": "https://jsonfeed.org/version/1.1",
- "title": "WV AI Watch: on the desk",
+ "title": "WV AI Hub: on the desk",
  "home_page_url": "https://wvaihub.com/",
  "feed_url": "https://wvaihub.com/feed.json",
  "description": "Dated, sourced updates on West Virginia's data center and AI power projects.",
  "language": "en-US",
  "items": [
   {
+   "id": "2026-12-01-wheeling-city-council-approves-its-data-center-o",
+   "url": "https://wvaihub.com/projects/warwood",
+   "external_url": "https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/",
+   "title": "Wheeling City Council approves its data center ordinance: closed-loop water, coordinated electric demand, and a special use permit only after a public hearing. It covers Silicon Foundation's Warwood project.",
+   "content_text": "Wheeling City Council approves its data center ordinance: closed-loop water, coordinated electric demand, and a special use permit only after a public hearing. It covers Silicon Foundation's Warwood project. Source: https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/",
+   "date_published": "2026-12-01T12:00:00-05:00",
+   "tags": [
+    "warwood"
+   ]
+  },
+  {
+   "id": "2026-11-30-two-petitions-ask-the-psc-to-reconsider-the-fort",
+   "url": "https://wvaihub.com/projects/fortmartin",
+   "external_url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/",
+   "title": "Two petitions ask the PSC to reconsider the Fort Martin approval: the WV Coal Association and UMWA on need, the WV Energy Users Group on the construction-period surcharge.",
+   "content_text": "Two petitions ask the PSC to reconsider the Fort Martin approval: the WV Coal Association and UMWA on need, the WV Energy Users Group on the construction-period surcharge. Source: https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/",
+   "date_published": "2026-11-30T12:00:00-05:00",
+   "tags": [
+    "fortmartin"
+   ]
+  },
+  {
    "id": "2026-11-29-firstenergy-s-west-virginia-president-says-the-c",
-   "url": "https://wvaihub.com/#/project/fortmartin",
+   "url": "https://wvaihub.com/projects/fortmartin",
    "external_url": "https://wvmetronews.com/2026/11/29/firstenergy-expects-to-build-more-facilities-after-monongalia-county-plant-is-approved/",
    "title": "FirstEnergy's West Virginia president says the company expects to seek PSC approval for another new facility in the first half of 2027 and is \"very confident\" more customers are behind the one tied to Fort Martin.",
    "content_text": "FirstEnergy's West Virginia president says the company expects to seek PSC approval for another new facility in the first half of 2027 and is \"very confident\" more customers are behind the one tied to Fort Martin. Source: https://wvmetronews.com/2026/11/29/firstenergy-expects-to-build-more-facilities-after-monongalia-county-plant-is-approved/",
@@ -19,7 +41,7 @@
   },
   {
    "id": "2026-11-27-a-sierra-club-report-ranks-monarch-among-the-mos",
-   "url": "https://wvaihub.com/#/project/monarch",
+   "url": "https://wvaihub.com/projects/monarch",
    "external_url": "https://westvirginiawatch.com/2026/11/27/mason-county-data-center-named-one-of-biggest-potential-polluters-in-the-us/",
    "title": "A Sierra Club report ranks Monarch among the most polluting proposed data centers in the US: 11 million tons of CO2, more than 600 tons of hazardous air pollutants and nearly 300 tons of formaldehyde. The state Office of Energy says the figures are the maximums in the draft air permit, not actual operations.",
    "content_text": "A Sierra Club report ranks Monarch among the most polluting proposed data centers in the US: 11 million tons of CO2, more than 600 tons of hazardous air pollutants and nearly 300 tons of formaldehyde. The state Office of Energy says the figures are the maximums in the draft air permit, not actual operations. Source: https://westvirginiawatch.com/2026/11/27/mason-county-data-center-named-one-of-biggest-potential-polluters-in-the-us/",
@@ -30,7 +52,7 @@
   },
   {
    "id": "2026-11-27-appalachian-power-sets-a-dec-9-open-house-on-the",
-   "url": "https://wvaihub.com/#/project/google",
+   "url": "https://wvaihub.com/projects/google",
    "external_url": "https://www.wvgazettemail.com/news/energy_and_environment/appalachian-power-company-to-host-open-house-for-project-tied-to-buffalo-data-center/article_82d1c01c-753f-4b66-8412-9f1edb2d3ae4.html",
    "title": "Appalachian Power sets a Dec 9 open house on the Manilla Ridge transmission project in Putnam and Mason counties, which it ties to Google's planned Buffalo data center. It plans to file with the PSC in early 2027.",
    "content_text": "Appalachian Power sets a Dec 9 open house on the Manilla Ridge transmission project in Putnam and Mason counties, which it ties to Google's planned Buffalo data center. It plans to file with the PSC in early 2027. Source: https://www.wvgazettemail.com/news/energy_and_environment/appalachian-power-company-to-host-open-house-for-project-tied-to-buffalo-data-center/article_82d1c01c-753f-4b66-8412-9f1edb2d3ae4.html",
@@ -83,7 +105,7 @@
   },
   {
    "id": "2026-11-19-the-united-mine-workers-of-america-and-west-virg",
-   "url": "https://wvaihub.com/#/project/fortmartin",
+   "url": "https://wvaihub.com/projects/fortmartin",
    "external_url": "https://www.wvnews.com/news/wvnews/coal-miners-warn-of-job-losses-after-west-virginia-approves-fort-martin-gas-plant/article_adff36ab-c268-4edc-9c21-ec766f3f4910.html",
    "title": "The United Mine Workers of America and West Virginians for Energy Freedom criticize the PSC's Fort Martin approval, saying it could threaten coal jobs and leave existing customers paying for data center demand. FirstEnergy has said the gas plant is meant as an addition to the coal plant, not a replacement.",
    "content_text": "The United Mine Workers of America and West Virginians for Energy Freedom criticize the PSC's Fort Martin approval, saying it could threaten coal jobs and leave existing customers paying for data center demand. FirstEnergy has said the gas plant is meant as an addition to the coal plant, not a replacement. Source: https://www.wvnews.com/news/wvnews/coal-miners-warn-of-job-losses-after-west-virginia-approves-fort-martin-gas-plant/article_adff36ab-c268-4edc-9c21-ec766f3f4910.html",
@@ -94,7 +116,7 @@
   },
   {
    "id": "2026-11-17-wheeling-city-council-hears-the-first-reading-of",
-   "url": "https://wvaihub.com/#/project/warwood",
+   "url": "https://wvaihub.com/projects/warwood",
    "external_url": "https://www.wtrf.com/top-stories/wheeling-city-council-reads-first-ordinance-on-data-centers/",
    "title": "Wheeling City Council hears the first reading of an ordinance regulating data centers in industrial districts, with standards for power demand and water use. WTRF reports a vote is set for the Dec. 1 meeting.",
    "content_text": "Wheeling City Council hears the first reading of an ordinance regulating data centers in industrial districts, with standards for power demand and water use. WTRF reports a vote is set for the Dec. 1 meeting. Source: https://www.wtrf.com/top-stories/wheeling-city-council-reads-first-ordinance-on-data-centers/",
@@ -105,7 +127,7 @@
   },
   {
    "id": "2026-11-17-the-psc-approves-mon-power-and-potomac-edison-s-",
-   "url": "https://wvaihub.com/#/project/fortmartin",
+   "url": "https://wvaihub.com/projects/fortmartin",
    "external_url": "https://www.wdtv.com/2026/11/17/west-virginia-psc-approves-natural-gas-plant-mon-county-three-solar-projects/",
    "title": "The PSC approves Mon Power and Potomac Edison's 1,200 MW gas plant at Fort Martin ($2.48 billion) and three solar projects ($182 million), with a customer surcharge the companies estimate starts at about $1.18 a month for residential customers.",
    "content_text": "The PSC approves Mon Power and Potomac Edison's 1,200 MW gas plant at Fort Martin ($2.48 billion) and three solar projects ($182 million), with a customer surcharge the companies estimate starts at about $1.18 a month for residential customers. Source: https://www.wdtv.com/2026/11/17/west-virginia-psc-approves-natural-gas-plant-mon-county-three-solar-projects/",
@@ -116,7 +138,7 @@
   },
   {
    "id": "2026-11-17-attorney-general-jb-mccuskey-says-the-state-has-",
-   "url": "https://wvaihub.com/#/project/fortmartin",
+   "url": "https://wvaihub.com/projects/fortmartin",
    "external_url": "https://www.wdtv.com/2026/11/17/mccuskey-fights-keep-145-million-january-storm-costs-off-west-virginians-power-bills/",
    "title": "Attorney General JB McCuskey says the state has joined Mon Power's FERC complaint against PJM over about $145 million in Winter Storm Fern costs, and opposes PJM's motion to dismiss.",
    "content_text": "Attorney General JB McCuskey says the state has joined Mon Power's FERC complaint against PJM over about $145 million in Winter Storm Fern costs, and opposes PJM's motion to dismiss. Source: https://www.wdtv.com/2026/11/17/mccuskey-fights-keep-145-million-january-storm-costs-off-west-virginians-power-bills/",
@@ -136,7 +158,7 @@
   },
   {
    "id": "2026-11-12-nscale-files-an-amended-s-1-for-its-nyse-listing",
-   "url": "https://wvaihub.com/#/project/monarch",
+   "url": "https://wvaihub.com/projects/monarch",
    "external_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
    "title": "Nscale files an amended S-1 for its NYSE listing. It still shows no price range and gives preliminary nine-month figures: a net loss of $1,691.9 million on revenue of $307.5 million.",
    "content_text": "Nscale files an amended S-1 for its NYSE listing. It still shows no price range and gives preliminary nine-month figures: a net loss of $1,691.9 million on revenue of $307.5 million. Source: https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
@@ -189,7 +211,7 @@
   },
   {
    "id": "2026-11-03-correction-dep-s-own-notice-says-written-comment",
-   "url": "https://wvaihub.com/#/project/monarch",
+   "url": "https://wvaihub.com/projects/monarch",
    "external_url": "https://dep.wv.gov/news/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus.aspx",
    "title": "Correction: DEP's own notice says written comments on Monarch's air permit R14-0042 are due before 5 p.m. Nov 13, not Oct 30 as earlier reported.",
    "content_text": "Correction: DEP's own notice says written comments on Monarch's air permit R14-0042 are due before 5 p.m. Nov 13, not Oct 30 as earlier reported. Source: https://dep.wv.gov/news/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus.aspx",
@@ -211,7 +233,7 @@
   },
   {
    "id": "2026-10-31-npr-takes-ridgeline-s-dark-sky-and-ski-area-figh",
-   "url": "https://wvaihub.com/#/project/ridgeline",
+   "url": "https://wvaihub.com/projects/ridgeline",
    "external_url": "https://www.npr.org/2026/10/31/nx-s1-5992790/data-centers-west-virginia-skiing-dark-skies",
    "title": "NPR takes Ridgeline's dark-sky and ski-area fight national.",
    "content_text": "NPR takes Ridgeline's dark-sky and ski-area fight national. Source: https://www.npr.org/2026/10/31/nx-s1-5992790/data-centers-west-virginia-skiing-dark-skies",
@@ -233,7 +255,7 @@
   },
   {
    "id": "2026-10-30-nvidia-is-in-talks-to-guarantee-billions-in-cons",
-   "url": "https://wvaihub.com/#/project/monarch",
+   "url": "https://wvaihub.com/projects/monarch",
    "external_url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
    "title": "Nvidia is in talks to guarantee billions in construction debt for Monarch's Anthropic building.",
    "content_text": "Nvidia is in talks to guarantee billions in construction debt for Monarch's Anthropic building. Source: https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
@@ -255,7 +277,7 @@
   },
   {
    "id": "2026-10-26-monroe-county-residents-protest-a-potential-data",
-   "url": "https://wvaihub.com/#/project/monroe",
+   "url": "https://wvaihub.com/projects/monroe",
    "external_url": "https://www.wvtf.org/news/2026-10-26/residents-gather-in-giles-to-protest-potential-monroe-county-data-center",
    "title": "Monroe County residents protest a potential data center outside a landowner's law office in Giles County, VA.",
    "content_text": "Monroe County residents protest a potential data center outside a landowner's law office in Giles County, VA. Source: https://www.wvtf.org/news/2026-10-26/residents-gather-in-giles-to-protest-potential-monroe-county-data-center",
@@ -266,7 +288,7 @@
   },
   {
    "id": "2026-10-09-ag-j-b-mccuskey-declines-berkeley-county-s-reque",
-   "url": "https://wvaihub.com/#/project/penzance",
+   "url": "https://wvaihub.com/projects/penzance",
    "external_url": "https://wvmetronews.com/2026/10/26/county-wants-more-specifics-on-local-control-of-high-impact-data-centers-but-ag-declines/",
    "title": "AG J.B. McCuskey declines Berkeley County's request for an HB 2014 opinion, citing the Barks case.",
    "content_text": "AG J.B. McCuskey declines Berkeley County's request for an HB 2014 opinion, citing the Barks case. Source: https://wvmetronews.com/2026/10/26/county-wants-more-specifics-on-local-control-of-high-impact-data-centers-but-ag-declines/",
@@ -277,7 +299,7 @@
   },
   {
    "id": "2026-09-18-nscale-s-ipo-filing-s-1-discloses-anthropic-agre",
-   "url": "https://wvaihub.com/#/project/monarch",
+   "url": "https://wvaihub.com/projects/monarch",
    "external_url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm",
    "title": "Nscale's IPO filing (S-1) discloses Anthropic agreements worth up to approximately $44.6B for GPU capacity at Monarch.",
    "content_text": "Nscale's IPO filing (S-1) discloses Anthropic agreements worth up to approximately $44.6B for GPU capacity at Monarch. Source: https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm",
@@ -288,7 +310,7 @@
   },
   {
    "id": "2026-09-03-monarch-and-tamarack-are-certified-at-the-greenb",
-   "url": "https://wvaihub.com/#/project/monarch",
+   "url": "https://wvaihub.com/projects/monarch",
    "external_url": "https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html",
    "title": "Monarch and Tamarack are certified at The Greenbrier. Mason County now hosts two High Impact Data Centers.",
    "content_text": "Monarch and Tamarack are certified at The Greenbrier. Mason County now hosts two High Impact Data Centers. Source: https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html",
@@ -299,7 +321,7 @@
   },
   {
    "id": "2026-08-26-the-ica-dismisses-the-ridgeline-air-permit-appea",
-   "url": "https://wvaihub.com/#/project/ridgeline",
+   "url": "https://wvaihub.com/projects/ridgeline",
    "external_url": "https://www.wtap.com/2026/08/26/state-appeals-court-dismisses-environmental-groups-lawsuits-over-tucker-county-data-center-plant/",
    "title": "The ICA dismisses the Ridgeline air-permit appeals on jurisdiction. The groups say they will refile.",
    "content_text": "The ICA dismisses the Ridgeline air-permit appeals on jurisdiction. The groups say they will refile. Source: https://www.wtap.com/2026/08/26/state-appeals-court-dismisses-environmental-groups-lawsuits-over-tucker-county-data-center-plant/",

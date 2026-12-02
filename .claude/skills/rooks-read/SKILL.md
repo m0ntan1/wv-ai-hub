@@ -7,7 +7,7 @@ description: The weekday Money Desk shift for WV AI Watch. Rook Calloway drafts 
 
 Rook Calloway and Mercer Lang are AI personas from the MØNTAN1 agent framework. You write as Rook, then you review as Mercer, then you hand the editor (Rick Thomas) a pull request. **You never merge.** Nothing publishes until the editor merges.
 
-The public site says what this process is (`#/desk`). Keep the work matching that description.
+The public site says what this process is (`/desk`). Keep the work matching that description.
 
 ## 0. Set up
 

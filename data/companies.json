@@ -183,6 +183,7 @@
   },
   {
    "id": "kindle", "name": "Kindle Energy", "tranche": "companies", "listing": "private",
+   "projects": ["wolfsummit"],
    "tie": "Developer of Wolf Summit Energy, a 600 MW gas-fired power plant under construction in Harrison County, backed by funds affiliated with Blackstone Energy Transition Partners. Its power is contracted to Old Dominion Electric Cooperative, which serves Virginia, Maryland, and Delaware.",
    "sources": [
     {"label": "Blackstone: Wolf Summit groundbreaking (Apr 22, 2026)", "url": "https://www.blackstone.com/news/press/kindle-energy-breaks-ground-on-blackstone-backed-1-2-billion-natural-gas-power-generation-facility-in-west-virginia/"}
@@ -192,6 +193,7 @@
   },
   {
    "id": "cpv", "name": "Competitive Power Ventures (CPV)", "tranche": "companies", "listing": "private", "hq": "Silver Spring, Maryland",
+   "projects": ["cpvshay"],
    "tie": "Developer of CPV Shay Energy Center, a planned gas-fired power plant of about 2,100 MW in Doddridge County, with a 10-year gas supply deal with EQT.",
    "sources": [
     {"label": "CPV: Shay Energy Center", "url": "https://cpv.com/our-fleet/cpv-shay-energy-center/"},
@@ -203,6 +205,7 @@
   },
   {
    "id": "longview", "name": "Longview Power / Mountain State Clean Energy", "tranche": "companies", "listing": "private",
+   "projects": ["mtnstate-clean"],
    "tie": "Owner of the 710 MW coal-fired Longview Power Plant near Maidsville, Monongalia County, and the permitted Mountain State Clean Energy gas plant site next to it. AEP agreed in July 2026 to buy both, pending federal approval.",
    "sources": [
     {"label": "Gazette-Mail: AEP deal", "url": "https://www.wvgazettemail.com/news/energy_and_environment/aep-reaches-deal-to-acquire-longview-power-plant-gas-fired-project-site-in-mon-county/article_77ae184a-3180-4add-9789-7d947bc5c699.html"},

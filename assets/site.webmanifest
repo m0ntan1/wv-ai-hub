@@ -1,6 +1,6 @@
 {
-  "name": "WV AI Watch",
-  "short_name": "WV AI Watch",
+  "name": "WV AI Hub",
+  "short_name": "WV AI Hub",
   "description": "Mapping AI across West Virginia: data center projects, PSC filings, lawsuits, hearings, and innovation hubs.",
   "start_url": "/",
   "scope": "/",
