@@ -877,3 +877,17 @@ a.staff:hover { border-color: var(--fg-3); border-top-color: var(--who); }
 .btn, .crumb, .src { font-size: 13.5px; }
 .tag { font-size: 12px; }
 .tab { font-size: 14px; }
+
+/* About page (/about) */
+.ab-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; align-items: start; padding: 24px 0 56px; }
+.ab-body { max-width: 680px; font-size: 17px; line-height: 1.6; min-width: 0; }
+.ab-body h2 { font-family: var(--serif); font-weight: 400; font-size: 30px; line-height: 1.1; margin: 36px 0 12px; }
+.ab-body p { margin: 0 0 14px; }
+.ab-body a, .ab-side a { color: var(--cyan); }
+.ab-note { font-size: 14.5px; color: var(--fg-2); border-left: 3px solid var(--rule); padding-left: 12px; }
+.ab-sign { margin-top: 26px !important; padding-top: 14px; border-top: 1px solid var(--rule); font-family: var(--mono); font-size: 13.5px; }
+.ab-sign .slash { color: var(--cyan); }
+.ab-side { min-width: 0; }
+.ab-list, .ab-rules { padding-left: 18px; display: grid; gap: 9px; font-size: 14.5px; line-height: 1.5; }
+.ab-small { font-size: 13.5px; color: var(--fg-2); margin: 10px 0; }
+@media (max-width: 900px) { .ab-grid { grid-template-columns: 1fr; gap: 8px; } }

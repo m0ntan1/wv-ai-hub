@@ -14,14 +14,15 @@ import { news } from './views/news.js';
 import { money, company } from './views/money.js';
 import { rook } from './views/reads.js';
 import { desk } from './views/desk.js';
+import { about } from './views/about.js';
 
 // Five main sections, the rest under "More". Keys are page paths (see PATHS below).
 const NAV = [['projects', 'Projects'], ['counties', 'Counties'], ['calendar', 'Calendar'], ['cases', 'Cases'], ['news', 'News & Reads']];
-const MORE = [['map', 'Map'], ['money', 'The money'], ['people', 'People'], ['hubs', 'Other AI stories'], ['receipts', 'How we check'], ['contact', 'Contact']];
+const MORE = [['map', 'Map'], ['money', 'The money'], ['people', 'People'], ['hubs', 'Other AI stories'], ['receipts', 'How we check'], ['about', 'About'], ['contact', 'Contact']];
 // Real page paths (PR 3). The first segment maps to the view that draws it;
 // tools/build_pages.py writes a static HTML file for each so search engines see real pages.
 const PATHS = { projects: 'projects', counties: 'counties', cases: 'docket', calendar: 'calendar', people: 'people', map: 'map',
-  hubs: 'hubs', receipts: 'receipts', contact: 'contact', news: 'news', money: 'money', companies: 'company', reads: 'rook', desk: 'desk' };
+  hubs: 'hubs', receipts: 'receipts', contact: 'contact', news: 'news', money: 'money', companies: 'company', reads: 'rook', desk: 'desk', about: 'about' };
 const DETAIL = { projects: 'project', counties: 'county' };  // /projects/monarch draws one project
 // Old addresses: the single-page anchors (#watch) and the hash routes (#/project/monarch) forward to the real paths.
 const LEGACY = { projects: '/projects', docket: '/cases', calendar: '/calendar', people: '/people', hero: '/', watch: '/map' };
@@ -81,6 +82,7 @@ function render() {
     case 'company': title = company(main, b); break;
     case 'rook': title = rook(main, b); break;
     case 'desk': title = desk(main, b); break;
+    case 'about': title = about(main); break;
   }
   if (!title) title = notFound(main);
   // On the first load the static page (tools/build_pages.py) already carries the search-ready title; keep it.
