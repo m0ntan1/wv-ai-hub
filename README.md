@@ -105,11 +105,18 @@ The point of releasing the source is so anyone can stand up the same kind of pub
 
 **Keep your sources clickable.** That's what separates a public record from a marketing page.
 
+**Want help setting one up for your community?** Contact Rick Thomas through the [MØNTAN1.com contact form](https://m0ntan1.com/consult).
+
 ---
 
 ## Built with AI, edited by a person
 
 The site is built and maintained with Claude Code. Scripts collect the news and filings, Rook drafts, Mercer audits, and every change lands as a pull request that the editor reviews before it goes live. The commit history shows the whole process.
+
+<a href="https://nousresearch.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/credits/nous-research-dark.svg"><img src="assets/credits/nous-research.svg" alt="Nous Research" width="164" height="48"></picture></a>
+
+The editor's workflows also run on **[Hermes Agent](https://hermes-agent.nousresearch.com/) by [Nous Research](https://nousresearch.com/)**, a free, open-source AI agent ([source on GitHub](https://github.com/NousResearch/hermes-agent)), starting with news aggregation. Using open-source tools where we can is how this project supports open-source development.
+
 
 ## License
 
@@ -117,12 +124,12 @@ The site is built and maintained with Claude Code. Scripts collect the news and 
 
 ## Credits
 
-Edited by Rick Thomas, curated by **[MØNTAN1.com](https://montaniai.com)**, a Morgantown-based Bitcoin and AI consultancy that also runs the Mountain State Freedom Tech meetup ([meetup.com/msft-wv](https://www.meetup.com/msft-wv/)). Tips and corrections: [wvaihub.com/contact](https://wvaihub.com/contact).
+Edited by Rick Thomas, curated by **[MØNTAN1.com](https://m0ntan1.com)**, a Morgantown-based Bitcoin and AI consultancy that also runs the Mountain State Freedom Tech meetup ([meetup.com/msft-wv](https://www.meetup.com/msft-wv/)). Tips and corrections: [wvaihub.com/contact](https://wvaihub.com/contact).
 
 *Montani Semper Liberi.*
 
 <p align="center">
-  <a href="https://montaniai.com">
+  <a href="https://m0ntan1.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/montani-badge-dark.png">
       <img alt="MØNTAN1.com" src="assets/montani-badge.png" width="280">
