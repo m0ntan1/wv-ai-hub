@@ -141,6 +141,23 @@ export function icsEvent(e) {
   L.push('END:VEVENT');
   return L.map(icsFold).join('\r\n');
 }
+/** One-tap "Add to Google Calendar" link (works where Google's app won't open .ics files, e.g. Android). */
+export function gcalUrl(e) {
+  const d = e.date.replace(/-/g, '');
+  let dates;
+  if (e.start) {
+    let en = e.endt;
+    if (!en) { const [h, m] = e.start.split(':').map(Number); en = pad(Math.min(h + 2, 23)) + ':' + pad(m); }
+    dates = d + 'T' + e.start.replace(':', '') + '00/' + (e.end || e.date).replace(/-/g, '') + 'T' + en.replace(':', '') + '00';
+  } else {
+    const end = toDate(e.end || e.date); end.setDate(end.getDate() + 1);
+    dates = d + '/' + ymd(end).replace(/-/g, '');
+  }
+  const details = [e.desc, e.how && 'How to take part: ' + e.how, e.flag && 'Note: ' + e.flag, e.sources && e.sources[0] && e.sources[0].label + ': ' + e.sources[0].url, 'Via WV AI Hub: https://wvaihub.com/#/calendar'].filter(Boolean).join('\n');
+  const p = new URLSearchParams({ action: 'TEMPLATE', text: e.title, dates, ctz: 'America/New_York', details, location: [e.venue, e.address, e.virtual].filter(Boolean).join(', ') });
+  return 'https://calendar.google.com/calendar/render?' + p.toString();
+}
+export const GCAL_SUBSCRIBE = 'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent('webcal://wvaihub.com/calendar.ics');
 export function icsDownload(evs, name) {
   const body = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//WV AI Hub//Calendar//EN', 'CALSCALE:GREGORIAN', 'X-WR-CALNAME:WV AI Hub', 'X-WR-TIMEZONE:America/New_York', ...VTZ].join('\r\n')
     + '\r\n' + evs.map(icsEvent).join('\r\n') + '\r\nEND:VCALENDAR\r\n';

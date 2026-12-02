@@ -1,6 +1,6 @@
 // Reusable pieces of markup shared by several views.
 import { D } from './data.js';
-import { esc, toDate, fmtDate, timeRange, DOW, MON, EV_TYPES, STATUS, statusColor, toneVar, stamp, vfy, srcLink, srcLinks, rx, countdown, canIcs, countyHref, projectHref, BODIES, plural } from './lib.js';
+import { esc, toDate, fmtDate, timeRange, DOW, MON, EV_TYPES, STATUS, statusColor, toneVar, stamp, vfy, srcLink, srcLinks, rx, countdown, canIcs, gcalUrl, countyHref, projectHref, BODIES, plural } from './lib.js';
 
 // ---------------------------------------------------------------- countdown chips
 /** Next few things to show up for, grouped so a run of open houses is one chip. */
@@ -67,7 +67,7 @@ export function eventCard(e) {
         ${e.project ? `<a href="${D.projLink(e.project)}">${esc(D.projName(e.project))} →</a>` : ''}
         ${e.company && D.coById[e.company] ? `<a href="#/company/${esc(e.company)}">${esc(D.coById[e.company].name)} on the Money tab →</a>` : ''}
         ${(e.sources || []).map(s => srcLink(s)).join('')}
-        ${canIcs(e) && !past ? `<label class="cx-pick"><input type="checkbox" data-pick="${esc(e.id)}"> Pick</label><button type="button" class="cx-ics" data-ics="${esc(e.id)}">+ Add just this one</button>` : ''}
+        ${canIcs(e) && !past ? `<label class="cx-pick"><input type="checkbox" data-pick="${esc(e.id)}"> Pick</label><button type="button" class="cx-ics" data-ics="${esc(e.id)}">+ Add just this one</button><a class="cx-ics" href="${esc(gcalUrl(e))}" target="_blank" rel="noopener">+ Google Calendar</a>` : ''}
       </div>
     </div>
   </article>`;

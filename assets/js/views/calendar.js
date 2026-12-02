@@ -1,5 +1,5 @@
 import { D } from '../data.js';
-import { esc, toDate, ymd, MONTHS, DOW, EV_TYPES, store, icsDownload, canIcs } from '../lib.js';
+import { esc, toDate, ymd, MONTHS, DOW, EV_TYPES, store, icsDownload, canIcs, GCAL_SUBSCRIBE } from '../lib.js';
 import { eventCard, standingCard, wireIcs } from '../parts.js';
 
 export function calendar(main, q) {
@@ -25,8 +25,8 @@ export function calendar(main, q) {
     </div>
     <div class="cx-get">
       <div><b>All of them</b><p>Subscribe once and your calendar app keeps the dates current as we add or move them.</p>
-        <div class="cx-get-acts"><a class="btn pri" href="webcal://wvaihub.com/calendar.ics">Subscribe</a><button type="button" class="btn ghost" id="cxCopy">Copy link</button></div>
-        <p class="cx-get-note">Google Calendar: Other calendars, then "From URL", then paste the link.</p></div>
+        <div class="cx-get-acts"><a class="btn pri" href="webcal://wvaihub.com/calendar.ics">Subscribe</a><a class="btn ghost" href="${GCAL_SUBSCRIBE}" target="_blank" rel="noopener">Google Calendar</a><button type="button" class="btn ghost" id="cxCopy">Copy link</button></div>
+        <p class="cx-get-note">Subscribe works in Apple Calendar and Outlook. Use Google Calendar if that's your calendar, including on Android.</p></div>
       <div><b>Just the ones you want</b><p>Tick <i>Pick</i> on any dates below, then add them in one go. This is a one-time copy, so it won't change if a date moves.</p>
         <div class="cx-get-acts"><button type="button" class="btn pri" id="cxPickGo" disabled>Add picked dates</button><button type="button" class="btn ghost" id="cxPickClear" hidden>Clear</button><button type="button" class="btn ghost" id="cxIcsAll">Add every date shown</button></div></div>
     </div>
