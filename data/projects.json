@@ -1228,8 +1228,8 @@
    }
   ],
   "latest": {
-   "d": "Nov 17, 2026",
-   "t": "Wheeling City Council heard the first reading of data center rules; a vote is expected Dec 1. Silicon Foundation's motion to dismiss Barks is pending before Judge David Sims."
+   "d": "Dec 1, 2026",
+   "t": "Wheeling City Council approved its data center ordinance (Article 1365): closed-loop water, coordinated electric demand, and a special use permit only after a public hearing. It applies to Silicon Foundation's Warwood project. Silicon Foundation's motion to dismiss Barks is pending before Judge David Sims."
   },
   "history": [
    {
@@ -1286,11 +1286,9 @@
    },
    {
     "d": "2026-12-01",
-    "t": "Wheeling City Council vote on the data center ordinance, as reported by WTRF.",
+    "t": "Wheeling City Council approves the data center ordinance. It requires closed-loop water cooling, coordination of electric demand, and a special use permit granted only after a public hearing, and applies to Silicon Foundation's project.",
     "kind": "government",
-    "next": true,
-    "src": "https://www.wtrf.com/top-stories/wheeling-city-council-reads-first-ordinance-on-data-centers/",
-    "verify": "WTRF is the one report we opened for this; The Intelligencer also reported it, but we have not reopened that story."
+    "src": "https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/"
    }
   ],
   "sources": [
@@ -1333,9 +1331,13 @@
    {
     "label": "Intelligencer, Nov 18, 2026 (Article 1365)",
     "url": "https://www.theintelligencer.net/news/top-headlines/2026/11/gratitude-expressed-for-wheelings-proposed-data-center-regulations/"
+   },
+   {
+    "label": "WV MetroNews, Dec 1, 2026 (ordinance approved)",
+    "url": "https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/"
    }
   ],
-  "checked": "2026-11-23"
+  "checked": "2026-12-02"
  },
  {
   "id": "monroe",
@@ -1424,8 +1426,8 @@
    }
   ],
   "latest": {
-   "d": "Nov 17, 2026",
-   "t": "PSC approves the 1,200 MW gas plant and the solar projects ($182M), with a customer surcharge. First construction and cost update due January 2027."
+   "d": "Nov 30, 2026",
+   "t": "Two petitions ask the PSC to reconsider its Nov 17 approval: the WV Coal Association and UMWA question the need for the plant, and the WV Energy Users Group challenges the construction-period surcharge. The case stays closed pending a further Commission order."
   },
   "history": [
    {
@@ -1484,6 +1486,12 @@
     "src": "https://www.wvnews.com/news/wvnews/coal-miners-warn-of-job-losses-after-west-virginia-approves-fort-martin-gas-plant/article_adff36ab-c268-4edc-9c21-ec766f3f4910.html"
    },
    {
+    "d": "2026-11-30",
+    "t": "The WV Coal Association and UMWA (jointly) and the WV Energy Users Group (separately) petition the PSC to reconsider the Nov 17 order. The coal groups question whether the plant is needed without a signed data center contract; WVEUG supports the plant but challenges the surcharge, which it says will cost industrial customers at least $165 million before the plants run.",
+    "kind": "protest",
+    "src": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
+   },
+   {
     "d": "2027-01",
     "t": "First construction and cost update to the PSC due.",
     "kind": "psc",
@@ -1515,9 +1523,13 @@
    {
     "label": "WV MetroNews: PSC approval, Nov 17, 2026",
     "url": "https://wvmetronews.com/2026/11/17/state-public-service-commission-approves-2-48-billion-natural-gas-plant-project-at-fort-martin-in-monongalia-county/"
+   },
+   {
+    "label": "Dominion Post, Dec 1, 2026 (reconsideration petitions)",
+    "url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
    }
   ],
-  "checked": "2026-11-23"
+  "checked": "2026-12-02"
  },
  {
   "id": "country-roads",
