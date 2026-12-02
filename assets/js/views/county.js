@@ -55,7 +55,7 @@ export function county(main, slugName) {
     </div>
     <article class="sheet sh">
       <div class="sh-top">
-        <div><div class="kicker">WV AI Watch · County field sheet</div><h1 class="sh-title">${esc(c.name)} <em>County</em></h1></div>
+        <div><div class="kicker">WV AI Hub · County field sheet</div><h1 class="sh-title">${esc(c.name)} <em>County</em></h1></div>
         <div><div class="qr"><img src="assets/qr/${c.slug}.svg" alt="QR code linking to ${esc(url)}" onerror="this.parentNode.style.display='none'"></div><div class="qr-cap">${esc(url)}</div></div>
       </div>
       <div class="sh-strip"><span>Printed ${esc(fmtDate(D.today))}</span><span>Data checked ${esc(fmtDate(D.meta.updated))}</span>${projs.length ? `<span>${plural(projs.length, 'project')}</span>` : ''}${certified.length ? `<span>${certified.length} state-certified</span><span>County zoning preempted (HB 2014)</span>` : ''}${lines.length ? `<span>${lines.map(l => esc(l.short)).join(' · ')}</span>` : ''}</div>
@@ -84,7 +84,7 @@ export function county(main, slugName) {
           <p class="mono" style="font-size:10.5px;line-height:1.5">Every line on this sheet is sourced at wvaihub.com/#/receipts. Items marked ⚠ VERIFY could not be confirmed against their source.</p>
         </div>
       </div>
-      <div class="sh-foot"><span>WV AI Watch · Montani Semper Liberi</span><span>Curated by MØNTAN1.com</span></div>
+      <div class="sh-foot"><span>WV AI Hub · Montani Semper Liberi</span><span>Curated by MØNTAN1.com</span></div>
     </article>
     <section class="sec no-print"><div id="ctyLoc" style="max-width:520px"></div></section>
   </div>`;

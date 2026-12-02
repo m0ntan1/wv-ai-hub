@@ -1,6 +1,6 @@
 // SVG map of West Virginia: counties, border, projects, lines, upcoming dates, and the time slider.
 import { D } from './data.js';
-import { esc, toDate, ymd, fmtDate, STATUS, statusColor } from './lib.js';
+import { esc, toDate, ymd, fmtDate, STATUS, statusColor, isBitcoin } from './lib.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const W = 1000;
@@ -96,6 +96,7 @@ export function mountMap(host, opts = {}) {
   const svg = host.querySelector('svg'), tip = host.querySelector('.map-tip');
 
   // ---- static layers
+  el('path', { class: 'shade', d: D.geo.counties.map(c => c.rings.map(ringPath).join('')).join(''), transform: 'translate(6 10)' }, svg);
   const gC = el('g', { class: 'g-counties' }, svg);
   const active = new Set(D.counties.map(c => c.name));
   const focusCounties = new Set(opts.focus ? (D.byId[opts.focus]?.counties || []) : opts.county ? [opts.county] : []);
@@ -134,7 +135,7 @@ export function mountMap(host, opts = {}) {
         el('polyline', { points: pts, fill: 'none', stroke: 'var(--grid)', 'stroke-width': Math.max(2.5, f * .22), 'stroke-opacity': .9, 'stroke-dasharray': l.id === 'valleylink' ? `${f * .55} ${f * .45}` : null, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, gLines);
         const mid = l.pts[Math.floor(l.pts.length / 2) - (l.id === 'marl' ? 1 : 2)];
         const [x, y] = p(mid);
-        const t = el('text', { x: x + (l.id === 'marl' ? f * .2 : -f * 6), y: y + (l.id === 'marl' ? -f * .9 : f * 2.6), class: 'lbl', 'font-size': (f * .78).toFixed(1), 'stroke-width': f * .3, style: 'fill:var(--grid);font-family:var(--mono)' }, gLines);
+        const t = el('text', { x: x + (l.id === 'marl' ? f * .2 : -f * 6), y: y + (l.id === 'marl' ? -f * .9 : f * 2.6), class: 'lbl', 'font-size': (f * .78).toFixed(1), 'stroke-width': f * .3, style: 'fill:var(--grid);font-family:var(--sans)' }, gLines);
         t.textContent = l.short + (l.id === 'valleylink' ? ' (pre-filing)' : '');
       });
     }
@@ -148,7 +149,6 @@ export function mountMap(host, opts = {}) {
         const n = counts[c.name]; if (!n) return;
         const [x, y] = p(c.label);
         const g = el('g', { transform: `translate(${x},${y})`, 'data-cal': c.name }, gDates);
-        el('circle', { r: f * .46, class: 'ev-ring' }, g);
         el('circle', { r: f * .46, class: 'evdot' }, g);
         const t = el('text', { y: f * .25, 'text-anchor': 'middle', 'font-size': (f * .7).toFixed(1), style: 'fill:#000;font-family:var(--mono);font-weight:700' }, g);
         t.textContent = n;
@@ -164,12 +164,21 @@ export function mountMap(host, opts = {}) {
         if (mode === 'locator' && pr.id !== opts.focus) return;
         const [x, y] = p([pr.lng, pr.lat]), c = statusColor(st), r = f * .55;
         const g = el('g', { class: 'pt', tabindex: mode === 'locator' ? null : 0, role: 'link', 'aria-label': `${pr.name}, ${STATUS[st].label}, ${pr.place}`, 'data-id': pr.id }, gPts);
-        if (st === 'construction') el('circle', { cx: x, cy: y, r, fill: 'none', stroke: c, 'stroke-width': 2, class: 'pulse' }, g);
-        if (st === 'grid') el('rect', { x: x - r * .85, y: y - r * .85, width: r * 1.7, height: r * 1.7, fill: c, class: 'mk', stroke: 'var(--map-land)', 'stroke-width': 2, transform: `rotate(45 ${x} ${y})` }, g);
+        // A soft halo marks the projects that are moving (no animation).
+        if (['construction', 'certified', 'contested'].includes(st)) el('circle', { cx: x, cy: y, r: r * 2.1, fill: c, opacity: .18 }, g);
+        if (isBitcoin(pr)) {
+          // Bitcoin mines: a small ring with a ₿ inside, outlined in the status colour.
+          const R = r * 1.15;
+          el('circle', { cx: x, cy: y, r: R, fill: 'var(--map-land)', class: 'mk', stroke: st === 'operating' ? 'var(--fg-3)' : c, 'stroke-width': 1.8 }, g);
+          const b = el('text', { x, y: y + R * .52, 'text-anchor': 'middle', 'font-size': (R * 1.45).toFixed(1), class: 'btc' }, g); b.textContent = '₿';
+        } else if (st === 'operating') el('circle', { cx: x, cy: y, r: r * .6, fill: 'none', class: 'mk op', stroke: 'var(--fg-3)', 'stroke-width': 1.6 }, g);
+        else if (st === 'grid') el('rect', { x: x - r * .85, y: y - r * .85, width: r * 1.7, height: r * 1.7, fill: c, class: 'mk', stroke: 'var(--map-land)', 'stroke-width': 2 }, g);
         else if (st === 'rumored') el('circle', { cx: x, cy: y, r: r * .8, fill: 'var(--map-land)', class: 'mk', stroke: c, 'stroke-width': 2, 'stroke-dasharray': '3 3' }, g);
+        else if (st === 'proposed') el('circle', { cx: x, cy: y, r: r * .85, fill: 'var(--map-land)', class: 'mk', stroke: c, 'stroke-width': 2.5 }, g);
         else el('circle', { cx: x, cy: y, r, fill: c, class: 'mk', stroke: 'var(--map-land)', 'stroke-width': 2.5 }, g);
         el('circle', { cx: x, cy: y, r: r * 2.2, fill: 'transparent' }, g); // bigger hit area
-        if (mode === 'locator') return;
+        // Sites already operating stay quiet: no label, the name shows on hover.
+        if (mode === 'locator' || (st === 'operating' && opts.focus !== pr.id)) return;
         const [dx, dy, an] = LBL[pr.id] || [1.1, .4, 'start'];
         const t = el('text', { x: x + dx * f, y: y + dy * f + f * .1, 'text-anchor': an, class: 'lbl', 'font-size': f.toFixed(1), 'stroke-width': f * .32 }, g);
         t.textContent = SHORT[pr.id] || pr.short;
@@ -242,6 +251,7 @@ export function mountMap(host, opts = {}) {
     const cal = ev.target.closest('[data-cal]');
     if (cal) { location.hash = '#/calendar?county=' + encodeURIComponent(cal.dataset.cal); return; }
     const c = ev.target.closest('.county.link');
+    if (c && opts.onCounty) { opts.onCounty(c.dataset.county); return; }
     if (c) location.hash = '#/county/' + c.dataset.county.toLowerCase().replace(/[^a-z0-9]+/g, '-');
   });
   svg.addEventListener('keydown', ev => { if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.closest('.pt')) { ev.preventDefault(); location.hash = '#/project/' + ev.target.closest('.pt').dataset.id; } });
@@ -249,7 +259,7 @@ export function mountMap(host, opts = {}) {
     const pt = target.closest('.pt'), cty = target.closest('.county.link');
     if (pt) {
       const pr = D.byId[pt.dataset.id], st = statusOn(pr, state.day);
-      tip.innerHTML = `<span>${esc(STATUS[st].label)}</span><b>${esc(pr.name)}</b>${esc(pr.place)}`;
+      tip.innerHTML = `<span>${esc(STATUS[st].label)}${isBitcoin(pr) ? ' · Bitcoin mine' : ''}</span><b>${esc(pr.name)}</b>${esc(pr.place)}`;
     } else if (cty && mode !== 'locator') {
       const c = D.counties.find(x => x.name === cty.dataset.county);
       tip.innerHTML = `<span>County sheet</span><b>${esc(c.name)} County</b>${c.projects.length ? c.projects.length + ' project' + (c.projects.length > 1 ? 's' : '') + ' · ' : ''}${c.standing.length ? c.standing.length + ' standing meeting' + (c.standing.length > 1 ? 's' : '') : 'dates on the calendar'}`;
@@ -278,5 +288,6 @@ export function mountMap(host, opts = {}) {
     let played = false; try { played = sessionStorage.getItem('wvaiwatch.played') === '1'; sessionStorage.setItem('wvaiwatch.played', '1'); } catch (e) { /* ignore */ }
     if (!played) { setDay(START); setTimeout(() => play(START), 400); }
   }
-  return { setDay, draw };
+  const select = name => gC.querySelectorAll('.county').forEach(x => x.classList.toggle('sel', x.dataset.county === name));
+  return { setDay, draw, select };
 }

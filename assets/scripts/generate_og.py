@@ -155,8 +155,13 @@ sans_med = ImageFont.truetype(str(FONTS / "DMSans-Medium.ttf"), 22)
 sans_num = ImageFont.truetype(str(FONTS / "DMSans-Medium.ttf"), 56)
 mono_tag = ImageFont.truetype(str(FONTS / "JetBrainsMono-Regular.ttf"), 13)
 
+# Counts come from the data, so the image matches the site when it is re-run.
+_P = json.loads((REPO / "data/projects.json").read_text())
+N_PROJ = str(len(_P))
+N_CERT = str(sum(1 for p in _P if any(h.get("status") == "certified" for h in p.get("history", [])) or any(t.get("kind") == "certified" for t in p.get("timeline", []))))
+
 # Top-left tag
-draw.text((72, 70), "WV  AI  WATCH  /  2026", font=mono_tag,
+draw.text((72, 70), "WV  AI  HUB  /  2026", font=mono_tag,
           fill=(0, 212, 255, 180))
 # Faint horizontal line under tag
 draw.line([(72, 96), (200, 96)], fill=(0, 212, 255, 100), width=1)
@@ -166,25 +171,25 @@ draw.text((72, 180), "West Virginia's", font=serif_big, fill=WHITE)
 # Italic colored second line with glow
 ai_glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
 agdraw = ImageDraw.Draw(ai_glow)
-agdraw.text((72, 280), "AI Watch", font=serif_italic, fill=(0, 212, 255, 200))
+agdraw.text((72, 280), "AI Hub", font=serif_italic, fill=(140, 196, 255, 170))
 ai_glow_blurred = ai_glow.filter(ImageFilter.GaussianBlur(radius=12))
 img = Image.alpha_composite(img, ai_glow_blurred)
 draw = ImageDraw.Draw(img)
-draw.text((72, 280), "AI Watch", font=serif_italic, fill=(56, 189, 248, 255))
+draw.text((72, 280), "AI Hub", font=serif_italic, fill=(140, 196, 255, 255))
 
 # Subtitle
-draw.text((76, 400), "MAPPING  AI  ACROSS  THE  MOUNTAIN  STATE",
+draw.text((76, 400), "THE  PUBLIC  RECORD  ON  WV  DATA  CENTERS",
           font=mono_sub, fill=TEXT_DIM)
 
 # Stats row
-draw.text((72, 460), "13", font=sans_num, fill=CYAN)
-bbox = draw.textbbox((0, 0), "13", font=sans_num)
+draw.text((72, 460), N_PROJ, font=sans_num, fill=CYAN)
+bbox = draw.textbbox((0, 0), N_PROJ, font=sans_num)
 w11 = bbox[2] - bbox[0]
-draw.text((72 + w11 + 14, 488), "Projects Watched", font=sans_body, fill=TEXT_DIM)
+draw.text((72 + w11 + 14, 488), "Projects Tracked", font=sans_body, fill=TEXT_DIM)
 
 stat2_x = 72 + w11 + 14 + 200
-draw.text((stat2_x, 460), "4", font=sans_num, fill=CYAN)
-bbox2 = draw.textbbox((0, 0), "4", font=sans_num)
+draw.text((stat2_x, 460), N_CERT, font=sans_num, fill=CYAN)
+bbox2 = draw.textbbox((0, 0), N_CERT, font=sans_num)
 w40 = bbox2[2] - bbox2[0]
 draw.text((stat2_x + w40 + 14, 488), "State-Certified", font=sans_body, fill=TEXT_DIM)
 

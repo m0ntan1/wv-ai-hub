@@ -2,6 +2,8 @@
 
   calendar.ics          subscribable calendar of every dated event (Google/Apple/Outlook)
   feed.json             JSON Feed 1.1 of the desk log (what changed, newest first)
+  feed.xml              the same desk log as RSS 2.0, for feed readers that don't take JSON Feed
+  rook.xml              RSS 2.0 of Rook's Read (cleared Reads only; text, no audio)
   assets/qr/<county>.svg  QR codes for the printable county sheets (needs `segno`)
   assets/sitemap.xml    sitemap with today's lastmod
 
@@ -56,13 +58,13 @@ for e in events + catalyst_events:
     loc = ', '.join(x for x in [e.get('venue'), e.get('address'), e.get('virtual')] if x)
     if loc: L.append('LOCATION:' + ics_esc(loc))
     desc = '\n'.join(x for x in [e.get('desc'), e.get('how') and 'How to take part: ' + e['how'], e.get('flag') and 'Note: ' + e['flag'],
-                                 *[f"{s['label']}: {s['url']}" for s in e.get('sources', [])], f"Via WV AI Watch: {SITE}/#/calendar?e={e['id']}"] if x)
+                                 *[f"{s['label']}: {s['url']}" for s in e.get('sources', [])], f"Via WV AI Hub: {SITE}/#/calendar?e={e['id']}"] if x)
     L.append('DESCRIPTION:' + ics_esc(desc))
     if e.get('sources'): L.append('URL:' + e['sources'][0]['url'])
     L.append('END:VEVENT')
     vevents.append('\r\n'.join(fold(x) for x in L))
-ics = '\r\n'.join(['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//WV AI Watch//Calendar//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
-                   'X-WR-CALNAME:WV AI Watch', 'X-WR-CALDESC:Hearings\\, meetings\\, deadlines\\, and protests in West Virginia\'s data center and grid fights.',
+ics = '\r\n'.join(['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//WV AI Hub//Calendar//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
+                   'X-WR-CALNAME:WV AI Hub', 'X-WR-CALDESC:Hearings\\, meetings\\, deadlines\\, and protests in West Virginia\'s data center and grid fights.',
                    'X-WR-TIMEZONE:America/New_York', 'REFRESH-INTERVAL;VALUE=DURATION:PT12H', 'X-PUBLISHED-TTL:PT12H', *VTZ, *vevents, 'END:VCALENDAR']) + '\r\n'
 (ROOT / 'calendar.ics').write_text(ics, newline='')
 print(f'calendar.ics: {len(vevents)} events')
@@ -75,10 +77,40 @@ for x in sorted(desk, key=lambda x: x['d'], reverse=True):
     items.append({'id': f"{x['d']}-{slug(x['t'])[:48]}", 'url': f"{SITE}/#/project/{pid}" if pid in by else SITE + '/',
                   'external_url': x['src'], 'title': x['t'], 'content_text': x['t'] + ' Source: ' + x['src'],
                   'date_published': x['d'] + 'T12:00:00-05:00', 'tags': [pid] if pid else []})
-feed = {'version': 'https://jsonfeed.org/version/1.1', 'title': 'WV AI Watch: on the desk', 'home_page_url': SITE + '/', 'feed_url': SITE + '/feed.json',
+feed = {'version': 'https://jsonfeed.org/version/1.1', 'title': 'WV AI Hub: on the desk', 'home_page_url': SITE + '/', 'feed_url': SITE + '/feed.json',
         'description': "Dated, sourced updates on West Virginia's data center and AI power projects.", 'language': 'en-US', 'items': items}
 (ROOT / 'feed.json').write_text(json.dumps(feed, indent=1, ensure_ascii=False) + '\n')
 print(f'feed.json: {len(items)} items')
+
+# ---------------------------------------------------------------- RSS 2.0: desk log (feed.xml) and Rook's Read (rook.xml)
+from email.utils import format_datetime
+def rfc822(d):
+    y, m, dd = (d.split('-') + ['01', '01'])[:3]
+    return format_datetime(datetime.datetime(int(y), int(m), int(dd), 12, tzinfo=datetime.timezone(datetime.timedelta(hours=-5))))
+def rss(path, title, desc, link, entries):
+    out = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">', '<channel>',
+           f'<title>{escape(title)}</title>', f'<link>{escape(link)}</link>', f'<description>{escape(desc)}</description>', '<language>en-us</language>',
+           f'<atom:link href="{escape(SITE + "/" + path)}" rel="self" type="application/rss+xml"/>']
+    if entries: out.append(f'<lastBuildDate>{entries[0]["date"]}</lastBuildDate>')
+    for e in entries:
+        out += ['<item>', f'<title>{escape(e["title"])}</title>', f'<link>{escape(e["link"])}</link>',
+                f'<guid isPermaLink="false">{escape(e["guid"])}</guid>', f'<pubDate>{e["date"]}</pubDate>',
+                f'<description>{escape(e["desc"])}</description>', '</item>']
+    out += ['</channel>', '</rss>']
+    (ROOT / path).write_text('\n'.join(out) + '\n')
+    print(f'{path}: {len(entries)} items')
+
+rss('feed.xml', 'WV AI Hub: on the desk', "Dated, sourced updates on West Virginia's data center and AI power projects.", SITE + '/',
+    [{'title': i['title'], 'link': i['url'], 'guid': i['id'], 'date': rfc822(i['date_published'][:10]), 'desc': i['content_text']} for i in items])
+
+reads_doc = load('reads') if (DATA / 'reads.json').exists() else {'reads': []}
+reads = sorted([r for r in reads_doc.get('reads', []) if (r.get('mercer') or {}).get('status') == 'CLEARED'], key=lambda r: r['d'], reverse=True)
+DISCLOSE = ('Rook Calloway is an AI persona; each Read is checked by Mercer Lang (also AI) and approved by the editor before it appears. '
+            "Analysis and opinion, for education only; not investment advice. Rook and Mercer run on Claude, made by Anthropic, which is Monarch's anchor tenant.")
+rss('rook.xml', "Rook's Read · WV AI Hub", "A daily take on the news and the money behind West Virginia's data centers, by Rook Calloway, a MØNTAN1 AI columnist.",
+    SITE + '/#/rook',
+    [{'title': r['title'], 'link': f"{SITE}/#/rook/{r['id']}", 'guid': 'rook-' + r['id'], 'date': rfc822(r['d']),
+      'desc': '\n\n'.join(re.sub(r'\s*(\[\d+\])+', '', p) for p in r.get('body', [])) + '\n\n' + DISCLOSE} for r in reads[:30]])
 
 # ---------------------------------------------------------------- QR codes for county sheets
 counties = set()
@@ -104,7 +136,7 @@ urls = [('/', '1.0', 'weekly'), ('/calendar.ics', '0.6', 'daily'), ('/feed.json'
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
 for u, pr, cf in urls:
     sm.append(f'  <url><loc>{escape(SITE + u)}</loc><lastmod>{lm}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority>'
-              + ('<image:image><image:loc>' + SITE + '/assets/og-image.png</image:loc><image:title>West Virginia\'s AI Watch</image:title></image:image>' if u == '/' else '') + '</url>')
+              + ('<image:image><image:loc>' + SITE + '/assets/og-image.png</image:loc><image:title>West Virginia\'s AI Hub</image:title></image:image>' if u == '/' else '') + '</url>')
 sm.append('</urlset>')
 (ROOT / 'assets' / 'sitemap.xml').write_text('\n'.join(sm) + '\n')
 print('assets/sitemap.xml written')

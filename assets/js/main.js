@@ -1,5 +1,5 @@
-// WV AI Watch: boot, router, header controls.
-import { loadData, D } from './data.js';
+// WV AI Hub: boot, router, header controls.
+import { loadData, D, updatedLine } from './data.js';
 import { esc, fmtDate, store, $, $$ } from './lib.js';
 import { front } from './views/front.js';
 import { project } from './views/project.js';
@@ -15,7 +15,9 @@ import { money, company } from './views/money.js';
 import { rook } from './views/reads.js';
 import { desk } from './views/desk.js';
 
-const NAV = [['', 'Front'], ['map', 'Map'], ['news', 'News'], ['money', 'Money'], ['projects', 'Projects'], ['docket', 'Docket'], ['calendar', 'Calendar'], ['people', 'People'], ['counties', 'Counties'], ['hubs', 'Hubs'], ['receipts', 'Receipts']];
+// Five main sections, the rest under "More". "Cases" keeps the #/docket address so old links work.
+const NAV = [['projects', 'Projects'], ['counties', 'Counties'], ['calendar', 'Calendar'], ['docket', 'Cases'], ['news', 'News & Reads']];
+const MORE = [['map', 'Map'], ['money', 'The money'], ['people', 'People'], ['hubs', 'Other AI stories'], ['receipts', 'How we check'], ['contact', 'Contact']];
 // Old single-page anchors keep working.
 const LEGACY = { projects: 'projects', docket: 'docket', calendar: 'calendar', people: 'people', hero: '', watch: 'map' };
 
@@ -66,10 +68,11 @@ function render() {
     case 'desk': title = desk(main, b); break;
   }
   if (!title) title = notFound(main);
-  document.title = title === 'West Virginia AI Watch' ? 'West Virginia AI Watch: Data Centers, PSC Filings, Lawsuits, and Hearings Mapped' : `${title} · WV AI Watch`;
-  const cur = a === 'project' ? 'projects' : a === 'county' ? 'counties' : a === 'company' ? 'money' : a === 'rook' ? 'news' : a;
+  document.title = title === 'West Virginia AI Hub' ? 'West Virginia AI Hub: Data Centers, PSC Filings, Court Cases, and Hearings Mapped' : `${title} · WV AI Hub`;
+  const cur = a === 'project' ? 'projects' : a === 'county' ? 'counties' : a === 'company' ? 'money' : a === 'rook' || a === 'desk' ? 'news' : a;
   $$('[data-nav]').forEach(x => x.toggleAttribute('aria-current', false));
   $$(`[data-nav="${cur}"]`).forEach(x => x.setAttribute('aria-current', 'page'));
+  $$('details.more').forEach(d => { d.open = false; d.classList.toggle('on', MORE.some(([k]) => k === cur)); });
   $('#drawer').classList.remove('open');
   $('#menuBtn').setAttribute('aria-expanded', 'false');
   // In-page anchors like #/docket#dk-marl
@@ -79,30 +82,36 @@ function render() {
 }
 
 function header() {
-  const links = NAV.map(([k, l]) => `<a href="#/${k}" data-nav="${k}">${l}</a>`).join('');
-  $('#nav').innerHTML = links;
-  $('#drawerLinks').innerHTML = links;
-  const theme = store.get('theme') === 'news' ? 'news' : 'ink';
-  const rxOn = store.get('receipts') === '1';
-  setTheme(theme); setReceipts(rxOn);
+  const link = ([k, l]) => `<a href="#/${k}" data-nav="${k}">${esc(l)}</a>`;
+  const rxBtn = '<button type="button" class="rx-tg" data-rx-toggle>Show sources inline</button>';
+  $('#nav').innerHTML = NAV.map(link).join('') + `<details class="more"><summary>More</summary><div class="more-menu">${MORE.map(link).join('')}${rxBtn}</div></details>`;
+  $('#drawerLinks').innerHTML = '<a href="#/" data-nav="">Home</a>' + NAV.concat(MORE).map(link).join('') + rxBtn;
+  setReceipts(store.get('receipts') === '1');
+  syncTheme();
+  // Follow the system setting until the visitor picks a theme themselves.
+  matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (!store.get('theme')) { document.documentElement.dataset.theme = systemTheme(); syncTheme(); } });
+  $('#thmBtn').addEventListener('click', () => { const t = document.documentElement.dataset.theme === 'news' ? 'ink' : 'news'; store.set('theme', t); document.documentElement.dataset.theme = t; syncTheme(); });
   document.addEventListener('click', ev => {
-    const t = ev.target.closest('[data-theme-set]'); if (t) setTheme(t.dataset.themeSet);
     const x = ev.target.closest('[data-rx-set]'); if (x) setReceipts(x.dataset.rxSet === '1');
+    if (ev.target.closest('[data-rx-toggle]')) setReceipts(!document.body.classList.contains('receipts'));
+    // Close the More menu when clicking anywhere else, or on one of its links.
+    $$('details.more[open]').forEach(d => { if (!d.contains(ev.target) || ev.target.closest('a')) d.open = false; });
   });
-  $('#menuBtn').addEventListener('click', () => { const o = $('#drawer').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', o); });
-  // Ticker from the desk log (duplicated for a seamless loop).
-  const items = D.desk.map(x => `<a class="item" href="${x.project && D.byId[x.project] ? '#/project/' + x.project : '#/'}"><b>${esc(fmtDate(x.d, { year: false }).toUpperCase())}</b>${esc(x.t)}</a>`).join('');
-  $('#ticker').innerHTML = `<span class="live">LATEST</span><div class="lane"><div class="run">${items}${items}</div></div>`;
-  $('#updated').textContent = fmtDate(D.meta.updated);
+  const toggleDrawer = () => { const o = $('#drawer').classList.toggle('open'); $('#menuBtn').setAttribute('aria-expanded', o); };
+  $('#menuBtn').addEventListener('click', toggleDrawer);
+  $('#tabMore')?.addEventListener('click', toggleDrawer);
+  $('#updated').textContent = updatedLine();
 }
-function setTheme(t) {
-  document.documentElement.dataset.theme = t; store.set('theme', t);
-  $$('[data-theme-set]').forEach(b => b.setAttribute('aria-pressed', b.dataset.themeSet === t));
-  document.querySelector('meta[name=theme-color]').setAttribute('content', t === 'news' ? '#F3EFE6' : '#0B0D10');
+const systemTheme = () => matchMedia('(prefers-color-scheme: dark)').matches ? 'ink' : 'news';
+function syncTheme() {
+  const t = document.documentElement.dataset.theme === 'news' ? 'news' : 'ink';
+  $('#thmBtn').textContent = t === 'news' ? 'Dark' : 'Light';
+  document.querySelector('meta[name=theme-color]').setAttribute('content', t === 'news' ? '#E6E0D3' : '#0E1013');
+  document.dispatchEvent(new CustomEvent('themechange'));
 }
 function setReceipts(on) {
   document.body.classList.toggle('receipts', on); store.set('receipts', on ? '1' : '0');
-  $$('[data-rx-set]').forEach(b => b.setAttribute('aria-pressed', (b.dataset.rxSet === '1') === on));
+  $$('[data-rx-toggle]').forEach(b => { b.textContent = on ? 'Hide sources' : 'Show sources inline'; b.setAttribute('aria-pressed', on); });
 }
 
 loadData().then(() => {

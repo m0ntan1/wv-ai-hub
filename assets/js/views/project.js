@@ -5,7 +5,7 @@ import { docketCard, eventRow, standingCard, wireIcs, statusStamp } from '../par
 import { stories, storyHTML } from './news.js';
 import { projectMoney } from './money.js';
 
-const KIND_COLOR = { certified: 'var(--cyan)', violation: 'var(--alarm)', court: 'var(--legal)', permit: 'var(--grid)', hearing: 'var(--signal)', psc: 'var(--ok)', redaction: 'var(--fg)', protest: 'var(--alarm)', money: 'var(--gas)' };
+const KIND_COLOR = { certified: 'var(--cyan)', violation: 'var(--alarm)', court: 'var(--legal)', permit: 'var(--grid)', hearing: 'var(--signal)', psc: 'var(--ok)', redaction: 'var(--fg)', protest: 'var(--fg-2)', money: 'var(--gas)' };
 
 export function project(main, id) {
   const p = D.byId[id];
@@ -93,7 +93,7 @@ export function project(main, id) {
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">${upcoming[0] && upcoming[0].date && !upcoming[0].approx ? `<button type="button" class="btn pri" data-ics="${esc(upcoming[0].id)}">+ Add to calendar</button>` : ''}${p.counties.map(c => `<a class="btn" href="${countyHref(c)}">⎙ ${esc(c)} sheet</a>`).join('')}</div>
         </div>
         <div class="side-box"><h4>Where</h4><div id="locator"></div><p style="font-size:12.5px;margin-top:6px">${esc(p.place)}. Marker is approximate.</p></div>
-        ${(p.redactions || []).map(r => `<div class="redact-block"><div class="lbl">${esc(r.label)}</div><div><span class="redact" style="width:92%"></span><br><span class="redact" style="width:64%"></span> <span class="redact" style="width:28%"></span><br><span class="redact" style="width:80%"></span></div><div class="why">Withheld. ${esc(r.why)} ${srcLink({ label: 'source', url: r.src })}</div></div>`).join('')}
+        ${(p.redactions || []).map(r => `<div class="np-note"><b>Not public: ${esc(r.label)}</b>${esc(r.why)} ${srcLink({ label: 'source', url: r.src })}</div>`).join('')}
         <div class="side-box"><h4>Status history</h4>${p.history.map(h => `<p style="margin-top:6px"><span class="mono" style="font-size:11px;color:var(--fg-3)">${esc(fmtDate(h.d).toUpperCase())}</span><br>${esc(STATUS[h.status].label)}: ${esc(h.t)}</p>`).join('')}</div>
       </aside>
     </div>

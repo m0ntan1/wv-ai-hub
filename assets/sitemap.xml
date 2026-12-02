@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://wvaihub.com/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://wvaihub.com/assets/og-image.png</image:loc><image:title>West Virginia's AI Watch</image:title></image:image></url>
+  <url><loc>https://wvaihub.com/</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>1.0</priority><image:image><image:loc>https://wvaihub.com/assets/og-image.png</image:loc><image:title>West Virginia's AI Hub</image:title></image:image></url>
   <url><loc>https://wvaihub.com/calendar.ics</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.6</priority></url>
   <url><loc>https://wvaihub.com/feed.json</loc><lastmod>2026-12-02</lastmod><changefreq>daily</changefreq><priority>0.5</priority></url>
   <url><loc>https://wvaihub.com/data/projects.json</loc><lastmod>2026-12-02</lastmod><changefreq>weekly</changefreq><priority>0.4</priority></url>

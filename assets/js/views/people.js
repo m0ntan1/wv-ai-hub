@@ -1,7 +1,7 @@
 import { D } from '../data.js';
 import { esc, srcLink, hostOf } from '../lib.js';
 
-const KIND = { person: { c: 'var(--fg)', l: 'Person' }, firm: { c: 'var(--signal)', l: 'Law firm' }, company: { c: 'var(--cyan)', l: 'Company' }, project: { c: 'var(--alarm)', l: 'Project' }, case: { c: 'var(--legal)', l: 'Case' }, group: { c: 'var(--ok)', l: 'Group' }, law: { c: 'var(--grid)', l: 'Law' } };
+const KIND = { person: { c: 'var(--fg)', l: 'Person' }, firm: { c: 'var(--signal)', l: 'Law firm' }, company: { c: 'var(--cyan)', l: 'Company' }, project: { c: 'var(--gas)', l: 'Project' }, case: { c: 'var(--legal)', l: 'Case' }, group: { c: 'var(--ok)', l: 'Group' }, law: { c: 'var(--grid)', l: 'Law' } };
 const VW = 1240, VH = 860;
 let LAYOUT = null;
 

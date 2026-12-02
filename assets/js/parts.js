@@ -1,6 +1,6 @@
 // Reusable pieces of markup shared by several views.
 import { D } from './data.js';
-import { esc, toDate, fmtDate, timeRange, DOW, MON, EV_TYPES, STATUS, statusColor, toneVar, stamp, vfy, srcLink, srcLinks, rx, countdown, canIcs, countyHref, projectHref, BODIES, plural } from './lib.js';
+import { esc, toDate, fmtDate, timeRange, DOW, MON, EV_TYPES, STATUS, statusColor, toneVar, stamp, vfy, srcLink, srcLinks, rx, countdown, canIcs, gcalUrl, countyHref, projectHref, BODIES, plural } from './lib.js';
 
 // ---------------------------------------------------------------- countdown chips
 /** Next few things to show up for, grouped so a run of open houses is one chip. */
@@ -15,7 +15,7 @@ export function countdownItems(limit = 5) {
       const all = up.filter(x => x.title.split(':')[0] === series);
       const names = sameDay.map(x => x.title.split(':')[1].trim());
       if (items.some(it => it.series === series)) continue;
-      items.push({ d: e.date, series, what: `${series}s: ${names.join(' & ')}`, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: false })}${all.length > sameDay.length ? ' · then ' + (all.length - sameDay.length) + ' more' : ''}`, href: '#/calendar', tone: 'alarm', verify: e.flag });
+      items.push({ d: e.date, series, what: `${series}s: ${names.join(' & ')}`, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: false })}${all.length > sameDay.length ? ' · then ' + (all.length - sameDay.length) + ' more' : ''}`, href: '#/calendar', tone: 'signal', verify: e.flag });
       continue;
     }
     if (items.some(it => it.title === e.title)) continue;
@@ -26,7 +26,7 @@ export function countdownItems(limit = 5) {
   if (big && !items.some(it => it.d === big.next.d)) items.push({ d: big.next.d, what: `${big.next.t}: ${big.title.split('(')[0].trim()}`, when: `${fmtDate(big.next.d)} · ${big.case}`, href: '#/docket', tone: 'grid', verify: big.next.verify ? big.verify : null });
   return items.slice(0, limit);
 }
-const EV_TONE = { hearing: 'signal', psc: 'ok', court: 'legal', legislature: 'legal', protest: 'alarm', community: 'cyan', government: 'cyan', developer: 'dim' };
+const EV_TONE = { hearing: 'signal', psc: 'ok', court: 'legal', legislature: 'legal', protest: 'dim', community: 'cyan', government: 'cyan', developer: 'dim' };
 export function chipsHTML(items) {
   return items.map(it => {
     const days = D.daysTo(it.d), c = countdown(days), hot = days <= 2;
@@ -67,7 +67,7 @@ export function eventCard(e) {
         ${e.project ? `<a href="${D.projLink(e.project)}">${esc(D.projName(e.project))} →</a>` : ''}
         ${e.company && D.coById[e.company] ? `<a href="#/company/${esc(e.company)}">${esc(D.coById[e.company].name)} on the Money tab →</a>` : ''}
         ${(e.sources || []).map(s => srcLink(s)).join('')}
-        ${canIcs(e) && !past ? `<button type="button" class="cx-ics" data-ics="${esc(e.id)}">+ Add to calendar</button>` : ''}
+        ${canIcs(e) && !past ? `<label class="cx-pick"><input type="checkbox" data-pick="${esc(e.id)}"> Pick</label><button type="button" class="cx-ics" data-ics="${esc(e.id)}">+ Add just this one</button><a class="cx-ics" href="${esc(gcalUrl(e))}" target="_blank" rel="noopener">+ Google Calendar</a>` : ''}
       </div>
     </div>
   </article>`;
@@ -91,7 +91,7 @@ export function standingCard(s) {
 export function wireIcs(root, icsDownload) {
   root.addEventListener('click', ev => {
     const b = ev.target.closest('[data-ics]'); if (!b) return;
-    const e = D.events.find(x => x.id === b.dataset.ics); if (e) icsDownload([e], 'wv-ai-watch-' + e.id + '.ics');
+    const e = D.events.find(x => x.id === b.dataset.ics); if (e) icsDownload([e], 'wv-ai-hub-' + e.id + '.ics');
   });
 }
 

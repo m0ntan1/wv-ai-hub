@@ -295,7 +295,7 @@ export function company(main, id) {
         ${c.facts ? `<section class="cf-sec" id="s-facts"><div class="sec-h">From the filing</div><p class="dim" style="font-size:13.5px;margin-bottom:6px">${esc(c.factsAsOf)}</p>
           <dl class="facts">${c.facts.map(f => `<div><dt>${esc(f.k)}</dt><dd>${esc(f.v)}</dd></div>`).join('')}</dl>${srcLinks(c.sources.filter(s => hostIs(s.url, 'sec.gov')))}</section>` : ''}
         ${metricsHTML(c)}
-        ${c.unknown ? `<section class="cf-sec"><div class="redact-block"><div class="lbl">What isn't public</div><p>${esc(c.unknown)}</p>${c.irUrl ? `<div class="srcs">${srcLink({ label: 'Investor relations', url: c.irUrl })}</div>` : ''}</div></section>` : ''}
+        ${c.unknown ? `<section class="cf-sec"><div class="np-note"><b>What isn't public</b><p>${esc(c.unknown)}</p>${c.irUrl ? `<div class="srcs">${srcLink({ label: 'Investor relations', url: c.irUrl })}</div>` : ''}</div></section>` : ''}
         ${c.risks ? `<section class="cf-sec"><div class="sec-h">Risks the filing names</div><ul class="bul">${c.risks.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p class="dim" style="font-size:12.5px">Paraphrased from the filing's own risk factors; not a complete list.</p></section>` : ''}
         ${catalystsHTML(c)}
         ${myReads.length ? `<section class="cf-sec"><div class="sec-h">Rook's Reads on ${esc(c.name.split(' (')[0])}</div>${myReads.slice(0, 3).map(x => readCard(x, { compact: true })).join('')}</section>` : ''}
