@@ -55,7 +55,7 @@ export function front(main) {
           <div id="nearList"></div>
         </div>
         <div>
-          <div class="sec-h">Where every fight stands <a class="src act" href="#/docket">Docket →</a></div>
+          <div class="sec-h">Where each case stands <a class="src act" href="#/docket">Docket →</a></div>
           <div class="stage-strip">${STAGES.map(s => `<a href="#/docket?stage=${s.id}"><b>${stageCount(s.id)}</b><span>${esc(s.label)}</span></a>`).join('')}</div>
           <div style="margin-top:14px">${D.docketNext.slice(0, 4).map(k => `<a class="ev-row" href="#/docket#dk-${esc(k.id)}"><div class="d"><span>${esc(k.next.d.length === 10 ? fmtDate(k.next.d, { year: false }).toUpperCase() : fmtDate(k.next.d).toUpperCase())}</span></div><div><div class="t">${esc(k.next.t)}</div><div class="w">${esc(k.title)}</div></div></a>`).join('')}</div>
         </div>

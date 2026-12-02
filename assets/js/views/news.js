@@ -50,7 +50,7 @@ export function news(main, q) {
     <header style="padding-top:28px">
       <div class="kicker">News · ${all.length} stories</div>
       <h1 class="page-h">In the <em>news</em></h1>
-      <p class="lede">Coverage of West Virginia's data centers, microgrids, and power lines, and the energy fight behind them (coal and the miners, gas, power plants, utilities and rates; tagged Energy), from local papers, TV stations, newsletters, and national outlets. When several outlets cover the same story, it appears once, with the others listed under it.</p>
+      <p class="lede">Coverage of West Virginia's data centers, microgrids, and power lines, and the energy questions behind them (coal and the miners, gas, power plants, utilities and rates; tagged Energy), from local papers, TV stations, newsletters, and national outlets. When several outlets cover the same story, it appears once, with the others listed under it.</p>
       <p class="dim" style="font-size:13.5px;margin-top:10px;max-width:820px">${esc(newsNote())}</p>
     </header>
     <div class="cx-toolbar">

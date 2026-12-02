@@ -15,7 +15,7 @@ export function calendar(main, q) {
     <header style="padding-top:28px">
       <div class="kicker">Calendar · All times Eastern</div>
       <h1 class="page-h">Meetings, hearings &amp; <em>public comment</em></h1>
-      <p class="lede">Every public date in West Virginia's data center and grid fights, plus the standing county meetings where residents can speak. Past events archive themselves. Developer open houses are labeled; they are not official hearings.</p>
+      <p class="lede">Every public date on West Virginia's data center, power plant and power line decisions, plus the standing county meetings where residents can speak. Past events archive themselves. Developer open houses are labeled; they are not official hearings.</p>
     </header>
     <div class="cx-toolbar">
       <div class="toggle" role="group" aria-label="Calendar view"><button type="button" data-view="agenda" aria-pressed="${cx.view === 'agenda'}">Agenda</button><button type="button" data-view="month" aria-pressed="${cx.view === 'month'}">Month</button></div>
