@@ -12,7 +12,9 @@ export async function loadData() {
   // The Money Desk roster and Rook's Reads are small and optional; the filings file is larger, so it loads on demand.
   const coP = opt('companies', { tranches: [], signals: [], secSearch: [], companies: [] });
   const readsP = opt('reads', { reads: [] });
-  D.loadFilings = () => D.filingsP || (D.filingsP = opt('filings', { sec: {}, search: {}, fred: {} }).then(x => { D.filings = x; return x; }));
+  // With the filings come the Money rail extras: PJM and EIA power prices (hand-typed) and the weekly AI-trends link card.
+  D.loadFilings = () => D.filingsP || (D.filingsP = Promise.all([opt('filings', { sec: {}, search: {}, fred: {} }), opt('power', null), opt('ai-trends-card', null)])
+    .then(([x, power, trends]) => { D.power = power; D.aiTrends = trends; D.filings = x; return x; }));
   const got = await Promise.all(FILES.map(f => fetch(`data/${f}.json${v ? '?v=' + v : ''}`).then(r => {
     if (!r.ok) throw new Error(`data/${f}.json: HTTP ${r.status}`);
     return r.json();

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-03",
+ "updated": "2026-12-02",
  "trendRule": {"pct": 10, "quarters": 2, "note": "A trend arrow shows only when a figure is at least pct percent above or below the same quarter a year earlier for this many quarters in a row."},
  "note": "The Money Desk roster. Hand-curated: a company enters only with a sourced reason. tools/fetch_filings.py reads the sec.cik fields and fills data/filings.json. Health reads are editorial and change only with the editor's approval (status 'pending' until then).",
  "tranches": [
@@ -24,11 +24,7 @@
   {"id": "tenyear", "name": "10-year Treasury yield", "kind": "fred", "fred": "DGS10", "unit": "%", "dp": 2,
    "what": "The market yield on 10-year U.S. Treasury notes, daily, from the Federal Reserve (via FRED).",
    "why": "Long-term project debt is priced off long-term rates.",
-   "source": {"label": "FRED: DGS10 (Federal Reserve)", "url": "https://fred.stlouisfed.org/series/DGS10"}},
-  {"id": "pjm", "name": "PJM capacity prices", "kind": "link",
-   "what": "Prices from PJM's capacity auctions, which pay power plants to be available in the 13-state grid that includes West Virginia.",
-   "why": "Capacity costs are passed through to retail electric bills, so this is where data-center growth can reach what everyone pays. PJM publishes results as reports; we link to them rather than retype them.",
-   "source": {"label": "PJM: capacity market (RPM)", "url": "https://www.pjm.com/markets-and-operations/rpm"}}
+   "source": {"label": "FRED: DGS10 (Federal Reserve)", "url": "https://fred.stlouisfed.org/series/DGS10"}}
  ],
  "secSearch": [
   {"q": "Monarch Compute Campus", "project": "monarch"},
@@ -176,6 +172,46 @@
    "health": {"status": "nodata"}, "checked": "2026-11-03"
   },
   {
+   "id": "lm-core", "name": "LM Core Energy Services", "tranche": "companies", "listing": "private", "hq": "Houston, Texas",
+   "projects": ["country-roads"],
+   "tie": "Developer of Project Country Roads in Boone County, a state-certified data center campus. CEO Jarrette Lewis.",
+   "sources": [
+    {"label": "Gazette-Mail: certified without announcement (Nov 7)", "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-certified-boone-county-data-center-campus-project-without-public-announcement/article_71b7db6a-652f-44fb-a6ba-b3cd7f17babf.html"}
+   ],
+   "unknown": "Privately held. Its finances, its investors in Country Roads, and the project's cost are not public.",
+   "health": {"status": "nodata"}, "checked": "2026-12-02"
+  },
+  {
+   "id": "kindle", "name": "Kindle Energy", "tranche": "companies", "listing": "private",
+   "tie": "Developer of Wolf Summit Energy, a 600 MW gas-fired power plant under construction in Harrison County, backed by funds affiliated with Blackstone Energy Transition Partners. Its power is contracted to Old Dominion Electric Cooperative, which serves Virginia, Maryland, and Delaware.",
+   "sources": [
+    {"label": "Blackstone: Wolf Summit groundbreaking (Apr 22, 2026)", "url": "https://www.blackstone.com/news/press/kindle-energy-breaks-ground-on-blackstone-backed-1-2-billion-natural-gas-power-generation-facility-in-west-virginia/"}
+   ],
+   "unknown": "Privately held. Blackstone and Kindle put the project at $1.2 billion; the financing terms are not public.",
+   "health": {"status": "nodata"}, "checked": "2026-12-02"
+  },
+  {
+   "id": "cpv", "name": "Competitive Power Ventures (CPV)", "tranche": "companies", "listing": "private", "hq": "Silver Spring, Maryland",
+   "tie": "Developer of CPV Shay Energy Center, a planned gas-fired power plant of about 2,100 MW in Doddridge County, with a 10-year gas supply deal with EQT.",
+   "sources": [
+    {"label": "CPV: Shay Energy Center", "url": "https://cpv.com/our-fleet/cpv-shay-energy-center/"},
+    {"label": "CPV: EQT gas deal (Aug 12, 2026)", "url": "https://cpv.com/2026/08/12/cpv-secures-10-year-gas-netback-with-eqt-to-supply-2-gw-cpv-shay-energy-center/"}
+   ],
+   "unknown": "Privately held. The plant's cost, its power buyers, and the parent company's ownership share are not confirmed here.",
+   "verify": "Ownership: Global Energy Monitor lists OPC Energy Ltd. (Tel Aviv) as the parent. Confirm against OPC's or CPV's own filings before naming it.",
+   "health": {"status": "nodata"}, "checked": "2026-12-02"
+  },
+  {
+   "id": "longview", "name": "Longview Power / Mountain State Clean Energy", "tranche": "companies", "listing": "private",
+   "tie": "Owner of the 710 MW coal-fired Longview Power Plant near Maidsville, Monongalia County, and the permitted Mountain State Clean Energy gas plant site next to it. AEP agreed in July 2026 to buy both, pending federal approval.",
+   "sources": [
+    {"label": "Gazette-Mail: AEP deal", "url": "https://www.wvgazettemail.com/news/energy_and_environment/aep-reaches-deal-to-acquire-longview-power-plant-gas-fired-project-site-in-mon-county/article_77ae184a-3180-4add-9789-7d947bc5c699.html"},
+    {"label": "WV MetroNews (Aug 1, 2026)", "url": "https://wvmetronews.com/2026/08/01/aep-buys-maidsville-coal-fired-plant-acquires-permits-for-natural-gas-expansion-on-the-site/"}
+   ],
+   "unknown": "Privately held until the sale closes. The price was not disclosed.",
+   "health": {"status": "nodata"}, "checked": "2026-12-02"
+  },
+  {
    "id": "firstenergy", "name": "FirstEnergy (Mon Power, Potomac Edison)", "tranche": "companies", "listing": "public", "ticker": "FE",
    "sec": {"cik": "0001031296"}, "docket": ["frr"], "projects": ["fortmartin", "valleylink"], "node": "monpower",
    "tie": "Its West Virginia utilities want to convert the Fort Martin coal plant to a $2.48 billion gas plant (PSC case 26-0108-E-CN). FirstEnergy is also a partner in the Valley Link 765 kV line.",
@@ -268,6 +304,16 @@
     {"label": "Baxtel: QTS Kearneysville", "url": "https://baxtel.com/campus/qts-kearneysville-campus"}
    ],
    "health": {"status": "stable", "why": "Revenue of $5.0 billion in the quarter ended Jun 30, 2026, up 36% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-11-03"
+  },
+  {
+   "id": "tensorwave", "name": "TensorWave", "tranche": "backers", "listing": "private", "hq": "Las Vegas, Nevada",
+   "projects": ["country-roads"],
+   "tie": "AI cloud company named as the anticipated tenant of Project Country Roads in its certification petition.",
+   "sources": [
+    {"label": "Gazette-Mail: certified without announcement (Nov 7)", "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-certified-boone-county-data-center-campus-project-without-public-announcement/article_71b7db6a-652f-44fb-a6ba-b3cd7f17babf.html"}
+   ],
+   "unknown": "Privately held. Whether it has signed a lease, and on what terms, is not public.",
+   "health": {"status": "nodata"}, "checked": "2026-12-02"
   },
   {
    "id": "starwood-capital", "name": "Starwood Capital Group", "tranche": "backers", "listing": "private",
