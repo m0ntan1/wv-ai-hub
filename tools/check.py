@@ -333,6 +333,32 @@ if rp.exists():
     except Exception as ex:
         err(f'data/reads.json: cannot parse ({ex})')
 
+# ---------------------------------------------------------------- pages (PR 3: real URLs, one HTML file per page)
+import html as _html, re as _re, subprocess as _sp, tempfile as _tf
+_root = pathlib.Path(__file__).resolve().parent.parent
+_js = '\n'.join(f.read_text() for f in (_root / 'assets' / 'js').rglob('*.js') if f.name != 'main.js') + (_root / 'index.html').read_text()
+for _m in sorted(set(_re.findall(r'["\'`]#/[a-z]*', _js))): err(f'old hash link {_m[1:]} in assets/js or index.html; use the real path (see PATHS in assets/js/main.js)')
+with _tf.TemporaryDirectory() as _tmp:
+    _r = _sp.run([sys.executable, '-I', str(_root / 'tools' / 'build_pages.py'), '--out', _tmp], capture_output=True, text=True)
+    if _r.returncode: err('build_pages.py failed: ' + (_r.stderr.strip().splitlines() or ['?'])[-1])
+    else:
+        _out = pathlib.Path(_tmp); _titles = {}
+        for _f in sorted(_out.rglob('*.html')):
+            _d = _f.read_text(); _rel = str(_f.relative_to(_out))
+            _t = _html.unescape(_re.search(r'<title>(.*?)</title>', _d, _re.S).group(1))
+            _desc = _html.unescape(_re.search(r'<meta name="description" content="([^"]*)"', _d).group(1))
+            _canon = _re.search(r'<link rel="canonical" href="([^"]*)"', _d).group(1)
+            if _rel.endswith('index.html'): continue  # same page as the .html beside its folder
+            if _t in _titles and _rel != '404.html': err(f'page title used twice: "{_t}" ({_titles[_t]}, {_rel})')
+            _titles[_t] = _rel
+            if len(_t) > 70: warn(f'{_rel}: title is {len(_t)} characters; search results show about 60')
+            if not 50 <= len(_desc) <= 160: warn(f'{_rel}: description is {len(_desc)} characters (aim for 50 to 155)')
+            if _rel != '404.html' and not _canon.endswith('/' + _rel[:-5]): err(f'{_rel}: canonical {_canon} does not match its address')
+        _sm = (_out / 'assets' / 'sitemap.xml').read_text()
+        for _loc in _re.findall(r'<loc>https://wvaihub\.com(/[^<]*)</loc>', _sm):
+            if _loc != '/' and not (_out / (_loc.strip('/') + '.html')).exists(): err(f'sitemap lists {_loc} but no page was built for it')
+        print(f'pages: {len(_titles)} built, {len(_re.findall("<loc>", _sm))} in the sitemap')
+
 # ---------------------------------------------------------------- optional link check
 if a.links:
     urls = set()

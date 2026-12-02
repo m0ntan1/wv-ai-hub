@@ -15,15 +15,15 @@ export function countdownItems(limit = 5) {
       const all = up.filter(x => x.title.split(':')[0] === series);
       const names = sameDay.map(x => x.title.split(':')[1].trim());
       if (items.some(it => it.series === series)) continue;
-      items.push({ d: e.date, series, what: `${series}s: ${names.join(' & ')}`, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: false })}${all.length > sameDay.length ? ' · then ' + (all.length - sameDay.length) + ' more' : ''}`, href: '#/calendar', tone: 'signal', verify: e.flag });
+      items.push({ d: e.date, series, what: `${series}s: ${names.join(' & ')}`, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: false })}${all.length > sameDay.length ? ' · then ' + (all.length - sameDay.length) + ' more' : ''}`, href: '/calendar', tone: 'signal', verify: e.flag });
       continue;
     }
     if (items.some(it => it.title === e.title)) continue;
-    items.push({ d: e.date, title: e.title, what: e.title, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: e.date.slice(0, 4) !== D.today.slice(0, 4) })}${e.county && e.county !== 'Statewide' ? ' · ' + e.county + ' Co.' : ''}`, href: '#/calendar?e=' + e.id, tone: EV_TONE[e.type] || 'cyan', verify: e.flag });
+    items.push({ d: e.date, title: e.title, what: e.title, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: e.date.slice(0, 4) !== D.today.slice(0, 4) })}${e.county && e.county !== 'Statewide' ? ' · ' + e.county + ' Co.' : ''}`, href: '/calendar?e=' + e.id, tone: EV_TONE[e.type] || 'cyan', verify: e.flag });
   }
   // The anchor chip: the next big decision on the docket.
   const big = D.docketNext.find(k => (k.stage === 'briefing' || k.stage === 'awaiting') && k.next.d.length === 10);
-  if (big && !items.some(it => it.d === big.next.d)) items.push({ d: big.next.d, what: `${big.next.t}: ${big.title.split('(')[0].trim()}`, when: `${fmtDate(big.next.d)} · ${big.case}`, href: '#/docket', tone: 'grid', verify: big.next.verify ? big.verify : null });
+  if (big && !items.some(it => it.d === big.next.d)) items.push({ d: big.next.d, what: `${big.next.t}: ${big.title.split('(')[0].trim()}`, when: `${fmtDate(big.next.d)} · ${big.case}`, href: '/cases', tone: 'grid', verify: big.next.verify ? big.verify : null });
   return items.slice(0, limit);
 }
 const EV_TONE = { hearing: 'signal', psc: 'ok', court: 'legal', legislature: 'legal', protest: 'dim', community: 'cyan', government: 'cyan', developer: 'dim' };
@@ -65,7 +65,7 @@ export function eventCard(e) {
       ${e.flag ? `<p class="cx-line"><b>Note</b>${esc(e.flag)}</p>` : ''}
       <div class="cx-links">
         ${e.project ? `<a href="${D.projLink(e.project)}">${esc(D.projName(e.project))} →</a>` : ''}
-        ${e.company && D.coById[e.company] ? `<a href="#/company/${esc(e.company)}">${esc(D.coById[e.company].name)} on the Money tab →</a>` : ''}
+        ${e.company && D.coById[e.company] ? `<a href="/companies/${esc(e.company)}">${esc(D.coById[e.company].name)} on the Money tab →</a>` : ''}
         ${(e.sources || []).map(s => srcLink(s)).join('')}
         ${canIcs(e) && !past ? `<label class="cx-pick"><input type="checkbox" data-pick="${esc(e.id)}"> Pick</label><button type="button" class="cx-ics" data-ics="${esc(e.id)}">+ Add just this one</button><a class="cx-ics" href="${esc(gcalUrl(e))}" target="_blank" rel="noopener">+ Google Calendar</a>` : ''}
       </div>
@@ -74,7 +74,7 @@ export function eventCard(e) {
 }
 export function eventRow(e) {
   const d = toDate(e.date);
-  return `<a class="ev-row" href="#/calendar?e=${esc(e.id)}">
+  return `<a class="ev-row" href="/calendar?e=${esc(e.id)}">
     <div class="d">${e.tbd || !e.date ? '<span>TBD</span><b>·</b>' : `<span>${DOW[d.getDay()].toUpperCase()}</span><b>${d.getDate()}</b><span style="color:var(--fg-3)">${MON[d.getMonth()].toUpperCase()}</span>`}</div>
     <div><div class="t">${esc(e.title)} ${vfy(e.flag)}</div><div class="w">${esc([timeRange(e), e.venue, e.county && e.county !== 'Statewide' ? e.county + ' Co.' : e.county].filter(Boolean).join(' · '))}</div></div></a>`;
 }

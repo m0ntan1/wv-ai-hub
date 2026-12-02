@@ -20,7 +20,7 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 CFG = json.loads((ROOT / 'data' / 'news-sources.json').read_text())
 OUT = ROOT / 'data' / 'news.json'
 KEEP_DAYS, MAX_ITEMS = 180, 400
-UA = 'Mozilla/5.0 (compatible; WVAIWatchNews/1.0; +https://wvaihub.com/#/news)'
+UA = 'Mozilla/5.0 (compatible; WVAIWatchNews/1.0; +https://wvaihub.com/news)'
 
 ap = argparse.ArgumentParser()
 ap.add_argument('--dry-run', action='store_true')

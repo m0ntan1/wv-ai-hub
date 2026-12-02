@@ -1,7 +1,7 @@
 // Front page: map and news on the left, Rook's three latest Reads and "Coming up" in the right rail,
 // then projects by status and where each case stands. Design: /design (Dec 2026 mockup, version 20).
 import { D, updatedLine } from '../data.js';
-import { esc, safeUrl, toDate, DAYS, MONTHS, MON, DOW, STAGES, STATUS, STATUS_ORDER, statusColor, store, timeRange, isBitcoin } from '../lib.js';
+import { esc, safeUrl, toDate, DAYS, MONTHS, MON, DOW, STAGES, STATUS, STATUS_ORDER, statusColor, store, timeRange, isBitcoin, go } from '../lib.js';
 import { mountMap } from '../map.js';
 import { stories } from './news.js';
 
@@ -15,17 +15,17 @@ function readTags(r) {
   const pj = (r.projects || []).map(id => D.byId[id]).filter(Boolean);
   const cos = Object.fromEntries((D.companies.companies || []).map(c => [c.id, c.name.split(' (')[0]]));
   const counties = [...new Set(pj.flatMap(p => p.counties))].sort();
-  return [...counties.map(c => ['county', c + ' Co.', '#/county/' + c.toLowerCase().replace(/[^a-z0-9]+/g, '-')]),
-    ...pj.map(p => ['project', p.short, '#/project/' + p.id]),
-    ...(r.companies || []).map(id => ['company', cos[id] || id, '#/company/' + id])];
+  return [...counties.map(c => ['county', c + ' Co.', '/counties/' + c.toLowerCase().replace(/[^a-z0-9]+/g, '-')]),
+    ...pj.map(p => ['project', p.short, '/projects/' + p.id]),
+    ...(r.companies || []).map(id => ['company', cos[id] || id, '/companies/' + id])];
 }
 function readHTML(r, i) {
   const d = toDate(r.d), tags = readTags(r), shown = tags.slice(0, i ? 5 : 8);
   return `<article class="fp-read">
     <time datetime="${esc(r.d)}">${DOW[d.getDay()]}, ${MON[d.getMonth()]} ${d.getDate()}</time>
-    <h3><a href="#/rook/${esc(r.id)}">${esc(r.title)}</a></h3>
+    <h3><a href="/reads/${esc(r.id)}">${esc(r.title)}</a></h3>
     <p>${esc(dek(r))}</p>
-    <div class="fp-btns"><a class="fp-read-btn" href="#/rook/${esc(r.id)}">Read</a>${r.audio ? `<button type="button" class="fp-play" data-audio="${esc(safeUrl(r.audio))}"><span aria-hidden="true">▶</span>Listen</button><span class="fut" title="Planned">Follow podcast</span>` : ''}</div>
+    <div class="fp-btns"><a class="fp-read-btn" href="/reads/${esc(r.id)}">Read</a>${r.audio ? `<button type="button" class="fp-play" data-audio="${esc(safeUrl(r.audio))}"><span aria-hidden="true">▶</span>Listen</button><span class="fut" title="Planned">Follow podcast</span>` : ''}</div>
     <div class="fp-tags">${shown.map(([k, v, h]) => `<a class="fp-tg ${k}" href="${esc(h)}">${esc(v)}</a>`).join('')}${tags.length > shown.length ? `<span class="fp-tg">+${tags.length - shown.length}</span>` : ''}</div>
   </article>`;
 }
@@ -54,7 +54,7 @@ export function front(main) {
     <section class="fp-lead">
       <div class="fp-colL">
         <div class="fp-blk fp-b-map">
-          <div class="fp-sh"><h2 class="quiet">${tracked.length} projects, ${D.lines.length} power lines</h2><a href="#/projects">All projects →</a></div>
+          <div class="fp-sh"><h2 class="quiet">${tracked.length} projects, ${D.lines.length} power lines</h2><a href="/projects">All projects →</a></div>
           <div id="fpMap"></div>
           <div class="fp-legend">${used.map(k => `<span><i class="lg lg-${k}" style="--c:${statusColor(k)}"></i>${esc(STATUS[k].label)} · ${D.projects.filter(p => p.status === k && !isBitcoin(p)).length}</span>`).join('')}
             <span><i class="lg lg-line"></i>Proposed power line</span>
@@ -62,7 +62,7 @@ export function front(main) {
           <p class="fp-note">Markers are approximate (town or road level). Lines are illustrative corridors. Click a county to see its dates.</p>
         </div>
         <div class="fp-blk fp-b-news">
-          <div class="fp-sh"><h2>In the news</h2><a href="#/news">All ${allStories.length} stories →</a></div>
+          <div class="fp-sh"><h2>In the news</h2><a href="/news">All ${allStories.length} stories →</a></div>
           <div id="fpNews">${allStories.slice(0, 30).map(s => `<div class="fp-story"><a href="${esc(safeUrl(s.lead.url))}" target="_blank" rel="noopener">${esc(s.lead.title)}</a>
             <div class="m">${esc(s.lead.source)}${s.also.length ? ` + ${s.also.length} more outlet${s.also.length > 1 ? 's' : ''}` : ''} · ${esc(fmtShort(s.latest))}</div></div>`).join('')}</div>
         </div>
@@ -71,16 +71,16 @@ export function front(main) {
       <aside class="fp-rail" aria-label="Rook's Read and coming up">
         <div class="fp-blk fp-b-reads">
           <div class="fp-rbanner">
-            <a class="fp-av" href="#/desk/rook"><img src="assets/rook-avatar.webp" width="112" height="112" alt="Rook Calloway, illustrated"></a>
-            <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="#/desk/rook">Rook Calloway</a><br><span class="brand-mark">M<span class="slash">Ø</span>NTAN1</span> AI columnist<br>checked by <a href="#/desk/mercer">Mercer Lang</a></div></div>
+            <a class="fp-av" href="/desk/rook"><img src="assets/rook-avatar.webp" width="112" height="112" alt="Rook Calloway, illustrated"></a>
+            <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="/desk/rook">Rook Calloway</a><br><span class="brand-mark">M<span class="slash">Ø</span>NTAN1</span> AI columnist<br>checked by <a href="/desk/mercer">Mercer Lang</a></div></div>
             <div class="fp-acts"><span class="fut" title="Planned">Podcast</span><a class="fp-rss" href="rook.xml" title="RSS feed of Rook's Read">RSS</a></div>
           </div>
-          <div class="fp-allr"><a href="#/rook">All Reads →</a></div>
+          <div class="fp-allr"><a href="/reads">All Reads →</a></div>
           ${reads.length ? reads.map(readHTML).join('') : '<p class="fp-note">No Reads yet.</p>'}
           <p class="fp-note">Rook is an AI persona; every Read is approved by the editor before it appears. Dashed buttons are planned, not built yet.</p>
         </div>
         <div class="fp-blk fp-b-coming">
-          <div class="fp-sh"><h2>Coming up</h2><a href="#/calendar">Full calendar →</a></div>
+          <div class="fp-sh"><h2>Coming up</h2><a href="/calendar">Full calendar →</a></div>
           <div class="fp-ctl"><label for="fpCounty">Show</label><select id="fpCounty"><option value="All">Everything</option>${counties.map(c => `<option${c === county ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select><span class="fut" title="Planned">+ Follow</span></div>
           <div id="fpComing"></div>
         </div>
@@ -90,14 +90,14 @@ export function front(main) {
 
   <section class="fp-band"><div class="wrap fp-glance">
     <div>
-      <div class="fp-sh"><h2>Projects by status</h2><a href="#/projects">Projects →</a></div>
-      <div class="fp-counts">${STATUS_ORDER.map(k => [k, D.projects.filter(p => p.status === k).length]).filter(x => x[1]).map(([k, n]) => `<a href="#/projects"><b style="color:${statusColor(k)}">${n}</b><span>${esc(STATUS[k].label)}</span></a>`).join('')}</div>
+      <div class="fp-sh"><h2>Projects by status</h2><a href="/projects">Projects →</a></div>
+      <div class="fp-counts">${STATUS_ORDER.map(k => [k, D.projects.filter(p => p.status === k).length]).filter(x => x[1]).map(([k, n]) => `<a href="/projects"><b style="color:${statusColor(k)}">${n}</b><span>${esc(STATUS[k].label)}</span></a>`).join('')}</div>
       <p class="fp-note">Under HB 2014, state-certified sites skip county zoning. ${D.certified.length} projects have been certified.</p>
     </div>
     <div>
-      <div class="fp-sh"><h2>Where each case stands</h2><a href="#/docket">Cases →</a></div>
+      <div class="fp-sh"><h2>Where each case stands</h2><a href="/cases">Cases →</a></div>
       <div class="fp-stack" role="img" aria-label="${STAGES.map(s => stageN(s.id) + ' ' + s.label).join(', ')}">${STAGES.map(s => `<i style="width:${stageN(s.id) / stageTot * 100}%;background:${STAGE_COLOR[s.id]}"></i>`).join('')}</div>
-      <div class="fp-keys">${STAGES.map(s => `<a href="#/docket?stage=${s.id}"><b style="color:${STAGE_COLOR[s.id]}">${stageN(s.id)}</b> ${esc(s.label)}</a>`).join('')}</div>
+      <div class="fp-keys">${STAGES.map(s => `<a href="/cases?stage=${s.id}"><b style="color:${STAGE_COLOR[s.id]}">${stageN(s.id)}</b> ${esc(s.label)}</a>`).join('')}</div>
     </div>
   </div></section>
 
@@ -124,12 +124,12 @@ export function front(main) {
       if (m !== mo) { html += `<div class="fp-mo">${MONTHS[d.getMonth()]} ${d.getFullYear()}</div>`; mo = m; }
       const same = e.date === lastDay; lastDay = e.date;
       const where = [timeRange(e), e.venue, e.county && e.county !== 'Statewide' ? e.county + ' County' : 'Statewide'].filter(Boolean).join(' · ');
-      html += `<a class="fp-ev${n <= 2 ? ' soon' : ''}" href="#/calendar?e=${encodeURIComponent(e.id)}"><div class="d">${same ? '' : `${e.approx ? '~' : ''}${d.getDate()}<small>${n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n < 14 ? 'in ' + n + ' days' : DOW[d.getDay()]}</small>`}</div>
+      html += `<a class="fp-ev${n <= 2 ? ' soon' : ''}" href="/calendar?e=${encodeURIComponent(e.id)}"><div class="d">${same ? '' : `${e.approx ? '~' : ''}${d.getDate()}<small>${n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n < 14 ? 'in ' + n + ' days' : DOW[d.getDay()]}</small>`}</div>
         <div><div class="t"><span class="fp-tag">${esc(TYPE[e.type] || e.type)}</span>${esc(e.title)}${e.flag ? ' <span title="Not fully confirmed">⚠</span>' : ''}</div><div class="w">${esc(where)}</div></div></a>`;
     });
     const c = county === 'All' ? null : D.counties.find(x => x.name === county);
-    if (c) html += c.standing.map(s => `<div class="fp-std"><b>${esc(s.body)}</b>: ${esc(s.rule)}. ${esc(s.where)}</div>`).join('') + `<p class="fp-note"><a href="#/county/${esc(c.slug)}">${esc(county)} County sheet →</a></p>`;
-    if (list.length < all.length) html += `<p class="fp-note"><a href="#/calendar">${all.length - list.length} more dates in the calendar →</a> Pick a county to see everything near you.</p>`;
+    if (c) html += c.standing.map(s => `<div class="fp-std"><b>${esc(s.body)}</b>: ${esc(s.rule)}. ${esc(s.where)}</div>`).join('') + `<p class="fp-note"><a href="/counties/${esc(c.slug)}">${esc(county)} County sheet →</a></p>`;
+    if (list.length < all.length) html += `<p class="fp-note"><a href="/calendar">${all.length - list.length} more dates in the calendar →</a> Pick a county to see everything near you.</p>`;
     if (!list.length && !(c && c.standing.length)) html = '<p class="fp-note">Nothing dated yet for this county.</p>';
     main.querySelector('#fpComing').innerHTML = html;
   }
@@ -156,7 +156,7 @@ export function front(main) {
     const b = ev.target.closest('.fp-play'); if (!b) return;
     if (playing === b) { audio.pause(); b.firstChild.textContent = '▶'; playing = null; return; }
     if (audio) { audio.pause(); if (playing) playing.firstChild.textContent = '▶'; }
-    audio = new Audio(b.dataset.audio); audio.play().catch(() => { location.hash = '#/news'; });
+    audio = new Audio(b.dataset.audio); audio.play().catch(() => { go('/news'); });
     audio.addEventListener('ended', () => { b.firstChild.textContent = '▶'; playing = null; });
     b.firstChild.textContent = '❚❚'; playing = b;
   });
@@ -165,7 +165,7 @@ export function front(main) {
   const ro = new ResizeObserver(() => fitNews());
   ro.observe(main.querySelector('.fp-rail'));
   document.fonts?.ready.then(fitNews);
-  window.addEventListener('hashchange', () => { ro.disconnect(); if (audio) audio.pause(); }, { once: true });
+  window.addEventListener('routechange', () => { ro.disconnect(); if (audio) audio.pause(); }, { once: true });
   return 'West Virginia AI Hub';
 }
 

@@ -86,8 +86,8 @@ function catalystsHTML(c) {
     : x.d.length === 10 && x.d >= D.today ? `<span class="cat-d">${x.approx ? 'About ' : ''}${esc(fmtDate(x.d, { year: x.d.slice(0, 4) !== D.today.slice(0, 4) }))}<small>${esc(daysTxt(x))}</small></span>`
     : x.d.length === 10 ? `<span class="cat-d past">Passed ${esc(fmtDate(x.d))}</span>` : `<span class="cat-d">${esc(fmtDate(x.d))}</span>`;
   return `<section class="cf-sec" id="s-catalysts"><div class="sec-h">Catalysts</div>
-    <p class="dim" style="font-size:13.5px;margin-bottom:8px;max-width:760px">Events and open questions that could change this company's condition or its West Virginia projects, for better or worse. Each has a source. Dated ones also appear on the <a href="#/calendar">calendar</a>.</p>
-    <ul class="cat-list">${[...dated, ...undated].map(x => `<li class="cat">${when(x)}<span>${esc(x.t)} ${vfy(x.verify)} ${srcLink(x.src)}${x.kind === 'docket' ? ` <a class="tag" href="#/docket#dk-${esc(x.dk)}">On the docket</a>` : ''}</span></li>`).join('')}</ul></section>`;
+    <p class="dim" style="font-size:13.5px;margin-bottom:8px;max-width:760px">Events and open questions that could change this company's condition or its West Virginia projects, for better or worse. Each has a source. Dated ones also appear on the <a href="/calendar">calendar</a>.</p>
+    <ul class="cat-list">${[...dated, ...undated].map(x => `<li class="cat">${when(x)}<span>${esc(x.t)} ${vfy(x.verify)} ${srcLink(x.src)}${x.kind === 'docket' ? ` <a class="tag" href="/cases#dk-${esc(x.dk)}">On the docket</a>` : ''}</span></li>`).join('')}</ul></section>`;
 }
 
 function latestFiling(c) { const f = sec(c.id)?.filings?.[0]; return f ? `${esc(f.form)} · ${esc(fmtDate(f.d, { year: false }))}` : ''; }
@@ -101,7 +101,7 @@ function headline(c) {
 
 export function coCard(c) {
   const t = tickerOf(c);
-  return `<a class="co-card" href="#/company/${esc(c.id)}">
+  return `<a class="co-card" href="/companies/${esc(c.id)}">
     <div class="co-top"><span class="co-tk">${esc(t ? (c.listing === 'ipo' ? t + ' · IPO filed' : t) : LISTING[c.listing])}</span>${healthChip(c)}</div>
     <h3>${esc(c.name)}</h3>
     <p>${esc(c.tie.split('. ')[0].replace(/\.$/, ''))}.</p>
@@ -113,7 +113,7 @@ export function coCard(c) {
 
 export const disclaimer = (strong) => `<aside class="money-note">
   <p><b>Analysis for education only. Not investment advice.</b> MØNTAN1 and Rick Thomas are not registered investment advisors. Nothing here is a recommendation to buy, sell, or hold anything. Do your own research, starting with the filings we link.</p>
-  <p class="conflict"><b>Conflict, disclosed:</b> the analysis on this desk is drafted by AI agents that run on Claude, a model made by Anthropic. Anthropic is Monarch's anchor tenant and is profiled here like every other company.${strong ? ' Weigh our Anthropic coverage with that in mind: every figure on its page links to Anthropic\'s own filing so you can check it yourself.' : ''} <a href="#/desk">Who writes this →</a></p>
+  <p class="conflict"><b>Conflict, disclosed:</b> the analysis on this desk is drafted by AI agents that run on Claude, a model made by Anthropic. Anthropic is Monarch's anchor tenant and is profiled here like every other company.${strong ? ' Weigh our Anthropic coverage with that in mind: every figure on its page links to Anthropic\'s own filing so you can check it yourself.' : ''} <a href="/desk">Who writes this →</a></p>
 </aside>`;
 
 // ---------------------------------------------------------------- industry signals
@@ -151,8 +151,8 @@ function comingHTML() {
   const seen = new Set();
   const list = comingCats(D.catalysts || []).filter(x => { const k = x.dk || x.id; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 5);
   if (!list.length) return '';
-  const items = list.map(x => ({ d: x.d, what: x.kind === 'docket' ? x.t : `${x.company}: ${x.t}`, when: fmtDate(x.d) + (x.approx ? ' (approx.)' : ''), href: x.kind === 'docket' ? `#/docket#dk-${x.dk}` : `#/company/${x.cid}`, tone: 'gas', verify: x.verify }));
-  return `<section class="sec" style="padding-bottom:0"><div class="sec-h">Coming up: catalysts <a class="src act" href="#/calendar">Calendar →</a></div><div class="chips">${chipsHTML(items)}</div></section>`;
+  const items = list.map(x => ({ d: x.d, what: x.kind === 'docket' ? x.t : `${x.company}: ${x.t}`, when: fmtDate(x.d) + (x.approx ? ' (approx.)' : ''), href: x.kind === 'docket' ? `/cases#dk-${x.dk}` : `/companies/${x.cid}`, tone: 'gas', verify: x.verify }));
+  return `<section class="sec" style="padding-bottom:0"><div class="sec-h">Coming up: catalysts <a class="src act" href="/calendar">Calendar →</a></div><div class="chips">${chipsHTML(items)}</div></section>`;
 }
 
 // ---------------------------------------------------------------- index
@@ -169,7 +169,7 @@ export function money(main, q) {
       <p class="lede">Will these projects get built, and who carries the cost if they don't? Here is every company and investor tied to West Virginia's data center projects, what their own filings say about their health, and the industry signals that move first.</p>
     </header>
     ${disclaimer(false)}
-    <nav class="pills" style="margin:18px 0 4px" aria-label="Tranches">${T.map(t => `<a class="pill" href="#/money#tr-${t.id}">${esc(t.name)}</a>`).join('')}<a class="pill" href="#/money#latest-filings">Latest filings</a><a class="pill" href="#/money#how">How this works</a></nav>
+    <nav class="pills" style="margin:18px 0 4px" aria-label="Tranches">${T.map(t => `<a class="pill" href="/money#tr-${t.id}">${esc(t.name)}</a>`).join('')}<a class="pill" href="/money#latest-filings">Latest filings</a><a class="pill" href="/money#how">How this works</a></nav>
     ${comingHTML()}
     ${reads.length ? `<section class="sec" style="padding-bottom:0">${readCard(reads[0], { compact: true })}</section>` : ''}
 
@@ -204,7 +204,7 @@ export function money(main, q) {
       <div class="how-grid">
         <div><h4>Where the numbers come from</h4><p>A script (<a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/tools/fetch_filings.py" target="_blank" rel="noopener">fetch_filings.py ↗</a>) reads SEC EDGAR and the Federal Reserve's FRED database every three hours. No AI is involved in that step. Figures are as each company reported them, with a link to the filing. For companies still in IPO registration, the figures are typed from their S-1 and checked by hand.</p></div>
         <div><h4>Health reads</h4><p>${Object.entries(HEALTH).filter(([k]) => ['stable', 'watch', 'stressed'].includes(k)).map(([k, h]) => `<span class="hchip t-${h.tone}"><b>${h.label}</b></span> ${esc(h.def)}`).join('<br>')}<br>A read describes financial condition from filings. It is never a judgment of anyone's motives, and it changes only when the editor approves it.</p></div>
-        <div><h4>Who's on the roster</h4><p>A company joins only with a sourced tie to a West Virginia project, or as a labeled industry indicator. Private companies are listed with what is and isn't public, rather than a guess. <a class="src" href="#/contact?topic=correction">Suggest a correction</a></p></div>
+        <div><h4>Who's on the roster</h4><p>A company joins only with a sourced tie to a West Virginia project, or as a labeled industry indicator. Private companies are listed with what is and isn't public, rather than a guess. <a class="src" href="/contact?topic=correction">Suggest a correction</a></p></div>
       </div>
     </section>
   </div>`;
@@ -216,7 +216,7 @@ function filingRow(f, who) {
   const c = D.coById[f.id];
   const items = (f.items || []).filter(i => ITEMS[i]);
   return `<li class="fil"><time>${esc(fmtDate(f.d, { year: false }))}</time>
-    <span>${who && c ? `<a href="#/company/${esc(c.id)}"><b>${esc(c.name)}</b></a> · ` : ''}<a href="${esc(filingUrl(f.cik, f))}" target="_blank" rel="noopener">${esc(f.form)}</a> <span class="dim">${esc(FORMS[f.form] || '')}${f.period && !f.form.startsWith('8-K') ? ', period ending ' + esc(fmtDate(f.period)) : ''}</span>
+    <span>${who && c ? `<a href="/companies/${esc(c.id)}"><b>${esc(c.name)}</b></a> · ` : ''}<a href="${esc(filingUrl(f.cik, f))}" target="_blank" rel="noopener">${esc(f.form)}</a> <span class="dim">${esc(FORMS[f.form] || '')}${f.period && !f.form.startsWith('8-K') ? ', period ending ' + esc(fmtDate(f.period)) : ''}</span>
     ${items.length ? `<span class="fil-items">${items.map(i => `<span class="${LOUD.has(i) ? 'loud' : ''}">${esc(ITEMS[i])}</span>`).join('')}</span>` : ''}</span></li>`;
 }
 
@@ -229,7 +229,7 @@ function searchHTML(project) {
     <div class="grid-auto" style="margin-top:10px">${got.map(({ s, r }) => `<div class="card srch"><div class="kicker">"${esc(s.q)}"</div>
       <p class="dim" style="margin:4px 0 6px">${plural(r.total, 'filing')}${s.project ? ` · <a href="${D.projLink(s.project)}" style="color:inherit">${esc(D.projName(s.project))}</a>` : ''}</p>
       ${r.hits.length ? `<ul class="fil-list sm">${r.hits.slice(0, 4).map(h => `<li class="fil"><time>${esc(fmtDate(h.d, { year: false }))}</time><span><a href="${esc(filingUrl(h.cik, h))}" target="_blank" rel="noopener">${esc(h.form)}</a> <span class="dim">${esc(h.who[0] || '')}</span></span></li>`).join('')}</ul>` : '<p class="empty">No filings in the past year.</p>'}
-      <a class="src" href="https://www.sec.gov/edgar/search/#/q=${encodeURIComponent('"' + s.q + '"')}" target="_blank" rel="noopener">Search EDGAR ↗</a></div>`).join('')}</div>`;
+      <a class="src" href="https://www.sec.gov/edgar/search//q=${encodeURIComponent('"' + s.q + '"')}" target="_blank" rel="noopener">Search EDGAR ↗</a></div>`).join('')}</div>`;
 }
 
 // ---------------------------------------------------------------- company page
@@ -272,7 +272,7 @@ export function company(main, id) {
   const press = stories({ q: c.name.split(' (')[0].split(' /')[0] }).slice(0, 6);
   const myReads = (D.reads || []).filter(x => (x.companies || []).includes(c.id));
   main.innerHTML = `<div class="wrap">
-    <div class="crumb"><a href="#/money">Money</a> / <a href="#/money#tr-${esc(c.tranche)}">${esc(T.name)}</a> / ${esc(c.name)}</div>
+    <div class="crumb"><a href="/money">Money</a> / <a href="/money#tr-${esc(c.tranche)}">${esc(T.name)}</a> / ${esc(c.name)}</div>
     <header class="cf-head">
       <div>
         <h1>${esc(c.name)}</h1>
@@ -288,9 +288,9 @@ export function company(main, id) {
           <div class="sec-h">The West Virginia tie</div>
           <p class="co-tie">${esc(c.tie)}</p>
           ${srcLinks(c.sources)}
-          ${(c.projects || []).length ? `<div class="rel" style="margin-top:12px">${c.projects.map(p => `<a class="tag" href="${D.projLink(p)}">${esc(D.projName(p))} →</a>`).join('')}${c.node ? `<a class="tag" href="#/people?focus=${esc(c.node)}">Connections web →</a>` : ''}</div>` : ''}
-          ${parent ? `<p class="dim" style="margin-top:10px">Owned by <a href="#/company/${esc(parent.id)}">${esc(parent.name)}</a>.</p>` : ''}
-          ${kids.length ? `<p class="dim" style="margin-top:10px">Owns ${kids.map(k => `<a href="#/company/${esc(k.id)}">${esc(k.name)}</a>`).join(', ')}.</p>` : ''}
+          ${(c.projects || []).length ? `<div class="rel" style="margin-top:12px">${c.projects.map(p => `<a class="tag" href="${D.projLink(p)}">${esc(D.projName(p))} →</a>`).join('')}${c.node ? `<a class="tag" href="/people?focus=${esc(c.node)}">Connections web →</a>` : ''}</div>` : ''}
+          ${parent ? `<p class="dim" style="margin-top:10px">Owned by <a href="/companies/${esc(parent.id)}">${esc(parent.name)}</a>.</p>` : ''}
+          ${kids.length ? `<p class="dim" style="margin-top:10px">Owns ${kids.map(k => `<a href="/companies/${esc(k.id)}">${esc(k.name)}</a>`).join(', ')}.</p>` : ''}
         </section>
         ${c.facts ? `<section class="cf-sec" id="s-facts"><div class="sec-h">From the filing</div><p class="dim" style="font-size:13.5px;margin-bottom:6px">${esc(c.factsAsOf)}</p>
           <dl class="facts">${c.facts.map(f => `<div><dt>${esc(f.k)}</dt><dd>${esc(f.v)}</dd></div>`).join('')}</dl>${srcLinks(c.sources.filter(s => hostIs(s.url, 'sec.gov')))}</section>` : ''}
@@ -299,14 +299,14 @@ export function company(main, id) {
         ${c.risks ? `<section class="cf-sec"><div class="sec-h">Risks the filing names</div><ul class="bul">${c.risks.map(x => `<li>${esc(x)}</li>`).join('')}</ul><p class="dim" style="font-size:12.5px">Paraphrased from the filing's own risk factors; not a complete list.</p></section>` : ''}
         ${catalystsHTML(c)}
         ${myReads.length ? `<section class="cf-sec"><div class="sec-h">Rook's Reads on ${esc(c.name.split(' (')[0])}</div>${myReads.slice(0, 3).map(x => readCard(x, { compact: true })).join('')}</section>` : ''}
-        ${press.length ? `<section class="cf-sec"><div class="sec-h">In the news <a class="src act" href="#/news?q=${encodeURIComponent(c.name.split(' (')[0].split(' /')[0])}">More →</a></div>${press.map(s => storyHTML(s)).join('')}</section>` : ''}
+        ${press.length ? `<section class="cf-sec"><div class="sec-h">In the news <a class="src act" href="/news?q=${encodeURIComponent(c.name.split(' (')[0].split(' /')[0])}">More →</a></div>${press.map(s => storyHTML(s)).join('')}</section>` : ''}
       </div>
       <aside>
         <div class="card side-health"><div class="kicker">Health read</div><p style="margin-top:8px">${healthChip(c)}</p>
           <p class="dim" style="font-size:13.5px;margin-top:8px">${esc(c.health?.why || h.def)}</p>
           ${c.health?.approved ? `<p class="dim mono" style="font-size:11px;margin-top:8px">Approved by the editor ${esc(fmtDate(c.health.approved))}</p>` : ''}
           ${['stable', 'watch', 'stressed'].includes(c.health?.status) ? '<p class="dim" style="font-size:12px;margin-top:8px">Basis: the company\'s own SEC filings (figures and the past year\'s 8-K reports). Not a full review of every filing. Analysis, not investment advice.</p>' : ''}
-          <p style="margin-top:10px"><a class="src" href="#/money#how">How health reads work</a></p></div>
+          <p style="margin-top:10px"><a class="src" href="/money#how">How health reads work</a></p></div>
         ${r?.filings?.length ? `<div class="card" style="margin-top:14px"><div class="kicker">Recent SEC filings</div><ul class="fil-list sm" style="margin-top:8px">${r.filings.slice(0, 8).map(f => filingRow({ ...f, id: c.id, cik: r.cik }, false)).join('')}</ul>
           <div class="srcs"><a class="src" href="${esc(edgarUrl(r.cik))}" target="_blank" rel="noopener">All filings ↗</a></div></div>` : ''}
         ${(c.projects || []).some(p => D.companies.secSearch.some(s => s.project === p)) ? `<div class="side-search">${searchHTML(c.projects.find(p => D.companies.secSearch.some(s => s.project === p)))}</div>` : ''}
@@ -322,5 +322,5 @@ export function company(main, id) {
 export function projectMoney(id) {
   const list = (D.companies?.companies || []).filter(c => (c.projects || []).includes(id));
   if (!list.length) return '';
-  return `<div class="money-strip"><span class="kicker">The money behind it</span>${list.map(c => `<a class="tag" href="#/company/${esc(c.id)}">${esc(c.name)}</a>`).join('')}</div>`;
+  return `<div class="money-strip"><span class="kicker">The money behind it</span>${list.map(c => `<a class="tag" href="/companies/${esc(c.id)}">${esc(c.name)}</a>`).join('')}</div>`;
 }

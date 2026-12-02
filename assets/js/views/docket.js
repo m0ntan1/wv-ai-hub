@@ -28,5 +28,5 @@ export function docket(main, q) {
   render(body);
   const stage = q.get('stage');
   if (stage) setTimeout(() => main.querySelector('#stage-' + stage)?.scrollIntoView({ block: 'start' }), 50);
-  return 'Docket';
+  return 'Cases';
 }

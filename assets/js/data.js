@@ -35,7 +35,7 @@ function derive() {
   D.lineById = Object.fromEntries(D.lines.map(l => [l.id, l]));
   D.extraNames = { marl: 'MARL 500 kV line', valleylink: 'Valley Link 765 kV line', hb2014: 'Statewide / HB 2014' };
   D.projName = id => D.byId[id]?.short || D.extraNames[id] || id;
-  D.projLink = id => D.byId[id] ? '#/project/' + id : id === 'marl' || id === 'valleylink' ? '#/map' : '#/docket';
+  D.projLink = id => D.byId[id] ? '/projects/' + id : id === 'marl' || id === 'valleylink' ? '/map' : '/cases';
 
   // Events: past/upcoming relative to the viewer's date.
   D.isPast = e => !e.tbd && (e.end || e.date) < T;

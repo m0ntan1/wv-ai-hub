@@ -25,7 +25,7 @@ export function project(main, id) {
   const tabs = [['overview', 'Overview'], ['timeline', 'Timeline', p.timeline.length], ['cases', 'Permits & cases', docket.length], ['people', 'People', people.length + edges.length], ['take-part', 'Take part', upcoming.length + standing.length], ...(press.length ? [['news', 'In the news', press.length]] : []), ['receipts', 'Receipts', p.sources.length]];
 
   main.innerHTML = `<div class="wrap">
-    <div class="crumb"><a href="#/projects">Projects</a> / ${p.counties.map(c => `<a href="${countyHref(c)}">${esc(c)} County</a>`).join(' · ')} / ${esc(p.short)}</div>
+    <div class="crumb"><a href="/projects">Projects</a> / ${p.counties.map(c => `<a href="${countyHref(c)}">${esc(c)} County</a>`).join(' · ')} / ${esc(p.short)}</div>
     <header class="cf-head">
       <div>
         <h1>${esc(p.name)}</h1>
@@ -52,12 +52,12 @@ export function project(main, id) {
         </section>
 
         <section class="cf-sec" id="s-cases">
-          <div class="sec-h">Permits &amp; cases <a class="src act" href="#/docket">Full docket →</a></div>
+          <div class="sec-h">Permits &amp; cases <a class="src act" href="/cases">Full docket →</a></div>
           ${docket.length ? `<div class="grid-auto">${docket.map(k => docketCard(k)).join('')}</div>` : '<p class="empty">No court, PSC, or permit case is tracked for this project yet.</p>'}
         </section>
 
         <section class="cf-sec" id="s-people">
-          <div class="sec-h">People &amp; connections <a class="src act" href="#/people${nodeIds[0] ? '?focus=' + nodeIds[0] : ''}">See the web →</a></div>
+          <div class="sec-h">People &amp; connections <a class="src act" href="/people${nodeIds[0] ? '?focus=' + nodeIds[0] : ''}">See the web →</a></div>
           ${edges.length ? `<ul class="src-list">${edges.map(e => { const a = D.net.byId[e.a], b = D.net.byId[e.b]; return `<li><span><b>${esc(a.label)}</b> <span class="dim">${esc(e.label)}</span> <b>${esc(b.label)}</b>${e.note ? ` <span class="dim">· ${esc(e.note)}</span>` : ''}</span>${srcLink({ label: hostOf(e.src), url: e.src })}</li>`; }).join('')}</ul>` : ''}
           ${people.length ? `<ul class="src-list" style="margin-top:12px">${people.map(x => `<li><span><b>${esc(x.name)}</b> <span class="dim">${x.role}</span></span><span>${x.sources.slice(0, 1).map(s => srcLink(s)).join('')}</span></li>`).join('')}</ul>` : ''}
           ${!edges.length && !people.length ? '<p class="empty">No named people are linked to this project yet.</p>' : ''}
@@ -71,7 +71,7 @@ export function project(main, id) {
         </section>
 
         ${press.length ? `<section class="cf-sec" id="s-news">
-          <div class="sec-h">In the news <a class="src act" href="#/news?project=${id}">All ${press.length} →</a></div>
+          <div class="sec-h">In the news <a class="src act" href="/news?project=${id}">All ${press.length} →</a></div>
           <div class="news-list">${press.slice(0, 6).map(s => storyHTML(s, { tags: false })).join('')}</div>
           <p class="dim" style="font-size:12.5px;margin-top:8px">Headlines are each outlet's own words, not checked by us.</p>
         </section>` : ''}
@@ -79,10 +79,10 @@ export function project(main, id) {
         <section class="cf-sec" id="s-receipts">
           <div class="sec-h">Receipts · checked ${esc(fmtDate(p.checked))}</div>
           <ul class="src-list">${p.sources.map(s => `<li><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)} ↗</a><span class="mono dim" style="font-size:11px">${esc(hostOf(s.url))}</span></li>`).join('')}</ul>
-          <p class="dim" style="font-size:13px;margin-top:10px">${rc ? (rc.status === 'ok' ? '<span class="ok">✓ VERIFIED</span> On ' + esc(fmtDate(p.checked)) + ', the key facts on this page were found in the linked sources.' : rc.status === 'verify' ? vfy(rc.note) + ' ' + esc(rc.note) : '') : ''} <a class="src" href="#/receipts">How we check →</a> · <a class="src" href="#/contact?topic=correction&about=${encodeURIComponent(p.name)}">Report an error</a></p>
+          <p class="dim" style="font-size:13px;margin-top:10px">${rc ? (rc.status === 'ok' ? '<span class="ok">✓ VERIFIED</span> On ' + esc(fmtDate(p.checked)) + ', the key facts on this page were found in the linked sources.' : rc.status === 'verify' ? vfy(rc.note) + ' ' + esc(rc.note) : '') : ''} <a class="src" href="/receipts">How we check →</a> · <a class="src" href="/contact?topic=correction&about=${encodeURIComponent(p.name)}">Report an error</a></p>
         </section>
 
-        <nav class="pager"><a href="#/project/${prev.id}"><span>← Previous</span>${esc(prev.short)}</a><a href="#/project/${next.id}" style="text-align:right"><span>Next →</span>${esc(next.short)}</a></nav>
+        <nav class="pager"><a href="/projects/${prev.id}"><span>← Previous</span>${esc(prev.short)}</a><a href="/projects/${next.id}" style="text-align:right"><span>Next →</span>${esc(next.short)}</a></nav>
       </div>
 
       <aside>
