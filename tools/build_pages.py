@@ -72,7 +72,7 @@ def set_meta(doc, attr, key, value):
 
 pages = []  # (path, lastmod) for the sitemap
 
-def page(path, title, desc, body, lastmod=UPDATED, ld=None, crumbs=None, robots=None, files=None):
+def page(path, title, desc, body, lastmod=UPDATED, ld=None, crumbs=None, robots=None, files=None, follow=None):
     """path like '/projects/monarch'. files: output files relative to OUT (default: path + '.html')."""
     # The site name goes on the end only when it fits Google's ~60-character title width.
     full_title = title if 'WV AI Hub' in title or len(title) + 12 > 60 else f'{title} | WV AI Hub'
@@ -88,6 +88,9 @@ def page(path, title, desc, body, lastmod=UPDATED, ld=None, crumbs=None, robots=
     d = set_meta(d, 'name', 'twitter:description', desc)
     if path != '/': d = set_meta(d, 'property', 'og:type', 'article' if ld and ld.get('@type') == 'NewsArticle' else 'website')
     if robots: d = set_meta(d, 'name', 'robots', robots)
+    if follow:  # (name, 'counties/mason'): this page's own RSS and calendar feeds (tools/build_follow.py)
+        d = d.replace('</head>', f'<link rel="alternate" type="application/rss+xml" title="{esc(follow[0])} · WV AI Hub" href="/feeds/{follow[1]}.xml">\n'
+                      f'<link rel="alternate" type="text/calendar" title="{esc(follow[0])} calendar" href="/feeds/{follow[1]}.ics">\n</head>', 1)
     graph = []
     if crumbs:
         graph.append({'@type': 'BreadcrumbList', 'itemListElement': [
@@ -162,7 +165,8 @@ for p in projects:
                     'addressLocality': p['place'].split('·')[-1].strip()},
                     **({'geo': {'@type': 'GeoCoordinates', 'latitude': p['lat'], 'longitude': p['lng']}} if p.get('lat') else {})}}
     page(f'/projects/{p["id"]}', f'{p["name"]} ({p["counties"][0]} County)' if p.get('counties') else p['name'], desc, body,
-         p.get('checked'), ld, [('Home', '/'), ('Projects', '/projects'), (p['name'], f'/projects/{p["id"]}')])
+         p.get('checked'), ld, [('Home', '/'), ('Projects', '/projects'), (p['name'], f'/projects/{p["id"]}')],
+         follow=(p['name'], f'projects/{p["id"]}'))
 
 proj_body = '<h1>Projects</h1>\n' + ul([a(f'/projects/{p["id"]}', p['name']) + f': {esc(p["place"])}, {esc(STATUS.get(p["status"], ""))}' for p in projects])
 page('/projects', 'Data center and power projects in West Virginia',
@@ -184,7 +188,8 @@ for c in sorted(counties.values(), key=lambda c: c['name']):
     lm = max([p.get('checked') or '' for p in ps] + [UPDATED if ev else ''])
     page(f'/counties/{c["slug"]}', f'{c["name"]} County: data centers and hearings', desc, body, lm or UPDATED,
          {'@type': 'WebPage', 'name': f'{c["name"]} County', 'about': {'@type': 'AdministrativeArea', 'name': f'{c["name"]} County, West Virginia'}},
-         [('Home', '/'), ('Counties', '/counties'), (f'{c["name"]} County', f'/counties/{c["slug"]}')])
+         [('Home', '/'), ('Counties', '/counties'), (f'{c["name"]} County', f'/counties/{c["slug"]}')],
+         follow=(f'{c["name"]} County', f'counties/{c["slug"]}'))
 page('/counties', 'County sheets: what is proposed near you',
      clip(f"{len(counties)} West Virginia counties with a data center, power plant or power line: what's proposed, who decides and when the public can speak.", 155),
      '<h1>Counties</h1>\n' + ul([a(f'/counties/{c["slug"]}', c['name'] + ' County') for c in sorted(counties.values(), key=lambda c: c['name'])]),

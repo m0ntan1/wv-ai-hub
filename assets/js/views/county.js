@@ -1,7 +1,7 @@
 import { D } from '../data.js';
 import { esc, plainText, fmtDate, timeRange, plural, srcLink, vfy, toDate, ymd } from '../lib.js';
 import { mountMap } from '../map.js';
-import { statusStamp } from '../parts.js';
+import { statusStamp, followBox } from '../parts.js';
 
 export function counties(main) {
   main.innerHTML = `<div class="wrap">
@@ -46,6 +46,7 @@ export function county(main, slugName) {
     <div class="crumb"><a href="/counties">Counties</a> / ${esc(c.name)}</div>
     <div class="sheet-tools no-print">
       <button type="button" class="btn pri" id="printBtn">⎙ Print this sheet</button>
+      <a class="btn" href="#follow">+ Follow this county</a>
       <span class="dim" style="font-size:13px">Prints on one letter-size page in the light newsprint style.</span>
     </div>
     <div class="print-hint no-print" id="printHint" role="status" hidden>
@@ -86,7 +87,7 @@ export function county(main, slugName) {
       </div>
       <div class="sh-foot"><span>WV AI Hub · Montani Semper Liberi</span><span>Curated by MØNTAN1.com</span></div>
     </article>
-    <section class="sec no-print"><div id="ctyLoc" style="max-width:520px"></div></section>
+    <section class="sec no-print cty-follow">${followBox('counties', c.slug, c.name + ' County')}<div id="ctyLoc"></div></section>
   </div>`;
   // window.print() does nothing in some phone browsers (in-app browsers, some iPhone browsers) and gives no error.
   // The browser fires "beforeprint" when a print dialog really opens, so if it does not fire, say what to do instead.

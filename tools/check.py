@@ -358,6 +358,25 @@ with _tf.TemporaryDirectory() as _tmp:
         for _loc in _re.findall(r'<loc>https://wvaihub\.com(/[^<]*)</loc>', _sm):
             if _loc != '/' and not (_out / (_loc.strip('/') + '.html')).exists(): err(f'sitemap lists {_loc} but no page was built for it')
         print(f'pages: {len(_titles)} built, {len(_re.findall("<loc>", _sm))} in the sitemap')
+        # PR 5: every county and project page has its Follow feeds, and each one reads back.
+        import xml.etree.ElementTree as _ET
+        _r = _sp.run([sys.executable, '-I', str(_root / 'tools' / 'build_follow.py'), '--out', _tmp], capture_output=True, text=True)
+        if _r.returncode: err('build_follow.py failed: ' + (_r.stderr.strip().splitlines() or ['?'])[-1])
+        else:
+            _nf = 0
+            for _kind in ('counties', 'projects'):
+                for _f in sorted((_out / _kind).glob('*.html')):
+                    if _f.name == 'index.html': continue
+                    _base = _out / 'feeds' / _kind / _f.stem
+                    _ics, _xml = _base.with_suffix('.ics'), _base.with_suffix('.xml')
+                    if not _ics.exists() or not _xml.exists(): err(f'{_kind}/{_f.stem}: Follow feed missing (feeds/{_kind}/{_f.stem}.ics or .xml)'); continue
+                    _c = _ics.read_text()
+                    if not (_c.startswith('BEGIN:VCALENDAR') and _c.rstrip().endswith('END:VCALENDAR') and _c.count('BEGIN:VEVENT') == _c.count('END:VEVENT')):
+                        err(f'feeds/{_kind}/{_f.stem}.ics is not a well-formed calendar')
+                    try: _ET.parse(_xml)
+                    except _ET.ParseError as _e: err(f'feeds/{_kind}/{_f.stem}.xml does not parse: {_e}')
+                    _nf += 1
+            print(f'follow feeds: {_nf} county and project pages, each with a calendar and an RSS feed')
 
 # ---------------------------------------------------------------- optional link check
 if a.links:

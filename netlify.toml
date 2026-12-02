@@ -1,6 +1,7 @@
 # The site is static and served from the repository root. The build step writes
 # data/stamp.json (time of the last data change) for the "Data updated" line on the front page,
-# then one HTML file per page (tools/build_pages.py) so search engines and share previews see real pages.
+# then one HTML file per page (tools/build_pages.py) so search engines and share previews see real pages,
+# then a calendar and RSS feed per county and project (tools/build_follow.py) for the Follow buttons.
 [build]
   publish = "."
-  command = "python3 -I tools/stamp.py && python3 -I tools/build_pages.py"
+  command = "python3 -I tools/stamp.py && python3 -I tools/build_pages.py && python3 -I tools/build_follow.py"

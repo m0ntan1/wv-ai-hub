@@ -42,3 +42,6 @@ data/stamp.json
 /companies/
 /reads/
 /desk/
+
+# Written at deploy time by tools/build_follow.py (a calendar and RSS feed per county and project)
+/feeds/
