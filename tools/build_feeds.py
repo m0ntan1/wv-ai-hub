@@ -14,6 +14,8 @@ import json, re, sys, datetime, pathlib
 from xml.sax.saxutils import escape
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / 'tools'))  # -I leaves the script's folder off the path
+from feedlib import vevent, vcalendar, rss_text, rfc822
 DATA = ROOT / 'data'
 load = lambda n: json.loads((DATA / f'{n}.json').read_text())
 meta, events, desk, projects, lines, standing = load('meta'), load('events'), load('desk'), load('projects'), load('lines'), load('standing')
@@ -21,18 +23,6 @@ SITE = meta['site'].rstrip('/')
 slug = lambda s: re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
 # ---------------------------------------------------------------- calendar.ics
-VTZ = ['BEGIN:VTIMEZONE', 'TZID:America/New_York', 'BEGIN:DAYLIGHT', 'TZOFFSETFROM:-0500', 'TZOFFSETTO:-0400', 'TZNAME:EDT', 'DTSTART:19700308T020000',
-       'RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU', 'END:DAYLIGHT', 'BEGIN:STANDARD', 'TZOFFSETFROM:-0400', 'TZOFFSETTO:-0500', 'TZNAME:EST',
-       'DTSTART:19701101T020000', 'RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU', 'END:STANDARD', 'END:VTIMEZONE']
-def ics_esc(s): return str(s).replace('\\', '\\\\').replace(';', '\\;').replace(',', '\\,').replace('\n', '\\n')
-def fold(line):
-    out = []
-    while len(line.encode()) > 74:
-        cut = 74
-        while len(line[:cut].encode()) > 74: cut -= 1
-        out.append(line[:cut]); line = ' ' + line[cut:]
-    out.append(line)
-    return '\r\n'.join(out)
 stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 # Money Desk catalysts with a firm date go on the calendar too (same ids the site uses: cat-<company>-<index>).
 companies = load('companies') if (DATA / 'companies.json').exists() else {'companies': []}
@@ -40,31 +30,8 @@ catalyst_events = [{'id': f"cat-{c['id']}-{i}", 'title': f"{c['name']}: {x['t']}
                     'desc': 'A Money Desk catalyst: an event that could change this company\'s condition or a West Virginia project, for better or worse.',
                     'flag': x.get('verify'), 'sources': [x['src']], 'link': f"/companies/{c['id']}"}
                    for c in companies['companies'] for i, x in enumerate(c.get('catalysts', [])) if len(x.get('d') or '') == 10]
-vevents = []
-for e in events + catalyst_events:
-    if not e.get('date') or e.get('tbd') or e.get('approx'):
-        continue
-    d = e['date'].replace('-', '')
-    L = ['BEGIN:VEVENT', f"UID:{e['id']}@wvaihub.com", f'DTSTAMP:{stamp}']
-    if e.get('start'):
-        end_t = e.get('endt') or f"{min(int(e['start'][:2]) + 2, 23):02d}:{e['start'][3:]}"
-        L += [f"DTSTART;TZID=America/New_York:{d}T{e['start'].replace(':', '')}00",
-              f"DTEND;TZID=America/New_York:{(e.get('end') or e['date']).replace('-', '')}T{end_t.replace(':', '')}00"]
-    else:
-        end = datetime.date.fromisoformat(e.get('end') or e['date']) + datetime.timedelta(days=1)
-        L += [f'DTSTART;VALUE=DATE:{d}', f"DTEND;VALUE=DATE:{end.strftime('%Y%m%d')}"]
-    L.append('SUMMARY:' + ics_esc(e['title']))
-    loc = ', '.join(x for x in [e.get('venue'), e.get('address'), e.get('virtual')] if x)
-    if loc: L.append('LOCATION:' + ics_esc(loc))
-    desc = '\n'.join(x for x in [e.get('desc'), e.get('how') and 'How to take part: ' + e['how'], e.get('flag') and 'Note: ' + e['flag'],
-                                 *[f"{s['label']}: {s['url']}" for s in e.get('sources', [])], f"Via WV AI Hub: {SITE}/calendar?e={e['id']}"] if x)
-    L.append('DESCRIPTION:' + ics_esc(desc))
-    if e.get('sources'): L.append('URL:' + e['sources'][0]['url'])
-    L.append('END:VEVENT')
-    vevents.append('\r\n'.join(fold(x) for x in L))
-ics = '\r\n'.join(['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//WV AI Hub//Calendar//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
-                   'X-WR-CALNAME:WV AI Hub', 'X-WR-CALDESC:Hearings\\, meetings\\, deadlines\\, and protests in West Virginia\'s data center and grid fights.',
-                   'X-WR-TIMEZONE:America/New_York', 'REFRESH-INTERVAL;VALUE=DURATION:PT12H', 'X-PUBLISHED-TTL:PT12H', *VTZ, *vevents, 'END:VCALENDAR']) + '\r\n'
+vevents = [vevent(e, stamp, SITE) for e in events + catalyst_events if not (not e.get('date') or e.get('tbd') or e.get('approx'))]
+ics = vcalendar('WV AI Hub', "Hearings, meetings, deadlines, and protests in West Virginia's data center and grid fights.", vevents)
 (ROOT / 'calendar.ics').write_text(ics, newline='')
 print(f'calendar.ics: {len(vevents)} events')
 
@@ -82,21 +49,8 @@ feed = {'version': 'https://jsonfeed.org/version/1.1', 'title': 'WV AI Hub: on t
 print(f'feed.json: {len(items)} items')
 
 # ---------------------------------------------------------------- RSS 2.0: desk log (feed.xml) and Rook's Read (rook.xml)
-from email.utils import format_datetime
-def rfc822(d):
-    y, m, dd = (d.split('-') + ['01', '01'])[:3]
-    return format_datetime(datetime.datetime(int(y), int(m), int(dd), 12, tzinfo=datetime.timezone(datetime.timedelta(hours=-5))))
 def rss(path, title, desc, link, entries):
-    out = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">', '<channel>',
-           f'<title>{escape(title)}</title>', f'<link>{escape(link)}</link>', f'<description>{escape(desc)}</description>', '<language>en-us</language>',
-           f'<atom:link href="{escape(SITE + "/" + path)}" rel="self" type="application/rss+xml"/>']
-    if entries: out.append(f'<lastBuildDate>{entries[0]["date"]}</lastBuildDate>')
-    for e in entries:
-        out += ['<item>', f'<title>{escape(e["title"])}</title>', f'<link>{escape(e["link"])}</link>',
-                f'<guid isPermaLink="false">{escape(e["guid"])}</guid>', f'<pubDate>{e["date"]}</pubDate>',
-                f'<description>{escape(e["desc"])}</description>', '</item>']
-    out += ['</channel>', '</rss>']
-    (ROOT / path).write_text('\n'.join(out) + '\n')
+    (ROOT / path).write_text(rss_text(SITE + '/' + path, title, desc, link, entries))
     print(f'{path}: {len(entries)} items')
 
 rss('feed.xml', 'WV AI Hub: on the desk', "Dated, sourced updates on West Virginia's data center and AI power projects.", SITE + '/',

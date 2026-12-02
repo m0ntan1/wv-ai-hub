@@ -1,7 +1,7 @@
 import { D } from '../data.js';
 import { esc, fmtDate, STATUS, stamp, vfy, srcLink, srcLinks, rx, countyHref, plural, icsDownload, hostOf } from '../lib.js';
 import { mountMap } from '../map.js';
-import { docketCard, eventRow, standingCard, wireIcs, statusStamp } from '../parts.js';
+import { docketCard, eventRow, standingCard, wireIcs, statusStamp, followBox } from '../parts.js';
 import { stories, storyHTML } from './news.js';
 import { projectMoney } from './money.js';
 
@@ -92,6 +92,7 @@ export function project(main, id) {
           ${standing[0] ? `<p style="margin-top:8px"><b>${esc(standing[0].body)}:</b> ${esc(standing[0].rule)}. ${esc(standing[0].where)}.</p>` : ''}
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">${upcoming[0] && upcoming[0].date && !upcoming[0].approx ? `<button type="button" class="btn pri" data-ics="${esc(upcoming[0].id)}">+ Add to calendar</button>` : ''}${p.counties.map(c => `<a class="btn" href="${countyHref(c)}">⎙ ${esc(c)} sheet</a>`).join('')}</div>
         </div>
+        ${followBox('projects', p.id, p.short || p.name)}
         <div class="side-box"><h4>Where</h4><div id="locator"></div><p style="font-size:12.5px;margin-top:6px">${esc(p.place)}. Marker is approximate.</p></div>
         ${(p.redactions || []).map(r => `<div class="np-note"><b>Not public: ${esc(r.label)}</b>${esc(r.why)} ${srcLink({ label: 'source', url: r.src })}</div>`).join('')}
         <div class="side-box"><h4>Status history</h4>${p.history.map(h => `<p style="margin-top:6px"><span class="mono" style="font-size:11px;color:var(--fg-3)">${esc(fmtDate(h.d).toUpperCase())}</span><br>${esc(STATUS[h.status].label)}: ${esc(h.t)}</p>`).join('')}</div>

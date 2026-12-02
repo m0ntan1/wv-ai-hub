@@ -891,3 +891,10 @@ a.staff:hover { border-color: var(--fg-3); border-top-color: var(--who); }
 .ab-list, .ab-rules { padding-left: 18px; display: grid; gap: 9px; font-size: 14.5px; line-height: 1.5; }
 .ab-small { font-size: 13.5px; color: var(--fg-2); margin: 10px 0; }
 @media (max-width: 900px) { .ab-grid { grid-template-columns: 1fr; gap: 8px; } }
+
+/* Follow box on county and project pages (feeds from tools/build_follow.py) */
+.follow p { font-size: 14px; color: var(--fg-2); margin: 0 0 10px; }
+.follow-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.follow .follow-note { font-size: 12.5px; color: var(--fg-3); margin: 10px 0 0; }
+.cty-follow { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 16px; align-items: start; }
+@media (max-width: 760px) { .cty-follow { grid-template-columns: 1fr; } }

@@ -118,3 +118,20 @@ export function projectCard(p) {
 }
 export const statusStamp = (p, big) => stamp(STATUS[p.status].label, STATUS[p.status].tone === 'dim' ? 'dim' : STATUS[p.status].tone, big);
 export { rx };
+
+// "Follow" box for a county or project page. The files under /feeds/ are written at deploy by tools/build_follow.py.
+// kind: 'counties' | 'projects'; key: county slug or project id. Links use this site's own host so deploy previews work too.
+export function followBox(kind, key, name) {
+  const ics = `${location.host}/feeds/${kind}/${key}.ics`;
+  const gcal = 'https://calendar.google.com/calendar/r?cid=' + encodeURIComponent('webcal://' + ics);
+  return `<div class="side-box follow" id="follow">
+    <h4>Follow ${esc(name)}</h4>
+    <p>Get new hearings and deadlines for ${esc(name)} in your own calendar as we add them. No sign-up, and we never see who follows.</p>
+    <div class="follow-acts">
+      <a class="btn pri" href="webcal://${esc(ics)}">Add to my calendar</a>
+      <a class="btn" href="${esc(gcal)}" target="_blank" rel="noopener">Google Calendar</a>
+      <a class="btn" href="/feeds/${esc(kind)}/${esc(key)}.xml" type="application/rss+xml">RSS</a>
+    </div>
+    <p class="follow-note">Calendars check for new dates about twice a day; Google Calendar can take up to a day. RSS lists the latest updates for feed readers.</p>
+  </div>`;
+}
