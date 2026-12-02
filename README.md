@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/readme-banner.png" alt="WV-AI-HUB: Mountain State AI Watch" width="100%">
+  <img src="assets/readme-banner.png" alt="WV AI Hub: West Virginia citizen journalism" width="100%">
 </p>
 
 # WV-AI-HUB
 
-> **West Virginia AI Watch.** Mapping AI across the Mountain State: every data center and AI power project, the PSC filings, DEP permits, lawsuits, hearings, protests, and town halls around them, and the people and companies involved. Plus twelve AI innovation hubs. Open source, fork-friendly, and built to be adapted for any state, county, school, or community.
+> **West Virginia citizen journalism: the tech and power buildout, with receipts.** Mapping AI across the Mountain State: every data center and AI power project, the PSC filings, DEP permits, lawsuits, hearings, protests, and town halls around them, and the people and companies involved. Plus twelve AI innovation hubs. Open source, fork-friendly, and built to be adapted for any state, county, school, or community.
 
 **🌐 Live: [wvaihub.com](https://wvaihub.com)** &nbsp;·&nbsp; Curated by [MØNTAN1.com](https://montaniai.com).
 
