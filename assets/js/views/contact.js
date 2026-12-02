@@ -11,7 +11,7 @@ export function contact(main, q) {
     <header style="padding-top:28px">
       <div class="kicker">Contact</div>
       <h1 class="page-h">Get in <em>touch</em></h1>
-      <p class="lede">Questions, tips, and corrections are all welcome. A tip about a hearing, a filing, or a new project is the most useful thing you can send. Corrections are checked against sources and noted publicly.</p>
+      <p class="lede">Questions, tips, and corrections are all welcome. A tip about a hearing, a filing, or a new project is the most useful thing you can send. Corrections are checked against sources and listed on the <a href="/receipts#corrections">Receipts page</a>.</p>
     </header>
     <section class="sec">
       <form class="cform" name="contact" method="POST" netlify-honeypot="bot-field" novalidate>
@@ -29,7 +29,11 @@ export function contact(main, q) {
           <input type="email" name="email" autocomplete="email" maxlength="200">
         </label>
         <div class="cform-actions"><button type="submit" class="btn pri">Send message</button><span class="cform-status" role="status" aria-live="polite"></span></div>
-        <p class="dim" style="font-size:13px;margin-top:14px">Messages go privately to the site's editor through Netlify Forms. Nothing you send is published, and contact details are never shown on the site.</p>
+        <div class="side-box nt-protect">
+          <h4>We protect our sources</h4>
+          <p><b>We will not reveal who sent a tip, and the editor will contest any demand to.</b> Your name and email are optional; leave them out if you'd rather stay anonymous.</p>
+          <p>Messages go privately to the editor through Netlify Forms. Nothing you send is published, and contact details are never shown on the site. Netlify logs technical data with each message, such as your IP address. Once a tip has been read and acted on, we delete the submission and its email copy, so there is little to hand over.</p>
+        </div>
       </form>
     </section>
   </div>`;

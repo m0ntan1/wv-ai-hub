@@ -134,6 +134,13 @@
   <textarea name="message"></textarea>
   <input type="email" name="email">
 </form>
+<form name="waitlist" netlify netlify-honeypot="bot-field" hidden>
+  <input type="hidden" name="form-name" value="waitlist">
+  <input name="bot-field">
+  <input type="checkbox" name="want" value="reads"><input type="checkbox" name="want" value="money"><input type="checkbox" name="want" value="longread"><input type="checkbox" name="want" value="counties"><input type="checkbox" name="want" value="projects"><input type="checkbox" name="want" value="events">
+  <input type="text" name="counties">
+  <input type="email" name="email">
+</form>
 
 <nav class="tabbar" aria-label="Quick">
   <a href="/" data-nav=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10l8-6 8 6v10H4z"/></svg>Home</a>

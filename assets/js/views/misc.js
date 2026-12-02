@@ -52,8 +52,10 @@ export function receipts(main, q) {
       <div><b style="color:var(--signal)">${S.verify || 0}</b><span>shown with ⚠ Verify and the reason</span></div>
       <div><b>${S.gap || 0}</b><span>unresolved gaps</span></div>
     </div>
-    <p class="dim" style="font-size:14px">Full method, corrections, and every check: <a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/${esc(R.log)}" target="_blank" rel="noopener">verification log ↗</a> · How the site stays current: <a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/docs/update-plan.md" target="_blank" rel="noopener">update plan ↗</a> · Turn on <b>Receipts mode</b> in the header to see sources inline across the site. Spot an error? <a class="src" href="/contact?topic=correction">Send a correction</a>.</p>
+    <p class="dim" style="font-size:14px">Full method and every check: <a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/${esc(R.log)}" target="_blank" rel="noopener">verification log ↗</a> · How the site stays current: <a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/docs/update-plan.md" target="_blank" rel="noopener">update plan ↗</a> · Turn on <b>Receipts mode</b> in the header to see sources inline across the site. Spot an error? <a class="src" href="/contact?topic=correction">Send a correction</a>. Fixes are listed under <a class="src" href="#corrections">Corrections</a>.</p>
+    ${correctionsHTML(R.log)}
     <section class="sec">
+      <div class="sec-h">Every item, checked</div>
       <div class="cx-toolbar" style="margin-top:0">
         <input class="rc-search" id="rcQ" type="search" placeholder="Search items or sources" aria-label="Search receipts">
         <label>Status <select id="rcS"><option value="all">All</option>${Object.keys(LBL).filter(k => S[k]).map(k => `<option value="${k}"${q.get('status') === k ? ' selected' : ''}>${LBL[k]}</option>`).join('')}</select></label>
@@ -74,7 +76,21 @@ export function receipts(main, q) {
   };
   ['rcQ', 'rcS', 'rcSec'].forEach(id => main.querySelector('#' + id).addEventListener('input', render));
   render();
+  // The page draws after the data loads, so a direct link to #corrections needs a nudge.
+  if (location.hash === '#corrections') requestAnimationFrame(() => main.querySelector('#corrections')?.scrollIntoView());
   return 'Receipts';
+}
+
+// Public corrections list (data/corrections.json), newest first. Each row: date, what changed, where it lives, and the log entry.
+function correctionsHTML(fallbackLog) {
+  const C = D.corrections || { items: [] }, log = C.log || fallbackLog;
+  const items = (C.items || []).slice().sort((a, b) => a.d < b.d ? 1 : -1);
+  const logUrl = a => `https://github.com/m0ntan1/WV-AI-HUB/blob/main/${esc(log)}${a ? '#' + esc(a) : ''}`;
+  return `<section class="sec" id="corrections">
+      <div class="sec-h">Corrections</div>
+      <p class="dim" style="font-size:14px;max-width:760px">When we get something wrong, we fix it on the page and list it here: the date, what was wrong, and what it says now. Who reported an error is never shown.</p>
+      ${items.length ? `<ul class="cr-list">${items.map(c => `<li><span class="mono cr-d">${esc(fmtDate(c.d))}</span><div>${esc(c.what)}<div class="cr-links">${c.link ? `<a href="${esc(c.link)}">See the page</a>` : ''}${c.log ? `<a class="src" href="${logUrl(c.log)}" target="_blank" rel="noopener">Details in the log ↗</a>` : ''}</div></div></li>`).join('')}</ul>` : '<p class="dim">No corrections yet.</p>'}
+    </section>`;
 }
 
 export function notFound(main) {
