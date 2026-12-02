@@ -68,7 +68,8 @@ All dates are `YYYY-MM-DD`, or `YYYY-MM` / `YYYY` when only the month or year is
 | Field | Notes |
 |---|---|
 | `id`, `short`, `name` | `id` is used in URLs (`#/project/monarch`) and every cross-reference |
-| `status` | `construction` · `certified` · `contested` · `proposed` · `rumored` · `grid` (editorial; see the update plan) |
+| `status` | `construction` · `certified` · `contested` · `proposed` · `rumored` · `grid` · `operating` (editorial; `operating` is existing compute such as federal data centers and running bitcoin mines, shown with a small muted marker; see the update plan) |
+| `kind` | Optional. `bitcoin` marks a bitcoin mine (small ₿ on the map) |
 | `place`, `counties[]` | Display place, and county names exactly as in `geo.json` |
 | `lat`, `lng` | Town or road level. The checker confirms the point falls in a listed county |
 | `developer`, `facts[]` | Facts are `{k, v}` with optional `verify` (a reason; shows ⚠ Verify) |
