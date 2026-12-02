@@ -26,14 +26,14 @@ export function front(main) {
     <div class="rule2"></div>
 
     <section class="sec" style="padding-top:18px">
-      <div class="sec-h">Next times you can show up <a class="src act" href="calendar.ics">Subscribe to every date (.ics)</a></div>
+      <div class="sec-h">Next chances to attend or comment <a class="src act" href="calendar.ics">Subscribe to every date (.ics)</a></div>
       <div class="chips">${chipsHTML(countdownItems(5))}</div>
     </section>
 
     <div class="fp-body">
       <div>
-        <h2 class="fp-hed">${D.projects.length} projects. ${certN} certified by the state. <span>For those ${certN}, no county zoning vote.</span></h2>
-        <p class="lede" style="font-size:15.5px;margin-top:12px">HB 2014 lets certified data centers and their microgrids skip county and city zoning. This is everything that has been announced, permitted, protested, or sued over since, with a source on every line.</p>
+        <h2 class="fp-hed">${D.projects.length} projects. ${certN} certified by the state. <span>Under HB 2014, certified sites skip county zoning.</span></h2>
+        <p class="lede" style="font-size:15.5px;margin-top:12px">HB 2014 lets certified data centers and their microgrids skip county and city zoning. This is everything that has been announced, permitted, challenged, or taken to court since, with a source on every line.</p>
         ${rx([{ label: 'HB 2014 bill history', url: 'https://bills.wvlegislature.gov/bill/history/2025/rs/HB2014' }, { label: 'WVCBP on local control', url: 'https://wvpolicy.org/five-ways-hb-2014-harms-communities-local-governments-and-schools/' }], { checked: D.meta.updated })}
         <div class="stats">${stats.map(s => `<div><b>${esc(String(s.v).replace('{events}', D.events.length))}</b><span>${esc(s.l)}</span>${rx([s.src && { label: s.srcLabel || 'Source', url: s.src }])}</div>`).join('')}</div>
         <div class="sec-h" style="margin-top:26px">On the desk <a class="src act" href="#/receipts">How we check</a></div>

@@ -14,7 +14,7 @@ export function calendar(main, q) {
   main.innerHTML = `<div class="wrap">
     <header style="padding-top:28px">
       <div class="kicker">Calendar · All times Eastern</div>
-      <h1 class="page-h">Meetings, hearings, <em>protests</em> &amp; town halls</h1>
+      <h1 class="page-h">Meetings, hearings &amp; <em>public comment</em></h1>
       <p class="lede">Every public date in West Virginia's data center and grid fights, plus the standing county meetings where residents can speak. Past events archive themselves. Developer open houses are labeled; they are not official hearings.</p>
     </header>
     <div class="cx-toolbar">

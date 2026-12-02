@@ -165,8 +165,8 @@ export function money(main, q) {
   main.innerHTML = `<div class="wrap">
     <header style="padding-top:28px">
       <div class="kicker">Money · ${C.length} companies and backers · 4 tranches${D.filings?.updated ? ' · filings checked ' + esc(fmtDate(D.filings.updated.slice(0, 10))) : ''}</div>
-      <h1 class="page-h">Follow the <em>money</em></h1>
-      <p class="lede">Will these projects actually get built, and who is left holding the bill if they don't? Here is every company and investor tied to West Virginia's data center projects, what their own filings say about their health, and the industry signals that move first.</p>
+      <h1 class="page-h">The money <em>behind the projects</em></h1>
+      <p class="lede">Will these projects get built, and who carries the cost if they don't? Here is every company and investor tied to West Virginia's data center projects, what their own filings say about their health, and the industry signals that move first.</p>
     </header>
     ${disclaimer(false)}
     <nav class="pills" style="margin:18px 0 4px" aria-label="Tranches">${T.map(t => `<a class="pill" href="#/money#tr-${t.id}">${esc(t.name)}</a>`).join('')}<a class="pill" href="#/money#latest-filings">Latest filings</a><a class="pill" href="#/money#how">How this works</a></nav>
@@ -322,5 +322,5 @@ export function company(main, id) {
 export function projectMoney(id) {
   const list = (D.companies?.companies || []).filter(c => (c.projects || []).includes(id));
   if (!list.length) return '';
-  return `<div class="money-strip"><span class="kicker">Follow the money</span>${list.map(c => `<a class="tag" href="#/company/${esc(c.id)}">${esc(c.name)}</a>`).join('')}</div>`;
+  return `<div class="money-strip"><span class="kicker">The money behind it</span>${list.map(c => `<a class="tag" href="#/company/${esc(c.id)}">${esc(c.name)}</a>`).join('')}</div>`;
 }
