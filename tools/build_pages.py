@@ -139,7 +139,7 @@ upcoming = [e for e in events if e.get('date') and not e.get('tbd') and not e.ge
 PUB = {'@type': 'Organization', '@id': SITE + '/#publisher', 'name': 'MØNTAN1'}
 
 # ---------------------------------------------------------------- home + 404
-home_desc = "Every data center, power plant and power line proposed in West Virginia, mapped with PSC and court dockets, public meetings and a source on every claim."
+home_desc = "West Virginia citizen journalism: the tech and power buildout, with receipts. Data centers, power plants and lines, PSC and court dockets, public meetings."
 page('/', 'West Virginia AI Hub: data centers and hearings, mapped', clip(home_desc, 155),
      '<h1>West Virginia\'s AI Hub</h1>\n<p>The public record on West Virginia\'s data centers, power plants and power lines.</p>\n'
      + ul([a(f'/projects/{p["id"]}', p['name']) + f' ({esc(p["place"])}): {esc(STATUS.get(p["status"], p["status"]))}' for p in projects]),
@@ -170,7 +170,7 @@ for p in projects:
 
 proj_body = '<h1>Projects</h1>\n' + ul([a(f'/projects/{p["id"]}', p['name']) + f': {esc(p["place"])}, {esc(STATUS.get(p["status"], ""))}' for p in projects])
 page('/projects', 'Data center and power projects in West Virginia',
-     clip(f"All {len(projects)} data center, power plant and AI projects tracked in West Virginia, with status, county, developer and the latest filing.", 155),
+     clip("Every data center, power plant and AI project tracked in West Virginia, with status, county, developer and the latest filing.", 155),
      proj_body, max(p.get('checked') or '' for p in projects), crumbs=[('Home', '/'), ('Projects', '/projects')],
      files=['projects.html', 'projects/index.html'])
 
