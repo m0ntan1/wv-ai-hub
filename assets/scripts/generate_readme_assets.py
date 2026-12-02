@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate README header banner (WV outline + title) and MØNTAN1 badge."""
+"""Generate the MØNTAN1 badge for the README. The README banner now comes from generate_github_card.py."""
 
 import re
 import math
@@ -24,111 +24,6 @@ RED_SLASH = (220, 38, 38)
 import json
 pairs = json.loads((REPO / "data" / "wv-outline.json").read_text())["ring"]
 WV_COORDS = [(float(a), float(b)) for a, b in pairs]
-
-# ============================================================
-# 1. README HEADER BANNER (1200x340)
-# ============================================================
-W, H = 1200, 340
-img = Image.new("RGBA", (W, H), BG)
-
-# Grid
-grid = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-gdraw = ImageDraw.Draw(grid)
-for x in range(0, W, 80):
-    gdraw.line([(x, 0), (x, H)], fill=GRID, width=1)
-for y in range(0, H, 80):
-    gdraw.line([(0, y), (W, y)], fill=GRID, width=1)
-img = Image.alpha_composite(img, grid)
-
-# Project WV polygon onto right side of banner
-lngs = [c[0] for c in WV_COORDS]
-lats = [c[1] for c in WV_COORDS]
-MIN_LNG, MAX_LNG = min(lngs), max(lngs)
-MIN_LAT, MAX_LAT = min(lats), max(lats)
-mean_lat = (MIN_LAT + MAX_LAT) / 2
-lng_scale = math.cos(math.radians(mean_lat))
-
-# Map area (right portion)
-MAP_X0, MAP_X1 = 720, 1160
-MAP_Y0, MAP_Y1 = 30, 310
-box_w = MAP_X1 - MAP_X0
-box_h = MAP_Y1 - MAP_Y0
-scale = min(box_w / ((MAX_LNG - MIN_LNG) * lng_scale), box_h / (MAX_LAT - MIN_LAT))
-map_w = (MAX_LNG - MIN_LNG) * lng_scale * scale
-map_h = (MAX_LAT - MIN_LAT) * scale
-off_x = MAP_X0 + (box_w - map_w) / 2
-off_y = MAP_Y0 + (box_h - map_h) / 2
-
-def project(lng, lat):
-    return (off_x + (lng - MIN_LNG) * lng_scale * scale,
-            off_y + (MAX_LAT - lat) * scale)
-
-wv_pts = [project(lng, lat) for lng, lat in WV_COORDS]
-
-# Glow outline
-glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-gdraw = ImageDraw.Draw(glow)
-gdraw.polygon(wv_pts, fill=(0, 212, 255, 14))
-gdraw.line(wv_pts + [wv_pts[0]], fill=(0, 212, 255, 130), width=4)
-glow_blurred = glow.filter(ImageFilter.GaussianBlur(radius=6))
-img = Image.alpha_composite(img, glow_blurred)
-draw = ImageDraw.Draw(img)
-draw.line(wv_pts + [wv_pts[0]], fill=(0, 212, 255, 220), width=2)
-
-# Hub dots (5 major + 7 emerging, just visual)
-HUBS = [
-    (-79.9559, 39.6295), (-80.1426, 39.4851), (-81.6326, 38.3498),
-    (-82.4452, 38.4192), (-77.9639, 39.4562),
-]
-EMERGING = [
-    (-81.5612, 39.2667), (-80.7209, 40.0640), (-80.5895, 40.4187),
-    (-81.0976, 37.3667), (-81.1879, 37.7782), (-80.3445, 39.2806),
-    (-79.4920, 39.0473),
-]
-nonlocal_img = img
-for lng, lat in HUBS:
-    x, y = project(lng, lat)
-    layer = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-    ldraw = ImageDraw.Draw(layer)
-    ldraw.ellipse((x - 16, y - 16, x + 16, y + 16), fill=(0, 212, 255, 110))
-    layer = layer.filter(ImageFilter.GaussianBlur(radius=8))
-    nonlocal_img.alpha_composite(layer)
-    d = ImageDraw.Draw(nonlocal_img)
-    d.ellipse((x - 4, y - 4, x + 4, y + 4), fill=(220, 245, 255, 255))
-for lng, lat in EMERGING:
-    x, y = project(lng, lat)
-    d = ImageDraw.Draw(nonlocal_img)
-    d.ellipse((x - 2.5, y - 2.5, x + 2.5, y + 2.5), fill=(0, 212, 255, 200))
-img = nonlocal_img
-draw = ImageDraw.Draw(img)
-
-# Typography (left side)
-serif = ImageFont.truetype(str(FONTS / "InstrumentSerif-Regular.ttf"), 76)
-serif_it = ImageFont.truetype(str(FONTS / "InstrumentSerif-Italic.ttf"), 76)
-mono_tag = ImageFont.truetype(str(FONTS / "JetBrainsMono-Regular.ttf"), 14)
-mono_url = ImageFont.truetype(str(FONTS / "JetBrainsMono-Regular.ttf"), 16)
-sans = ImageFont.truetype(str(FONTS / "DMSans-Regular.ttf"), 18)
-
-# Tag
-draw.text((60, 50), "WV-AI-HUB  /  OPEN  SOURCE  WATCH", font=mono_tag, fill=(0, 212, 255, 200))
-draw.line([(60, 75), (260, 75)], fill=(0, 212, 255, 100), width=1)
-
-# Title
-draw.text((60, 110), "Mountain State", font=serif, fill=WHITE)
-# Italic "AI Watch" with subtle glow
-ai_glow = Image.new("RGBA", (W, H), (0, 0, 0, 0))
-agd = ImageDraw.Draw(ai_glow)
-agd.text((60, 195), "AI Watch.", font=serif_it, fill=(0, 212, 255, 200))
-ai_glow_b = ai_glow.filter(ImageFilter.GaussianBlur(radius=10))
-img = Image.alpha_composite(img, ai_glow_b)
-draw = ImageDraw.Draw(img)
-draw.text((60, 195), "AI Watch.", font=serif_it, fill=(56, 189, 248, 255))
-
-# URL
-draw.text((60, 295), "wvaihub.com", font=mono_url, fill=(0, 212, 255, 200))
-
-img.convert("RGB").save(ASSETS / "readme-banner.png", "PNG", optimize=True)
-print(f"Wrote {ASSETS / 'readme-banner.png'}")
 
 # ============================================================
 # 2. MØNTAN1.com BADGE (480x110, transparent bg)
