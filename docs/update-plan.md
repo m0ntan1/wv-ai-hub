@@ -242,5 +242,9 @@ From `data/events.json` and `data/docket.json`. The checker warns after each one
 
 **Made (Dec 2, 2026):** both scheduled tasks moved into the wvaihub Project and run on its default model, Opus 5.5. Each run opens a new thread in the Project, which links its pull request.
 
-**Still open:**
-1. **Corrections:** should corrections get their own section on the Receipts page, or stay in the verification log?
+**Made (Dec 2, 2026, notifications and sources):**
+- **Corrections** get a public list on the Receipts page (`/receipts#corrections`), read from `data/corrections.json`: date, what was wrong and what it says now, a link to the page, and the log entry. The verification log stays as the method and full detail. Add a line whenever a published fact changes. Never name who reported it.
+- **We protect our sources.** The contact page says we will not reveal a tipster and the editor will contest any demand to. Name and email stay optional. Practice to match: once a tip has been read and acted on, delete the submission in Netlify (Forms) and its email copy, so there is little to hand over. Scheduled tasks may flag a handled tip for deletion on the Review desk; they never delete anything themselves.
+- **Get notifications box** on the front page: feeds that work today (site RSS, Rook's Read RSS, the calendar, Follow on each county and project page) plus an **email waitlist** (Netlify form `waitlist`). The waitlist keeps an address only to write once, when email starts, and ask the reader to confirm; nothing else is sent until they do. Delete an address on request. When a newsletter platform is picked, export the list from Netlify, import it, send one confirmation, then delete the Netlify submissions.
+
+**Still open:** nothing right now.

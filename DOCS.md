@@ -52,6 +52,12 @@ Old hash addresses (`/project/monarch`, `/docket`, `/rook/<id>`, and so on) forw
 
 ### Contact form
 `/contact` posts to Netlify Forms (form name `contact`). Netlify finds the form by reading the hidden copy at the bottom of `index.html` when it deploys, so if you add or rename a field, change both places. Submissions land in the Netlify dashboard under Forms, behind Akismet spam filtering and a honeypot field. To get them by email, add a notification there (Forms > Submission notifications); the address stays private to Netlify.
+
+### Email waitlist form
+The front page's Get notifications box posts to a second Netlify form, `waitlist` (fields: `want` checkboxes, `counties`, `email`), registered by its own hidden copy in `index.html`. Email is not running yet, so this only collects addresses and what each reader would like. Promise on the page: one message when email starts, asking them to confirm, and deletion on request. Code: `assets/js/views/notify.js`.
+
+### Corrections list
+`data/corrections.json` feeds the Corrections section on `/receipts`. Newest first is not required (the page sorts). Each item: `d` (date fixed), `what`, optional `link` (site path) and `log` (anchor in the verification log).
 Links from the old one-page site (`#projects`, `#docket`, `#calendar`, `#people`, `#proj-<id>`, `#sec-<city>`) redirect to their new homes.
 
 ### Time travel

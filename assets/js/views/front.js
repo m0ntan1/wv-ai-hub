@@ -4,6 +4,7 @@ import { D, updatedLine } from '../data.js';
 import { esc, safeUrl, toDate, DAYS, MONTHS, MON, DOW, STAGES, STATUS, STATUS_ORDER, statusColor, store, timeRange, isBitcoin, go } from '../lib.js';
 import { mountMap } from '../map.js';
 import { stories } from './news.js';
+import { notifyHTML, wireNotify } from './notify.js';
 
 // Short labels for the date tags in "Coming up".
 const TYPE = { hearing: 'Hearing', psc: 'PSC', court: 'Court', legislature: 'Legislature', protest: 'Rally', community: 'Town hall', government: 'Government', developer: 'Developer open house', money: 'Money' };
@@ -101,9 +102,7 @@ export function front(main) {
     </div>
   </div></section>
 
-  <div class="wrap fp-nl">
-    <div><h2>Email updates coming soon</h2><p class="fp-note">One message a week: what changed, and what's coming in your county. Until then, follow along by <a href="feed.xml">RSS</a> or the <a href="calendar.ics">calendar feed</a>.</p></div>
-  </div>`;
+  ${notifyHTML()}`;
 
   const map = mountMap(main.querySelector('#fpMap'), { mode: 'front', layers: ['projects', 'lines'], onCounty: name => setCounty(county === name ? 'All' : name) });
   if (county !== 'All') map.select(county);
@@ -161,7 +160,7 @@ export function front(main) {
     b.firstChild.textContent = '❚❚'; playing = b;
   });
 
-  drawComing(); fitNews();
+  drawComing(); fitNews(); wireNotify(main);
   const ro = new ResizeObserver(() => fitNews());
   ro.observe(main.querySelector('.fp-rail'));
   document.fonts?.ready.then(fitNews);
