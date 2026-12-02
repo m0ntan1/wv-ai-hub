@@ -72,12 +72,6 @@ function trendChips(c) {
 const catsFor = cid => (D.catalysts || []).filter(x => x.cid === cid);
 const comingCats = list => list.filter(x => x.d && x.d.length === 10 && x.d >= D.today).sort((a, b) => a.d < b.d ? -1 : 1);
 const daysTxt = (x) => { const n = D.daysTo(x.d); return n === 0 ? 'today' : (x.approx ? '~' : '') + n + (n === 1 ? ' day' : ' days'); };
-function catChip(c) {
-  const list = catsFor(c.id);
-  if (!list.length) return '';
-  const next = comingCats(list)[0];
-  return next ? `<span class="cchip" title="${esc('Next catalyst: ' + next.t)}">⏱ ${esc(daysTxt(next))}</span>` : `<span class="cchip" title="Catalysts to watch, no date yet">⏱ ${list.length} to watch</span>`;
-}
 function catalystsHTML(c) {
   const list = catsFor(c.id);
   if (!list.length) return '';
@@ -88,27 +82,6 @@ function catalystsHTML(c) {
   return `<section class="cf-sec" id="s-catalysts"><div class="sec-h">Catalysts</div>
     <p class="dim" style="font-size:13.5px;margin-bottom:8px;max-width:760px">Events and open questions that could change this company's condition or its West Virginia projects, for better or worse. Each has a source. Dated ones also appear on the <a href="/calendar">calendar</a>.</p>
     <ul class="cat-list">${[...dated, ...undated].map(x => `<li class="cat">${when(x)}<span>${esc(x.t)} ${vfy(x.verify)} ${srcLink(x.src)}${x.kind === 'docket' ? ` <a class="tag" href="/cases#dk-${esc(x.dk)}">On the docket</a>` : ''}</span></li>`).join('')}</ul></section>`;
-}
-
-function latestFiling(c) { const f = sec(c.id)?.filings?.[0]; return f ? `${esc(f.form)} · ${esc(fmtDate(f.d, { year: false }))}` : ''; }
-function headline(c) {
-  const m = sec(c.id)?.metrics;
-  const q = m?.revenue?.q;
-  if (!q || !q.length) return '';
-  const last = q[q.length - 1], y = yoy(q);
-  return `<span class="co-num"><b>${fmtVal(last.v)}</b> revenue, ${esc(qLabel(last.end))} quarter${y ? ` <span class="${y.pct >= 0 ? 'up' : 'down'}">${pctTxt(y.pct)} y/y</span>` : ''}</span>`;
-}
-
-export function coCard(c) {
-  const t = tickerOf(c);
-  return `<a class="co-card" href="/companies/${esc(c.id)}">
-    <div class="co-top"><span class="co-tk">${esc(t ? (c.listing === 'ipo' ? t + ' · IPO filed' : t) : LISTING[c.listing])}</span>${healthChip(c)}</div>
-    <h3>${esc(c.name)}</h3>
-    <p>${esc(c.tie.split('. ')[0].replace(/\.$/, ''))}.</p>
-    ${headline(c)}
-    ${trendChips(c) || catChip(c) ? `<div class="co-sig">${trendChips(c)}${catChip(c)}</div>` : ''}
-    <div class="co-foot">${(c.projects || []).filter(p => D.byId[p] || p === 'marl' || p === 'valleylink').map(p => `<span class="tag">${esc(D.projName(p))}</span>`).join('')}${latestFiling(c) ? `<span class="co-f">Latest: ${latestFiling(c)}</span>` : c.listing === 'private' ? '<span class="co-f">No SEC filings</span>' : ''}</div>
-  </a>`;
 }
 
 export const disclaimer = (strong) => `<aside class="money-note">
@@ -152,7 +125,61 @@ function comingHTML() {
   const list = comingCats(D.catalysts || []).filter(x => { const k = x.dk || x.id; if (seen.has(k)) return false; seen.add(k); return true; }).slice(0, 5);
   if (!list.length) return '';
   const items = list.map(x => ({ d: x.d, what: x.kind === 'docket' ? x.t : `${x.company}: ${x.t}`, when: fmtDate(x.d) + (x.approx ? ' (approx.)' : ''), href: x.kind === 'docket' ? `/cases#dk-${x.dk}` : `/companies/${x.cid}`, tone: 'gas', verify: x.verify }));
-  return `<section class="sec" style="padding-bottom:0"><div class="sec-h">Coming up: catalysts <a class="src act" href="/calendar">Calendar →</a></div><div class="chips">${chipsHTML(items)}</div></section>`;
+  return `<section class="sec" id="catalysts"><div class="sec-h">Coming up: catalysts <a class="src act" href="/calendar">Calendar →</a></div><div class="chips">${chipsHTML(items)}</div></section>`;
+}
+
+// ---------------------------------------------------------------- right rail
+/** The weekly AI-trends link card (data/ai-trends-card.json, sent by the m0ntan1.com AI-trends job). Hidden until the file exists. */
+function trendsCard() {
+  const x = D.aiTrends;
+  if (!x || !x.url || !/^https:\/\//.test(x.url)) return '';
+  return `<a class="card rail-card rail-trends" href="${esc(x.url)}" target="_blank" rel="noopener">
+    <div class="kicker">${esc(x.title || 'AI trends this week')}${x.date ? ' · ' + esc(fmtDate(x.date, { year: false })) : ''}</div>
+    ${x.summary ? `<p>${esc(x.summary)}</p>` : ''}
+    <span class="src act">Read on m0ntan1.com ↗</span></a>`;
+}
+
+const money$ = v => '$' + v.toFixed(2);
+/** PJM capacity prices and West Virginia power prices (data/power.json, typed from PJM and EIA reports). */
+function powerCard() {
+  const P = D.power?.pjm, E = D.power?.eia;
+  if (!P && !E) return '';
+  const max = P ? Math.max(...P.rows.map(r => r.rto)) : 0;
+  const pjm = P ? `<div class="rail-block">
+      <h3>PJM capacity price</h3>
+      <p class="dim rail-what">${esc(P.what)}</p>
+      <ul class="pjm-bars">${P.rows.map(r => `<li><span class="pjm-y">${esc(r.year)}</span><span class="pjm-bar"><i style="width:${(r.rto / max * 100).toFixed(1)}%"></i></span><b>${money$(r.rto)}</b>${r.cap ? '<small title="Cleared at the temporary price cap">cap</small>' : '<small></small>'}</li>`).join('')}</ul>
+      <p class="dim rail-foot">${esc(P.unit)}. ${esc(P.foot)}</p>
+      <p class="dim rail-foot"><b>Why it matters.</b> ${esc(P.why)}</p>
+      <div class="srcs">${P.sources.map(srcLink).join('')}</div>
+    </div>` : '';
+  const eia = E ? `<div class="rail-block">
+      <h3>What power costs here</h3>
+      <p class="dim rail-what">${esc(E.what)} ${esc(E.month)}.</p>
+      <table class="pw-tbl"><thead><tr><th></th><th>WV</th><th>U.S.</th><th>WV a year earlier</th></tr></thead>
+        <tbody>${E.rows.map(r => `<tr><th>${esc(r.sector)}</th><td><b>${r.wv.toFixed(2)}¢</b></td><td>${r.us.toFixed(2)}¢</td><td>${r.wvPrior.toFixed(2)}¢</td></tr>`).join('')}</tbody></table>
+      <p class="dim rail-foot">${esc(E.foot)} <b>Why it matters.</b> ${esc(E.why)}</p>
+      <div class="srcs">${E.sources.map(srcLink).join('')}</div>
+    </div>` : '';
+  return `<section class="card rail-card rail-power" id="power"><div class="kicker">Power prices · checked ${esc(fmtDate((P || E).checked))}</div>${pjm}${eia}</section>`;
+}
+
+/** Every company on the roster as a small rectangle, grouped by tranche. */
+function rosterRail(T, by) {
+  return `<section class="rail-roster" id="companies">
+    <div class="sec-h">Companies · ${D.companies.companies.length}</div>
+    ${T.map(t => {
+      const list = by(t.id);
+      return `<div class="rail-tr" id="tr-${esc(t.id)}">
+        <div class="rail-tr-h" title="${esc(t.blurb)}">${esc(t.name)} · ${list.length}</div>
+        <div class="co-mini-grid">${list.map(c => {
+          const tk = tickerOf(c), h = HEALTH[c.health?.status] || HEALTH.pending;
+          return `<a class="co-mini" href="/companies/${esc(c.id)}" title="${esc(c.tie.split('. ')[0].replace(/\.$/, ''))}. Health: ${esc(h.label)}."><b>${esc(c.name.split(' (')[0])}</b><span><span class="co-mini-tk">${esc(tk || LISTING[c.listing])}</span><i class="hdot t-${h.tone}" aria-label="Health: ${esc(h.label)}"></i></span></a>`;
+        }).join('')}</div>
+      </div>`;
+    }).join('')}
+    <p class="dim rail-foot">A colored dot is the health read from each company's own filings; a gray dot means no read yet. <a class="src" href="/money#how">How health reads work</a></p>
+  </section>`;
 }
 
 // ---------------------------------------------------------------- index
@@ -161,7 +188,7 @@ export function money(main, q) {
   const by = id => C.filter(c => c.tranche === id || (c.also || []).includes(id));
   const recent = Object.entries(D.filings?.sec || {}).flatMap(([id, r]) => (r.filings || []).map(f => ({ ...f, id, cik: r.cik })))
     .sort((a, b) => a.d < b.d ? 1 : -1).slice(0, 12);
-  const reads = (D.reads || []).filter(r => (r.companies || []).length).slice(0, 1);
+  const reads = (D.reads || []).filter(r => (r.companies || []).length).slice(0, 3);
   main.innerHTML = `<div class="wrap">
     <header style="padding-top:28px">
       <div class="kicker">Money · ${C.length} companies and backers · 4 tranches${D.filings?.updated ? ' · filings checked ' + esc(fmtDate(D.filings.updated.slice(0, 10))) : ''}</div>
@@ -169,44 +196,44 @@ export function money(main, q) {
       <p class="lede">Will these projects get built, and who carries the cost if they don't? Here is every company and investor tied to West Virginia's data center projects, what their own filings say about their health, and the industry signals that move first.</p>
     </header>
     ${disclaimer(false)}
-    <nav class="pills" style="margin:18px 0 4px" aria-label="Tranches">${T.map(t => `<a class="pill" href="/money#tr-${t.id}">${esc(t.name)}</a>`).join('')}<a class="pill" href="/money#latest-filings">Latest filings</a><a class="pill" href="/money#how">How this works</a></nav>
-    ${comingHTML()}
-    ${reads.length ? `<section class="sec" style="padding-bottom:0">${readCard(reads[0], { compact: true })}</section>` : ''}
+    <nav class="pills" style="margin:18px 0 4px" aria-label="On this page">${reads.length ? '<a class="pill" href="/money#reads">Reads</a>' : ''}<a class="pill" href="/money#signals">Signals</a><a class="pill" href="/money#latest-filings">Latest filings</a><a class="pill" href="/money#catalysts">Catalysts</a><a class="pill" href="/money#power">Power prices</a><a class="pill" href="/money#companies">Companies</a><a class="pill" href="/money#how">How this works</a></nav>
+    <div class="money-grid">
+      <div class="money-main">
+        ${reads.length ? `<section class="sec" id="reads"><div class="sec-h">Rook's money Reads <a class="src act" href="/reads">All Reads →</a></div>${readCard(reads[0], { compact: true })}${reads.length > 1 ? `<ul class="read-more">${reads.slice(1).map(r => `<li><time>${esc(fmtDate(r.d, { year: false }))}</time><a href="/reads/${esc(r.id)}">${esc(r.title)}</a></li>`).join('')}</ul>` : ''}</section>` : ''}
 
-    <section class="sec" id="tr-industry">
-      <div class="sec-h">${esc(T[0].name)}</div>
-      <p class="tr-blurb">${esc(T[0].blurb)}</p>
-      <div class="sig-grid">
-        <article class="card sig sig-wide"><h3>Hyperscaler capital spending</h3><p class="dim">${esc(D.companies.signals.find(s => s.id === 'capex').why)}</p>${capexChart()}</article>
-        ${D.companies.signals.filter(s => s.kind === 'fred').map(fredCard).join('')}
-        ${D.companies.signals.filter(s => s.kind === 'link').map(s => `<article class="card sig"><h3>${esc(s.name)}</h3><p class="dim">${esc(s.what)}</p><p class="dim sig-why"><b>Why it matters.</b> ${esc(s.why)}</p><div class="srcs">${srcLink(s.source)}</div></article>`).join('')}
+        <section class="sec" id="signals">
+          <div class="sec-h">Industry signals</div>
+          <p class="tr-blurb">${esc(T[0].blurb)}</p>
+          <div class="sig-grid">
+            <article class="card sig sig-wide"><h3>Hyperscaler capital spending</h3><p class="dim">${esc(D.companies.signals.find(s => s.id === 'capex').why)}</p>${capexChart()}</article>
+            ${D.companies.signals.filter(s => s.kind === 'fred').map(fredCard).join('')}
+            ${D.companies.signals.filter(s => s.kind === 'link').map(s => `<article class="card sig"><h3>${esc(s.name)}</h3><p class="dim">${esc(s.what)}</p><p class="dim sig-why"><b>Why it matters.</b> ${esc(s.why)}</p><div class="srcs">${srcLink(s.source)}</div></article>`).join('')}
+          </div>
+        </section>
+
+        <section class="sec" id="latest-filings">
+          <div class="sec-h">Latest filings across the roster <a class="src act" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">SEC EDGAR ↗</a></div>
+          ${recent.length ? `<ul class="fil-list">${recent.map(f => filingRow(f, true)).join('')}</ul>` : '<p class="empty">Filings appear after the collector runs.</p>'}
+          ${searchHTML()}
+        </section>
+
+        ${comingHTML()}
+
+        <section class="sec" id="how">
+          <div class="sec-h">How this works</div>
+          <div class="how-grid">
+            <div><h4>Where the numbers come from</h4><p>A script (<a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/tools/fetch_filings.py" target="_blank" rel="noopener">fetch_filings.py ↗</a>) reads SEC EDGAR and the Federal Reserve's FRED database every three hours. No AI is involved in that step. Figures are as each company reported them, with a link to the filing. For companies still in IPO registration, the figures are typed from their S-1 and checked by hand. PJM and EIA power prices are typed by hand from each agency's own report, linked beside them.</p></div>
+            <div><h4>Health reads</h4><p>${Object.entries(HEALTH).filter(([k]) => ['stable', 'watch', 'stressed'].includes(k)).map(([k, h]) => `<span class="hchip t-${h.tone}"><b>${h.label}</b></span> ${esc(h.def)}`).join('<br>')}<br>A read describes financial condition from filings. It is never a judgment of anyone's motives, and it changes only when the editor approves it.</p></div>
+            <div><h4>Who's on the roster</h4><p>A company joins only with a sourced tie to a West Virginia project, or as a labeled industry indicator. Private companies are listed with what is and isn't public, rather than a guess. <a class="src" href="/contact?topic=correction">Suggest a correction</a></p></div>
+          </div>
+        </section>
       </div>
-    </section>
-
-    ${T.slice(1).map(t => {
-      const list = by(t.id);
-      const groups = t.id === 'shovels' ? [...new Set(list.map(c => c.group || 'Other'))] : [null];
-      return `<section class="sec" id="tr-${t.id}">
-        <div class="sec-h">${esc(t.name)} · ${list.length}</div>
-        <p class="tr-blurb">${esc(t.blurb)}</p>
-        ${groups.map(g => `${g ? `<div class="cx-group-h" style="margin-top:16px">${esc(g)}</div>` : ''}<div class="co-grid">${list.filter(c => !g || (c.group || 'Other') === g).map(coCard).join('')}</div>`).join('')}
-      </section>`;
-    }).join('')}
-
-    <section class="sec" id="latest-filings">
-      <div class="sec-h">Latest filings across the roster <a class="src act" href="https://www.sec.gov/edgar/search/" target="_blank" rel="noopener">SEC EDGAR ↗</a></div>
-      ${recent.length ? `<ul class="fil-list">${recent.map(f => filingRow(f, true)).join('')}</ul>` : '<p class="empty">Filings appear after the collector runs.</p>'}
-      ${searchHTML()}
-    </section>
-
-    <section class="sec" id="how">
-      <div class="sec-h">How this works</div>
-      <div class="how-grid">
-        <div><h4>Where the numbers come from</h4><p>A script (<a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/tools/fetch_filings.py" target="_blank" rel="noopener">fetch_filings.py ↗</a>) reads SEC EDGAR and the Federal Reserve's FRED database every three hours. No AI is involved in that step. Figures are as each company reported them, with a link to the filing. For companies still in IPO registration, the figures are typed from their S-1 and checked by hand.</p></div>
-        <div><h4>Health reads</h4><p>${Object.entries(HEALTH).filter(([k]) => ['stable', 'watch', 'stressed'].includes(k)).map(([k, h]) => `<span class="hchip t-${h.tone}"><b>${h.label}</b></span> ${esc(h.def)}`).join('<br>')}<br>A read describes financial condition from filings. It is never a judgment of anyone's motives, and it changes only when the editor approves it.</p></div>
-        <div><h4>Who's on the roster</h4><p>A company joins only with a sourced tie to a West Virginia project, or as a labeled industry indicator. Private companies are listed with what is and isn't public, rather than a guess. <a class="src" href="/contact?topic=correction">Suggest a correction</a></p></div>
-      </div>
-    </section>
+      <aside class="money-rail" aria-label="AI trends, power prices, and companies">
+        ${trendsCard()}
+        ${powerCard()}
+        ${rosterRail(T, by)}
+      </aside>
+    </div>
   </div>`;
   mountCharts(main);
   return 'Money';
