@@ -59,7 +59,7 @@ export function news(main, q) {
       <label>Outlet <select id="nwS"><option value="">All</option>${outlets.map(o => `<option${o === q.get('source') ? ' selected' : ''}>${esc(o)}</option>`).join('')}</select></label>
       <span class="dim mono" id="nwN" style="font-size:12px"></span>
     </div>
-    ${latestRead() ? `<section style="max-width:860px;margin-top:18px">${readCard(latestRead(), { compact: true })}<p class="dim" style="font-size:13px;margin-top:-6px"><a href="#/rook">Every Rook's Read →</a></p></section>` : ''}
+    ${latestRead() ? `<section style="max-width:860px;margin-top:18px">${readCard(latestRead(), { compact: true })}<p class="dim" style="font-size:13px;margin-top:-6px"><a href="/reads">Every Rook's Read →</a></p></section>` : ''}
     <section class="news-list" id="nwList"></section>
   </div>`;
   const render = () => {

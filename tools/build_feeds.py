@@ -5,7 +5,6 @@
   feed.xml              the same desk log as RSS 2.0, for feed readers that don't take JSON Feed
   rook.xml              RSS 2.0 of Rook's Read (cleared Reads only; text, no audio)
   assets/qr/<county>.svg  QR codes for the printable county sheets (needs `segno`)
-  assets/sitemap.xml    sitemap with today's lastmod
 
 Usage: python3 -I tools/build_feeds.py            (run from the repo root after editing data/)
 QR codes need the small pure-Python `segno` package: pip install segno
@@ -39,7 +38,7 @@ stamp = datetime.datetime.now(datetime.timezone.utc).strftime('%Y%m%dT%H%M%SZ')
 companies = load('companies') if (DATA / 'companies.json').exists() else {'companies': []}
 catalyst_events = [{'id': f"cat-{c['id']}-{i}", 'title': f"{c['name']}: {x['t']}", 'date': x['d'], 'approx': x.get('approx'),
                     'desc': 'A Money Desk catalyst: an event that could change this company\'s condition or a West Virginia project, for better or worse.',
-                    'flag': x.get('verify'), 'sources': [x['src']], 'link': f"#/company/{c['id']}"}
+                    'flag': x.get('verify'), 'sources': [x['src']], 'link': f"/companies/{c['id']}"}
                    for c in companies['companies'] for i, x in enumerate(c.get('catalysts', [])) if len(x.get('d') or '') == 10]
 vevents = []
 for e in events + catalyst_events:
@@ -58,7 +57,7 @@ for e in events + catalyst_events:
     loc = ', '.join(x for x in [e.get('venue'), e.get('address'), e.get('virtual')] if x)
     if loc: L.append('LOCATION:' + ics_esc(loc))
     desc = '\n'.join(x for x in [e.get('desc'), e.get('how') and 'How to take part: ' + e['how'], e.get('flag') and 'Note: ' + e['flag'],
-                                 *[f"{s['label']}: {s['url']}" for s in e.get('sources', [])], f"Via WV AI Hub: {SITE}/#/calendar?e={e['id']}"] if x)
+                                 *[f"{s['label']}: {s['url']}" for s in e.get('sources', [])], f"Via WV AI Hub: {SITE}/calendar?e={e['id']}"] if x)
     L.append('DESCRIPTION:' + ics_esc(desc))
     if e.get('sources'): L.append('URL:' + e['sources'][0]['url'])
     L.append('END:VEVENT')
@@ -74,7 +73,7 @@ by = {p['id']: p for p in projects}
 items = []
 for x in sorted(desk, key=lambda x: x['d'], reverse=True):
     pid = x.get('project')
-    items.append({'id': f"{x['d']}-{slug(x['t'])[:48]}", 'url': f"{SITE}/#/project/{pid}" if pid in by else SITE + '/',
+    items.append({'id': f"{x['d']}-{slug(x['t'])[:48]}", 'url': f"{SITE}/projects/{pid}" if pid in by else SITE + '/',
                   'external_url': x['src'], 'title': x['t'], 'content_text': x['t'] + ' Source: ' + x['src'],
                   'date_published': x['d'] + 'T12:00:00-05:00', 'tags': [pid] if pid else []})
 feed = {'version': 'https://jsonfeed.org/version/1.1', 'title': 'WV AI Hub: on the desk', 'home_page_url': SITE + '/', 'feed_url': SITE + '/feed.json',
@@ -108,8 +107,8 @@ reads = sorted([r for r in reads_doc.get('reads', []) if (r.get('mercer') or {})
 DISCLOSE = ('Rook Calloway is an AI persona; each Read is checked by Mercer Lang (also AI) and approved by the editor before it appears. '
             "Analysis and opinion, for education only; not investment advice. Rook and Mercer run on Claude, made by Anthropic, which is Monarch's anchor tenant.")
 rss('rook.xml', "Rook's Read · WV AI Hub", "A daily take on the news and the money behind West Virginia's data centers, by Rook Calloway, a MØNTAN1 AI columnist.",
-    SITE + '/#/rook',
-    [{'title': r['title'], 'link': f"{SITE}/#/rook/{r['id']}", 'guid': 'rook-' + r['id'], 'date': rfc822(r['d']),
+    SITE + '/reads',
+    [{'title': r['title'], 'link': f"{SITE}/reads/{r['id']}", 'guid': 'rook-' + r['id'], 'date': rfc822(r['d']),
       'desc': '\n\n'.join(re.sub(r'\s*(\[\d+\])+', '', p) for p in r.get('body', [])) + '\n\n' + DISCLOSE} for r in reads[:30]])
 
 # ---------------------------------------------------------------- QR codes for county sheets
@@ -123,20 +122,10 @@ try:
     import segno
     qd = ROOT / 'assets' / 'qr'; qd.mkdir(parents=True, exist_ok=True)
     for c in sorted(counties):
-        segno.make(f'{SITE}/#/county/{slug(c)}', error='m').save(str(qd / f'{slug(c)}.svg'), scale=4, border=2, dark='#000', light='#fff', xmldecl=False, svgns=True)
+        segno.make(f'{SITE}/counties/{slug(c)}', error='m').save(str(qd / f'{slug(c)}.svg'), scale=4, border=2, dark='#000', light='#fff', xmldecl=False, svgns=True)
     print(f'assets/qr: {len(counties)} county QR codes')
 except ImportError:
     print('WARNING: segno not installed; skipped QR codes (pip install segno)', file=sys.stderr)
 
-# ---------------------------------------------------------------- sitemap
-lm = meta['updated']
-urls = [('/', '1.0', 'weekly'), ('/calendar.ics', '0.6', 'daily'), ('/feed.json', '0.5', 'daily'), ('/data/projects.json', '0.4', 'weekly'),
-        ('/data/events.json', '0.4', 'daily'), ('/data/docket.json', '0.4', 'weekly'),
-        ('/data/companies.json', '0.4', 'weekly'), ('/data/filings.json', '0.3', 'daily'), ('/data/reads.json', '0.4', 'daily')]
-sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">']
-for u, pr, cf in urls:
-    sm.append(f'  <url><loc>{escape(SITE + u)}</loc><lastmod>{lm}</lastmod><changefreq>{cf}</changefreq><priority>{pr}</priority>'
-              + ('<image:image><image:loc>' + SITE + '/assets/og-image.png</image:loc><image:title>West Virginia\'s AI Hub</image:title></image:image>' if u == '/' else '') + '</url>')
-sm.append('</urlset>')
-(ROOT / 'assets' / 'sitemap.xml').write_text('\n'.join(sm) + '\n')
-print('assets/sitemap.xml written')
+# The sitemap is written by tools/build_pages.py, which knows every page.
+

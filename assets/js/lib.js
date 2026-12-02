@@ -9,6 +9,8 @@ export const hostIs = (u, domain) => { try { const h = new URL(String(u)).hostna
 export const plainText = s => new DOMParser().parseFromString(String(s ?? ''), 'text/html').body.textContent;
 export const $ = (sel, root = document) => root.querySelector(sel);
 export const $$ = (sel, root = document) => [...root.querySelectorAll(sel)];
+/** In-site navigation without a page load (the router in main.js listens for popstate). */
+export function go(url) { history.pushState(null, '', url); dispatchEvent(new PopStateEvent('popstate')); }
 export const slug = s => String(s).toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 
 export const store = {
@@ -113,8 +115,8 @@ export function rx(sources, { checked, note } = {}) {
   return `<div class="rx"><span class="mono">RECEIPTS${checked ? ' · checked ' + esc(fmtDate(checked)) : ''}</span>${note ? '<div>' + esc(note) + '</div>' : ''}${srcLinks(list)}</div>`;
 }
 export const plural = (n, one, many = one + 's') => n + ' ' + (n === 1 ? one : many);
-export const countyHref = c => '#/county/' + slug(c);
-export const projectHref = id => '#/project/' + id;
+export const countyHref = c => '/counties/' + slug(c);
+export const projectHref = id => '/projects/' + id;
 
 // ---------------------------------------------------------------- .ics
 const VTZ = ['BEGIN:VTIMEZONE', 'TZID:America/New_York', 'BEGIN:DAYLIGHT', 'TZOFFSETFROM:-0500', 'TZOFFSETTO:-0400', 'TZNAME:EDT', 'DTSTART:19700308T020000', 'RRULE:FREQ=YEARLY;BYMONTH=3;BYDAY=2SU', 'END:DAYLIGHT', 'BEGIN:STANDARD', 'TZOFFSETFROM:-0400', 'TZOFFSETTO:-0500', 'TZNAME:EST', 'DTSTART:19701101T020000', 'RRULE:FREQ=YEARLY;BYMONTH=11;BYDAY=1SU', 'END:STANDARD', 'END:VTIMEZONE'];
@@ -135,7 +137,7 @@ export function icsEvent(e) {
   L.push('SUMMARY:' + icsEsc(e.title));
   const loc = [e.venue, e.address, e.virtual].filter(Boolean).join(', ');
   if (loc) L.push('LOCATION:' + icsEsc(loc));
-  const desc = [e.desc, e.how && 'How to take part: ' + e.how, e.flag && 'Note: ' + e.flag, ...(e.sources || []).map(s => s.label + ': ' + s.url), 'Via WV AI Hub: https://wvaihub.com/#/calendar'].filter(Boolean).join('\n');
+  const desc = [e.desc, e.how && 'How to take part: ' + e.how, e.flag && 'Note: ' + e.flag, ...(e.sources || []).map(s => s.label + ': ' + s.url), 'Via WV AI Hub: https://wvaihub.com/calendar'].filter(Boolean).join('\n');
   L.push('DESCRIPTION:' + icsEsc(desc));
   if (e.sources && e.sources[0]) L.push('URL:' + e.sources[0].url);
   L.push('END:VEVENT');
@@ -153,7 +155,7 @@ export function gcalUrl(e) {
     const end = toDate(e.end || e.date); end.setDate(end.getDate() + 1);
     dates = d + '/' + ymd(end).replace(/-/g, '');
   }
-  const details = [e.desc, e.how && 'How to take part: ' + e.how, e.flag && 'Note: ' + e.flag, e.sources && e.sources[0] && e.sources[0].label + ': ' + e.sources[0].url, 'Via WV AI Hub: https://wvaihub.com/#/calendar'].filter(Boolean).join('\n');
+  const details = [e.desc, e.how && 'How to take part: ' + e.how, e.flag && 'Note: ' + e.flag, e.sources && e.sources[0] && e.sources[0].label + ': ' + e.sources[0].url, 'Via WV AI Hub: https://wvaihub.com/calendar'].filter(Boolean).join('\n');
   const p = new URLSearchParams({ action: 'TEMPLATE', text: e.title, dates, ctz: 'America/New_York', details, location: [e.venue, e.address, e.virtual].filter(Boolean).join(', ') });
   return 'https://calendar.google.com/calendar/render?' + p.toString();
 }

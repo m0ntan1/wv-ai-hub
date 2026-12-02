@@ -14,7 +14,7 @@ export function counties(main) {
       <div id="ctyMap"></div>
       <div class="cty-grid">${D.counties.map(c => {
         const nx = c.events.filter(e => e.date && !e.tbd && !D.isPast(e))[0];
-        return `<a class="cty" href="#/county/${c.slug}"><span class="n">${[c.projects.length && plural(c.projects.length, 'project'), c.lines.length && plural(c.lines.length, 'line'), c.standing.length && plural(c.standing.length, 'standing meeting')].filter(Boolean).join(' · ') || 'dates on the calendar'}</span><h3>${esc(c.name)}</h3><p>${c.projects.map(id => esc(D.byId[id].short)).join(', ') || (c.lines.length ? c.lines.map(D.projName).join(', ') : 'Calendar events')}${nx ? `<br>Next: ${esc(nx.title)}, ${esc(fmtDate(nx.date, { year: false }))}` : ''}</p></a>`;
+        return `<a class="cty" href="/counties/${c.slug}"><span class="n">${[c.projects.length && plural(c.projects.length, 'project'), c.lines.length && plural(c.lines.length, 'line'), c.standing.length && plural(c.standing.length, 'standing meeting')].filter(Boolean).join(' · ') || 'dates on the calendar'}</span><h3>${esc(c.name)}</h3><p>${c.projects.map(id => esc(D.byId[id].short)).join(', ') || (c.lines.length ? c.lines.map(D.projName).join(', ') : 'Calendar events')}${nx ? `<br>Next: ${esc(nx.title)}, ${esc(fmtDate(nx.date, { year: false }))}` : ''}</p></a>`;
       }).join('')}</div>
     </section>
   </div>`;
@@ -40,10 +40,10 @@ export function county(main, slugName) {
   ].filter((w, i, a) => a.findIndex(x => x.t === w.t) === i);
   const ids = new Set([...c.projects, ...c.lines]);
   const who = D.people.filter(x => x.projects.some(id => ids.has(id)) && x.group !== 'State Government').slice(0, 10);
-  const url = `wvaihub.com/#/county/${c.slug}`;
+  const url = `wvaihub.com/counties/${c.slug}`;
 
   main.innerHTML = `<div class="wrap">
-    <div class="crumb"><a href="#/counties">Counties</a> / ${esc(c.name)}</div>
+    <div class="crumb"><a href="/counties">Counties</a> / ${esc(c.name)}</div>
     <div class="sheet-tools no-print">
       <button type="button" class="btn pri" id="printBtn">⎙ Print this sheet</button>
       <span class="dim" style="font-size:13px">Prints on one letter-size page in the light newsprint style.</span>
@@ -62,7 +62,7 @@ export function county(main, slugName) {
       <div class="sh-cols">
         <div>
           ${projs.length ? `<h3 style="margin-top:20px">Projects in the county</h3>${projs.map(p => `<div class="sh-proj">
-            <h4><a href="#/project/${p.id}">${esc(p.name)}</a> ${statusStamp(p)}</h4>
+            <h4><a href="/projects/${p.id}">${esc(p.name)}</a> ${statusStamp(p)}</h4>
             <p><b>${esc(p.developer.split('.')[0])}.</b> ${esc(p.place)}. ${vfy(p.verify)}</p>
             ${p.facts.slice(0, 2).map(f => `<p><b>${esc(f.k)}:</b> ${esc(f.v)} ${vfy(f.verify)}</p>`).join('')}
             <p><b>Latest (${esc(p.latest.d)}):</b> ${esc(p.latest.t)}</p></div>`).join('')}` : ''}
@@ -81,7 +81,7 @@ export function county(main, slugName) {
           </div>
           ${watch.length ? `<div class="sh-box"><h5>Watch for</h5><ul>${watch.map(w => `<li>${esc(w.t)}${w.d ? ` (${esc(fmtDate(w.d))})` : ''} ${vfy(w.verify)}</li>`).join('')}</ul></div>` : ''}
           <div class="sh-box dash"><h5>Know the law</h5><p><b>HB 2014 (2025)</b> lets certified data centers skip county zoning and sends 30% of their property tax to the host county. <b>HB 4983 (2026)</b> keeps certification petitions confidential.</p></div>
-          <p class="mono" style="font-size:10.5px;line-height:1.5">Every line on this sheet is sourced at wvaihub.com/#/receipts. Items marked ⚠ VERIFY could not be confirmed against their source.</p>
+          <p class="mono" style="font-size:10.5px;line-height:1.5">Every line on this sheet is sourced at wvaihub.com/receipts. Items marked ⚠ VERIFY could not be confirmed against their source.</p>
         </div>
       </div>
       <div class="sh-foot"><span>WV AI Hub · Montani Semper Liberi</span><span>Curated by MØNTAN1.com</span></div>
@@ -106,7 +106,7 @@ export function county(main, slugName) {
     printTimer = setTimeout(() => { window.removeEventListener('beforeprint', mark); if (!opened) printHint.hidden = false; }, inGoogleApp ? 0 : 900);
   });
   main.querySelector('#copyLinkBtn').addEventListener('click', async ev => {
-    const btn = ev.currentTarget, link = location.href.split('?')[0] + '#/county/' + c.slug;
+    const btn = ev.currentTarget, link = location.origin + '/counties/' + c.slug;
     try { await navigator.clipboard.writeText(link); btn.textContent = 'Link copied'; }
     catch (e) { window.prompt('Copy this link:', link); }
   });

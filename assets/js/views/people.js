@@ -106,18 +106,18 @@ export function people(main, q) {
         <p class="role">Every line is a documented relationship with a source. Pick a starting point:</p>
         <div class="pills" style="margin-top:12px">${['bowles-rice', 'nscale', 'stephen-new', 'hb2014', 'morrisey', 'ica'].map(x => `<button type="button" class="pill" data-focus="${x}">${esc(L.by[x].label)}</button>`).join('')}</div>
         <div class="caveat">A connection is a documented relationship, not an accusation. Lawyers represent clients and officials do their jobs; the web shows who represented or decided what, and when, and links the reporting.</div>`;
-      history.replaceState(null, '', '#/people');
+      history.replaceState(null, '', '/people');
       return;
     }
     const proj = n.project && D.byId[n.project];
     side.innerHTML = `<div class="kicker" style="display:flex;justify-content:space-between"><span>Focused</span><span>${KIND[n.kind].l}</span></div>
       <div class="who" style="margin-top:8px">${esc(n.label)}</div>
       ${n.sub ? `<div class="role">${esc(n.sub)}</div>` : ''}
-      ${proj ? `<p style="margin-top:10px"><a class="btn" href="#/project/${proj.id}">Open the ${esc(proj.short)} case file →</a></p>` : ''}
+      ${proj ? `<p style="margin-top:10px"><a class="btn" href="/projects/${proj.id}">Open the ${esc(proj.short)} case file →</a></p>` : ''}
       <div style="margin-top:14px">${hot.map(e => { const a = L.by[e.a], b = L.by[e.b]; return `<div class="edge"><button type="button" data-focus="${e.a}" style="font-weight:700">${esc(a.label)}</button> <span class="dim">${esc(e.label)}</span> <button type="button" data-focus="${e.b}" style="font-weight:700">${esc(b.label)}</button>${e.note ? `<div class="dim" style="margin-top:3px">${esc(e.note)}</div>` : ''}<div style="margin-top:5px">${srcLink({ label: hostOf(e.src), url: e.src })} <span class="ok">✓</span></div></div>`; }).join('')}</div>
       <p style="margin-top:12px"><button type="button" class="btn" data-focus="">Clear focus</button></p>
       <div class="caveat">A connection is a documented relationship, not an accusation. Each line links the reporting it comes from.</div>`;
-    history.replaceState(null, '', '#/people?focus=' + id);
+    history.replaceState(null, '', '/people?focus=' + id);
   }
   main.addEventListener('click', ev => { const f = ev.target.closest('[data-focus]'); if (f) { focus(f.dataset.focus); return; } const g = ev.target.closest('.n'); if (g) focus(g.dataset.id); });
   svg.addEventListener('keydown', ev => { const g = ev.target.closest('.n'); if (g && (ev.key === 'Enter' || ev.key === ' ')) { ev.preventDefault(); focus(g.dataset.id); } });
@@ -128,7 +128,7 @@ export function people(main, q) {
       const list = D.people.filter(x => x.group === g && (pid === 'all' || x.projects.includes(pid)));
       if (!list.length) return '';
       return `<div><h3>${esc(g)}</h3><ul>${list.map(x => `<li><strong>${esc(x.name)}</strong>${x.role}
-        <div class="srcs">${x.projects.filter(id => D.byId[id]).map(id => `<a class="tag" href="#/project/${id}">${esc(D.byId[id].short)}</a>`).join('')}${x.sources.map(s => srcLink(s)).join('')}</div></li>`).join('')}</ul></div>`;
+        <div class="srcs">${x.projects.filter(id => D.byId[id]).map(id => `<a class="tag" href="/projects/${id}">${esc(D.byId[id].short)}</a>`).join('')}${x.sources.map(s => srcLink(s)).join('')}</div></li>`).join('')}</ul></div>`;
     }).join('') || '<p class="empty">No entries for this project.</p>';
   };
   main.querySelector('#pplProj').addEventListener('change', ev => renderDir(ev.target.value));

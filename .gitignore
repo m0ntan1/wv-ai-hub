@@ -33,3 +33,12 @@ npm-debug.log*
 
 # Written at deploy time by tools/stamp.py
 data/stamp.json
+
+# Written at deploy time by tools/build_pages.py (one HTML file per page; index.html stays hand-written)
+/*.html
+!/index.html
+/projects/
+/counties/
+/companies/
+/reads/
+/desk/

@@ -1,10 +1,11 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="ink" data-v="20261103m">
+<html lang="en" data-theme="ink" data-v="20261202s">
 <head>
 <meta charset="UTF-8">
+<base href="/">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>West Virginia AI Hub: Data Centers, PSC Filings, Court Cases, and Hearings Mapped</title>
-<meta name="description" content="West Virginia AI Hub tracks every data center and AI power project in the state: Nscale Monarch, Google Buffalo, Starwood Tamarack, Fundamental Data Ridgeline, TransGas Adams Fork, Penzance and more. Case files, PSC and court dockets, a public-meetings calendar, county sheets to print, and a source on every claim.">
+<title>West Virginia AI Hub: data centers and hearings, mapped</title>
+<meta name="description" content="Every data center, power plant and power line proposed in West Virginia, mapped with PSC and court dockets, public meetings and a source on every claim.">
 <meta name="keywords" content="West Virginia AI Hub, WV data centers map, HB 2014, PSC West Virginia data center, Monarch Compute Campus, Nscale, Fundamental Data Ridgeline, Tucker United, Google Buffalo WV, Project Tamarack, Adams Fork TransGas, Valley Link, MARL, Fort Martin, West Virginia public hearings, county commission meetings">
 <meta name="author" content="MØNTAN1.com">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -40,7 +41,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/watch.css?v=20261103m">
+<link rel="stylesheet" href="assets/css/watch.css?v=20261202s">
 <script>
   // Theme before first paint (no flash): the visitor's saved choice, else their system setting.
   (function () { var t = null; try { t = localStorage.getItem('wvaiwatch.theme'); } catch (e) {}
@@ -56,7 +57,7 @@
       "inLanguage": "en-US", "publisher": { "@id": "https://wvaihub.com/#publisher" } },
     { "@type": "Organization", "@id": "https://wvaihub.com/#publisher", "name": "MØNTAN1",
       "alternateName": ["MØNTAN1.com", "MØNTAN1 Consulting", "Mountain State Freedom Tech", "MSFT-WV", "HODL in the Holler"],
-      "url": "https://montaniai.com", "contactPoint": { "@type": "ContactPoint", "contactType": "general", "url": "https://wvaihub.com/#/contact" },
+      "url": "https://montaniai.com", "contactPoint": { "@type": "ContactPoint", "contactType": "general", "url": "https://wvaihub.com/contact" },
       "sameAs": ["https://montanibitcoin.com", "https://www.meetup.com/msft-wv/"],
       "areaServed": { "@type": "AdministrativeArea", "name": "West Virginia" },
       "logo": { "@type": "ImageObject", "url": "https://wvaihub.com/assets/icon-512.png", "width": 512, "height": 512 } },
@@ -76,13 +77,13 @@
 
 <header class="hdr">
   <div class="wrap hdr-in">
-    <a class="logo" href="#/">WV <b>AI</b> HUB</a>
+    <a class="logo" href="/">WV <b>AI</b> HUB</a>
     <nav class="nav" id="nav" aria-label="Main"></nav>
     <span class="sp"></span>
     <button type="button" class="thm" id="thmBtn" aria-label="Switch between light and dark">Light</button>
     <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
   </div>
-  <div class="rx-banner"><div class="wrap">Sources are shown inline. <a href="#/receipts">How we check →</a> <button type="button" data-rx-set="0">Hide sources</button></div></div>
+  <div class="rx-banner"><div class="wrap">Sources are shown inline. <a href="/receipts">How we check →</a> <button type="button" data-rx-set="0">Hide sources</button></div></div>
 </header>
 
 <div class="drawer" id="drawer">
@@ -107,10 +108,10 @@
     <p class="big">Montani Semper Liberi</p>
     <p>WV AI Hub. Data updated <span id="updated">Nov 3, 2026</span>. Every item links to its source; items marked ⚠ Verify could not be fully confirmed, so follow the link before relying on them.</p>
     <div class="row">
-      <a href="#/receipts">Receipts &amp; method</a>
-      <a href="#/money">Money desk</a>
-      <a href="#/rook">Rook's Read</a>
-      <a href="#/desk">Who makes this</a>
+      <a href="/receipts">Receipts &amp; method</a>
+      <a href="/money">Money desk</a>
+      <a href="/reads">Rook's Read</a>
+      <a href="/desk">Who makes this</a>
       <a href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/docs/update-plan.md" target="_blank" rel="noopener">How the site is updated</a>
       <a href="calendar.ics">Calendar feed (.ics)</a>
       <a href="feed.xml">Updates feed (RSS)</a>
@@ -118,7 +119,7 @@
       <a href="feed.json">Updates feed (JSON)</a>
       <a href="https://github.com/m0ntan1/WV-AI-HUB" target="_blank" rel="noopener">Source code &amp; data</a>
     </div>
-    <p style="margin-top:14px">Curated by <a href="https://montaniai.com" target="_blank" rel="noopener" class="brand-mark">M<span class="slash">Ø</span>NTAN1.com</a> · <a href="#/contact">Contact</a></p>
+    <p style="margin-top:14px">Curated by <a href="https://montaniai.com" target="_blank" rel="noopener" class="brand-mark">M<span class="slash">Ø</span>NTAN1.com</a> · <a href="/contact">Contact</a></p>
   </div>
 </footer>
 
@@ -134,13 +135,13 @@
 </form>
 
 <nav class="tabbar" aria-label="Quick">
-  <a href="#/" data-nav=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10l8-6 8 6v10H4z"/></svg>Home</a>
-  <a href="#/counties" data-nav="counties"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Counties</a>
-  <a href="#/calendar" data-nav="calendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16 M9 3v4 M15 3v4"/></svg>Calendar</a>
-  <a href="#/docket" data-nav="docket"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h10l4 4v12H5z M8 11h8 M8 15h8"/></svg>Cases</a>
+  <a href="/" data-nav=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 10l8-6 8 6v10H4z"/></svg>Home</a>
+  <a href="/counties" data-nav="counties"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 0114 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>Counties</a>
+  <a href="/calendar" data-nav="calendar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16 M9 3v4 M15 3v4"/></svg>Calendar</a>
+  <a href="/cases" data-nav="cases"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 4h10l4 4v12H5z M8 11h8 M8 15h8"/></svg>Cases</a>
   <button type="button" id="tabMore" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>More</button>
 </nav>
 
-<script type="module" src="assets/js/main.js?v=20261103m"></script>
+<script type="module" src="assets/js/main.js?v=20261202s"></script>
 </body>
 </html>

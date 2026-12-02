@@ -1,6 +1,6 @@
 // SVG map of West Virginia: counties, border, projects, lines, upcoming dates, and the time slider.
 import { D } from './data.js';
-import { esc, toDate, ymd, fmtDate, STATUS, statusColor, isBitcoin } from './lib.js';
+import { esc, toDate, ymd, fmtDate, STATUS, statusColor, isBitcoin, go } from './lib.js';
 
 const NS = 'http://www.w3.org/2000/svg';
 const W = 1000;
@@ -247,14 +247,14 @@ export function mountMap(host, opts = {}) {
   // ---- interaction
   svg.addEventListener('click', ev => {
     const pt = ev.target.closest('.pt');
-    if (pt && mode !== 'locator') { location.hash = '#/project/' + pt.dataset.id; return; }
+    if (pt && mode !== 'locator') { go('/projects/' + pt.dataset.id); return; }
     const cal = ev.target.closest('[data-cal]');
-    if (cal) { location.hash = '#/calendar?county=' + encodeURIComponent(cal.dataset.cal); return; }
+    if (cal) { go('/calendar?county=' + encodeURIComponent(cal.dataset.cal)); return; }
     const c = ev.target.closest('.county.link');
     if (c && opts.onCounty) { opts.onCounty(c.dataset.county); return; }
-    if (c) location.hash = '#/county/' + c.dataset.county.toLowerCase().replace(/[^a-z0-9]+/g, '-');
+    if (c) go('/counties/' + c.dataset.county.toLowerCase().replace(/[^a-z0-9]+/g, '-'));
   });
-  svg.addEventListener('keydown', ev => { if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.closest('.pt')) { ev.preventDefault(); location.hash = '#/project/' + ev.target.closest('.pt').dataset.id; } });
+  svg.addEventListener('keydown', ev => { if ((ev.key === 'Enter' || ev.key === ' ') && ev.target.closest('.pt')) { ev.preventDefault(); go('/projects/' + ev.target.closest('.pt').dataset.id); } });
   const showTip = (target, cx, cy) => {
     const pt = target.closest('.pt'), cty = target.closest('.county.link');
     if (pt) {

@@ -1,4 +1,4 @@
-// #/contact: a simple form handled by Netlify Forms (no email address on the site).
+// /contact: a simple form handled by Netlify Forms (no email address on the site).
 // Netlify registers the form from the hidden copy in index.html; field names here must match it.
 import { esc } from '../lib.js';
 
@@ -45,7 +45,7 @@ export function contact(main, q) {
       const r = await fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(new FormData(form)).toString() });
       if (!r.ok) throw new Error('HTTP ' + r.status);
       form.reset();
-      main.querySelector('.sec').innerHTML = `<div class="side-box act" style="max-width:640px"><h4>Sent</h4><p><b>Thank you.</b> Your message is on its way to the editor. If you left an email address, expect a reply there.</p><p style="margin-top:12px"><a class="btn" href="#/">Back to the front page</a></p></div>`;
+      main.querySelector('.sec').innerHTML = `<div class="side-box act" style="max-width:640px"><h4>Sent</h4><p><b>Thank you.</b> Your message is on its way to the editor. If you left an email address, expect a reply there.</p><p style="margin-top:12px"><a class="btn" href="/">Back to the front page</a></p></div>`;
     } catch (err) {
       console.warn('contact form failed', err);
       btn.disabled = false;
