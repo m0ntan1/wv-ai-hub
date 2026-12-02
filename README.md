@@ -105,6 +105,8 @@ The point of releasing the source is so anyone can stand up the same kind of pub
 
 **Keep your sources clickable.** That's what separates a public record from a marketing page.
 
+**Want help setting one up for your community?** Contact Rick Thomas through the [MØNTAN1.com contact form](https://m0ntan1.com/consult).
+
 ---
 
 ## Built with AI, edited by a person
@@ -117,12 +119,12 @@ The site is built and maintained with Claude Code. Scripts collect the news and 
 
 ## Credits
 
-Edited by Rick Thomas, curated by **[MØNTAN1.com](https://montaniai.com)**, a Morgantown-based Bitcoin and AI consultancy that also runs the Mountain State Freedom Tech meetup ([meetup.com/msft-wv](https://www.meetup.com/msft-wv/)). Tips and corrections: [wvaihub.com/contact](https://wvaihub.com/contact).
+Edited by Rick Thomas, curated by **[MØNTAN1.com](https://m0ntan1.com)**, a Morgantown-based Bitcoin and AI consultancy that also runs the Mountain State Freedom Tech meetup ([meetup.com/msft-wv](https://www.meetup.com/msft-wv/)). Tips and corrections: [wvaihub.com/contact](https://wvaihub.com/contact).
 
 *Montani Semper Liberi.*
 
 <p align="center">
-  <a href="https://montaniai.com">
+  <a href="https://m0ntan1.com">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/montani-badge-dark.png">
       <img alt="MØNTAN1.com" src="assets/montani-badge.png" width="280">
