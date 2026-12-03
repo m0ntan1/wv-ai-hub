@@ -17,6 +17,7 @@ tasks keep editing only data/.
 Usage: python3 -I tools/build_follow.py [--out DIR]   (default: the repository root)
 """
 import datetime, json, pathlib, re, sys
+from email.utils import format_datetime
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))  # -I leaves the script's folder off the path
@@ -79,5 +80,20 @@ for c in sorted(counties.values(), key=lambda c: c['name']):
     emit('counties', c['slug'], f"{c['name']} County", f"{SITE}/counties/{c['slug']}", evs, c['ids'])
 for p in projects:
     emit('projects', p['id'], p['name'], f"{SITE}/projects/{p['id']}", [e for e in events if e.get('project') == p['id']], {p['id']})
+
+# The legislative session play-by-play: one RSS feed per data/session-<year>.json, newest first.
+for sf in sorted(DATA.glob('session-*.json')):
+    ss = json.loads(sf.read_text()); yr = sf.stem.split('-', 1)[1]
+    bnum = {b['id']: b['num'] for b in ss.get('bills', [])}
+    items = []
+    for x in sorted(ss.get('log', []), key=lambda x: x['at'], reverse=True)[:60]:
+        head = (bnum[x['bill']] + ': ' if x.get('bill') in bnum else '') + x['t']
+        when = x['at'] if 'T' in x['at'] else x['at'] + 'T12:00'
+        dt = datetime.datetime.fromisoformat(when).replace(tzinfo=datetime.timezone(datetime.timedelta(hours=-5)))
+        items.append({'title': head, 'link': f"{SITE}/session/{yr}#{x['id']}", 'guid': f"session-{yr}-{x['id']}",
+                      'date': format_datetime(dt), 'desc': head + (' Vote: ' + x['tally'] + '.' if x.get('tally') else '') + ' Source: ' + x['src']})
+    write(f'feeds/session/{yr}.xml', rss_text(f'{SITE}/feeds/session/{yr}.xml', f'Legislature {yr} play-by-play · WV AI Hub',
+          f'Every move on West Virginia bills about data centers and the power they use, {ss["session"]}, with sources.', f'{SITE}/session/{yr}', items))
+    n['xml'] += 1
 
 print(f"build_follow: {len(counties)} counties + {len(projects)} projects → {n['ics']} calendars ({n['events']} event entries) and {n['xml']} RSS feeds in feeds/")

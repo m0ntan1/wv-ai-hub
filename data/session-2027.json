@@ -1,0 +1,12 @@
+{
+ "session": "2027 regular session",
+ "opens": "2027-01-13",
+ "sine_die": "2027-03-13",
+ "days": 60,
+ "note": "Written by the session desk task (docs/session-mode-2027.md). The log is append-only: fix a published entry with a new entry of kind \"note\" that names it in \"corrects\".",
+ "sources": [
+  {"label": "WV Legislature", "url": "https://www.wvlegislature.gov/"}
+ ],
+ "bills": [],
+ "log": []
+}

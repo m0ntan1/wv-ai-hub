@@ -282,6 +282,25 @@ page('/about', 'About WV AI Hub: who runs it and where I stand',
       'publisher': {'@type': 'Organization', 'name': 'WV AI Hub', 'url': SITE + '/'}},
      [('Home', '/'), ('About', '/about')])
 
+# ---------------------------------------------------------------- legislative session play-by-play
+# One page per data/session-<year>.json (written by the session desk task, docs/session-mode-2027.md).
+for sf in sorted(DATA.glob('session-*.json')):
+    ss = json.loads(sf.read_text()); yr = sf.stem.split('-', 1)[1]
+    sbills = ss.get('bills', []); slog = sorted(ss.get('log', []), key=lambda x: x['at'], reverse=True)
+    bnum = {b['id']: b['num'] for b in sbills}
+    sdesc = clip(f"West Virginia's {yr} legislative session, play by play: every move on bills about data centers, HB 2014, local control and power rules, with vote tallies and sources.", 155)
+    sbody = (f'<h1>Legislature {esc(yr)}: session play-by-play</h1>\n'
+             f'<p>{esc(ss["session"])}: {esc(ss["opens"])} to {esc(ss["sine_die"])}.</p>\n'
+             + ('<h2>Bills tracked</h2>' + ul([f'<b>{esc(b["num"])}</b>: {esc(b["title"])}' for b in sbills]) if sbills else '<p>No bills tracked yet.</p>')
+             + ('<h2>Latest</h2>' + ul([f'{esc(x["at"][:10])}: ' + (f'{esc(bnum[x["bill"]])}: ' if x.get('bill') in bnum else '') + esc(x['t'])
+                                         + f' <a href="{esc(x["src"])}" rel="nofollow noopener">source</a>' for x in slog[:40]]) if slog else ''))
+    lm = slog[0]['at'][:10] if slog else UPDATED
+    full, _ = page(f'/session/{yr}', f'Legislature {yr}: session play-by-play', sdesc, sbody, lm,
+                   {'@type': 'WebPage', 'name': f'West Virginia Legislature {yr} session play-by-play', 'dateModified': lm},
+                   [('Home', '/'), (f'Legislature {yr}', f'/session/{yr}')])
+    sp = OUT / 'session' / f'{yr}.html'  # this page's own RSS feed (tools/build_follow.py writes it)
+    sp.write_text(sp.read_text().replace('</head>', f'<link rel="alternate" type="application/rss+xml" title="Legislature {esc(yr)} play-by-play · WV AI Hub" href="/feeds/session/{esc(yr)}.xml">\n</head>', 1))
+
 # ---------------------------------------------------------------- sitemap
 sm = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
 for path, lm in pages:

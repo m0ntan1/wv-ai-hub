@@ -26,6 +26,7 @@ assets/js/
   views/contact.js         /contact     contact form (Netlify Forms; the hidden copy in index.html registers it at deploy)
   views/news.js            /news        one feed: outside headlines plus our desk log, Rook's Reads and dated hub stories, each marked by type
                                         (label + color); filters by type, project, outlet, search (in the URL). Also the front-page news helpers.
+  views/session.js         /session/:year  legislative session play-by-play: bill scoreboard and a running log back to day one
 data/*.json                The content. Edit these to update the site.
 calendar.ics, feed.json    Built by tools/build_feeds.py from data/.
 assets/qr/*.svg            County-sheet QR codes, built by tools/build_feeds.py.
@@ -43,7 +44,7 @@ docs/update-plan.md        How the site is kept current.
 ```
 
 ### Routes
-Real page paths (since PR 3): `/`, `/map`, `/projects`, `/projects/:id`, `/cases`, `/calendar`, `/people`, `/counties`, `/counties/:slug`, `/hubs`, `/receipts`, `/contact`, `/news`, `/money`, `/companies/:id`, `/reads`, `/reads/:id`, `/desk`, `/desk/rook`, `/desk/mercer`. The table is `PATHS` in `assets/js/main.js`.
+Real page paths (since PR 3): `/`, `/map`, `/projects`, `/projects/:id`, `/cases`, `/calendar`, `/people`, `/counties`, `/counties/:slug`, `/hubs`, `/receipts`, `/contact`, `/news`, `/money`, `/companies/:id`, `/reads`, `/reads/:id`, `/desk`, `/desk/rook`, `/desk/mercer`, `/session/2027` (`/session` forwards to the current session). The table is `PATHS` in `assets/js/main.js`.
 Query strings work as usual: `/people?focus=bowles-rice`, `/calendar?county=Mason`, `/calendar?e=<event id>`, `/cases?body=psc`, `/contact?topic=correction&about=<project>`.
 Old hash addresses (`/project/monarch`, `/docket`, `/rook/<id>`, and so on) forward to the real paths, so old links, bookmarks and printed QR codes keep working.
 
@@ -56,6 +57,9 @@ Old hash addresses (`/project/monarch`, `/docket`, `/rook/<id>`, and so on) forw
 
 ### Email waitlist form
 The front page's Get notifications box posts to a second Netlify form, `waitlist` (fields: `want` checkboxes, `counties`, `email`), registered by its own hidden copy in `index.html`. Email is not running yet, so this only collects addresses and what each reader would like. Promise on the page: one message when email starts, asking them to confirm, and deletion on request. Code: `assets/js/views/notify.js`.
+
+### Session play-by-play
+`data/session-<year>.json` feeds `/session/<year>`: a board of tracked bills (`bills`, each with a `stage` from `introduced` to `law`, and `out` when it died or was vetoed) and an append-only `log`, one entry per thing that happened, with the time the Legislature recorded (`at`, Eastern; date only when no time is known), the `kind`, the `bill`, a `tally` on floor votes, and a source. The checker refuses an entry without a source, a floor vote without a tally, and any change to an entry already on `main` (fix one with a `note` entry that `corrects` it). `tools/build_follow.py` writes its RSS feed to `feeds/session/<year>.xml`. The session desk task fills it; the full format and routine are in `docs/session-mode-2027.md`.
 
 ### Corrections list
 `data/corrections.json` feeds the Corrections section on `/receipts`. Newest first is not required (the page sorts). Each item: `d` (date fixed), `what`, optional `link` (site path) and `log` (anchor in the verification log).

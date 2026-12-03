@@ -15,14 +15,15 @@ import { money, company } from './views/money.js';
 import { rook } from './views/reads.js';
 import { desk } from './views/desk.js';
 import { about } from './views/about.js';
+import { session, SESSION_YEAR } from './views/session.js';
 
 // Five main sections, the rest under "More". Keys are page paths (see PATHS below).
 const NAV = [['projects', 'Projects'], ['counties', 'Counties'], ['calendar', 'Calendar'], ['cases', 'Cases'], ['news', 'News & Reads']];
-const MORE = [['map', 'Map'], ['money', 'The money'], ['people', 'People'], ['receipts', 'How we check'], ['about', 'About'], ['contact', 'Contact']];
+const MORE = [['session', 'Legislature 2027'], ['map', 'Map'], ['money', 'The money'], ['people', 'People'], ['receipts', 'How we check'], ['about', 'About'], ['contact', 'Contact']];
 // Real page paths (PR 3). The first segment maps to the view that draws it;
 // tools/build_pages.py writes a static HTML file for each so search engines see real pages.
 const PATHS = { projects: 'projects', counties: 'counties', cases: 'docket', calendar: 'calendar', people: 'people', map: 'map',
-  hubs: 'hubs', receipts: 'receipts', contact: 'contact', news: 'news', money: 'money', companies: 'company', reads: 'rook', desk: 'desk', about: 'about' };
+  hubs: 'hubs', receipts: 'receipts', contact: 'contact', news: 'news', money: 'money', companies: 'company', reads: 'rook', desk: 'desk', about: 'about', session: 'session' };
 const DETAIL = { projects: 'project', counties: 'county' };  // /projects/monarch draws one project
 // Old addresses: the single-page anchors (#watch) and the hash routes (#/project/monarch) forward to the real paths.
 const LEGACY = { projects: '/projects', docket: '/cases', calendar: '/calendar', people: '/people', hero: '/', watch: '/map' };
@@ -62,8 +63,17 @@ function render() {
     D.loadFilings().then(() => { if (parse().parts[0] === seg) render(); });
     return;
   }
+  // The session play-by-play: /session goes to the current session; its data loads on first visit.
+  if (a === 'session') {
+    if (!b) { history.replaceState(null, '', '/session/' + SESSION_YEAR + location.search + location.hash); return render(); }
+    if (!D.session[b]) {
+      main.innerHTML = '<div class="wrap loading">Loading the session log…</div>';
+      D.loadSession(b).then(() => { if (parse().parts[1] === b) render(); });
+      return;
+    }
+  }
   let title;
-  window.scrollTo(0, 0);
+  if (!(a === 'session' && location.hash)) window.scrollTo(0, 0);
   switch (a) {
     case '': title = front(main); break;
     case 'map': title = mapPage(main); break;
@@ -83,6 +93,7 @@ function render() {
     case 'rook': title = rook(main, b); break;
     case 'desk': title = desk(main, b); break;
     case 'about': title = about(main); break;
+    case 'session': title = session(main, b, r.q); break;
   }
   if (!title) title = notFound(main);
   // On the first load the static page (tools/build_pages.py) already carries the search-ready title; keep it.
