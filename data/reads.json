@@ -2,6 +2,67 @@
  "about": "Rook's Read: a daily analysis by Rook Calloway (an AI persona), reviewed by Mercer Lang (an AI persona) and approved by the editor before it publishes. Drafted by the scheduled desk task as a pull request; the editor publishes it by merging. Format is documented in DOCS.md. Body paragraphs are plain text; [n] refers to sources[n].",
  "reads": [
   {
+   "id": "2026-12-03",
+   "d": "2026-12-03",
+   "title": "A hundred and fifty days",
+   "body": [
+    "If a power line is headed across your land, the number from Washington this week is 150. That is how many days people would have to sue after a federal permit or environmental impact statement is made public, under the permitting bill Congress just finished, Mountain State Spotlight reports [1]. Under current law, the paper says, people have roughly six years [1]. I haven't read the bill's text on that point, so that is the Spotlight's account.",
+    "The record first. The bill is H.R. 2347, the Bipartisan American Affordability and Jobs Act of 2026 [2]. The Senate passed it with an amendment on Nov. 19, 62 to 33 [2]. On Tuesday, the House agreed to the Senate's version, 249 to 176 [2]. The Spotlight reports it has gone to the president [1], though Congress.gov did not yet show that step when I checked this morning [2]. The House sponsor of record is Rep. Lloyd Smucker of Pennsylvania [2]. The Spotlight calls it Sen. Shelley Moore Capito's own permitting legislation, and notes she chairs the Senate Environment and Public Works Committee [1].",
+    "What else is in it, by the Spotlight's reading: changes to the National Environmental Policy Act and the Clean Water Act, limits on who can appeal a water permit, and stronger federal authority over certain kinds of transmission lines, including the federal energy regulator's power to approve projects a state might deny [1]. The paper mentions two proposed high-voltage lines across West Virginia without naming them [1]. Whether that transmission language reaches either one, I can't tell you yet. That is homework, not a finding.",
+    "Both sides, in their own words. Capito, at a press conference Tuesday, said \"we're responding to affordability\" [1]. Rebecca McPhail, president of the Gas and Oil Association of West Virginia, wrote that more predictable permitting will \"help West Virginia build the energy infrastructure we need\" [1]. The Spotlight cites a Rhodium Group estimate that the bill would cut annual residential electric bills by $50 to $78 by 2040 [1]. Jamie Diehl, a Morgantown advocate for data center transparency, said: \"The only thing we have to hold on to are those environmental protections.\" [1] Capito's office sent the Spotlight's questions about residents' say to her committee, which did not respond [1].",
+    "Here's my read. The backers' case is cheaper power, and a permit stuck in court for years builds nothing. That is a fair point. But a deadline is only fair if people hear about a project in time to use it. The Spotlight notes a state law passed last year that \"stripped local communities of any say over data center development\" [1]. With that law on the books, I'd say federal review is one of the few doors left. I think 150 days is a short window for a landowner who first hears about a line in a letter. Call it a strike on predictability and a ball on time for the neighbors.",
+    "One number is headed down, the commission says: bills. The Public Service Commission says a securitization of $2.7 billion in existing utility assets will lower rates, WOWK reports, and the new rates took effect Tuesday [3]. The commission says the new schedule will cut the monthly bill of an average residential customer by 5.4% [3]. The securitized costs include storm damage, environmental controls, power plant investment, and deferred net energy costs [3]. My read: those costs are still being paid, just with cheaper money, and that counts for something.",
+    "On the money desk, it was quiet. MasTec, a company on our roster, priced $1.5 billion of senior notes due 2030 and 2034, mainly to pay off a $1.25 billion term loan due in November 2027 [4]. The rest goes to general corporate purposes, the filing says, and it doesn't mention West Virginia [4]. NextEra's filing Wednesday covered a Florida Power & Light note sale and doesn't mention the state either [5]. What to watch: the president's signature, and the bill's actual words on transmission."
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "Mountain State Spotlight (Josephine Johnson), Dec 2, 2026",
+     "url": "https://mountainstatespotlight.org/2026/12/02/capito-permitting-bill/"
+    },
+    {
+     "n": 2,
+     "label": "Congress.gov, H.R. 2347 (119th Congress), all actions, checked Dec 3, 2026",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347/all-actions"
+    },
+    {
+     "n": 3,
+     "label": "WOWK 13 (Jackson Lilly), Dec 2, 2026",
+     "url": "https://www.wowktv.com/news/new-utility-bond-deal-aims-to-lower-west-virginia-consumer-rates/"
+    },
+    {
+     "n": 4,
+     "label": "MasTec, Inc. Form 8-K (Items 1.01, 8.01), SEC, filed Dec 1, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/15615/000119312526483788/d504280d8k.htm"
+    },
+    {
+     "n": 5,
+     "label": "NextEra Energy, Inc. Form 8-K (Item 8.01), SEC, filed Dec 2, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/753308/000075330826000090/nee-20261202.htm"
+    }
+   ],
+   "companies": [
+    "mastec",
+    "nextera"
+   ],
+   "projects": [],
+   "anthropic": false,
+   "audio": null,
+   "mercer": {
+    "status": "CLEARED",
+    "d": "2026-12-03",
+    "tier": "heavy",
+    "audit": "/makenomistakes: audit. Tier: heavy. Checks 38/38, with an independent subagent audit of record. Confirmed: H.R. 2347 title, sponsor Rep. Lloyd Smucker, Senate passage with amendment Nov 19 (62-33, vote 270), House agreement Dec 1 (249-176, roll 332) (Congress.gov); Spotlight's account of the 150-day filing limit vs roughly six years, NEPA and Clean Water Act changes, appeal limits, FERC power over projects a state might deny, two unnamed proposed lines, Capito chairs EPW, office referral and no committee response, Rhodium $50-78 estimate, McPhail and Diehl roles, all quotes; WOWK account of the PSC's $2.7B securitization, Tuesday effective date, 5.4% average residential cut, cost list; MasTec 8-K $750M 5.875% notes due 2030 plus $750M 6.250% notes due 2034, repay all of $1.25B term loan maturing Nov 19, 2027, rest general corporate purposes, no West Virginia mention; NextEra/FPL 8-K $218,037,000 floating rate notes, no West Virginia mention. Contradicted, fixed: McPhail quote was truncated mid-sentence with a closing period (now a verbatim fragment: help West Virginia build the energy infrastructure we need); Capito quote recapitalized as a sentence start (now a lowercase fragment). Overstatements, fixed: Diehl told the paper (now said); MasTec refinancing by its own account (the 8-K never uses the word; now states the use of proceeds); 5.4% cut stated as done (now will cut, per the commission); deferred net energy costs restored; sent to the president now notes Congress.gov did not yet show presentment on Dec 3; unsourced opinion premises rewritten to rest on stated facts. Unverifiable, fixed: MasTec as a power and pipeline contractor (dropped; now a company on our roster). Unverifiable, disclosed in text: the 150-day and six-year figures rest on the Spotlight, not the bill text, and the Read says so. Irreversible actions: none (draft pull request only).",
+    "duties": {
+     "1": "CLEAR, with a disclosed limit. Vote counts, dates, title and sponsor cite Congress.gov; MasTec and NextEra cite their 8-Ks. The 150-day provision and the Rhodium estimate rest on Mountain State Spotlight, attributed throughout, and the Read says Rook has not read the bill text. PSC figures come through WOWK because psc.state.wv.us is off limits to automation (rule 9); attributed to the commission.",
+     "2": "CLEAR. Four quotes, all verbatim and under 15 words (Capito 4, McPhail fragment 10, Diehl 13, Spotlight 10), each attributed. Sources were opened and read.",
+     "3": "CLEAR. No buy, sell, hold or price language. MasTec and NextEra items describe filings only.",
+     "4": "CLEAR. Every assertion about Capito, McPhail, Diehl, MasTec and NextEra is sourced. Opinion is labeled (my read, I'd say, I think) and rests on the stated facts. No motives or wrongdoing imputed. Diehl is named as quoted in published reporting and described there as an advocate for data center transparency who works with a group, so the naming rule is met. Anthropic is not a subject."
+    },
+    "notes": "Lead: the federal permitting bill (H.R. 2347) and its 150-day lawsuit window, per Mountain State Spotlight. Rook did not read the bill text; whether its transmission language reaches the two proposed WV lines is left as an open question, not a claim. Spoken script: fidelity checked, 26/26 claims same; added: spoken transitions, Senator before Capito, Congress dot gov spelled for the ear, repeated surnames as sentence splits, outro disclosures."
+   }
+  },
+  {
    "id": "2026-12-02",
    "d": "2026-12-02",
    "title": "Two petitions, one missing signature",
