@@ -45,6 +45,9 @@ def is_date(s, where):
     try: datetime.date.fromisoformat((s + '-01-01')[:10] if len(s) < 10 else s)
     except ValueError: err(f'{where}: impossible date {s!r}'); return False
     return True
+def date_passed(s):
+    """A YYYY-MM-DD date passes the next day; a month (YYYY-MM) or year passes when it ends."""
+    return bool(s) and DATE.match(s) is not None and s < TODAY[:len(s)]
 def as_day(s): return (s + '-01-01')[:10] if s and len(s) == 4 else (s + '-01')[:10] if s and len(s) == 7 else s
 def sources_ok(lst, where, required=True):
     if not lst:
@@ -117,11 +120,14 @@ for k in DK:
     if k.get('body') not in {'courts', 'psc', 'dep', 'legislature'}: err(f'{w}: unknown body {k.get("body")!r}')
     for pid in k.get('projects', []):
         if pid not in PIDS | EXTRA: err(f'{w}: unknown project {pid!r}')
-    sources_ok(k.get('sources'), w); stale(k, w)
+    # Same rules as needsUpdate() in assets/js/lib.js (readers see "Not re-checked" at 60 days; we warn at --stale-days).
+    # Decided cases don't need periodic re-checks.
+    sources_ok(k.get('sources'), w)
+    if k.get('stage') != 'closed': stale(k, w)
     n = k.get('next')
     if n and n.get('d'):
         is_date(n['d'], w + '/next')
-        if as_day(n['d']) < TODAY and len(n['d']) == 10:
+        if k.get('stage') != 'closed' and date_passed(n['d']):
             warn(f'{w}: next date {n["d"]} ({n["t"]}) has passed. Update the stage, stamp, and next step.')
     if k.get('verify'): warn(f'{w}: ⚠ Verify still open: {k["verify"][:80]}')
 

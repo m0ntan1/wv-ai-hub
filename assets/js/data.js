@@ -14,6 +14,8 @@ export async function loadData() {
   const readsP = opt('reads', { reads: [] });
   // Written at deploy time by tools/stamp.py; absent locally unless you run it.
   const stampP = opt('stamp', {});
+  // Also written at deploy time (tools/changes.py): the date each case card's content last changed.
+  const changesP = opt('changes', {});
   // Public corrections list for the Receipts page; optional so a missing file never blocks the site.
   const corrP = opt('corrections', { items: [] });
   // Catch-up articles (content-suggestions workflow); optional, listed in the news feed as our own coverage.
@@ -32,6 +34,7 @@ export async function loadData() {
   D.news = await newsP;
   D.companies = await coP;
   D.stamp = await stampP;
+  D.changes = (await changesP) || {};
   D.corrections = await corrP;
   { const a = await artP; D.articles = (Array.isArray(a) ? a : a.articles || a.items || []).filter(x => x && x.d && x.title && x.checked); }
   D.reads = ((await readsP).reads || []).filter(r => r.mercer && r.mercer.status === 'CLEARED').sort((x, y) => x.d < y.d ? 1 : -1);

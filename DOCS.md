@@ -104,6 +104,17 @@ All dates are `YYYY-MM-DD`, or `YYYY-MM` / `YYYY` when only the month or year is
 - `stamp` is the short rubber-stamp text; `tone` picks its color (`alarm`, `cyan`, `legal`, `signal`, `ok`, `grid`, `dim`)
 - `next`: `{t, d, verify?}`. The front page and county sheets read it; the checker warns once `d` has passed
 - `summary` may contain `<strong>` for names
+- `checked` means **confirmed against its sources** on that date. Set it whenever you re-check a card, even if nothing changed.
+
+#### Case cards: Updated, Checked, Needs update
+Each card on `/cases` is a collapsed `<details>` (open on a project's own page). Under the heading it shows:
+- **Updated**: the last day the card's content changed. Nobody edits this. `tools/changes.py` works it out from git history at deploy and writes `data/changes.json` (not committed). A change to `checked` alone doesn't count. A card that hasn't changed since the oldest commit the build can see shows only "Checked".
+- **Checked**: the `checked` field.
+- **Needs update**: computed in the reader's browser by `needsUpdate()` in `assets/js/lib.js`, shown only when a rule fires:
+  - the `next.d` date has passed (a `YYYY-MM` date passes when that month ends): "Next step was due …; update pending."
+  - `checked` is more than 60 days old: "Not re-checked in N days."
+  - `verify` is open: "One part not confirmed yet."
+  Decided cases (`stage: closed`) skip the first two. `tools/check.py` uses the same rules but warns the desk shift at 45 days (`--stale-days`), about two weeks before readers see it. Change the rules in both places.
 
 ### `events.json`
 `{id, date, end?, start?, endt?, type, title, desc?, venue?, address?, virtual?, county, host?, how?, project?, sources[], flag?, approx?, tbd?, label?}`

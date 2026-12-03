@@ -53,7 +53,7 @@ export function project(main, id) {
 
         <section class="cf-sec" id="s-cases">
           <div class="sec-h">Permits &amp; cases <a class="src act" href="/cases">Full docket →</a></div>
-          ${docket.length ? `<div class="grid-auto">${docket.map(k => docketCard(k)).join('')}</div>` : '<p class="empty">No court, PSC, or permit case is tracked for this project yet.</p>'}
+          ${docket.length ? `<div class="grid-auto">${docket.map(k => docketCard(k, { open: true })).join('')}</div>` : '<p class="empty">No court, PSC, or permit case is tracked for this project yet.</p>'}
         </section>
 
         <section class="cf-sec" id="s-people">

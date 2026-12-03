@@ -8,10 +8,11 @@ export function docket(main, q) {
     <header style="padding-top:28px">
       <div class="kicker">Docket · Courts, PSC, DEP, Legislature</div>
       <h1 class="page-h">Where each <em>case</em> stands</h1>
-      <p class="lede">${D.docket.length} matters, from cases not yet filed to decisions already in effect. Each card carries its case number and a stamp with its current state. Dates come from PSC docket notices, court reporting, and the agencies; anything we could not confirm wears ⚠ Verify.</p>
+      <p class="lede">${D.docket.length} matters, from cases not yet filed to decisions already in effect. Each card carries its case number and a stamp with its current state. Dates come from PSC docket notices, court reporting, and the agencies; anything we could not confirm wears ⚠ Verify. Tap a card to read it. <em>Updated</em> is when we last changed a card; <em>Checked</em> is when we last confirmed it against its sources.</p>
       <div class="pills" role="group" aria-label="Filter by body" style="margin-top:16px">
         ${[['all', 'All'], ...Object.entries(BODIES)].map(([k, l]) => `<button type="button" class="pill" data-body="${k}" aria-pressed="${k === body}">${l} · ${k === 'all' ? D.docket.length : D.docket.filter(x => x.body === k).length}</button>`).join('')}
       </div>
+      <div class="dk-tools"><button type="button" class="pill" data-dk-all="1">Expand all</button><button type="button" class="pill" data-dk-all="0">Collapse all</button></div>
     </header>
     <section class="sec"><div class="cols" id="cols"></div></section>
   </div>`;
@@ -24,6 +25,9 @@ export function docket(main, q) {
   main.querySelectorAll('[data-body]').forEach(btn => btn.addEventListener('click', () => {
     main.querySelectorAll('[data-body]').forEach(x => x.setAttribute('aria-pressed', x === btn));
     render(btn.dataset.body);
+  }));
+  main.querySelectorAll('[data-dk-all]').forEach(btn => btn.addEventListener('click', () => {
+    main.querySelectorAll('#cols details.dk').forEach(d => { d.open = btn.dataset.dkAll === '1'; });
   }));
   render(body);
   const stage = q.get('stage');

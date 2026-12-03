@@ -108,10 +108,12 @@ function render() {
   $('#menuBtn').setAttribute('aria-expanded', 'false');
   // In-page anchors like /cases#dk-marl
   const anchor = location.hash.slice(1);
-  if (anchor) setTimeout(() => document.getElementById(anchor)?.scrollIntoView({ block: 'center' }), 60);
+  if (anchor) setTimeout(() => { const t = document.getElementById(anchor); if (!t) return; openDetails(t); t.scrollIntoView({ block: 'center' }); }, 60);
   main.focus({ preventScroll: true });
 }
 
+/** A collapsed case card (or any <details>) opens when a link points at it or inside it. */
+function openDetails(el) { for (let d = el.closest('details'); d; d = d.parentElement && d.parentElement.closest('details')) d.open = true; }
 function header() {
   const link = ([k, l]) => `<a href="/${k}" data-nav="${k}">${esc(l)}</a>`;
   const rxBtn = '<button type="button" class="rx-tg" data-rx-toggle>Show sources inline</button>';
@@ -153,7 +155,7 @@ loadData().then(() => {
     const a = ev.target.closest('a[href]'); if (!a || a.target || a.hasAttribute('download')) return;
     const raw = a.getAttribute('href');
     // Plain in-page anchors (the skip link): the <base href="/"> tag would otherwise send them to the home page.
-    if (raw.startsWith('#') && !raw.startsWith('#/')) { ev.preventDefault(); const t = document.getElementById(raw.slice(1)); if (t) { t.scrollIntoView(); t.focus?.({ preventScroll: true }); } return; }
+    if (raw.startsWith('#') && !raw.startsWith('#/')) { ev.preventDefault(); const t = document.getElementById(raw.slice(1)); if (t) { openDetails(t); t.scrollIntoView(); t.focus?.({ preventScroll: true }); } return; }
     const u = new URL(a.getAttribute('href'), location.href);
     if (u.origin !== location.origin || /\.(json|xml|ics|png|svg|mp3|pdf|txt|webmanifest)$/.test(u.pathname)) return;
     if (u.pathname === location.pathname && u.search === location.search && u.hash && !u.hash.startsWith('#/')) return;  // in-page anchor

@@ -1,6 +1,6 @@
 // Reusable pieces of markup shared by several views.
 import { D } from './data.js';
-import { esc, toDate, fmtDate, timeRange, DOW, MON, EV_TYPES, STATUS, statusColor, toneVar, stamp, vfy, srcLink, srcLinks, rx, countdown, canIcs, gcalUrl, countyHref, projectHref, BODIES, plural } from './lib.js';
+import { esc, toDate, fmtDate, timeRange, DOW, MON, EV_TYPES, STATUS, statusColor, toneVar, stamp, vfy, srcLink, srcLinks, rx, countdown, canIcs, gcalUrl, countyHref, projectHref, BODIES, plural, needsUpdate } from './lib.js';
 
 // ---------------------------------------------------------------- countdown chips
 /** Next few things to show up for, grouped so a run of open houses is one chip. */
@@ -96,18 +96,39 @@ export function wireIcs(root, icsDownload) {
 }
 
 // ---------------------------------------------------------------- docket + projects
-export function docketCard(k, { compact } = {}) {
+/** The "Updated · Checked · Needs update" line under a case card's heading. */
+function docketAge(k) {
+  const T = D.today, short = d => fmtDate(d, { year: d.slice(0, 4) !== T.slice(0, 4) });
+  const up = (D.changes && D.changes.docket || {})[k.id];
+  const bits = [up ? 'Updated ' + short(up) : '', k.checked ? 'Checked ' + short(k.checked) : ''].filter(Boolean).join(' · ');
+  const why = needsUpdate(k, T);
+  return `<div class="dk-age">${esc(bits)}${why.length ? `<span class="dk-need">Needs update: ${esc(why.join(' '))}</span>` : ''}</div>`;
+}
+/** A case card. Closed by default (click the heading to read it); `open` starts it expanded. */
+export function docketCard(k, { compact, open } = {}) {
   const tone = k.tone || 'dim';
-  const next = k.next ? `<div class="nx">NEXT · ${esc(k.next.t)}${k.next.d ? ' · ' + esc(fmtDate(k.next.d)) + (k.next.d.length === 10 && k.next.d >= D.today ? ' (' + plural(D.daysTo(k.next.d), 'day') + ')' : '') : ' · date TBD'} ${k.next.verify ? vfy(k.verify) : ''}</div>` : '';
-  return `<article class="dk" id="dk-${esc(k.id)}" style="--c:${toneVar(tone === 'dim' ? 'dim' : tone)}">
+  const nextTxt = k.next ? `NEXT · ${esc(k.next.t)}${k.next.d ? ' · ' + esc(fmtDate(k.next.d)) + (k.next.d.length === 10 && k.next.d >= D.today ? ' (' + plural(D.daysTo(k.next.d), 'day') + ')' : '') : ' · date TBD'}` : '';
+  const rel = `<div class="rel">${k.projects.filter(id => D.byId[id] || id === 'marl' || id === 'valleylink').map(id => `<a class="tag" href="${D.projLink(id)}">${esc(D.projName(id))}</a>`).join('')}${(k.counties || []).map(c => `<a class="tag" href="${countyHref(c)}">${esc(c)} Co.</a>`).join('')}</div>`;
+  if (compact) return `<article class="dk" id="dk-${esc(k.id)}" style="--c:${toneVar(tone === 'dim' ? 'dim' : tone)}">
     <div class="no">${esc(BODIES[k.body])} · ${esc(k.case || k.where)}</div>
     <h3>${esc(k.title)}</h3>
-    ${compact ? '' : `<div class="sum">${k.summary} ${k.verify && !k.next?.verify ? vfy(k.verify) : ''}</div>`}
     <div class="st">${stamp(k.stamp, tone)}</div>
-    ${next}
-    <div class="rel">${k.projects.filter(id => D.byId[id] || id === 'marl' || id === 'valleylink').map(id => `<a class="tag" href="${D.projLink(id)}">${esc(D.projName(id))}</a>`).join('')}${(k.counties || []).map(c => `<a class="tag" href="${countyHref(c)}">${esc(c)} Co.</a>`).join('')}</div>
-    ${compact ? '' : srcLinks(k.sources)}
+    ${nextTxt ? `<div class="nx">${nextTxt} ${k.next.verify ? vfy(k.verify) : ''}</div>` : ''}
+    ${rel}
   </article>`;
+  // Only short text goes in <summary> (screen readers read it all as the button label); links and the ⚠ Verify mark stay in the body.
+  return `<details class="dk" id="dk-${esc(k.id)}" style="--c:${toneVar(tone === 'dim' ? 'dim' : tone)}"${open ? ' open' : ''}>
+    <summary>
+      <div class="no">${esc(BODIES[k.body])} · ${esc(k.case || k.where)}</div>
+      <h3>${esc(k.title)}</h3>
+      <div class="st">${stamp(k.stamp, tone)}</div>
+      ${nextTxt ? `<div class="nx">${nextTxt}</div>` : ''}
+      ${docketAge(k)}
+    </summary>
+    <div class="sum">${k.summary} ${vfy(k.verify)}</div>
+    ${rel}
+    ${srcLinks(k.sources)}
+  </details>`;
 }
 export function projectCard(p) {
   const c = statusColor(p.status);
