@@ -66,6 +66,12 @@ The front page's Get notifications box posts to a second Netlify form, `waitlist
 `data/corrections.json` feeds the Corrections section on `/receipts`. Newest first is not required (the page sorts). Each item: `d` (date fixed), `what`, optional `link` (site path) and `log` (anchor in the verification log).
 Links from the old one-page site (`#projects`, `#docket`, `#calendar`, `#people`, `#proj-<id>`, `#sec-<city>`) redirect to their new homes.
 
+### Wording that goes stale
+Text that says "expected", "planned", "coming soon" or names a future date goes out of date quietly, so `tools/check.py` watches it three ways:
+- **`reviewBy`**: any record in `projects`, `docket`, `events`, `people`, `hubs` or `companies` (a project, a timeline item, a fact, a hub story) may carry `"reviewBy": "YYYY-MM-DD"` and an optional `"reviewWhy"`. Once the date arrives, the checker warns. Add one whenever you write "expected", "planned" or "will". Clear it by rewriting the text and removing or moving the date.
+- **Text dates**: the checker warns when "expected", "planned", "will", "due", "on or about" and similar words come shortly before a date that has passed (`Nov 16, 2026`, `November 2026`, `early 2027` counts until Apr 30, `summer 2027` until Sep 22, `by 2028` until Dec 31). It also warns about "later this year", "next month" and similar words in a record whose own date `d` is more than 30 days old. Put `"noReview": true` on a record (it covers everything inside it) to silence a false alarm. Source fields, `verify` notes, `desk.json` and Reads are never scanned: dated records are not rewritten.
+- **`data/provisional.json`**: a list of placeholder copy that lives in code, each entry `{id, file, match, trigger, owner, reviewBy}`. A dashed "planned" chip (`class="fut"`) or "coming soon" in `assets/js` or `index.html` with no entry fails the build. The checker warns when an entry's `reviewBy` arrives, and when its `match` text is gone from the file (delete the entry then).
+
 ### Time travel
 Add `?today=YYYY-MM-DD` to any address (for example `/?today=2027-03-01`) to see the site as of another day. Countdowns, past/upcoming events, and the checker's warnings all follow it. Use it to test updates and to check what readers will see next week.
 
