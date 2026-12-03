@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:55:55Z",
+ "updated": "2026-12-03T02:34:45Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -19,6 +19,69 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "2026-12-02-capito-permitting-bill",
+   "d": "2026-12-02T21:35:44Z",
+   "title": "West Virginians already struggle to protect their homes from power lines and data centers. Capito’s bill will make it even harder.",
+   "url": "https://mountainstatespotlight.org/2026/12/02/capito-permitting-bill/",
+   "source": "Mountain State Spotlight",
+   "summary": "By easing regulatory processes for energy developers, Sen. Shelley Moore Capito says her bill addresses affordability and job opportunities. Some of her constituents say it limits how they can protect their land and weakens environmental protections. West Virginians already strug",
+   "projects": [],
+   "via": "spotlight",
+   "seen": "2026-12-03T02:34:45Z",
+   "story": "2026-12-02-capito-permitting-bill"
+  },
+  {
+   "id": "utility-bond-deal-aims-to-lower-west-virginia-consumer-rates",
+   "d": "2026-12-02T19:56:51Z",
+   "title": "New utility bond deal aims to lower West Virginia consumer rates",
+   "url": "https://www.wowktv.com/news/new-utility-bond-deal-aims-to-lower-west-virginia-consumer-rates/",
+   "source": "WOWK 13",
+   "summary": "KANAWHA COUNTY, W.Va. (WOWK) - Billions of dollars in bonds have been sold to finance West Virginia utility assets at rates that are lower than traditional financing. According to the Public Service Commission of West Virginia, this \"securitization\" of $2.7 billion in existing as",
+   "projects": [],
+   "energy": true,
+   "via": "wowk",
+   "seen": "2026-12-03T02:34:45Z",
+   "story": "utility-bond-deal-aims-to-lower-west-virginia-consumer-rates"
+  },
+  {
+   "id": "d-in-urging-supreme-court-to-review-black-lung-benefits-case",
+   "d": "2026-12-02T19:17:07Z",
+   "title": "WV Attorney General McCuskey takes lead in urging Supreme Court to review black lung benefits case",
+   "url": "https://westvirginiawatch.com/2026/12/02/wv-attorney-general-mccuskey-takes-lead-in-urging-supreme-court-to-review-black-lung-benefits-case/",
+   "source": "West Virginia Watch",
+   "summary": "Attorney General JB McCuskey is urging the U.S. Supreme Court to take up a case to protect coal miners’ black lung benefits.",
+   "projects": [],
+   "energy": true,
+   "via": "wvwatch",
+   "seen": "2026-12-03T02:34:45Z",
+   "story": "d-in-urging-supreme-court-to-review-black-lung-benefits-case"
+  },
+  {
+   "id": "nhlwu0ozd0dysvhzvetstkxzn0e3oflkvfp1chjvt0nqrlzlyvhavloxqu1v",
+   "d": "2026-12-02T10:45:00Z",
+   "title": "Industry groups appeal PSC order approving $2.4B gas plant, surcharge for FirstEnergy",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVWlEcTdiODE3a0FGUTI1dDQxc1pJQ1ZreHdTNTVpV004dmlnQndNZmhSamRnaDRzUDJVZFRHdV9YLXdNSTNLeE1NLTZRdkp0Mm1fblFuODNPa2RRbTBuVUlPeUFSY3Fnalh5Q2N5MGJDU1Z2ZWZsZHZUTnJUOVZiUkNYVFdTNnQ4aVU4UVpWeUxPM01IbEVuVFA0VDZDVC1GanNkdkgxR2VOYjY3YnRXaHc1N2dhel92Q0JpS3Q0SVY1RkE1UENmc1ZVa1RZOFBjeTV2R3FheGQ1aWNBT05BNDlubVU2WFdOZW1kdjNuNHlwU0ozd0dYSVhzVEtSTkxZN0E3OFlKVFp1cHJVT0NqRlZlYVhaVloxQU1v?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-gazette",
+   "seen": "2026-12-03T02:34:45Z",
+   "story": "4-billion-firstenergy-monongalia-county-project-solar-arrays"
+  },
+  {
+   "id": "twtewnhzwdhnvz0fkqnfnmno2uhhynfbsdugtcfnawezkbgpdbvbxb0dpvxm",
+   "d": "2026-12-02T05:00:00Z",
+   "title": "Gus Hurwitz: Data centers could cut your electric bill",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPWmFPUFZxUkFZTlc4SEo2RDhQeUJJblJHdl9XVDdUWDJkWUpZbFVSbVFNeTd1MVNWX3BtZDFXbTVFa1FkcE5YbW1QNU82VlhORTVOZFBCNVctUDQtMDdHVG5yUFczUkJlRDhlbkd4U1MxZWdkdS1tZTJPS1F3OGhlZHdRcUF5SjZMTjlIMG1aV0dFSlZ4T1llQXZjQ1ZMMEMxbXZKU18tdC10VjFKRGNtWTEwNHZwdHNvZ0FKQnFnMno2UHhYNFBsdUgtcFNaWEZkbGpDbVBxb0dPVXM?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-herald",
+   "seen": "2026-12-03T02:34:45Z",
+   "story": "twtewnhzwdhnvz0fkqnfnmno2uhhynfbsdugtcfnawezkbgpdbvbxb0dpvxm"
+  },
   {
    "id": "news-wheeling-city-council-approves-new-data-center-rules",
    "d": "2026-12-02T01:55:04Z",
