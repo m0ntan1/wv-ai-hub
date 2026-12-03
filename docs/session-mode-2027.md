@@ -1,6 +1,6 @@
 # Session mode, 2027: daily bill-tracking task and session play-by-play (draft)
 
-> Draft, iteration 2 · Dec 3, 2026 · Not scheduled. Nothing here runs until you approve it. This is the Markdown iteration before the task and the page are built.
+> Iteration 2 · approved Dec 2, 2026 · The page and data file are built (this PR). The scheduled task is not created yet; it gets created in the wvaihub Project after this merges, with a dry run before Jan 6.
 >
 > **What changed since iteration 1 (your answers on Dec 2):**
 > 1. Schedule approved, plus a **Monday "Week ahead" preview** run (new section below). Runs are now Monday to Saturday.
@@ -20,7 +20,7 @@ The regular session runs **Jan 13 to Mar 13, 2027** (section 6 of `update-plan.m
    - PSC capacity or rate rules aimed at large loads (150 CSR 41 and anything that amends it);
    - water withdrawal or notice requirements tied to large industrial users;
    - **new:** tax credits, property-tax treatment, or sales-and-use-tax exemptions for data center equipment, servers, or the power plants that serve them;
-   - **new:** any bill number you add to the watch list (`data/session-2027.json` → `watch`, or just tell the thread).
+   - **new:** any bill number you pass along (tell the thread; it goes on the board in `data/session-2027.json`).
 4. **Draft a docket card** for each new qualifying bill: `id` (bill number, lowercase), `body: legislature`, `title` (the bill's own short title), `where` and `case` (bill number), `stage` (`prefiling` for introduced, `open` once in committee, `awaiting` on the governor, `closed` when passed or dead), `stamp`, `next`, a plain-language `summary` drawn only from the bill text or the Legislature's own summary, and `sources` (the bill status page first). New cards go under **Needs your call** in the PR, as the desk shift does for new PSC cases.
 5. **Move existing cards.** For each tracked bill, compare the status page with the card: committee referrals, committee votes, readings, floor votes (with the tally, from the journal or the status page), amendments adopted, and the other chamber's action. Update `stage`, `stamp`, `next`.
 6. **Write the play-by-play.** One entry per real movement into `data/session-2027.json` (format below), in the order it happened. This replaces the one-line `desk.json` entry per movement; the desk log gets one summary line per day instead ("Session day 12: 4 bills moved. Play-by-play →").
@@ -51,11 +51,11 @@ Think election night: a running log, newest at the top, timestamped, one line pe
 
 ### Page
 
-- **Address:** `/session/2027` (and `/session` redirects to the current one). Linked from the front page during session, from every legislature docket card, and from the county pages a bill affects.
+- **Address:** `/session/2027` (and `/session` redirects to the current one). Linked from the More menu now ("Legislature 2027"). Front-page, docket-card and county-page links are a follow-up before Jan 13.
 - **Scoreboard at the top:** every tracked bill in one row each, with its stage as a progress bar (Introduced → Committee → Passed House → Passed Senate → Governor → Law / Vetoed / Died), and the latest move. Like race calls on election night, but for bills.
 - **The log below it:** newest first, grouped under day headers ("Day 23 · Wed Feb 4"). Each entry shows the time, the chamber, the bill, what happened in one plain sentence, the tally on votes, and the source link. Pinned **Week ahead** entries open each week.
 - **Getting back to the start:** a sticky "Jump to day" picker (Day 1 to 60 plus wind-down), a "Back to day one" link at the top, and a filter by bill so a reader can follow one bill's whole path. Every entry has its own link to share.
-- **Following:** an RSS feed of the log (`/session/2027.xml`), in line with the per-county and per-project feeds you chose. Calendar items still go through the existing `.ics` feeds.
+- **Following:** an RSS feed of the log (`/feeds/session/2027.xml`, built at deploy), in line with the per-county and per-project feeds you chose. Calendar items still go through the existing `.ics` feeds.
 - Works on a phone first: the scoreboard collapses to the bills with movement today, and the log is a single column.
 
 ### Data
@@ -64,33 +64,31 @@ One append-only file, `data/session-2027.json`, written by the task and reviewed
 
 ```json
 {
-  "session": "2027 regular",
+  "session": "2027 regular session",
   "opens": "2027-01-13",
   "sine_die": "2027-03-13",
-  "watch": ["hb2014-amendments", "sb123"],
+  "days": 60,
+  "bills": [
+    { "id": "hb1234", "num": "HB 1234", "title": "the bill's own short title", "about": "one plain line",
+      "origin": "House", "stage": "passed-origin", "docket": "hb1234", "sources": [{ "label": "Bill status", "url": "https://www.wvlegislature.gov/..." }] }
+  ],
   "log": [
-    {
-      "id": "2027-02-04-hb1234-house-passage",
-      "at": "2027-02-04T11:42-05:00",
-      "time_known": true,
-      "day": 23,
-      "chamber": "House",
-      "bill": "hb1234",
-      "kind": "floor-vote",
-      "t": "House passes HB 1234 (data center local zoning) 58-40, 2 absent. It goes to the Senate.",
-      "tally": "58-40-2",
-      "src": "https://www.wvlegislature.gov/..."
-    }
+    { "id": "2027-02-04-hb1234-floor", "at": "2027-02-04T11:42", "chamber": "House", "bill": "hb1234", "kind": "floor-vote",
+      "t": "House passes HB 1234. It goes to the Senate.", "tally": "58-40, 2 absent", "src": "https://www.wvlegislature.gov/..." }
   ]
 }
 ```
 
-`kind` is one of: `week-ahead`, `introduced`, `referred`, `hearing`, `committee-vote`, `reading`, `amended`, `floor-vote`, `to-governor`, `signed`, `vetoed`, `became-law`, `died`, `note`. The checker gets rules for it: every entry has a source, ids are unique, `log` stays in time order, and nothing already published is edited or removed except through a correction entry (`kind: note`, linked to the original), the same way the Receipts page handles corrections.
+- `stage` is one of `introduced`, `committee`, `passed-origin`, `passed-both`, `governor`, `law`; add `"out": "died"` or `"out": "vetoed"` when a bill stops. The board draws a progress bar from it.
+- `at` is the time the Legislature recorded, Eastern, as `YYYY-MM-DDTHH:MM`; just `YYYY-MM-DD` when the record has only a date (the page shows "During the day"). The session day ("Day 23 of 60") is worked out from the date, not stored.
+- `week-ahead` entries carry a `list` of short lines; `note` entries fix an earlier one with `"corrects": "<id>"`.
+
+`kind` is one of: `week-ahead`, `introduced`, `referred`, `hearing`, `committee-vote`, `reading`, `amended`, `floor-vote`, `to-governor`, `signed`, `vetoed`, `became-law`, `died`, `note`. The checker gets rules for it: every entry has a source, ids are unique, `log` stays in time order, floor votes carry a tally, every bill in the log is on the board, and nothing already on `main` is edited or removed: a mistake gets a correction entry (`kind: note`, `corrects` the original), the same way the Receipts page handles corrections.
 
 ### How "live" it can be (honest limits)
 
 - **Hard:** every entry reaches the site only when you merge that day's PR. A morning run means the log trails real action by about a day. It reads as play-by-play when scrolled back, because each entry carries the time the Legislature recorded, not the time we posted.
-- **Soft:** the Legislature's bill history often gives a date but not a time. When the time isn't known, the entry shows "during the day" and sorts after timed entries for that day (`time_known: false`). Floor vote times usually come from the journal or the video archive.
+- **Soft:** the Legislature's bill history often gives a date but not a time. When the time isn't known, the entry shows "during the day" and sorts after timed entries for that day. Floor vote times usually come from the journal or the video archive.
 - **Approved Dec 2:** extra evening runs in the final week and several runs on the last night, which is the closest this gets to real election-night pacing. Those only show up as fast as you merge them.
 
 ## Schedule

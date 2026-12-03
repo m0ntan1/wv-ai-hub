@@ -19,6 +19,9 @@ export async function loadData() {
   // With the filings come the Money rail extras: PJM and EIA power prices (hand-typed) and the weekly AI-trends link card.
   D.loadFilings = () => D.filingsP || (D.filingsP = Promise.all([opt('filings', { sec: {}, search: {}, fred: {} }), opt('power', null), opt('ai-trends-card', null)])
     .then(([x, power, trends]) => { D.power = power; D.aiTrends = trends; D.filings = x; return x; }));
+  // The legislative session play-by-play (data/session-<year>.json) loads on first visit to /session.
+  D.session = {};
+  D.loadSession = y => D.session[y] ? Promise.resolve(D.session[y]) : opt('session-' + y, null).then(x => (D.session[y] = x || { missing: true }));
   const got = await Promise.all(FILES.map(f => fetch(`data/${f}.json${v ? '?v=' + v : ''}`).then(r => {
     if (!r.ok) throw new Error(`data/${f}.json: HTTP ${r.status}`);
     return r.json();
