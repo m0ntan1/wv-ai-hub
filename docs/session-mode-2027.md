@@ -43,7 +43,7 @@ The Monday run (7:07 a.m. Eastern) does steps 1, 2, 8, 9 and 10 above, but inste
 
 It lands as a pinned **Week ahead** entry at the top of the play-by-play for that week, and the agenda items go into `events.json` so they show up in calendar feeds. Saturday's run covers Friday's floor action and anything Saturday morning, so the Monday preview starts the week fresh.
 
-The first preview runs **Mon Jan 12, 2027**, the day before the session opens: what's prefiled, what's expected, and the 60-day calendar. It can feed newsletter Issue #2 (Jan 11 is planned as the session preview issue; if the newsletter is live by then, the preview task runs a day earlier that week instead). The Monday desk shift still runs at 5:43 a.m.; it skips the Legislature, so the two don't overlap.
+The first preview runs **Mon Jan 11, 2027**, two days before the session opens on Wednesday: what's prefiled, what's expected, and the 60-day calendar. It can feed newsletter Issue #2 (Jan 11 is also planned as the session preview issue, so the two line up). The Monday desk shift still runs at 5:43 a.m.; it skips the Legislature, so the two don't overlap.
 
 ## New: the session play-by-play
 
@@ -97,11 +97,11 @@ One append-only file, `data/session-2027.json`, written by the task and reviewed
 |---|---|---|
 | Days | **Monday to Saturday** | Monday is the Week ahead preview; Tuesday to Saturday each report the previous day's action. |
 | Time | 7:07 a.m. Eastern | After Rook's Read (6:17) so the two rarely touch the same files at once, and before most committees meet. |
-| First run | **Mon Jan 12, 2027** (preview) | The day before the session opens. First daily report Wed Jan 14. |
-| Last run | Sat Mar 14, 2027 | Catches the final night's votes. |
-| Wind-down | Tuesdays only, Mar 17 to about Apr 7, 2027 | Bills waiting on the governor. The governor's deadline after adjournment is assumed to be 15 days (WV Constitution Art. VII, §14) ⚠ confirm before relying on it. |
+| First run | **Mon Jan 11, 2027** (preview) | The Monday before the session opens (Wed Jan 13). First daily report Thu Jan 14. |
+| Last run | Sun Mar 14, 2027, 7:07 a.m. (one extra morning run) | The session ends at midnight Saturday Mar 13; this catches the final night's votes. |
+| Wind-down | Tuesdays only, Mar 16 to Apr 6, 2027 | Bills waiting on the governor. The governor's deadline after adjournment is assumed to be 15 days (WV Constitution Art. VII, §14) ⚠ confirm before relying on it. |
 | End | Disable the task after the last wind-down run | It is temporary by design. The page stays. |
-| Final week | Extra 8:07 p.m. run Mon Mar 9 to Fri Mar 13, plus runs at about 10 p.m. and 12:30 a.m. on the last night | Election-night pacing for Sine Die, when most bills move. Approved Dec 2. |
+| Final week | Extra 8:07 p.m. run Mon Mar 8 to Fri Mar 12, plus runs at about 10 p.m. Sat Mar 13 and 12:30 a.m. Sun Mar 14 | Election-night pacing for Sine Die, when most bills move. Approved Dec 2. |
 
 ## Overlap with the other runs
 
