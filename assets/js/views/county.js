@@ -10,15 +10,19 @@ export function counties(main) {
       <h1 class="page-h">Pick your <em>county</em></h1>
       <p class="lede">Each sheet fits on one printed page: the projects, the standing meetings with times and addresses, upcoming dates, what to watch for, and a QR code back to the live case files. Bring it to the commission meeting.</p>
     </header>
-    <section class="sec" style="display:grid;grid-template-columns:minmax(0,1fr);gap:24px">
+    <section class="sec cty-lead">
       <div id="ctyMap"></div>
-      <div class="cty-grid">${D.counties.map(c => {
-        const nx = c.events.filter(e => e.date && !e.tbd && !D.isPast(e))[0];
-        return `<a class="cty" href="/counties/${c.slug}"><span class="n">${[c.projects.length && plural(c.projects.length, 'project'), c.lines.length && plural(c.lines.length, 'line'), c.standing.length && plural(c.standing.length, 'standing meeting')].filter(Boolean).join(' · ') || 'dates on the calendar'}</span><h3>${esc(c.name)}</h3><p>${c.projects.map(id => esc(D.byId[id].short)).join(', ') || (c.lines.length ? c.lines.map(D.projName).join(', ') : 'Calendar events')}${nx ? `<br>Next: ${esc(nx.title)}, ${esc(fmtDate(nx.date, { year: false }))}` : ''}</p></a>`;
-      }).join('')}</div>
+      <div class="cty-grid" aria-label="County sheets, A to Z">${D.counties.map(c => `<a class="cty" href="/counties/${c.slug}" data-county="${esc(c.name)}"><h3>${esc(c.name)}</h3><span class="n">${[c.projects.length && plural(c.projects.length, 'project'), c.lines.length && plural(c.lines.length, 'line'), c.standing.length && plural(c.standing.length, 'meeting')].filter(Boolean).join(' · ') || 'dates on the calendar'}</span></a>`).join('')}</div>
     </section>
   </div>`;
-  mountMap(main.querySelector('#ctyMap'), { mode: 'counties', layers: ['projects', 'names'], label: 'Counties with tracked projects, lines, meetings, or dates' });
+  const map = mountMap(main.querySelector('#ctyMap'), { mode: 'counties', layers: ['projects', 'names'], label: 'Counties with tracked projects, lines, meetings, or dates' });
+  // Pointing at (or tabbing to) a county button lights that county up on the map.
+  const grid = main.querySelector('.cty-grid');
+  const light = ev => { const b = ev.target.closest('.cty'); map.select(b ? b.dataset.county : null); };
+  grid.addEventListener('mouseover', light);
+  grid.addEventListener('focusin', light);
+  grid.addEventListener('mouseleave', () => map.select(null));
+  grid.addEventListener('focusout', ev => { if (!grid.contains(ev.relatedTarget)) map.select(null); });
   return 'Counties';
 }
 
@@ -68,7 +72,7 @@ export function county(main, slugName) {
             ${p.facts.slice(0, 2).map(f => `<p><b>${esc(f.k)}:</b> ${esc(f.v)} ${vfy(f.verify)}</p>`).join('')}
             <p><b>Latest (${esc(p.latest.d)}):</b> ${esc(p.latest.t)}</p></div>`).join('')}` : ''}
           ${lines.length ? `<h3 style="margin-top:20px">Transmission lines</h3>${lines.map(l => `<div class="sh-proj"><h4>${esc(l.name)}</h4><p>${esc(l.note)}</p></div>`).join('')}` : ''}
-          ${!projs.length && !lines.length ? '<h3 style="margin-top:20px">On the record</h3><p class="dim">No mapped project here. This county is on the calendar for the dates listed on this sheet.</p>' : ''}
+          ${!projs.length && !lines.length ? `<h3 style="margin-top:20px">On the record</h3><div class="cty-quiet"><p>No projects on file here yet. We're watching this county. Know something? <a href="/contact">Tell us</a><span class="print-only"> at wvaihub.com/contact</span>.</p><p class="dim">We protect our sources. We will not reveal who sent a tip, and name and email are optional.</p></div>` : ''}
           ${who.length ? `<h3 style="margin-top:6px">Who to know</h3><p style="font-size:13px;line-height:1.55">${who.map(x => `<b>${esc(x.name)}</b> <span class="dim">${esc(plainText(x.role).replace(/\s*\.$/, ''))}</span>`).join(' · ')}</p>` : ''}
         </div>
         <div>

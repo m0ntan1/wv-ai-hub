@@ -1013,3 +1013,34 @@ a.staff:hover { border-color: var(--fg-3); border-top-color: var(--who); }
   .sp-row { grid-template-columns: 1fr; gap: 8px; }
   .sp-e { padding-left: 12px; }
 }
+
+/* ---------------------------------------------------------------- News page: Rook's Read rail beside the feed */
+.nw-lead { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 36px; align-items: start; }
+.nw-main { min-width: 0; }
+.nw-rail { margin-top: 18px; }
+.nw-rail .fp-rb-t h2 { font: 400 26px/1.1 var(--serif); }
+.fp-more { display: none; }
+@media (max-width: 860px) {
+  /* Phones: the newest Read sits above the headlines, with a link to the rest. */
+  .nw-lead { display: flex; flex-direction: column; gap: 0; }
+  .nw-lead .nw-rail { display: block; order: -1; border-left: 0; padding-left: 0; margin-bottom: 8px; }
+  .nw-rail .fp-read ~ .fp-read { display: none; }
+  .nw-rail .fp-more { display: block; }
+}
+
+/* ---------------------------------------------------------------- Counties page: map left, county buttons right */
+.cty-lead { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(300px, 1fr); gap: 28px; align-items: start; }
+.cty-lead #ctyMap { position: sticky; top: 72px; }
+.cty-lead .cty-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; }
+.cty-lead .cty { display: flex; flex-direction: column; justify-content: center; gap: 3px; min-height: 52px; padding: 8px 12px; }
+.cty-lead .cty h3 { font-size: 21px; line-height: 1.05; }
+.cty-lead .cty .n { font-size: 10px; letter-spacing: .06em; }
+.cty-lead .cty:hover, .cty-lead .cty:focus-visible { border-color: var(--signal); }
+@media (max-width: 980px) {
+  .cty-lead { grid-template-columns: minmax(0, 1fr); gap: 18px; }
+  .cty-lead #ctyMap { position: static; }
+}
+.cty-quiet p { margin: 0 0 8px; }
+.cty-quiet a { color: var(--link); }
+.print-only { display: none; }
+@media print { .print-only { display: inline; } }

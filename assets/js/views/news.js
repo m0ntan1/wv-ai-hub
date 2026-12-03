@@ -2,6 +2,7 @@
 // mixed with our own work: desk log (data/desk.json), Rook's Reads (data/reads.json) and hub stories (data/hubs.json).
 import { D } from '../data.js';
 import { esc, safeUrl, MON, countyHref } from '../lib.js';
+import { readsRail, wireListen } from './reads.js';
 
 const when = iso => { const d = new Date(iso); return isNaN(d) ? '' : MON[d.getMonth()] + ' ' + d.getDate(); };
 export function ago(iso) {
@@ -117,6 +118,8 @@ export function news(main, q) {
       <p class="lede">Everything we're reading and everything we publish on AI, data centers and the power buildout in West Virginia, and the issues around it: electricity rates and the grid, coal and gas, water, land and eminent domain, jobs and taxes, and the national and world developments that shape them. Outside headlines are linked as published; they are the outlet's claims, not ours. Our own work is marked.</p>
       <p class="dim" style="font-size:13.5px;margin-top:10px;max-width:820px">${esc(newsNote())} Hub stories are also kept by place and topic on the <a href="/hubs">Hubs page</a>.</p>
     </header>
+    <section class="nw-lead">
+      <div class="nw-main">
     <div class="pills feed-types" id="nwT" role="group" aria-label="Show">
       <button type="button" class="pill" data-type="" aria-pressed="false">All <span class="hf-n">${all.length}</span></button>
       ${TYPES.map(([k, l]) => `<button type="button" class="pill" data-type="${k}" aria-pressed="false"><i class="tt-dot tt-${k}" aria-hidden="true"></i>${esc(l)} <span class="hf-n">${count(k)}</span></button>`).join('')}
@@ -128,6 +131,9 @@ export function news(main, q) {
       <span class="dim mono" id="nwN" role="status" aria-live="polite" style="font-size:12px"></span>
     </div>
     <section class="news-list" id="nwList"></section>
+      </div>
+      <aside class="fp-rail nw-rail" aria-label="Rook's Read">${readsRail({ more: true })}</aside>
+    </section>
   </div>`;
   const $ = id => main.querySelector('#' + id);
   const render = () => {
@@ -156,5 +162,7 @@ export function news(main, q) {
   $('nwT').addEventListener('click', e => { const b = e.target.closest('[data-type]'); if (!b) return; st.type = b.dataset.type; render(); });
   ['nwQ', 'nwP', 'nwS'].forEach(id => $(id).addEventListener('input', render));
   render();
+  const stopListen = wireListen(main);
+  window.addEventListener('routechange', stopListen, { once: true });
   return 'News';
 }

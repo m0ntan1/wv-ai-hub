@@ -2,7 +2,7 @@
 // reviewed by Mercer, published only when the editor merges it. Body text is plain text: it is
 // escaped here, and only [n] source markers become links.
 import { D } from '../data.js';
-import { esc, fmtDate, DAYS, toDate } from '../lib.js';
+import { esc, fmtDate, DAYS, DOW, MON, toDate, safeUrl, go } from '../lib.js';
 
 const DISCLAIM = 'Analysis and opinion, for education only. Not investment advice; MØNTAN1 and Rick Thomas are not registered investment advisors. Do your own research.';
 const CONFLICT = 'Rook and Mercer run on Claude, made by Anthropic, which is Monarch\'s anchor tenant.';
@@ -42,6 +42,60 @@ function reviewHTML(r) {
     ${m.notes ? `<p class="dim" style="margin-top:8px">${esc(m.notes)}</p>` : ''}
     <p class="dim" style="font-size:12.5px;margin-top:8px">Mercer Lang is an AI persona. His review is a check on sourcing and framing, not legal advice. The editor read and approved this Read before it published.</p>
   </details>`;
+}
+
+// ---- Rook's Read rail: the banner plus the newest Reads. Used on the front page and on /news.
+/** First sentence of a Read, without its [n] source markers. */
+const dek = r => { const p = String((r.body || [])[0] || '').replace(/\s*(\[\d+\])+/g, ''); return (p.match(/^.*?[.!?](\s|$)/) || [p])[0].trim().slice(0, 240); };
+function readTags(r) {
+  const pj = (r.projects || []).map(id => D.byId[id]).filter(Boolean);
+  const cos = Object.fromEntries((D.companies.companies || []).map(c => [c.id, c.name.split(' (')[0]]));
+  const counties = [...new Set(pj.flatMap(p => p.counties))].sort();
+  return [...counties.map(c => ['county', c + ' Co.', '/counties/' + c.toLowerCase().replace(/[^a-z0-9]+/g, '-')]),
+    ...pj.map(p => ['project', p.short, '/projects/' + p.id]),
+    ...(r.companies || []).map(id => ['company', cos[id] || id, '/companies/' + id])];
+}
+function railReadHTML(r, i) {
+  const d = toDate(r.d), tags = readTags(r), shown = tags.slice(0, i ? 5 : 8);
+  return `<article class="fp-read">
+    <time datetime="${esc(r.d)}">${DOW[d.getDay()]}, ${MON[d.getMonth()]} ${d.getDate()}</time>
+    <h3><a href="/reads/${esc(r.id)}">${esc(r.title)}</a></h3>
+    <p>${esc(dek(r))}</p>
+    <div class="fp-btns"><a class="fp-read-btn" href="/reads/${esc(r.id)}">Read</a>${r.audio ? `<button type="button" class="fp-play" data-audio="${esc(safeUrl(r.audio))}"><span aria-hidden="true">▶</span>Listen</button>` : ''}</div>
+    <div class="fp-tags">${shown.map(([k, v, h]) => `<a class="fp-tg ${k}" href="${esc(h)}">${esc(v)}</a>`).join('')}${tags.length > shown.length ? `<span class="fp-tg">+${tags.length - shown.length}</span>` : ''}</div>
+  </article>`;
+}
+
+/** The Rook's Read block: banner, "All Reads", the newest n Reads and the AI note. `more` adds a link that only shows on phones,
+ *  where /news shows just the newest Read (CSS: .nw-rail). */
+export function readsRail({ n = 3, more = false } = {}) {
+  const reads = (D.reads || []).slice(0, n);
+  return `<div class="fp-blk fp-b-reads">
+    <div class="fp-rbanner">
+      <a class="fp-av" href="/desk/rook"><img src="assets/rook-avatar.webp" width="112" height="112" alt="Rook Calloway, illustrated"></a>
+      <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="/desk/rook">Rook Calloway</a><br><span class="brand-mark">M<span class="slash">Ø</span>NTAN1</span> AI columnist<br>checked by <a href="/desk/mercer">Mercer Lang</a></div></div>
+      <div class="fp-acts"><a class="fp-rss" href="rook.xml" title="RSS feed of Rook's Read">RSS</a></div>
+    </div>
+    <div class="fp-allr"><a href="/reads">All Reads →</a></div>
+    ${reads.length ? reads.map(railReadHTML).join('') : '<p class="fp-note">No Reads yet.</p>'}
+    ${more && reads.length > 1 ? `<p class="fp-note fp-more"><a href="/reads">${reads.length - 1} more recent Read${reads.length > 2 ? 's' : ''}, and every Read before them →</a></p>` : ''}
+    <p class="fp-note">Rook is an AI persona; every Read is approved by the editor before it appears.</p>
+  </div>`;
+}
+
+/** Listen buttons in the rail play the Read's audio in place. Returns a stop function to call when the page changes. */
+export function wireListen(root) {
+  let audio = null, playing = null;
+  const onClick = ev => {
+    const b = ev.target.closest('.fp-play'); if (!b) return;
+    if (playing === b) { audio.pause(); b.firstChild.textContent = '▶'; playing = null; return; }
+    if (audio) { audio.pause(); if (playing) playing.firstChild.textContent = '▶'; }
+    audio = new Audio(b.dataset.audio); audio.play().catch(() => { go('/reads'); });
+    audio.addEventListener('ended', () => { b.firstChild.textContent = '▶'; playing = null; });
+    b.firstChild.textContent = '❚❚'; playing = b;
+  };
+  root.addEventListener('click', onClick);
+  return () => { root.removeEventListener('click', onClick); if (audio) audio.pause(); };
 }
 
 /** The newest Read, for the pinned spot in the news. */

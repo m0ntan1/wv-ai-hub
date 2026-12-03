@@ -1,35 +1,15 @@
 // Front page: map and news on the left, Rook's three latest Reads and "Coming up" in the right rail,
 // then projects by status and where each case stands. Design: /design (Dec 2026 mockup, version 20).
 import { D, updatedLine } from '../data.js';
-import { esc, safeUrl, toDate, DAYS, MONTHS, MON, DOW, STAGES, STATUS, STATUS_ORDER, statusColor, store, timeRange, isBitcoin, go } from '../lib.js';
+import { esc, safeUrl, toDate, DAYS, MONTHS, MON, DOW, STAGES, STATUS, STATUS_ORDER, statusColor, store, timeRange, isBitcoin } from '../lib.js';
 import { mountMap } from '../map.js';
 import { stories } from './news.js';
 import { notifyHTML, wireNotify } from './notify.js';
+import { readsRail, wireListen } from './reads.js';
 
 // Short labels for the date tags in "Coming up".
 const TYPE = { hearing: 'Hearing', psc: 'PSC', court: 'Court', legislature: 'Legislature', protest: 'Rally', community: 'Town hall', government: 'Government', developer: 'Developer open house', money: 'Money' };
 const STAGE_COLOR = { prefiling: 'var(--fg-3)', open: 'var(--cyan)', briefing: 'var(--legal)', awaiting: 'var(--signal)', closed: 'var(--fg-2)' };
-
-/** First sentence of a Read, without its [n] source markers. */
-const dek = r => { const p = String((r.body || [])[0] || '').replace(/\s*(\[\d+\])+/g, ''); return (p.match(/^.*?[.!?](\s|$)/) || [p])[0].trim().slice(0, 240); };
-function readTags(r) {
-  const pj = (r.projects || []).map(id => D.byId[id]).filter(Boolean);
-  const cos = Object.fromEntries((D.companies.companies || []).map(c => [c.id, c.name.split(' (')[0]]));
-  const counties = [...new Set(pj.flatMap(p => p.counties))].sort();
-  return [...counties.map(c => ['county', c + ' Co.', '/counties/' + c.toLowerCase().replace(/[^a-z0-9]+/g, '-')]),
-    ...pj.map(p => ['project', p.short, '/projects/' + p.id]),
-    ...(r.companies || []).map(id => ['company', cos[id] || id, '/companies/' + id])];
-}
-function readHTML(r, i) {
-  const d = toDate(r.d), tags = readTags(r), shown = tags.slice(0, i ? 5 : 8);
-  return `<article class="fp-read">
-    <time datetime="${esc(r.d)}">${DOW[d.getDay()]}, ${MON[d.getMonth()]} ${d.getDate()}</time>
-    <h3><a href="/reads/${esc(r.id)}">${esc(r.title)}</a></h3>
-    <p>${esc(dek(r))}</p>
-    <div class="fp-btns"><a class="fp-read-btn" href="/reads/${esc(r.id)}">Read</a>${r.audio ? `<button type="button" class="fp-play" data-audio="${esc(safeUrl(r.audio))}"><span aria-hidden="true">▶</span>Listen</button><span class="fut" title="Planned">Follow podcast</span>` : ''}</div>
-    <div class="fp-tags">${shown.map(([k, v, h]) => `<a class="fp-tg ${k}" href="${esc(h)}">${esc(v)}</a>`).join('')}${tags.length > shown.length ? `<span class="fp-tg">+${tags.length - shown.length}</span>` : ''}</div>
-  </article>`;
-}
 
 export function front(main) {
   const T = D.today, td = toDate(T);
@@ -39,7 +19,6 @@ export function front(main) {
   const tracked = D.projects.filter(p => p.status !== 'operating');
   const operating = D.projects.filter(p => p.status === 'operating');
   const used = STATUS_ORDER.filter(k => D.projects.some(p => p.status === k && !isBitcoin(p)));
-  const reads = (D.reads || []).slice(0, 3);
   const allStories = stories();
   const stageN = id => D.docket.filter(k => k.stage === id).length;
   const stageTot = STAGES.reduce((a, s) => a + stageN(s.id), 0) || 1;
@@ -70,19 +49,10 @@ export function front(main) {
       </div>
 
       <aside class="fp-rail" aria-label="Rook's Read and coming up">
-        <div class="fp-blk fp-b-reads">
-          <div class="fp-rbanner">
-            <a class="fp-av" href="/desk/rook"><img src="assets/rook-avatar.webp" width="112" height="112" alt="Rook Calloway, illustrated"></a>
-            <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="/desk/rook">Rook Calloway</a><br><span class="brand-mark">M<span class="slash">Ø</span>NTAN1</span> AI columnist<br>checked by <a href="/desk/mercer">Mercer Lang</a></div></div>
-            <div class="fp-acts"><span class="fut" title="Planned">Podcast</span><a class="fp-rss" href="rook.xml" title="RSS feed of Rook's Read">RSS</a></div>
-          </div>
-          <div class="fp-allr"><a href="/reads">All Reads →</a></div>
-          ${reads.length ? reads.map(readHTML).join('') : '<p class="fp-note">No Reads yet.</p>'}
-          <p class="fp-note">Rook is an AI persona; every Read is approved by the editor before it appears. Dashed buttons are planned, not built yet.</p>
-        </div>
+        ${readsRail()}
         <div class="fp-blk fp-b-coming">
           <div class="fp-sh"><h2>Coming up</h2><a href="/calendar">Full calendar →</a></div>
-          <div class="fp-ctl"><label for="fpCounty">Show</label><select id="fpCounty"><option value="All">Everything</option>${counties.map(c => `<option${c === county ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select><span class="fut" title="Planned">+ Follow</span></div>
+          <div class="fp-ctl"><label for="fpCounty">Show</label><select id="fpCounty"><option value="All">Everything</option>${counties.map(c => `<option${c === county ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select></div>
           <div id="fpComing"></div>
         </div>
       </aside>
@@ -149,22 +119,13 @@ export function front(main) {
     }
   }
 
-  // Listen buttons play the Read's audio in place.
-  let audio = null, playing = null;
-  main.addEventListener('click', ev => {
-    const b = ev.target.closest('.fp-play'); if (!b) return;
-    if (playing === b) { audio.pause(); b.firstChild.textContent = '▶'; playing = null; return; }
-    if (audio) { audio.pause(); if (playing) playing.firstChild.textContent = '▶'; }
-    audio = new Audio(b.dataset.audio); audio.play().catch(() => { go('/news'); });
-    audio.addEventListener('ended', () => { b.firstChild.textContent = '▶'; playing = null; });
-    b.firstChild.textContent = '❚❚'; playing = b;
-  });
+  const stopListen = wireListen(main);
 
   drawComing(); fitNews(); wireNotify(main);
   const ro = new ResizeObserver(() => fitNews());
   ro.observe(main.querySelector('.fp-rail'));
   document.fonts?.ready.then(fitNews);
-  window.addEventListener('routechange', () => { ro.disconnect(); if (audio) audio.pause(); }, { once: true });
+  window.addEventListener('routechange', () => { ro.disconnect(); stopListen(); }, { once: true });
   return 'West Virginia AI Hub';
 }
 
