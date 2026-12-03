@@ -22,9 +22,10 @@ assets/js/
   views/people.js          /people      connections web (deterministic force layout) and directory
   views/county.js          /counties, /counties/:slug   county index and printable field sheet
   views/misc.js            /projects, /map, /receipts, 404
-  views/hubs.js            /hubs: one feed tagged by place and topic (filters live in the URL)
+  views/hubs.js            /hubs: reference page of hub stories, tagged by place and topic (filters live in the URL); no menu item, linked from /news
   views/contact.js         /contact     contact form (Netlify Forms; the hidden copy in index.html registers it at deploy)
-  views/news.js            /news        news aggregator, plus the front-page "In the news" section and each case file's news
+  views/news.js            /news        one feed: outside headlines plus our desk log, Rook's Reads and dated hub stories, each marked by type
+                                        (label + color); filters by type, project, outlet, search (in the URL). Also the front-page news helpers.
 data/*.json                The content. Edit these to update the site.
 calendar.ics, feed.json    Built by tools/build_feeds.py from data/.
 assets/qr/*.svg            County-sheet QR codes, built by tools/build_feeds.py.
