@@ -16,6 +16,8 @@ export async function loadData() {
   const stampP = opt('stamp', {});
   // Public corrections list for the Receipts page; optional so a missing file never blocks the site.
   const corrP = opt('corrections', { items: [] });
+  // Catch-up articles (content-suggestions workflow); optional, listed in the news feed as our own coverage.
+  const artP = opt('articles', { articles: [] });
   // With the filings come the Money rail extras: PJM and EIA power prices (hand-typed) and the weekly AI-trends link card.
   D.loadFilings = () => D.filingsP || (D.filingsP = Promise.all([opt('filings', { sec: {}, search: {}, fred: {} }), opt('power', null), opt('ai-trends-card', null)])
     .then(([x, power, trends]) => { D.power = power; D.aiTrends = trends; D.filings = x; return x; }));
@@ -28,6 +30,7 @@ export async function loadData() {
   D.companies = await coP;
   D.stamp = await stampP;
   D.corrections = await corrP;
+  { const a = await artP; D.articles = (Array.isArray(a) ? a : a.articles || a.items || []).filter(x => x && x.d && x.title && x.checked); }
   D.reads = ((await readsP).reads || []).filter(r => r.mercer && r.mercer.status === 'CLEARED').sort((x, y) => x.d < y.d ? 1 : -1);
   derive();
   return D;

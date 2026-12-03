@@ -1,7 +1,7 @@
 // News: one feed, newest first. Outside headlines gathered by tools/fetch_news.py (data/news.json), grouped into stories,
 // mixed with our own work: desk log (data/desk.json), Rook's Reads (data/reads.json) and hub stories (data/hubs.json).
 import { D } from '../data.js';
-import { esc, safeUrl, MON } from '../lib.js';
+import { esc, safeUrl, MON, countyHref } from '../lib.js';
 
 const when = iso => { const d = new Date(iso); return isNaN(d) ? '' : MON[d.getMonth()] + ' ' + d.getDate(); };
 export function ago(iso) {
@@ -64,6 +64,8 @@ export function feedItems() {
   (D.reads || []).forEach(r => out.push({ type: 'read', d: r.d, key: 'read-' + r.id, r, projects: r.projects || [],
     hay: r.title + ' ' + (r.body || []).join(' ') }));
   (D.desk || []).forEach((e, i) => out.push({ type: 'ours', d: e.d, key: 'desk-' + i, e, projects: e.project ? [e.project] : [], hay: e.t }));
+  (D.articles || []).forEach(a => out.push({ type: 'ours', d: a.d, key: 'art-' + a.id, a, projects: a.projects || [],
+    hay: a.title + ' ' + (a.body || []).join(' ') + ' ' + (a.counties || []).join(' ') }));
   (D.hubs || []).forEach(h => (h.stories || []).forEach((st, i) => { if (st.d && !st.dnote) out.push({ type: 'hubs', d: st.d, key: 'hf-' + h.id + '-' + i, st,
     projects: [], hay: st.title + ' ' + plain(st.html) + ' ' + (st.sources || []).map(x => x.label).join(' ') + ' ' + (st.county || '') }); }));
   return out.sort((a, b) => sortKey(a.d) < sortKey(b.d) ? 1 : sortKey(a.d) > sortKey(b.d) ? -1 : 0);
@@ -81,6 +83,12 @@ export function feedItemHTML(it) {
       <h3><a class="own" href="/reads/${esc(r.id)}">${esc(r.title)}</a></h3>
       <p class="news-sum">${esc(clip((r.body || [''])[0].replace(/\s*\[\d+\]/g, '')))}</p>
       <div class="news-foot">${r.anthropic ? '<span class="tag">Anthropic: conflict disclosed</span>' : ''}${projTags(it.projects)}</div>`;
+  } else if (it.type === 'ours' && it.a) {
+    const a = it.a, src = (a.sources || [])[0];
+    body = `<div class="news-meta"><time datetime="${esc(a.d)}">${esc(when(a.d + 'T12:00:00'))}</time>${typeTag('ours')}<span>Catch-up</span></div>
+      <h3>${esc(a.title)}</h3>
+      <p class="news-sum">${esc(clip((a.body || [''])[0].replace(/\s*\[\d+\]/g, '')))}</p>
+      <div class="news-foot">${(a.counties || []).map(c => `<a class="tag" href="${countyHref(c)}">${esc(c)} Co.</a>`).join('')}${projTags(it.projects)}${src ? `<a class="tag" href="${esc(safeUrl(src.url))}" target="_blank" rel="noopener">${esc(src.label)} ↗</a>` : ''}</div>`;
   } else if (it.type === 'ours') {
     const e = it.e;
     body = `<div class="news-meta"><time datetime="${esc(e.d)}">${esc(when(e.d + 'T12:00:00'))}</time>${typeTag('ours')}</div>
