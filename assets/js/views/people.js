@@ -66,7 +66,7 @@ export function people(main, q) {
     <header style="padding-top:28px">
       <div class="kicker">People · ${D.people.length} entries · ${D.network.edges.length} sourced connections</div>
       <h1 class="page-h">Who's <em>involved</em></h1>
-      <p class="lede">Officials, companies, lawyers, judges, and the residents and community groups taking part. Click any name in the web to see every connection it has and the source for each one.</p>
+      <p class="lede">Officials, companies, lawyers, judges, the residents and community groups taking part, and the journalists covering it. Click any name in the web to see every connection it has and the source for each one.</p>
     </header>
     <section class="sec">
       <div class="web-wrap">
@@ -80,6 +80,7 @@ export function people(main, q) {
         <label class="act" style="display:flex;gap:8px;align-items:center;font-size:12px;color:var(--fg-2)">Project <select id="pplProj"><option value="all">All</option>${D.projects.map(p => `<option value="${p.id}"${p.id === projFilter ? ' selected' : ''}>${esc(p.short)}</option>`).join('')}</select></label>
       </div>
       <div class="ppl-cols" id="pplCols"></div>
+      <p class="ppl-foot">Everyone listed here was already named in public sources. If we've put you in the wrong group or your role has changed, <a href="/contact">tell us</a>. We'll fix it and note the correction on the <a href="/receipts">Receipts</a> page.</p>
     </section>
   </div>`;
 
