@@ -329,9 +329,42 @@ if rp.exists():
                 if CO and cid not in CIDS: err(f'{w}: unknown company {cid!r}')
             for pid in r.get('projects', []):
                 if pid not in PIDS | EXTRA: err(f'{w}: unknown project {pid!r}')
+            for cn in r.get('counties', []):  # optional: which counties an episode is about (content suggestions)
+                if cn not in COUNTIES: err(f'{w}: unknown county {cn!r}')
             if r.get('audio') and not (ROOT / r['audio']).exists(): err(f'{w}: audio file {r["audio"]} is missing')
     except Exception as ex:
         err(f'data/reads.json: cannot parse ({ex})')
+
+# ---------------------------------------------------------------- articles (catch-up articles from content suggestions)
+ap_ = ROOT / 'data' / 'articles.json'
+if ap_.exists():
+    try:
+        ARTS = json.loads(ap_.read_text())
+        ids_unique(ARTS, 'articles')
+        for x in ARTS:
+            w = f"articles/{x.get('id')}"
+            for f in ['id', 'd', 'kind', 'title', 'counties', 'projects', 'body', 'sources', 'checked']:
+                if f not in x: err(f'{w}: missing {f}')
+            is_date(x.get('d'), w)
+            if x.get('kind') != 'catchup': err(f"{w}: kind must be 'catchup' (got {x.get('kind')!r})")
+            if x.get('event') and x['event'] not in {e.get('id') for e in EV}: err(f"{w}: unknown event {x['event']!r}")
+            for cn in x.get('counties', []):
+                if cn != 'Statewide' and cn not in COUNTIES: err(f'{w}: unknown county {cn!r}')
+            for pid in x.get('projects', []):
+                if pid not in PIDS | EXTRA: err(f'{w}: unknown project {pid!r}')
+            text = ' '.join(x.get('body', []))
+            words = len(re.findall(r"[\w'’.$%-]+", text))
+            if not 150 <= words <= 400: warn(f'{w}: {words} words; catch-up articles run 150 to 400')
+            if '—' in text or '—' in x.get('title', ''): err(f'{w}: em dash (site style: none)')
+            ns = {s.get('n') for s in x.get('sources', [])}
+            used = {int(m) for m in re.findall(r'\[(\d+)\]', text)}
+            for n in used - ns: err(f'{w}: cites [{n}] but has no source {n}')
+            for n in ns - used: warn(f'{w}: source {n} is listed but never cited')
+            if not used: err(f'{w}: no citations; every claim needs a source the reader can open')
+            for s in x.get('sources', []):
+                if not str(s.get('url', '')).startswith('https://') or not s.get('label'): err(f'{w}: bad source {s!r}')
+    except Exception as ex:
+        err(f'data/articles.json: cannot parse ({ex})')
 
 # ---------------------------------------------------------------- pages (PR 3: real URLs, one HTML file per page)
 import html as _html, re as _re, subprocess as _sp, tempfile as _tf
