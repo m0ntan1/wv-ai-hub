@@ -34,6 +34,7 @@ Look back 24 hours (72 on Monday). In order:
 - `data/news.json`: headlines whose `d` falls in the window. These are leads, not facts. A headline is the outlet's claim until you open the article. Items with `"energy": true` are the supply side: coal and the miners, gas, power plants, utilities and rates, PJM and the grid. Read them as closely as the data-center headlines. Links from Google News (`news.google.com`) redirect to the outlet; cite the outlet's own URL, never the Google link.
 - `data/filings.json`: SEC filings with `d` in the window for every roster company (`sec.<id>.filings`), new hits in `search`, and FRED moves (`fred`). 8-K items 2.02 (results), 1.01 (material agreement), 2.03 (new debt), 2.05/2.06 (restructuring, impairment), 3.01 (listing notice), and 4.02 (restatement) matter most.
 - The site's own records: `data/projects.json`, `data/docket.json`, `data/desk.json`, `data/events.json` (what's coming up), and `data/companies.json` (the roster, curated S-1 facts, and health reads).
+- **Approved episode requests** on the editor's Review desk (`https://claude.ai/artifact/TzpA7EWqCmkBSeefhJmDb2`, ArtifactData collection `suggestions`, cards with `stage: "after"`, `status: "approved"`). `choice: "episode"` means today's Read is about that event, unless bigger news broke (then say so in the pull request and leave the card for tomorrow). `choice: "fold"` means it gets a paragraph in today's Read if it fits. Use the coverage on the card as leads. Tag the Read with `"counties": [...]` for the event's county, and after you open the pull request set the card to `status: "built"` with `result: {label: "PR #NN", url}`. If you cannot reach the desk, go on without it. See `.claude/skills/content-suggestions/SKILL.md`.
 - To confirm a fact, open the source: the article, the filing on sec.gov (send the `SEC_USER_AGENT` environment variable as the User-Agent if it is set), the court record, or the PSC docket listing **as linked from the site's data**. Use Firecrawl for pages that block plain fetching, at most 5 calls per shift. Never fetch or scrape psc.state.wv.us.
 
 ## 2. Decide what the day is about
@@ -81,7 +82,7 @@ Add the Read as the first item of `reads` in `data/reads.json`:
  "title": "Short headline in Rook's voice",
  "body": ["Paragraph one, plain text, with markers like [1].", "Paragraph two [2][3]."],
  "sources": [{"n": 1, "label": "Outlet or record, date", "url": "https://..."}],
- "companies": ["nscale"], "projects": ["monarch"], "anthropic": false, "audio": null,
+ "companies": ["nscale"], "projects": ["monarch"], "counties": ["Mason"], "anthropic": false, "audio": null,
  "mercer": {"status": "CLEARED", "d": "2026-11-04", "tier": "heavy",
   "audit": "/makenomistakes: audit. Tier: heavy. Checks n/n. Confirmed: ... Contradicted: ... Unverifiable: ... Irreversible actions: none (draft only).",
   "duties": {"1": "CLEAR. ...", "2": "CLEAR. ...", "3": "CLEAR. ...", "4": "CLEAR. ..."},
@@ -89,7 +90,7 @@ Add the Read as the first item of `reads` in `data/reads.json`:
 }
 ```
 
-Body text is plain text (no HTML, no Markdown). `companies` and `projects` use ids from `data/companies.json` and `data/projects.json`.
+Body text is plain text (no HTML, no Markdown). `companies` and `projects` use ids from `data/companies.json` and `data/projects.json`. `counties` (optional) lists county names when the Read is mainly about something in those counties; the content-suggestions check uses it to find "the last episode about this county".
 
 Then run `python3 -I tools/check.py`. It must report 0 errors: it enforces the 850-word cap, that every `[n]` has a source, that Mercer CLEARED it, no em dashes, and no directive investment language.
 
