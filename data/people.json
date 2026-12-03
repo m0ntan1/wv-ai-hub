@@ -254,7 +254,7 @@
   "id": "rep-riley-moore-ace-parsi",
   "group": "Legislators, Counties & Courts",
   "name": "Rep. Riley Moore · Ace Parsi",
-  "role": "WV-2 race. Moore co-sponsors the Ratepayer Protection Act; Parsi proposes the \"Neighbors, Not Servers Act.\"",
+  "role": "Moore won re-election in WV-2 on Nov 3, 2026, over Parsi. During the race, Moore co-sponsored the Ratepayer Protection Act; Parsi proposed the \"Neighbors, Not Servers Act.\"",
   "projects": [
    "hb2014"
   ],
@@ -262,9 +262,13 @@
    {
     "label": "WV Watch",
     "url": "https://westvirginiawatch.com/2026/10/02/candidates-for-wvs-2nd-congressional-district-seat-support-different-legislation-for-data-centers/"
+   },
+   {
+    "label": "WV Watch (result)",
+    "url": "https://westvirginiawatch.com/2026/11/03/riley-moore-wins-another-term-in-u-s-house-of-represenatives/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-03"
  },
  {
   "id": "andy-skidmore",
@@ -405,7 +409,7 @@
   "id": "anthropic",
   "group": "Companies & Counsel",
   "name": "Anthropic",
-  "role": "Monarch's anchor tenant: GPU agreements worth up to approximately $44.6B (Nscale S-1). Also filed for its own IPO.",
+  "role": "Monarch's anchor tenant: GPU agreements worth up to approximately $44.6B (Nscale S-1). Went public in Nov 2026 (priced Nov 19, Nasdaq: ANT).",
   "projects": [
    "monarch"
   ],
@@ -421,15 +425,19 @@
    {
     "label": "Anthropic S-1/A (SEC)",
     "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026068676/anthropicpbc-sx1ax1.htm"
+   },
+   {
+    "label": "Anthropic 8-K (SEC)",
+    "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026075973/ant-20261119.htm"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-03"
  },
  {
   "id": "nvidia",
   "group": "Companies & Counsel",
   "name": "Nvidia",
-  "role": "Weighing a debt guarantee for Monarch (Oct 30).",
+  "role": "Reported Oct 30 to be weighing a debt guarantee for Monarch. No deal had been reported as of Dec 2, 2026.",
   "projects": [
    "monarch"
   ],
@@ -437,9 +445,13 @@
    {
     "label": "TechCrunch",
     "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/"
+   },
+   {
+    "label": "The Next Web (Nov 2026)",
+    "url": "https://thenextweb.com/news/nscale-ipo-filing-debt-nvidia-anthropic"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-03"
  },
  {
   "id": "fidelis-new-energy-aipcorp-8090-industri",
@@ -707,7 +719,7 @@
   "id": "wv-highlands-conservancy",
   "group": "Residents & Organizations",
   "name": "WV Highlands Conservancy",
-  "role": "Olivia Miller, Luanne McGovern.",
+  "role": "Olivia Miller (Interim Executive Director; elected to the House of Delegates, District 80, Nov 2026), Luanne McGovern.",
   "projects": [
    "ridgeline"
   ],
@@ -719,9 +731,13 @@
    {
     "label": "WVHC",
     "url": "https://www.wvhighlands.org/?p=15053"
+   },
+   {
+    "label": "WV News (election)",
+    "url": "https://www.wvnews.com/morgantownnews/news/local/democrats-republicans-split-monongalia-county-house-of-delegates-victories/article_94b430ce-09ab-443c-8db0-44fc24d772a1.html"
    }
   ],
-  "checked": "2026-12-02"
+  "checked": "2026-12-03"
  },
  {
   "id": "sierra-club-wv",
