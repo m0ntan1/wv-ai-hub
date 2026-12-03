@@ -1,0 +1,7 @@
+[
+  {"id": "front-podcast", "file": "assets/js/views/front.js", "match": "<span class=\"fut\" title=\"Planned\">Podcast</span>", "trigger": "The WV AI Hubcast feed carries audio, or the chip comes off until the Notifications box ships", "owner": "editor", "reviewBy": "2027-01-04"},
+  {"id": "front-follow-podcast", "file": "assets/js/views/front.js", "match": "<span class=\"fut\" title=\"Planned\">Follow podcast</span>", "trigger": "Same as front-podcast", "owner": "editor", "reviewBy": "2027-01-04"},
+  {"id": "front-follow-county", "file": "assets/js/views/front.js", "match": "<span class=\"fut\" title=\"Planned\">+ Follow</span>", "trigger": "Already true: county Follow feeds shipped in PR 5. Link it to the county's Follow box, or remove it", "owner": "editor", "reviewBy": "2026-12-31"},
+  {"id": "front-dashed-note", "file": "assets/js/views/front.js", "match": "Dashed buttons are planned, not built yet.", "trigger": "No dashed (planned) buttons remain on the front page", "owner": "editor", "reviewBy": "2027-01-04"},
+  {"id": "receipts-lede", "file": "assets/js/views/misc.js", "match": "every item then on this site was checked", "trigger": "The next full verification pass (quarterly, about Feb 2027) updates receipts.json and this date", "owner": "quarterly pass", "reviewBy": "2027-02-28"}
+]

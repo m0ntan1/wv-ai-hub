@@ -467,6 +467,113 @@ with _tf.TemporaryDirectory() as _tmp:
                     try: _ET.parse(_x)
                     except _ET.ParseError as _e: err(f'feeds/session/{_yr}.xml does not parse: {_e}')
 
+# ---------------------------------------------------------------- wording that goes stale
+# Three tripwires for text that says "expected", "planned" or "coming soon" and quietly goes out of date.
+# 1. reviewBy: any record in the files below may carry "reviewBy": "YYYY-MM-DD" (and "reviewWhy"); warn once it arrives.
+# 2. Text dates: a provisional word ("expected", "planned", "will", ...) shortly before a date that has passed.
+#    Relative words ("later this year", "next month") in a record whose own date "d" is over 30 days old.
+#    Put "noReview": true on a record to silence a false alarm. Desk log and Reads are dated records: never scanned.
+# 3. data/provisional.json: placeholder copy that lives in code (dashed "planned" chips, "coming soon").
+_TODAY_D = datetime.date.fromisoformat(TODAY)
+_MON = {m: i + 1 for i, m in enumerate(['jan', 'feb', 'mar', 'apr', 'may', 'jun', 'jul', 'aug', 'sep', 'oct', 'nov', 'dec'])}
+_MONRE = r'(Jan(?:uary)?|Feb(?:ruary)?|Mar(?:ch)?|Apr(?:il)?|May|June?|July?|Aug(?:ust)?|Sept?(?:ember)?|Oct(?:ober)?|Nov(?:ember)?|Dec(?:ember)?)\.?'
+_DATES = re.compile(
+    rf'\b{_MONRE}\s+(\d{{1,2}}),?\s+(20\d\d)\b'                       # Nov 16, 2026
+    rf'|\b{_MONRE}\s+(?:of\s+)?(20\d\d)\b'                             # November 2026
+    r'|\b(early|mid|late|spring|summer|fall|autumn|winter)[\s-]+(?:of\s+)?(20\d\d)\b'  # early 2027, summer of 2027
+    r'|\b(?:by|in|until|through)\s+(20\d\d)\b', re.I)                  # by 2028
+_PROV = re.compile(r'\b(expected|expects?|planned|plans? to|will|scheduled|due|set (?:for|to)|on or (?:about|around)|not yet|anticipated|projected|slated|targets?|aims? to)\b', re.I)
+_RELATIVE = re.compile(r'\b(later this (?:year|month|week|fall|spring|summer|winter)|this (?:week|month)|next (?:week|month|year)|in the coming (?:days|weeks|months)|soon)\b', re.I)
+_SEASON_END = {'early': (4, 30), 'mid': (8, 31), 'late': (12, 31), 'spring': (6, 20), 'summer': (9, 22), 'fall': (12, 20), 'autumn': (12, 20)}
+_SKIP_KEYS = {'sources', 'src', 'url', 'verify', 'flag', 'label', 'reviewWhy', 'id', 'href', 'audio', 'img'}
+
+def _last_day(y, m):
+    return (datetime.date(y + (m == 12), m % 12 + 1, 1) - datetime.timedelta(days=1))
+def _date_end(mt):
+    """The last day a matched date phrase could still mean. 'early 2027' -> Apr 30, 2027."""
+    g = mt.groups()
+    if g[0]:
+        try: return datetime.date(int(g[2]), _MON[g[0][:3].lower()], int(g[1]))
+        except ValueError: return None
+    if g[3]: return _last_day(int(g[4]), _MON[g[3][:3].lower()])
+    if g[5]:
+        y, w = int(g[6]), g[5].lower()
+        if w == 'winter': return datetime.date(y + 1, 3, 20)
+        mo, dy = _SEASON_END[w]; return datetime.date(y, mo, dy)
+    return datetime.date(int(g[7]), 12, 31)
+def _period_end(d):
+    if not isinstance(d, str) or not DATE.match(d): return None
+    if len(d) == 4: return datetime.date(int(d), 12, 31)
+    if len(d) == 7: return _last_day(int(d[:4]), int(d[5:7]))
+    return datetime.date.fromisoformat(d)
+def _strings(o, path, quiet=False):
+    """Yield (path, key, text, owning record) for every string in a record tree, skipping source fields."""
+    if isinstance(o, dict):
+        quiet = quiet or o.get('noReview') is True
+        here = f"{path}/{o['id']}" if isinstance(o.get('id'), str) and not path.endswith('/' + o['id']) else path
+        for k, v in o.items():
+            if k in _SKIP_KEYS: continue
+            if isinstance(v, str):
+                if not quiet: yield here, k, v, o
+            else: yield from _strings(v, here + ('' if isinstance(v, list) else f'/{k}'), quiet)
+    elif isinstance(o, list):
+        for v in o: yield from _strings(v, path, quiet)
+def _records(o, path):
+    if isinstance(o, dict):
+        here = f"{path}/{o['id']}" if isinstance(o.get('id'), str) else path
+        yield here, o
+        for k, v in o.items(): yield from _records(v, here if isinstance(v, list) else f'{here}/{k}')
+    elif isinstance(o, list):
+        for v in o: yield from _records(v, path)
+
+_SCAN = {'projects': P, 'docket': DK, 'events': EV, 'people': PPL, 'hubs': HUBS, 'companies': CO}
+_seen_txt = set()
+for _name, _data in _SCAN.items():
+    if _data is None: continue
+    for _w, _rec in _records(_data, _name):
+        if 'reviewBy' in _rec and is_date(_rec['reviewBy'], _w + '/reviewBy') and _rec['reviewBy'] and _period_end(_rec['reviewBy']) <= _TODAY_D:
+            warn(f"{_w}: review due {_rec['reviewBy']}: {_rec.get('reviewWhy') or 'reread this text and update it or move reviewBy'}")
+    for _w, _k, _txt, _rec in _strings(_data, _name):
+        for _m in _DATES.finditer(_txt):
+            _end = _date_end(_m)
+            if not _end or _end >= _TODAY_D: continue
+            _before = _txt[max(0, _m.start() - 80):_m.start()]
+            _pv = list(_PROV.finditer(_before))
+            if not _pv: continue
+            if re.search(r'\b(after|since|as of|from|through)\s*$', _before, re.I): continue   # "due in the 12 months after Sep 30" counts forward
+            _key = (_w, _k, _m.group(0))
+            if _key in _seen_txt: continue
+            _seen_txt.add(_key)
+            _snip = _txt[max(0, _m.start() - 80) + _pv[-1].start():_m.end()]
+            warn(f'{_w}: says "{_snip[:90]}" but {_m.group(0)} has passed. Update it with what happened (and its source), or add "noReview": true if it reads correctly.')
+        _own = _period_end(_rec.get('d'))
+        _rm = _RELATIVE.search(_txt)
+        if _rm and _own and (_TODAY_D - _own).days > 30:
+            warn(f'{_w}: says "{_rm.group(0)}" in text dated {_rec["d"]}; that time has likely passed. Reword with a real date, or add "noReview": true.')
+
+# The registry of placeholder copy in code. A dashed "planned" chip or "coming soon" without an entry fails the build,
+# so a new placeholder can't appear without someone deciding when it gets reviewed.
+_PV_PATH = ROOT / 'data' / 'provisional.json'
+_PV = []
+if _PV_PATH.exists():
+    try: _PV = json.loads(_PV_PATH.read_text())
+    except Exception as ex: err(f'data/provisional.json: cannot parse ({ex})')
+for _x in _PV:
+    _w = f"provisional/{_x.get('id')}"
+    _miss = [f for f in ('id', 'file', 'match', 'trigger', 'owner', 'reviewBy') if not _x.get(f)]
+    if _miss: err(f'{_w}: missing {", ".join(_miss)}'); continue
+    _f = ROOT / _x['file']
+    if not _f.exists(): warn(f"{_w}: {_x['file']} no longer exists; delete this entry"); continue
+    if _x['match'] not in _f.read_text(): warn(f"{_w}: \"{_x['match']}\" is gone from {_x['file']}; delete this entry"); continue
+    if is_date(_x['reviewBy'], _w) and _period_end(_x['reviewBy']) <= _TODAY_D:
+        warn(f"{_w}: review due {_x['reviewBy']} ({_x['owner']}): is \"{_x['match']}\" still true? Changes when: {_x['trigger']}")
+_PLACEHOLDER = re.compile(r'class="fut"|coming soon', re.I)
+for _f in [*sorted((ROOT / 'assets' / 'js').rglob('*.js')), ROOT / 'index.html']:
+    _rel = _f.relative_to(ROOT).as_posix()
+    for _n, _line in enumerate(_f.read_text().splitlines(), 1):
+        if _PLACEHOLDER.search(_line) and not any(x.get('file') == _rel and x.get('match') and x['match'] in _line for x in _PV):
+            err(f'{_rel}:{_n}: placeholder copy ("planned" chip or "coming soon") with no entry in data/provisional.json. Add one with a reviewBy date, or remove the placeholder.')
+
 # ---------------------------------------------------------------- optional link check
 # ---------------------------------------------------------------- county sheet QR codes
 # Every county with a printable sheet needs assets/qr/<county>.svg; the sheet hides a missing code
