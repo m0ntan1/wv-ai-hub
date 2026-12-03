@@ -32,7 +32,7 @@ It is fenced in by the rules in section 4. It cannot change a project's status, 
 
 **On a slower rhythm:**
 - **Monthly:** a link check (`tools/check.py --links`) to replace dead sources, a pass at every ⚠ Verify item, and a look at the county meeting schedules.
-- **Every quarter:** a full verification pass like the November one.
+- **Every quarter:** a full verification pass like the November one, including a People pass: confirm every role on `/people` still holds (titles change with elections and the January reorganization) and update each entry's `checked` date.
 - **During the legislative session (Jan 13 – Mar 13, 2027):** bill tracking needs to be daily, which the weekly task doesn't cover. The proposed answer is a temporary daily task for those two months, drafted in [`docs/session-mode-2027.md`](session-mode-2027.md) and waiting on your approval.
 
 **When something breaks, it fails loudly or harmlessly:**
@@ -140,6 +140,7 @@ All data lives in `data/*.json`. The schema for each file is in `DOCS.md`. Times
 - **Move a docket card.** Change `stage` (prefiling → open → briefing → awaiting → closed), `stamp`, and `next` (`{t, d}`). Add the event to the project's `timeline` with its `src`, and add a `desk.json` line.
 - **Change a project's status.** Append a `history` entry (`{d, status, t}`) and set `status`. The map's time slider reads `history`, so the date matters.
 - **Add a project.** Add it to `projects.json` with `history`, `timeline`, `sources`, `counties`, and a town-level `lat`/`lng`. The checker confirms the marker falls inside the listed county. Add people and `network.json` connections, each with a source. Add the county's standing meeting if it is missing, then rerun `build_feeds.py` for the QR code.
+- **Update a person.** Change the `role` in `people.json`, keep a source that names that person in that role, and set `checked` to today. Roles say what someone did on the record, dated where they can go stale ("Called the plan rushed (Oct 2026)"), never a characterization. `role` is shown as HTML, so only the editor writes it; a scheduled task never copies scraped text into it. To add a private person, follow rule 4 below.
 - **Add a connection.** In `network.json`, add `{a, b, label, src}`. The label must say only what the source says. The checker rejects a connection without a source.
 - **Correct something.** Fix the data. Add a line under *Corrections* in the current verification log (`research/2026-11-verification-log.md`, or a new monthly log). If the error was material, add a desk item that starts with "Correction:". Corrections stay public.
 
@@ -149,7 +150,7 @@ All data lives in `data/*.json`. The schema for each file is in `DOCS.md`. Times
 1. **No claim without a source the reader can open.** The checker enforces this for projects, docket cards, connections, the desk log, and hub stories.
 2. **The source must actually say it.** Numbers, names, and dates have to appear in the linked source. The Nov 2026 pass checked 202 items this way. Repeat that pass every quarter.
 3. **One weak source means ⚠ Verify,** with the reason written out. The flag stays visible until a better source confirms it.
-4. **Private residents appear only as counts** (for example, "2,000+ protest signatures"). Residents named in published reporting can be named, with that report linked. Individual PSC filers are never named.
+4. **We only name people who are already named in public.** A private resident appears by name only with a source showing they chose to be public: they spoke to a reporter, are featured on a website, or are listed as a member or leader of a group. That source is cited on their entry. We are never the first to name someone. Someone who is only quoted, with no sign they chose to be public, is the editor's call, case by case. Otherwise residents appear only as counts (for example, "2,000+ protest signatures"). Individual PSC filers are never named.
 5. **Quotes are exact** and link to where they were said.
 6. **Connections are documented relationships only.** Never infer one. The web's caveat stays on the page.
 7. **Redaction bars only where the law or the filer actually withheld information.**
@@ -172,7 +173,11 @@ All data lives in `data/*.json`. The schema for each file is in `DOCS.md`. Times
 | **2c. Audio** | `tools/voice_read.py` voices a cleared Read with ElevenLabs once `ELEVENLABS_API_KEY` and `ROOK_VOICE_ID` are in the cloud environment's secrets. | Built. Rook's voice designed and saved in ElevenLabs on Nov 3 ("ROOK CALLOWAY", voice ID `u1vKrnJxYEQ6x1XJDwJt`). Smoke test: `python3 -I tools/voice_read.py --test` |
 | **3. Reach** | The contact form at `/contact` (question, tip, or correction) is live and handled by Netlify Forms. Every case file has a "Report an error" link. `calendar.ics` subscriptions and `feed.json` are live. An email digest built from `feed.json` can come later. | Contact form done; digest proposed |
 
-What stays human: status labels, any new connection in the web, anything about a named private person, every Rook's Read, every health read on the Money tab, any change to the company roster, and the decision to publish.
+The desk shift may also *propose* People page role updates (a new title, an election result, a deal that closed) under "Needs your call", each with a source. It never edits a role itself and never adds a person.
+
+What stays human: status labels, any new connection in the web, anything about a named private person, every People page role, every Rook's Read, every health read on the Money tab, any change to the company roster, and the decision to publish.
+
+**People page north star (editor, Dec 2, 2026).** We only name people who are already named in public, so we never out anyone. We can still put someone in the wrong group, and roles go stale after elections and job changes. When that happens, we fix it quickly and fairly, and we issue a public correction. Any borderline name or category question goes to the editor for review before it is published. The page carries a short public version of this as a footnote.
 
 ### The Money Desk rules
 - **Roster** (`data/companies.json`): a company joins only with a sourced tie to a West Virginia project, or as a labeled industry indicator. Private companies get "what isn't public" instead of a guess. Facts typed from an S-1 carry `factsAsOf`.

@@ -121,7 +121,7 @@ All dates are `YYYY-MM-DD`, or `YYYY-MM` / `YYYY` when only the month or year is
 `{body, county, rule, where, next?, projects[], url, verify?, note?}`. `rule` is the published schedule in plain words. `next` is a one-off posted date that should be confirmed or cleared every shift.
 
 ### `people.json`
-`{id, group, name, role, projects[], sources[]}`. `role` may contain simple HTML (links).
+`{id, group, name, role, projects[], sources[], checked}`. `role` may contain simple HTML (links), so only the editor writes it. `group` is one of: Companies & Counsel, Residents & Organizations, State Government, Legislators, Counties & Courts, Journalists (groups show in the order they first appear in the file). `checked` is the date the role was last confirmed; `tools/check.py` warns after 90 days (`--people-stale-days`). A named private person needs a source showing they chose to be public (`docs/update-plan.md`, rule 4).
 
 ### `network.json`
 `{nodes: [{id, label, kind, sub?, project?}], edges: [{a, b, label, src, note?}], checked}`

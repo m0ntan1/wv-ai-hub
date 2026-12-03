@@ -16,6 +16,7 @@ ap = argparse.ArgumentParser()
 ap.add_argument('--links', action='store_true', help='fetch every source URL and report failures')
 ap.add_argument('--today', default=datetime.date.today().isoformat())
 ap.add_argument('--stale-days', type=int, default=45, help='warn when a record was last checked longer ago than this')
+ap.add_argument('--people-stale-days', type=int, default=90, help='same, for People page entries (roles go stale after elections and job changes)')
 a = ap.parse_args()
 TODAY = a.today
 errors, warnings = [], []
@@ -156,6 +157,10 @@ for x in PPL:
     for pid in x.get('projects', []):
         if pid not in PIDS | EXTRA: err(f"people/{x['name']}: unknown project {pid!r}")
     sources_ok(x.get('sources'), f"people/{x['name']}")
+    c = x.get('checked')
+    if not c: warn(f"people/{x['name']}: no 'checked' date")
+    elif (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(c)).days > a.people_stale_days:
+        warn(f"people/{x['name']}: last checked {c}, more than {a.people_stale_days} days ago; confirm the role still holds")
 nids = {n['id'] for n in NET['nodes']}
 if len(nids) != len(NET['nodes']): err('network: duplicate node ids')
 for n in NET['nodes']:
