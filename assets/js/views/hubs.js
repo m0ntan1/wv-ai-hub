@@ -48,9 +48,9 @@ export function hubs(main, q = new URLSearchParams()) {
 
   main.innerHTML = `<div class="wrap">
     <header style="padding-top:28px">
-      <div class="kicker">Hubs · the other AI story</div>
+      <div class="kicker">Hubs · reference</div>
       <h1 class="page-h">Research, classrooms, <em>startups</em></h1>
-      <p class="lede">Not every AI story in West Virginia is a data center. This is one feed of the universities, schools, companies, and programs building AI skills and businesses in the state, plus the energy and computing work around them. Every item is tagged by place and topic: sort and filter below, or click any tag. Each links its source and was checked against it (see Receipts).</p>
+      <p class="lede">Not every AI story in West Virginia is a data center. This is one feed of the universities, schools, companies, and programs building AI skills and businesses in the state, plus the energy and computing work around them. Every item is tagged by place and topic: sort and filter below, or click any tag. Each links its source and was checked against it (see Receipts). Dated stories also run in the <a href="/news?type=hubs">News feed</a>.</p>
       <details class="hf-how"><summary>How to read this feed</summary>
         <p>Where a story reports an announcement, plan, or goal, it says so: jobs and investment figures are what was announced, not what has been delivered. An item's date is the date of its newest source. Items marked Background are profiles with no publication date. Place tags are the city or hub, the county, and one of eight regions; the regions are our own groupings, not official ones, and a story about a law or program that applies across the state is tagged Statewide.</p>
       </details>

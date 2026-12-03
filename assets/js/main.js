@@ -19,7 +19,7 @@ import { session, SESSION_YEAR } from './views/session.js';
 
 // Five main sections, the rest under "More". Keys are page paths (see PATHS below).
 const NAV = [['projects', 'Projects'], ['counties', 'Counties'], ['calendar', 'Calendar'], ['cases', 'Cases'], ['news', 'News & Reads']];
-const MORE = [['session', 'Legislature 2027'], ['map', 'Map'], ['money', 'The money'], ['people', 'People'], ['hubs', 'Other AI stories'], ['receipts', 'How we check'], ['about', 'About'], ['contact', 'Contact']];
+const MORE = [['session', 'Legislature 2027'], ['map', 'Map'], ['money', 'The money'], ['people', 'People'], ['receipts', 'How we check'], ['about', 'About'], ['contact', 'Contact']];
 // Real page paths (PR 3). The first segment maps to the view that draws it;
 // tools/build_pages.py writes a static HTML file for each so search engines see real pages.
 const PATHS = { projects: 'projects', counties: 'counties', cases: 'docket', calendar: 'calendar', people: 'people', map: 'map',
