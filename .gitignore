@@ -43,6 +43,7 @@ data/changes.json
 /companies/
 /reads/
 /desk/
+/session/
 
 # Written at deploy time by tools/build_follow.py (a calendar and RSS feed per county and project)
 /feeds/
