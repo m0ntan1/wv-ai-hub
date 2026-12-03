@@ -366,6 +366,56 @@ if ap_.exists():
     except Exception as ex:
         err(f'data/articles.json: cannot parse ({ex})')
 
+# ---------------------------------------------------------------- legislative session play-by-play (data/session-<year>.json)
+SP_STAGES = {'introduced', 'committee', 'passed-origin', 'passed-both', 'governor', 'law'}
+SP_KINDS = {'week-ahead', 'introduced', 'referred', 'hearing', 'committee-vote', 'reading', 'amended', 'floor-vote', 'to-governor',
+            'signed', 'vetoed', 'became-law', 'died', 'note'}
+SP_AT = re.compile(r'^\d{4}-\d{2}-\d{2}(T\d{2}:\d{2})?$')
+for _sf in sorted((ROOT / 'data').glob('session-*.json')):
+    _w = f'data/{_sf.name}'
+    try: SS = json.loads(_sf.read_text())
+    except Exception as ex: err(f'{_w}: cannot parse ({ex})'); continue
+    _miss = [k for k in ('session', 'opens', 'sine_die', 'days', 'bills', 'log') if k not in SS]
+    if _miss: err(f'{_w}: missing {", ".join(_miss)}'); continue
+    is_date(SS['opens'], _w); is_date(SS['sine_die'], _w)
+    ids_unique(SS['bills'], f'{_w} bills'); ids_unique(SS['log'], f'{_w} log')
+    BIDS = {b.get('id') for b in SS['bills']}
+    for b in SS['bills']:
+        bw = f"{_w} bill {b.get('id')}"
+        if not re.match(r'^[a-z]+\d+$', str(b.get('id', ''))): err(f'{bw}: id is the bill number in lowercase, like hb1234')
+        if not b.get('num') or not b.get('title'): err(f'{bw}: needs num and title')
+        if b.get('stage') not in SP_STAGES: err(f"{bw}: stage {b.get('stage')!r} is not one of {sorted(SP_STAGES)}")
+        if b.get('out') not in (None, 'died', 'vetoed'): err(f"{bw}: out is 'died', 'vetoed', or absent")
+        if b.get('docket') and b['docket'] not in {k['id'] for k in DK}: err(f"{bw}: unknown docket card {b['docket']!r}")
+        sources_ok(b.get('sources'), bw)
+    LIDS = {x.get('id') for x in SS['log']}
+    for x in SS['log']:
+        lw = f"{_w} log {x.get('id')}"
+        if not SP_AT.match(str(x.get('at', ''))): err(f"{lw}: at is YYYY-MM-DD, or YYYY-MM-DDTHH:MM (Eastern) when the time is known"); continue
+        is_date(x['at'][:10], lw)
+        if x.get('kind') not in SP_KINDS: err(f"{lw}: kind {x.get('kind')!r} is not one of {sorted(SP_KINDS)}")
+        if not x.get('t'): err(f'{lw}: no text')
+        if not str(x.get('src', '')).startswith(('https://', 'http://')): err(f'{lw}: no source')
+        if 'psc.state.wv.us' in str(x.get('src', '')): warn(f'{lw}: PSC source; the desk never fetches psc.state.wv.us, so this must come from the digest email')
+        if x.get('bill') and x['bill'] not in BIDS: err(f"{lw}: bill {x['bill']!r} is not on the board (add it to bills first)")
+        if x.get('kind') not in ('week-ahead', 'note') and not x.get('bill'): err(f'{lw}: a {x.get("kind")} entry names its bill')
+        if x.get('kind') == 'floor-vote' and not x.get('tally'): err(f'{lw}: a floor vote carries its tally')
+        if x.get('corrects') and x['corrects'] not in LIDS: err(f"{lw}: corrects {x['corrects']!r}, which is not in the log")
+        if x['at'][:10] > TODAY: err(f'{lw}: dated in the future ({x["at"]})')
+        if not SS['opens'] <= x['at'][:10] and x.get('kind') != 'week-ahead': warn(f'{lw}: dated before the session opens')
+    # Append-only: the log never loses or rewrites an entry that is already on main.
+    try:
+        import subprocess as _sp0
+        _old = _sp0.run(['git', '-C', str(ROOT), 'show', f'origin/main:data/{_sf.name}'], capture_output=True, text=True)
+        if _old.returncode == 0:
+            _was = {x['id']: x for x in json.loads(_old.stdout).get('log', [])}
+            _now = {x['id']: x for x in SS['log']}
+            for _id, _x in _was.items():
+                if _id not in _now: err(f'{_w} log {_id}: removed; published entries stay (add a correction entry instead)')
+                elif _now[_id] != _x: err(f'{_w} log {_id}: changed after publishing; add a correction entry (kind "note", corrects "{_id}") instead')
+    except Exception: pass
+    print(f'session {_sf.stem[8:]}: {len(SS["bills"])} bills, {len(SS["log"])} log entries')
+
 # ---------------------------------------------------------------- pages (PR 3: real URLs, one HTML file per page)
 import html as _html, re as _re, subprocess as _sp, tempfile as _tf
 _root = pathlib.Path(__file__).resolve().parent.parent
@@ -410,6 +460,12 @@ with _tf.TemporaryDirectory() as _tmp:
                     except _ET.ParseError as _e: err(f'feeds/{_kind}/{_f.stem}.xml does not parse: {_e}')
                     _nf += 1
             print(f'follow feeds: {_nf} county and project pages, each with a calendar and an RSS feed')
+            for _sf in sorted((_root / 'data').glob('session-*.json')):
+                _yr = _sf.stem.split('-', 1)[1]; _x = _out / 'feeds' / 'session' / f'{_yr}.xml'
+                if not _x.exists(): err(f'feeds/session/{_yr}.xml was not built')
+                else:
+                    try: _ET.parse(_x)
+                    except _ET.ParseError as _e: err(f'feeds/session/{_yr}.xml does not parse: {_e}')
 
 # ---------------------------------------------------------------- optional link check
 # ---------------------------------------------------------------- county sheet QR codes
