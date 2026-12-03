@@ -103,7 +103,7 @@ python3 -I tools/check.py
 3. **DEP and Legislature.** Add hearings and comment deadlines. Update permit cards.
 4. **Counties.** Open the agenda link for each of the 17 standing meetings. Update or clear `next`. Any data-center item becomes an event.
 5. **News sweep.** Run `python3 -I tools/fetch_news.py`, then read the new headlines on `/news`. Promote what matters into 3–5 desk items (with the story itself as the source), and add any off-topic URL or phrase to `block` in `data/news-sources.json`. Update `latest` on the projects that moved. Add timeline items, each with its own `src`.
-6. **Stamp what you re-checked.** Set `checked` to today on every record you confirmed against its source, and bump `meta.updated`.
+6. **Stamp what you re-checked.** Set `checked` to today on every record you confirmed against its source, and bump `meta.updated` Don't add an "updated" date: the site works out when a case card last changed from git history. Readers see "Not re-checked in N days" on a case card after 60 days, so clear the 45-day warnings first.
 7. **Check again** until it reports 0 errors.
 8. **Build the published files:**
    ```bash

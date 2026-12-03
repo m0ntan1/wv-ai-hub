@@ -101,6 +101,25 @@ export const STAGES = [
 ];
 export const BODIES = { courts: 'Courts', psc: 'PSC', dep: 'DEP', legislature: 'Legislature' };
 
+// ---------------------------------------------------------------- "needs update" rules for case cards
+// Readers see "Not re-checked" after 60 days; the desk shift's to-do list (tools/check.py) warns at 45,
+// so the Monday shift gets about two weeks to catch a card first. Keep these rules in step with
+// check.py and DOCS.md ("Case cards: Updated, Checked, Needs update").
+export const READER_STALE_DAYS = 60;
+/** True once a YYYY, YYYY-MM or YYYY-MM-DD date is fully in the past (a month passes when it ends). */
+export const datePassed = (d, today) => !!d && (d.length === 10 ? d < today : d.length === 7 ? d < today.slice(0, 7) : d.length === 4 ? d < today.slice(0, 4) : false);
+/** Calm, factual reasons a case card is due for an update; empty when it's current. */
+export function needsUpdate(k, today) {
+  const why = [];
+  if (k.stage !== 'closed' && k.next && datePassed(k.next.d, today)) why.push(`Next step was due ${fmtDate(k.next.d)}; update pending.`);
+  if (k.stage !== 'closed' && k.checked) {
+    const n = daysBetween(k.checked, today);
+    if (n > READER_STALE_DAYS) why.push(`Not re-checked in ${n} days.`);
+  }
+  if (k.verify || k.next?.verify) why.push('One part not confirmed yet.');
+  return why;
+}
+
 // ---------------------------------------------------------------- bits of markup
 export const vfy = note => note ? `<span class="vfy" title="${esc(note)}" tabindex="0">⚠ Verify</span>` : '';
 export const stamp = (text, tone, big) => `<span class="stamp t-${esc(tone || 'dim')}${big ? ' big' : ''}">${esc(text)}</span>`;

@@ -241,11 +241,22 @@ page('/desk/mercer', 'Mercer Lang, AI auditor', "Mercer Lang is the AI persona w
      crumbs=[('Home', '/'), ('The desk', '/desk'), ('Mercer Lang', '/desk/mercer')])
 
 # ---------------------------------------------------------------- section pages
+# Case summaries may hold <strong> around names; search engines get plain text, not the escaped tags.
+plain = lambda s: html.unescape(re.sub(r'<[^>]+>', '', str(s)))
+n_open = sum(1 for k in docket if k.get('stage') != 'closed')
+try: CASE_UPDATED = json.loads((DATA / 'changes.json').read_text()).get('docket', {})  # tools/changes.py, at deploy
+except (OSError, ValueError): CASE_UPDATED = {}
+def long_date(d): return datetime.date.fromisoformat(d).strftime('%b %-d, %Y')
+def case_dates(k):
+    bits = [f'Updated {long_date(CASE_UPDATED[k["id"]])}' if CASE_UPDATED.get(k['id']) else '',
+            f'Checked {long_date(k["checked"])}' if k.get('checked') else '']
+    bits = [b for b in bits if b]
+    return f' <small>({esc(" · ".join(bits))})</small>' if bits else ''
 ev_ld = [x for x in (event_ld(e) for e in upcoming[:40]) if x]
 SECTIONS = [
     ('/cases', 'WV data center cases: PSC, courts, permits',
-     f"{len(docket)} open cases on West Virginia data centers and power projects: PSC dockets, court appeals and permits, each with its next step and date.",
-     '<h1>Cases</h1>' + ul([f'<b>{esc(k["title"])}</b> ({esc(k.get("case") or k.get("body", ""))}): {esc(k.get("summary", ""))}' for k in docket]), None),
+     f"{n_open} open cases on West Virginia data centers and power projects: PSC dockets, court appeals and permits, each with its next step and date.",
+     '<h1>Cases</h1>' + ul([f'<b>{esc(k["title"])}</b> ({esc(k.get("case") or k.get("body", ""))}): {esc(plain(k.get("summary", "")))}{case_dates(k)}' for k in docket]), None),
     ('/calendar', 'WV data center hearings and public meetings',
      "Every public hearing, comment deadline and county meeting on West Virginia's data centers, power plants and power lines. Subscribe or pick dates.",
      '<h1>Calendar</h1>' + ul([f'{esc(e["date"])}: {esc(e["title"])}' + (f' ({esc(e["county"])})' if e.get('county') else '') for e in upcoming]),
