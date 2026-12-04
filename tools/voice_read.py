@@ -4,7 +4,8 @@
 The audio is made from a SPOKEN SCRIPT, not from the page text: audio/rook/<id>.script.md, written by
 Rook for the ear and checked against the cleared Read (see .claude/skills/rooks-read/SKILL.md, step 6).
 Each "## name" section is voiced as its own clip, with the sections on either side sent as context so
-the delivery flows. The clips are joined with short pauses and normalized to -16 LUFS with ffmpeg.
+the delivery flows. The clips are joined with short pauses, the show's music is mixed under the intro and
+outro (see MUSIC below), and the episode is normalized to -16 LUFS (two-pass) with ffmpeg.
 
 Then every section is transcribed (ElevenLabs speech-to-text) and compared with the script:
   * every quotation in the script must be heard word for word;
@@ -26,6 +27,16 @@ Usage:
   python3 -I tools/voice_read.py --dry-run [id]   # parse and check the script; no API calls
   python3 -I tools/voice_read.py [id]             # voice one Read (default: newest cleared Read with no audio)
   python3 -I tools/voice_read.py --test           # voice one short line to /tmp; touches nothing in the repo
+  --no-music (or ROOK_MUSIC=off)                   # voice without the intro/outro music
+
+MUSIC (assets/audio/music/rook-bed.flac, the first 20 s of "Vibe Review General", made on Suno Pro;
+license receipt in assets/audio/music/LICENSE.md). The bass drops at 11.05 s; bars are 2.75 s.
+  * Intro: Rook's cold open, then "I'm Rook Calloway, ...". The music comes in under the cold open on a
+    bar line, timed so the bass hits 0.15 s after the word "Calloway" ends (word times come from the
+    speech-to-text check). Low under the voice, a short swell at the drop, then it fades out.
+  * Outro: the music comes in 1 s before the outro's first word. Bars 1-3 repeat as needed so the bass
+    drops 0.8 s after the last word, into silence; it rings for 3 s, then 2.2 s of silence ends the file.
+  * If the music file is missing the Read is voiced without music, with a warning. Never a reason to fail.
 Only Reads that Mercer has CLEARED are voiced.
 """
 import json, os, re, sys, shutil, subprocess, tempfile, uuid, difflib, urllib.request, urllib.error
@@ -38,6 +49,11 @@ API = 'https://api.elevenlabs.io/v1'
 MIN_MATCH = 0.90          # word-level similarity a section's transcript must reach
 MAX_RETAKES = 2           # extra takes per failing section
 PAUSE_AFTER_INTRO, PAUSE = 0.9, 0.8
+MUSIC = ROOT / 'assets' / 'audio' / 'music' / 'rook-bed.flac'
+DROP, BAR = 11.05, 2.75   # where the bass drops in the bed, and one bar, in seconds
+UNDER, SWELL = 0.178, 0.355   # music gain under the voice (-15 dB) and at the intro drop (-9 dB)
+OUTRO_DROP_GAIN = 0.63        # -4 dB: the outro drop plays alone
+RING, RING_FADE, TAIL = 3.0, 1.3, 2.2
 TEST_LINE = ("Up in Barbour County, folks spent Monday telling a transmission company what they think of a power line "
              "that doesn't have a route yet. I'm Rook Calloway, and this is a test of Rook's Read.")
 
@@ -67,6 +83,10 @@ def check_script(r, secs):
     spoken = ' '.join(b for _, b in secs)
     if 'not investment advice' not in spoken.lower(): probs.append('the outro must say "not investment advice"')
     if 'synthetic voice' not in spoken.lower(): probs.append('the script must say Rook has a synthetic voice')
+    intro = secs[0][1].lower() if secs else ''
+    if 'rook calloway' not in intro or 'synthetic voice' not in intro:
+        probs.append('the intro must give the cold open, then "I\'m Rook Calloway, an AI persona with a synthetic voice." '
+                     '(Apple asks for the AI disclosure up front, and the music\'s bass lands on his name)')
     if r.get('anthropic') and 'anthropic' not in spoken.lower(): probs.append('anthropic is true: the spoken script must disclose the conflict')
     page = ' '.join(r['body'])
     for q in quotes(page):
@@ -107,7 +127,9 @@ def stt(mp3):
            + mp3 + f'\r\n--{b}--\r\n'.encode()
     req = urllib.request.Request(f'{API}/speech-to-text', data=body, method='POST',
                                  headers={'xi-api-key': k, 'Content-Type': f'multipart/form-data; boundary={b}'})
-    return json.loads(call(req, 'speech-to-text')).get('text', '')
+    d = json.loads(call(req, 'speech-to-text'))
+    ws = [(w['text'], w['start'], w['end']) for w in d.get('words', []) if w.get('type', 'word') == 'word']
+    return d.get('text', ''), ws
 
 def credits_used():
     try:
@@ -130,20 +152,101 @@ def good(ratio, missed):
 
 
 # ------------------------------------------------------------------ audio assembly
-def join(clips, out):
+def ff(*a):
+    subprocess.run(['ffmpeg', '-v', 'error', '-y', *a], check=True)
+
+def seconds(f):
+    return float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(f)],
+                                capture_output=True, text=True, check=True).stdout.strip())
+
+def word_end(ws, word=None, last=False):
+    """End time of the last word matching `word` (or of the last word), from speech-to-text word times."""
+    hits = [w for w in ws if word is None or word in squash(w[0])]
+    return (hits[-1][2] if last or word else hits[0][2]) if hits else None
+
+def music_plan(intro_dur, intro_words, outro_at, outro_dur, outro_words):
+    """Where the music goes, in seconds on the voice track. Pure arithmetic, so it can be checked without audio."""
+    mono = 'aresample=44100,aformat=channel_layouts=mono'
+    name_end = word_end(intro_words, 'calloway')
+    cue = 'Calloway' if name_end is not None else 'end of intro (no "Calloway" in the transcript)'
+    t_drop1 = (name_end if name_end is not None else intro_dur) + 0.15
+    offs = [round(DROP - BAR * k, 2) for k in (4, 3, 2, 1)]          # bar lines 0.05, 2.80, 5.55, 8.30
+    song_off = next((o for o in offs if t_drop1 - (DROP - o) >= 0.8), offs[-1])
+    t_in1 = t_drop1 - (DROP - song_off)
+    lead = max(0.0, -t_in1)                                             # very short cold open: music starts first
+    first = outro_words[0][1] if outro_words else 0.0
+    last = word_end(outro_words, last=True) or outro_dur
+    t_in2, t_drop2 = outro_at + first - 1.0, outro_at + last + 0.8
+    A, F = (0.05, BAR * 3 + 0.05), (0.05, DROP)                         # bars 1-3 (loop), bars 1-4 (run-in with the fill)
+    segs, tot = [F], F[1] - F[0]
+    while tot < t_drop2 - t_in2:
+        segs.insert(0, A); tot += A[1] - A[0]
+    return {'lead': lead, 'intro_cue': cue, 'intro_music_in': round(t_in1 + lead, 2), 'intro_bass': round(t_drop1 + lead, 2),
+            'song_offset': song_off, 'outro_music_in': round(t_in2 + lead, 2), 'outro_bass': round(t_drop2 + lead, 2),
+            'outro_loops': len(segs) - 1, '_segs': segs, '_trim': tot - (t_drop2 - t_in2),
+            'length': round(t_drop2 + lead + RING + TAIL, 2), '_mono': mono}
+
+def mix_music(voice, plan, out):
+    """Render the intro music and the outro music as their own files, then lay them under the voice."""
+    m, mono, work = plan, plan['_mono'], Path(out).parent
+    pre = DROP - m['song_offset']
+    vol = f"volume='if(lt(t,{pre}),{UNDER},if(lt(t,{pre + 2}),{SWELL},{SWELL}*max(0,1-(t-{pre + 2})/3.5)))':eval=frame"
+    intro = work / 'm-intro.wav'
+    ff('-ss', str(m['song_offset']), '-t', str(pre + 6), '-i', str(MUSIC), '-af', f'{mono},afade=t=in:d=0.8,{vol}', str(intro))
+    pieces = []                                    # outro: looped bars, the run-in with the fill, then the drop ringing out
+    for i, (a, b) in enumerate(m['_segs']):
+        a = a + m['_trim'] if i == 0 else a
+        f = work / f'm-seg{i}.wav'
+        ff('-ss', f'{a:.3f}', '-t', f'{b - a:.3f}', '-i', str(MUSIC), '-af', f'{mono},afade=t=in:d=0.02,afade=t=out:st={b - a - 0.02:.3f}:d=0.02', str(f))
+        pieces.append(f)
+    drop = work / 'm-drop.wav'
+    ff('-ss', str(DROP), '-t', str(RING), '-i', str(MUSIC), '-af', f'{mono},afade=t=out:st={RING - RING_FADE}:d={RING_FADE},volume={OUTRO_DROP_GAIN / UNDER}', str(drop))
+    pieces.append(drop)
+    outro = work / 'm-outro.wav'
+    ins = sum((['-i', str(f)] for f in pieces), [])
+    ff(*ins, '-filter_complex', ''.join(f'[{i}:a]' for i in range(len(pieces))) + f'concat=n={len(pieces)}:v=0:a=1,afade=t=in:d=1.0,volume={UNDER}[o]',
+       '-map', '[o]', str(outro))
+    ms = lambda t: int(round(t * 1000))
+    fc = (f"[0:a]{mono},adelay={ms(m['lead'])},apad=pad_dur={RING + TAIL + 2}[v];"
+          f"[1:a]adelay={ms(m['intro_music_in'])}[m1];[2:a]adelay={ms(m['outro_music_in'])}[m2];"
+          f"[v][m1][m2]amix=inputs=3:duration=first:normalize=0,atrim=0:{m['length']}[out]")
+    ff('-i', str(voice), '-i', str(intro), '-i', str(outro), '-filter_complex', fc, '-map', '[out]', str(out))
+
+def loudnorm(src, out):
+    """Two-pass loudness normalization to -16 LUFS, true peak -1.5 dB, then MP3."""
+    meas = subprocess.run(['ffmpeg', '-nostats', '-i', str(src), '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11:print_format=json',
+                           '-f', 'null', '-'], capture_output=True, text=True).stderr
+    j = json.loads(meas[meas.rindex('{'):])
+    af = (f"loudnorm=I=-16:TP=-1.5:LRA=11:measured_I={j['input_i']}:measured_TP={j['input_tp']}:measured_LRA={j['input_lra']}"
+          f":measured_thresh={j['input_thresh']}:offset={j['target_offset']}:linear=true")
+    ff('-i', str(src), '-af', af, '-ac', '1', '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '96k', str(out))
+
+def join(clips, out, words=None, music=True):
+    """Join the section clips with pauses, add the music (unless off or missing), normalize. Returns (duration, music receipt)."""
     if not shutil.which('ffmpeg'): sys.exit('ffmpeg is not installed.')
-    ins, fc, cat = [], '', ''
+    work = Path(tempfile.mkdtemp(prefix='rook-join-'))
+    ins, fc, cat, at, starts = [], '', '', 0.0, []
     for j, c in enumerate(clips):
         pad = PAUSE_AFTER_INTRO if j == 0 else (0.3 if j == len(clips) - 1 else PAUSE)
         ins += ['-i', str(c)]
-        fc += f'[{j}:a]aresample=44100,apad=pad_dur={pad}[a{j}];'
+        fc += f'[{j}:a]aresample=44100,aformat=channel_layouts=mono,apad=pad_dur={pad}[a{j}];'
         cat += f'[a{j}]'
-    fc += f'{cat}concat=n={len(clips)}:v=0:a=1,loudnorm=I=-16:TP=-1.5:LRA=11[out]'
-    subprocess.run(['ffmpeg', '-v', 'error', '-y', *ins, '-filter_complex', fc, '-map', '[out]', '-ac', '1', '-ar', '44100',
-                    '-c:a', 'libmp3lame', '-b:a', '96k', str(out)], check=True)
-    d = subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', str(out)],
-                       capture_output=True, text=True, check=True).stdout.strip()
-    return round(float(d), 1)
+        starts.append(at); at += seconds(c) + pad
+    fc += f'{cat}concat=n={len(clips)}:v=0:a=1[out]'
+    voice = work / 'voice.wav'
+    ff(*ins, '-filter_complex', fc, '-map', '[out]', str(voice))
+    receipt, mixed = None, voice
+    if music and not MUSIC.exists():
+        print(f'WARNING: {MUSIC.relative_to(ROOT)} is missing; voicing without music.', file=sys.stderr)
+    elif music and words is not None and len(clips) > 1:
+        plan = music_plan(seconds(clips[0]), words[0], starts[-1], seconds(clips[-1]), words[-1])
+        mixed = work / 'mixed.wav'
+        mix_music(voice, plan, mixed)
+        receipt = {k: v for k, v in plan.items() if not k.startswith('_')}
+        receipt['file'] = str(MUSIC.relative_to(ROOT))
+    loudnorm(mixed, out)
+    shutil.rmtree(work, ignore_errors=True)
+    return round(seconds(out), 1), receipt
 
 
 # ------------------------------------------------------------------ main
@@ -180,31 +283,33 @@ def main():
 
     before = credits_used()
     work = Path(tempfile.mkdtemp(prefix='rook-voice-'))
-    clips, receipt, ear = [], [], []
+    clips, receipt, ear, heard_words = [], [], [], []
     for i, (n, b) in enumerate(secs):
         prev = secs[i - 1][1] if i else None
         nxt = secs[i + 1][1] if i + 1 < len(secs) else None
         takes = []
         for t in range(1 + MAX_RETAKES):
             mp3 = tts(b, model, prev, nxt)
-            ratio, missed = score(b, stt(mp3))
-            takes.append((ratio, missed, mp3))
+            heard, ws = stt(mp3)
+            ratio, missed = score(b, heard)
+            takes.append((ratio, missed, mp3, ws))
             log(f'  {n:8} take {t + 1}: match {ratio:.3f}' + (f', MISSED QUOTE {missed}' if missed else ''))
             if good(ratio, missed): break
         best = max(takes, key=lambda x: (not x[1], x[0]))
-        p = work / f'{i:02d}-{n}.mp3'; p.write_bytes(best[2]); clips.append(p)
+        p = work / f'{i:02d}-{n}.mp3'; p.write_bytes(best[2]); clips.append(p); heard_words.append(best[3])
         receipt.append({'section': n, 'chars': len(b), 'takes': len(takes), 'match': round(best[0], 3), 'missed_quotes': best[1]})
         if not good(best[0], best[1]): ear.append({'section': n, 'match': round(best[0], 3), 'missed_quotes': best[1]})
 
     out = AUDIO / f'{r["id"]}.mp3'
     out.parent.mkdir(parents=True, exist_ok=True)
-    dur = join(clips, out)
+    music = '--no-music' not in sys.argv and os.environ.get('ROOK_MUSIC', 'on').lower() != 'off'
+    dur, music_rec = join(clips, out, heard_words, music)
     shutil.rmtree(work, ignore_errors=True)
     after = credits_used()
     r['audio'] = f'audio/rook/{r["id"]}.mp3'
     READS.write_text(json.dumps(data, indent=1, ensure_ascii=False) + '\n')
     rec = {'id': r['id'], 'model': model, 'voice_id': os.environ['ROOK_VOICE_ID'], 'script': f'audio/rook/{r["id"]}.script.md',
-           'characters': chars, 'duration_s': dur, 'sections': receipt, 'needs_ear_check': ear,
+           'characters': chars, 'duration_s': dur, 'sections': receipt, 'needs_ear_check': ear, 'music': music_rec,
            'credits_used': (after - before) if before is not None and after is not None else None,
            'note': 'credits_used is the account counter before and after; it can lag by a minute.'}
     (AUDIO / f'{r["id"]}.voice.json').write_text(json.dumps(rec, indent=1) + '\n')
