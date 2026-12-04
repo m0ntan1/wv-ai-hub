@@ -67,5 +67,12 @@
   "Kanawha Valley",
   "Southwestern",
   "Southern"
- ]
+ ],
+ "podcast": {
+  "title": "WV AI Hubcast",
+  "category": "News",
+  "subcategory": "Daily News",
+  "owner_name": "WV AI Hub",
+  "owner_email": ""
+ }
 }

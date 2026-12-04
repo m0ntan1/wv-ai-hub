@@ -31,7 +31,8 @@ data/*.json                The content. Edit these to update the site.
 calendar.ics, feed.json    Built by tools/build_feeds.py from data/.
 assets/qr/*.svg            County-sheet QR codes, built by tools/build_feeds.py.
 tools/check.py             Validator: run before every publish.
-tools/build_feeds.py       Builds calendar.ics, feed.json, QR codes, sitemap.
+tools/build_feeds.py       Builds calendar.ics, feed.json, rook.xml, podcast.xml (WV AI Hubcast), QR codes. Runs at deploy too.
+podcast.xml, assets/podcast-cover.jpg  The podcast feed and its 3000x3000 show art. Owner email for Apple/Spotify: data/meta.json podcast.owner_email.
 tools/build_geo.py         Builds data/geo.json from Census-derived county GeoJSON (run once; rerun only to change the boundaries).
 tools/fetch_filings.py     Money Desk collector: SEC EDGAR filings and figures plus FRED indicators -> data/filings.json (needs SEC_USER_AGENT).
 tools/voice_read.py        Voices a cleared Rook's Read from its spoken script with ElevenLabs eleven_v4, checks each section by transcript, mixes the show music from assets/audio/music/ (needs ELEVENLABS_API_KEY, ROOK_VOICE_ID, ffmpeg).
