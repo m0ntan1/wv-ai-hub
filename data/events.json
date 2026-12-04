@@ -1074,5 +1074,28 @@
   "endt": "19:00",
   "venue": "Faith Christian Fellowship",
   "address": "54 Krystal Lane, Buffalo, WV 25033"
+ },
+ {
+  "id": "mon-commission-2026-12-10",
+  "date": "2026-12-10",
+  "start": "10:00",
+  "type": "government",
+  "title": "Monongalia County Commission (moved to Thursday)",
+  "desc": "Regular weekly meeting, moved from Wednesday because a planned Mon Power outage on Dec. 9 will shut the courthouse. Public comment comes near the end. Watch live or later on the county's YouTube channel.",
+  "venue": "County Courthouse, 2nd floor",
+  "address": "243 High St., Morgantown",
+  "county": "Monongalia",
+  "host": "Monongalia County Commission",
+  "how": "Attend in person, or watch on YouTube (youtube.com/@monongaliacountycommission5650).",
+  "sources": [
+   {
+    "label": "Commission vote, Dec. 2 meeting video (24:06)",
+    "url": "https://www.youtube.com/watch?v=lbNKXdaikfo&t=1446s"
+   },
+   {
+    "label": "County agendas",
+    "url": "https://www.monongaliacounty.gov/commission/meeting_schedule/index.php"
+   }
+  ]
  }
 ]

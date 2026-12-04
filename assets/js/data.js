@@ -20,6 +20,8 @@ export async function loadData() {
   const corrP = opt('corrections', { items: [] });
   // Catch-up articles (content-suggestions workflow); optional, listed in the news feed as our own coverage.
   const artP = opt('articles', { articles: [] });
+  // County-commission meeting summaries with time codes (data/meetings.json); optional, shown on county pages.
+  const meetP = opt('meetings', { meetings: [] });
   // With the filings come the Money rail extras: PJM and EIA power prices (hand-typed) and the weekly AI-trends link card.
   D.loadFilings = () => D.filingsP || (D.filingsP = Promise.all([opt('filings', { sec: {}, search: {}, fred: {} }), opt('power', null), opt('ai-trends-card', null)])
     .then(([x, power, trends]) => { D.power = power; D.aiTrends = trends; D.filings = x; return x; }));
@@ -36,6 +38,7 @@ export async function loadData() {
   D.stamp = await stampP;
   D.changes = (await changesP) || {};
   D.corrections = await corrP;
+  D.meetings = ((await meetP).meetings || []).filter(m => m && m.date && m.county && m.video).sort((x, y) => x.date < y.date ? 1 : -1);
   { const a = await artP; D.articles = (Array.isArray(a) ? a : a.articles || a.items || []).filter(x => x && x.d && x.title && x.checked); }
   D.reads = ((await readsP).reads || []).filter(r => r.mercer && r.mercer.status === 'CLEARED').sort((x, y) => x.d < y.d ? 1 : -1);
   derive();

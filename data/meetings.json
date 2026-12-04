@@ -1,0 +1,116 @@
+{
+ "meetings": [
+  {
+   "id": "mon-2026-12-02",
+   "county": "Monongalia",
+   "body": "Monongalia County Commission",
+   "date": "2026-12-02",
+   "title": "Health Department leaves the state personnel system; next week's meeting moves to Thursday for a power outage",
+   "video": "lbNKXdaikfo",
+   "video_title": "Monongalia County Commission Regular Meeting December 2, 2026 (livestream)",
+   "start": 918,
+   "end": 3503,
+   "agenda": "https://www.monongaliacounty.gov/document_center/Agenda/REGULAR%20MEETINGS/2026/AGENDA%20December%202,%202026.pdf",
+   "work_session_agenda": "https://www.monongaliacounty.gov/document_center/Agenda/WORK%20SESSIONS/2026/WORK%20SESSION%20AGENDA%20December%202,%202026.pdf",
+   "present": "Commissioners Tom Bloom and Sean Sikora. Commissioner Jeff Arnett was absent.",
+   "beat_note": "No agenda item on data centers, MARL or zoning. Two things touched our beat: a Mon Power outage that moves next week's meeting, and AI in the Flock camera debate during public comment.",
+   "flags": [
+    {
+     "t": 1381,
+     "topic": "power",
+     "text": "Mon Power has scheduled a planned outage at its Morgantown substation on Wednesday, Dec. 9, 8 a.m. to 4 p.m. It will cut power to the courthouse, the sheriff's building and the Ward building. The commission moved next week's meeting to Thursday, Dec. 10, at 10 a.m.",
+     "quote": "scheduled a planned power outage for Wednesday, December 9th, 2026 from 8:00 a.m. to 4 p.m."
+    },
+    {
+     "t": 3392,
+     "topic": "AI",
+     "text": "A resident told the commission that when Flock Safety says it does not share or sell 'data', it means the photographs, not what its AI pulls out of them, and asked who audits Flock.",
+     "quote": "not the AI distillation of what the AI can generate as far as information from the photograph"
+    }
+   ],
+   "decided": [
+    {
+     "t": 953,
+     "text": "Consent agenda approved: 14 exonerations ($7,173.88), Nov. 24 minutes, and $140,496.76 in vouchers, including $30,000 from opioid settlement funds. No budget revisions."
+    },
+    {
+     "t": 1041,
+     "text": "Hired a MECCA 9-1-1 telecommunicator (a returning employee), starting Dec. 16."
+    },
+    {
+     "t": 1095,
+     "text": "Hired a full-time transfer clerk for the Assessor's office."
+    },
+    {
+     "t": 1336,
+     "text": "Proclamation: Westover Volunteer Fire Department's 100th anniversary (founded Dec. 6, 1926; described as the county's oldest volunteer fire department)."
+    },
+    {
+     "t": 1446,
+     "text": "Moved next week's regular meeting to Thursday, Dec. 10, at 10 a.m., because of the planned power outage."
+    },
+    {
+     "t": 1497,
+     "text": "Approved the amended and restated Harmony Grove Interchange agreement with the state Division of Highways, and authorized the president to sign it. The county's bond counsel sent it in late; the state has already approved it."
+    },
+    {
+     "t": 1735,
+     "text": "Renewed the LiveScan fingerprint-system maintenance contract with Idemia for the Justice Center, Jan. 26, 2027 to Jan. 25, 2028. Staff said the price is 1.8% lower than last year."
+    },
+    {
+     "t": 1785,
+     "text": "Renewed the county's grant-tracking software (Foundant Grant Lifecycle Manager) for two years: $9,350, or $4,675 a year."
+    },
+    {
+     "t": 1834,
+     "text": "Approved the Board of Health's order to move Health Department staff off the WV Division of Personnel system onto a local merit system. State law gives the commission 30 days to act on such an order. Health Department staff said the change took 18 months of work and is part of the department's accreditation."
+    },
+    {
+     "t": 2076,
+     "text": "Approved $12,000 from the community-center account for the Browns Halleck Community Association. It matches about $12,000 the group raised itself, mainly for a new roof (about $13,455). The group first asked for about $32,000."
+    }
+   ],
+   "heard": [
+    {
+     "t": 1604,
+     "text": "A farewell letter from a Board of Health member whose term is ending."
+    },
+    {
+     "t": 2213,
+     "text": "Commissioner reports: county open enrollment was extended to Friday at noon; meetings this week on the Exit 155 project and Comcast broadband; the Pantry Plus More program gave out more than 600 turkey dinners."
+    }
+   ],
+   "comment_note": "Five residents spoke. We list topics, not names, under our naming rule. Every link plays the full comment.",
+   "comment": [
+    {
+     "t": 2453,
+     "topic": "A resident described his arrests and treatment in county custody and asked commissioners to seek the truth."
+    },
+    {
+     "t": 2617,
+     "topic": "Flock license-plate cameras: a resident asked the commission to cancel the contract and use opioid settlement money for evidence-based programs, citing Dominion Post coverage of a possible state ban."
+    },
+    {
+     "t": 2789,
+     "topic": "Flock cameras and the use of opioid settlement funds. The speaker also read a statement from a resident who can't attend because of the meeting time."
+    },
+    {
+     "t": 3012,
+     "topic": "Flock cameras: a resident said no one voted for them, and pointed to Shinnston ending its Flock funding and Morgantown's oversight ordinance."
+    },
+    {
+     "t": 3272,
+     "topic": "Flock cameras: a resident raised privacy and data questions, including what Flock's AI extracts from photos and who audits the company."
+    }
+   ],
+   "coming": [
+    {
+     "d": "2026-12-10",
+     "text": "Next regular meeting: Thursday, Dec. 10, 10 a.m. (moved from Wednesday for the power outage)."
+    }
+   ],
+   "transcript": "YouTube's own transcript, copied by hand by the editor (bots are asked not to fetch captions). Names and numbers checked against the agenda where possible.",
+   "checked": "2026-12-04"
+  }
+ ]
+}
