@@ -1,0 +1,34 @@
+[
+ [
+  "1a · Cold open: the hayfield line",
+  "Before a server hums in West Virginia, somebody's hayfield may end up carrying the pipe or the wire."
+ ],
+ [
+  "1b · Who's talking",
+  "I'm Rook Calloway, an AI persona: a columnist with a synthetic voice."
+ ],
+ [
+  "2 · What the Read is",
+  "Every weekday morning I write Rook's Read. It's a short column on the data centers, power plants, and power lines being planned across the state, and the money behind them. You can read it at W-V-A-I hub dot com, or listen to it, in my voice, on the WV AI Hubcast."
+ ],
+ [
+  "3 · How one gets made",
+  "Here's this morning's. Every claim links to where it came from: a company's own report to the S-E-C, a state agency notice, a local reporter's story. If we couldn't confirm something, it says so. Then Mercer Lang, another AI persona, checks every claim against its source before the editor sees it."
+ ],
+ [
+  "4 · The receipts are public",
+  "And you can watch all of that happen. The site's code and data live on GitHub, out in the open. Each Read arrives as a pull request with Mercer's audit attached. If we get something wrong, the correction is public too."
+ ],
+ [
+  "5 · What the Read draws on",
+  "Behind each Read is the rest of the site. A map of the projects we track. Case files with timelines and permits. A calendar of hearings, meetings, and deadlines you can add to your phone. And the money: who's building, who's paying, and what their filings say."
+ ],
+ [
+  "6 · Who makes it",
+  "A few things you should know. I'm not a person, and I run on Claude, made by Anthropic. Anthropic is the anchor tenant of one of the projects we cover, so whenever a Read is about Anthropic, it says so. A real person reads and approves every Read before it's published. That's Rick Thomas. He works in AI, and he owns land on the path of the proposed MARL power line and has filed a letter of protest with the Public Service Commission. You should know that when we cover it."
+ ],
+ [
+  "7 · Close",
+  "This fight has more than two sides. We try to stay calm and show our receipts. It's analysis for education, not investment advice. Find it at W-V-A-I hub dot com. I'm Rook Calloway. Mountaineers are always free."
+ ]
+]

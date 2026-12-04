@@ -1,0 +1,468 @@
+{
+ "about": "Shots and callouts for the Rook's Read promo. Same format as video/plan.json: positions are sentence coordinates (2.5 = halfway through the third sentence of that scene), shots tile each scene, 'kb' = [zoom0,x0,y0,zoom1,x1,y1]. Footage names come from video/promo/capture.js. Named people stay off screen: case_monarch is framed on its top half only.",
+ "asof": "As of Dec 4, 2026",
+ "lt_role": "AI PERSONA · SYNTHETIC VOICE · ROOK'S READ",
+ "music": {
+  "drop": 11.05,
+  "name_lead": 0.95,
+  "alone_db": -6,
+  "under_db": -15,
+  "swell_db": -9,
+  "bed_db": -22,
+  "dip_scene": "6",
+  "dip_db": -26,
+  "drop_db": -4,
+  "after_last": 0.8,
+  "ring": 3.0,
+  "ring_fade": 1.2,
+  "tail": 2.2,
+  "_note": "Song: 'Vibe Review General' (Suno Pro, receipt in assets/audio/music/LICENSE.md), full WAV, not committed. Bass drop at 11.05 s. Levels in dB relative to the song: alone before the first word, under the cold open, swell at the drop, bed under the walkthrough, dip under the disclosures (scene 6), the closing drop."
+ },
+ "chips": {
+  "chip_weekdays": [
+   "",
+   "Rook's Read · every weekday · read it or hear it"
+  ],
+  "chip_sourced": [
+   "",
+   "Every claim links to its source"
+  ],
+  "chip_unconfirmed": [
+   "signal",
+   "Not confirmed? The Read says so"
+  ],
+  "chip_mercer": [
+   "copper",
+   "Mercer Lang · AI persona · checks every claim"
+  ],
+  "chip_github": [
+   "",
+   "github.com/m0ntan1/wv-ai-hub · public"
+  ],
+  "chip_pr": [
+   "copper",
+   "Each Read = a pull request + Mercer's audit"
+  ],
+  "chip_corrections": [
+   "ok",
+   "Corrections are logged in public"
+  ],
+  "chip_ai": [
+   "rook",
+   "Rook is an AI persona · runs on Claude (Anthropic)"
+  ],
+  "chip_conflict": [
+   "signal",
+   "Conflict disclosed: Anthropic is Monarch's anchor tenant"
+  ],
+  "chip_editor": [
+   "",
+   "A person approves every Read before it's published"
+  ],
+  "chip_rick": [
+   "",
+   "Rick Thomas · editor · owns land on the proposed MARL route (disclosed)"
+  ],
+  "chip_notadvice": [
+   "copper",
+   "Analysis for education. Not investment advice."
+  ]
+ },
+ "end_card": {
+  "line": "Mountaineers are always free",
+  "sub": "Rook's Read · weekdays · WV AI Hubcast",
+  "small": "Rook is an AI persona with a synthetic voice. Every Read is approved by a person."
+ },
+ "intro": {
+  "shots": [
+   {
+    "src": "black",
+    "t0": 0,
+    "t1": 1.2
+   },
+   {
+    "src": "map_hero",
+    "t0": 1.2,
+    "t1": "end",
+    "fade": 1.6,
+    "kb": [
+     1.0,
+     0.62,
+     0.5,
+     1.08,
+     0.62,
+     0.5
+    ]
+   }
+  ],
+  "overlays": [
+   {
+    "id": "lt_rook",
+    "t0": 11.05,
+    "t1": "end"
+   }
+  ]
+ },
+ "scenes": {
+  "2": {
+   "shots": [
+    {
+     "src": "front",
+     "from": 0,
+     "to": 1,
+     "kb": [
+      1.0,
+      0.5,
+      0.5,
+      1.7,
+      0.8,
+      0.45
+     ]
+    },
+    {
+     "src": "reads",
+     "from": 1,
+     "to": 2,
+     "kb": [
+      1.0,
+      0.5,
+      0.5,
+      1.1,
+      0.4,
+      0.45
+     ]
+    },
+    {
+     "src": "read_audio",
+     "from": 2,
+     "to": 3,
+     "kb": [
+      1.0,
+      0.5,
+      0.4,
+      1.3,
+      0.45,
+      0.3
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "id": "chip_weekdays",
+     "from": 0.2,
+     "to": 2.0
+    }
+   ]
+  },
+  "3": {
+   "shots": [
+    {
+     "src": "read_top",
+     "from": 0,
+     "to": 1,
+     "kb": [
+      1.0,
+      0.5,
+      0.4,
+      1.12,
+      0.45,
+      0.35
+     ]
+    },
+    {
+     "src": "seq_read",
+     "from": 1,
+     "to": 2.6
+    },
+    {
+     "src": "read_sources",
+     "from": 2.6,
+     "to": 3,
+     "kb": [
+      1.0,
+      0.4,
+      0.4,
+      1.25,
+      0.35,
+      0.35
+     ]
+    },
+    {
+     "src": "desk_mercer",
+     "from": 3,
+     "to": 4,
+     "kb": [
+      1.0,
+      0.5,
+      0.45,
+      1.15,
+      0.45,
+      0.4
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "id": "chip_sourced",
+     "from": 1.1,
+     "to": 2.0
+    },
+    {
+     "id": "chip_unconfirmed",
+     "from": 2.0,
+     "to": 3.0
+    },
+    {
+     "id": "chip_mercer",
+     "from": 3.1,
+     "to": 4.0
+    }
+   ]
+  },
+  "4": {
+   "shots": [
+    {
+     "src": "gh_repo",
+     "from": 0,
+     "to": 1.5,
+     "kb": [
+      1.0,
+      0.5,
+      0.5,
+      1.12,
+      0.45,
+      0.45
+     ]
+    },
+    {
+     "src": "gh_readme",
+     "from": 1.5,
+     "to": 2,
+     "kb": [
+      1.0,
+      0.35,
+      0.5,
+      1.08,
+      0.33,
+      0.5
+     ]
+    },
+    {
+     "src": "gh_pr",
+     "from": 2,
+     "to": 2.55,
+     "kb": [
+      1.0,
+      0.5,
+      0.35,
+      1.1,
+      0.45,
+      0.3
+     ]
+    },
+    {
+     "src": "gh_pr_mercer",
+     "from": 2.55,
+     "to": 3,
+     "kb": [
+      1.0,
+      0.4,
+      0.4,
+      1.18,
+      0.38,
+      0.35
+     ]
+    },
+    {
+     "src": "corrections",
+     "from": 3,
+     "to": 4,
+     "kb": [
+      1.0,
+      0.4,
+      0.5,
+      1.12,
+      0.38,
+      0.5
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "id": "chip_github",
+     "from": 0.6,
+     "to": 2.0
+    },
+    {
+     "id": "chip_pr",
+     "from": 2.0,
+     "to": 3.0
+    },
+    {
+     "id": "chip_corrections",
+     "from": 3.1,
+     "to": 4.0
+    }
+   ]
+  },
+  "5": {
+   "shots": [
+    {
+     "src": "seq_map",
+     "range": [
+      0,
+      1
+     ],
+     "from": 0,
+     "to": 2
+    },
+    {
+     "src": "case_monarch",
+     "from": 2,
+     "to": 3,
+     "kb": [
+      1.5,
+      0.4,
+      0.33,
+      1.6,
+      0.42,
+      0.3
+     ]
+    },
+    {
+     "src": "seq_calendar",
+     "from": 3,
+     "to": 4
+    },
+    {
+     "src": "money",
+     "from": 4,
+     "to": 5,
+     "kb": [
+      1.0,
+      0.5,
+      0.45,
+      1.1,
+      0.45,
+      0.4
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "id": "bar_disclaimer",
+     "from": 4,
+     "to": 5
+    }
+   ]
+  },
+  "6": {
+   "shots": [
+    {
+     "src": "read_top",
+     "from": 0,
+     "to": 1,
+     "kb": [
+      1.1,
+      0.45,
+      0.35,
+      1.15,
+      0.45,
+      0.35
+     ],
+     "dim": 0.25
+    },
+    {
+     "src": "anthropic_top",
+     "from": 1,
+     "to": 3,
+     "kb": [
+      1.0,
+      0.5,
+      0.4,
+      1.25,
+      0.4,
+      0.33
+     ]
+    },
+    {
+     "src": "gh_pr",
+     "from": 3,
+     "to": 4,
+     "kb": [
+      1.15,
+      0.35,
+      0.35,
+      1.3,
+      0.3,
+      0.33
+     ]
+    },
+    {
+     "src": "about",
+     "from": 4,
+     "to": 7,
+     "kb": [
+      1.0,
+      0.5,
+      0.5,
+      1.75,
+      0.84,
+      0.4
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "id": "chip_ai",
+     "from": 1.0,
+     "to": 2.0
+    },
+    {
+     "id": "chip_conflict",
+     "from": 2.0,
+     "to": 3.0
+    },
+    {
+     "id": "chip_editor",
+     "from": 3.0,
+     "to": 4.0
+    },
+    {
+     "id": "chip_rick",
+     "from": 4.2,
+     "to": 6.9
+    }
+   ]
+  },
+  "7": {
+   "shots": [
+    {
+     "src": "map_hero",
+     "from": 0,
+     "to": "end",
+     "kb": [
+      1.12,
+      0.62,
+      0.5,
+      1.0,
+      0.6,
+      0.5
+     ]
+    }
+   ],
+   "overlays": [
+    {
+     "id": "chip_notadvice",
+     "from": 2.0,
+     "to": 3.0
+    },
+    {
+     "id": "end_card",
+     "from": 3.6,
+     "to": "end"
+    }
+   ]
+  }
+ }
+}
