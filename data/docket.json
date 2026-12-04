@@ -9,7 +9,7 @@
   "stage": "open",
   "stamp": "Pending",
   "tone": "legal",
-  "summary": "Twelve Warwood residents argue HB 2014 unconstitutionally strips local land-use and zoning control. AG <strong>J.B. McCuskey</strong>'s office intervened to defend the statute, and on Oct 9 it cited this case in declining Berkeley County's request for a legal opinion. In late September the defendants moved to dismiss, arguing there is no ripe controversy. Judge <strong>David Sims</strong> denied the plaintiffs' request for discovery first and set Oct 28 for their response.",
+  "summary": "Twelve Warwood residents sued the developer under its legal name, Silicon Foundry Energy LLC, doing business as Silicon Foundation. They argue HB 2014 unconstitutionally strips local land-use and zoning control. AG <strong>J.B. McCuskey</strong>'s office intervened to defend the statute, and on Oct 9 it cited this case in declining Berkeley County's request for a legal opinion. In late September the defendants moved to dismiss, arguing there is no ripe controversy. Judge <strong>David Sims</strong> denied the plaintiffs' request for discovery first and set Oct 28 for their response.",
   "projects": [
    "warwood"
   ],
@@ -27,6 +27,10 @@
    {
     "label": "The Intelligencer, Oct 15, 2026",
     "url": "https://www.theintelligencer.net/news/top-headlines/2026/10/silicon-foundation-moves-to-dismiss-lawsuit-over-data-center-project/"
+   },
+   {
+    "label": "Intelligencer, Aug 20, 2026 (AG intervenes)",
+    "url": "https://www.theintelligencer.net/news/top-headlines/2026/08/attorney-general-intervenes-in-suit-against-warwood-data-center-project/"
    }
   ],
   "checked": "2026-11-18",
