@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T04:29:53Z",
+ "updated": "2026-12-04T14:59:34Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -19,6 +19,42 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "aise-concerns-over-proposed-west-virginia-data-center-campus",
+   "d": "2026-12-04T13:56:20Z",
+   "title": "Residents raise concerns over proposed West Virginia data center campus",
+   "url": "https://www.wowktv.com/top-stories/residents-raise-concerns-over-proposed-west-virginia-data-center-campus/",
+   "source": "WOWK 13",
+   "summary": "Residents packed the Danville Community Center to discuss a proposed data center campus, voicing concerns about transparency, accountability and environmental impacts.",
+   "projects": [],
+   "via": "wowk",
+   "seen": "2026-12-04T14:59:34Z",
+   "story": "aise-concerns-over-proposed-west-virginia-data-center-campus"
+  },
+  {
+   "id": "sidents-ask-questions-at-hobet-data-center-community-meeting",
+   "d": "2026-12-04T13:52:04Z",
+   "title": "Boone County residents ask questions at Hobet data center at community meeting",
+   "url": "https://wvmetronews.com/2026/12/04/boone-county-residents-ask-questions-at-hobet-data-center-community-meeting/",
+   "source": "WV MetroNews",
+   "summary": "Concerned residents say they wish they knew more. The post Boone County residents ask questions at Hobet data center at community meeting appeared first on WV MetroNews .",
+   "projects": [],
+   "via": "metronews",
+   "seen": "2026-12-04T14:59:34Z",
+   "story": "sidents-ask-questions-at-hobet-data-center-community-meeting"
+  },
+  {
+   "id": "y3dfpbbjliszzmuuhxbwrscuxna2q3ylpzr3lqwthwsfv2tkx2d2dsyjvhqq",
+   "d": "2026-12-04T10:45:00Z",
+   "title": "Capito-led permit reform poised to benefit data centers, weaken water protection",
+   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQRWt6aGtjaEVVR3ZTNjFKLTE1dHhqUnFxVmRPNWxaMVRmYlFHeTFGdVJmeUFzVDBqTTN6V1Q4Rm40NkM1VlgzZzNwYXRiUlNvN0NJM3E4a2FVdkRUU0tPdll5VFdQQ3lobmR0NkVwV3hORGc3emxvaFdOb2trUFhrNXI2V292UU45SEtJMlZReUx2Nkk3VXB4N3NzWkVSRUNhblNHSFFNUjdZUjE4UFN3S2JJVjFGcG1vWVl6ZEVfQmpNMGltREJ5SFhRM3VDLUVzZE41T0stTV9Ja2Q4WEFVNFNNU2RjcTFqajY3dFpBbjlISzZmUUhxbWRscUxNa2Q3YlpzR3lQWThwSFV2Tkx2d2dsYjVhQQ?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-gazette",
+   "seen": "2026-12-04T14:59:34Z",
+   "story": "y3dfpbbjliszzmuuhxbwrscuxna2q3ylpzr3lqwthwsfv2tkx2d2dsyjvhqq"
+  },
   {
    "id": "rgize-buffalo-initiative-to-weatherize-homes-train-residents",
    "d": "2026-12-03T23:42:35Z",
@@ -58,6 +94,20 @@
    "story": "ut-could-erase-years-of-environmental-gains-in-west-virginia"
   },
   {
+   "id": "news-nscale-pushes-planned-ipo-2027-152103362-html",
+   "d": "2026-12-03T07:21:00Z",
+   "title": "Nscale Pushes Planned IPO to 2027, Piling Pressure on Finances",
+   "url": "https://finance.yahoo.com/news/nscale-pushes-planned-ipo-2027-152103362.html",
+   "source": "Yahoo Finance",
+   "summary": "(Bloomberg) -- Nscale Plc has pushed its initial public offering until next year, adding pressure on the British neocloud to secure financing to meet commitments to data center customers, including ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-04T14:59:34Z",
+   "story": "news-nscale-pushes-planned-ipo-2027-152103362-html"
+  },
+  {
    "id": "2026-12-03-695627",
    "d": "2026-12-03T05:17:32Z",
    "title": "Capito’s Permitting Bill is Long Overdue",
@@ -94,6 +144,18 @@
    "via": "wowk",
    "seen": "2026-12-03T02:34:45Z",
    "story": "utility-bond-deal-aims-to-lower-west-virginia-consumer-rates"
+  },
+  {
+   "id": "fwmkpywhhncevnzu0wmlzxm1v5qnfhvenhn1zfz2u2wtqwsknfue5seejrbw",
+   "d": "2026-12-02T19:30:00Z",
+   "title": "Wheeling council approves ordinance regulating some data centers",
+   "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPNGxaUF9OanVDYzRJT3ZnQVJyWjNwNmxNQzhPZGU3UkJoUnNYSVNzTnlGRVRHekhnNWM0d2xXQUJuQ3U1RFRxUm8tcHFzTGxac2lRZTY2UnhnMUx4eHZtMTJkb0tkczk1ZC1jMHlqR25nUXMyMjlhdnlGeEVacjZpei1pd3FicHBnenNCUVFZQzFDYlVkZUxYZ2pnMFhUSVV2WjZ3dk9iSGFCbWpiUFJvQkRwR0xRcmFWMkpyWHhNcEVNZU0wMlZXM1V5QnFhVENhN1ZFZ2U2WTQwSkNfUE5seEJRbw?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-04T14:59:34Z",
+   "story": "-city-council-approves-ordinance-on-data-center-developments"
   },
   {
    "id": "d-in-urging-supreme-court-to-review-black-lung-benefits-case",
@@ -462,6 +524,19 @@
    "via": "gnews-herald",
    "seen": "2026-11-21T11:19:35Z",
    "story": "yqm9swxlxevlfvmjuz21ubjfimdvabwnwrfzwzfjmmvb5vexychviau8yd0w"
+  },
+  {
+   "id": "wmm3b2dfnhjbrfnmzhvwblhss2rfmgc2te1fvfrcnfdjmkf5cxjuvi1ztjlb",
+   "d": "2026-11-21T08:00:00Z",
+   "title": "Nucor receives permit to build transmission line to supply Mason County plant",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNUdTRVB3UHR5VmJfRlFwQVdTc3Vzel9hbDZXbEFPa3VYNDdpNWFTWEJIcmFnZXdybG1IYVlIRUxjWVczMk1GR1BTbU5PN2pYTVpZRHRfZF9nTTF6SG83aGp2V0diS3NJMzlDcUZNeWE1b2NWZHVILWs1WTVDdXVBVlgtZmhoZUtNT3B3bVBmRjBWdVd2dFJtRGxQekg3eDlRTThCdVZqejVYaXJ0ejVkNW5VdUt3N0huX2Q0NElwQkNrU0hyODN6STcxTWtfWmM3b2dfNHJBRFNmZHVWblhsS2RfMGc2TE1fVFRCNFdJMkF5cXJUVi1zTjlB?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-gazette",
+   "seen": "2026-12-04T14:59:34Z",
+   "story": "wmm3b2dfnhjbrfnmzhvwblhss2rfmgc2te1fvfrcnfdjmkf5cxjuvi1ztjlb"
   },
   {
    "id": "2026-11-21-john-a-lewis",
