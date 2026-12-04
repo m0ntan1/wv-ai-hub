@@ -16,6 +16,10 @@ What it checks, for the page text (data/reads.json) and the spoken script (audio
    parenthesis). Letters said as "W-O-W-K" count. If the script says it another way ("in its
    eight-K"), add a notes line after the script's '---':  Attribution: <first words of quote> | <words
    the script uses>. Missing attribution is a FAIL.
+4. Credit for reporting. An outlet whose own reporting the page cites (a source found in data/news.json)
+   must be named aloud by the end of the script section for the first paragraph that uses it (FLAG), and
+   thanked in the outro (FLAG). The same notes line maps a spoken short name to an outlet:
+   Attribution: Mountain State Spotlight | the Spotlight.
 
 Source texts come from --source N=path (a page, PDF text, email or caption file Mercer saved for this
 run). Without one, a source whose URL is in data/news.json is compared against the feed summary only,
@@ -79,6 +83,18 @@ def outlet(label):
     name = re.split(r'[,(]', label, maxsplit=1)[0]
     return re.sub(r'\d+', '', name).strip()
 
+def spoken_forms(name):
+    """Ways a listener hears an outlet's name: 'WV MetroNews' -> wvmetronews, westvirginiametronews, metronews."""
+    base = squash(re.sub(r'\s+on MSN$', '', name))
+    forms = {base, base.replace('wv', 'westvirginia', 1) if base.startswith('wv') else base}
+    for pre in ('the', 'wv', 'westvirginia'):
+        if base.startswith(pre) and len(base) - len(pre) >= 4: forms.add(base[len(pre):])
+    return {f for f in forms if f}
+
+def named(name, window, aliases=()):
+    w = squash(window)
+    return any(f in w for f in spoken_forms(name)) or any(squash(a) in w for a in aliases)
+
 
 def main():
     ap = argparse.ArgumentParser(description=__doc__.split('\n')[0])
@@ -93,12 +109,17 @@ def main():
     r = next((x for x in reads if x.get('id') == a.id), None)
     if not r: sys.exit(f'No Read with id {a.id} in data/reads.json')
     srcs = {s['n']: s for s in r.get('sources', [])}
-    news = {}
+    news, outlets = {}, set()
     try:
         for it in json.loads((ROOT / 'data/news.json').read_text()).get('items', []):
             if it.get('url'): news[it['url'].rstrip('/')] = it
+            if it.get('source'): outlets.add(squash(re.sub(r'\s+on MSN$', '', it['source'])))
     except FileNotFoundError:
         pass
+    def is_news(n):
+        """An outlet's own reporting (credit it aloud), as opposed to a public record (cite the record)."""
+        s = srcs.get(n, {})
+        return s.get('url', '').rstrip('/') in news or squash(outlet(s.get('label', ''))) in outlets
     given = {}
     for spec in a.source:
         n, _, p = spec.partition('=')
@@ -162,17 +183,42 @@ def main():
             pq = by_quote.get(squash(q))
             if not pq:
                 continue  # voice_read.py --dry-run already refuses quotes that aren't on the page
-            window = squash(body[max(0, m.start() - 400):m.start()])
+            window = body[max(0, m.start() - 400):m.start()]
             names = list(dict.fromkeys(outlet(srcs[n].get('label', '')) for n in pq['sources'] if n in srcs))
-            ok = any(squash(o) and squash(o) in window for o in names)
+            ok = any(named(o, window) for o in names if o)
             if not ok:
                 for start, said in aliases:
-                    if squash(q).startswith(squash(start)) and squash(said) in window:
+                    if squash(q).startswith(squash(start)) and squash(said) in squash(window):
                         ok = True; break
             if not ok:
                 fails.append(f'script {name}: quote "{q}" is said without naming its source aloud '
                              f'(expected {" or ".join(names) or "a source"} shortly before "quote,"; '
                              f'or add a notes line "Attribution: <first words> | <words used>")')
+
+    # 4. credit aloud for an outlet's own reporting, and the thank-you in the outro
+    credit = {}
+    for start, said in aliases: credit.setdefault(squash(start), []).append(said)
+    news_cited, uncredited = [], []
+    for i, p in enumerate(r.get('body', [])):
+        ns = [int(x) for x in MARK_RE.findall(p)]
+        # credit once, the first time an outlet's reporting is used: anywhere in the script up to this paragraph
+        upto = [k for k, (n, _) in enumerate(secs) if re.fullmatch(rf'p{i}[a-z]?', n)]
+        spoken_p = ' '.join(b for _, b in secs[:upto[-1] + 1]) if upto else ''
+        for n in dict.fromkeys(ns):
+            if n not in srcs or not is_news(n): continue
+            o = outlet(srcs[n].get('label', ''))
+            if o not in news_cited: news_cited.append(o)
+            if secs and spoken_p and o not in uncredited and not named(o, spoken_p, credit.get(squash(o), [])):
+                uncredited.append(o)
+                flags.append(f'script p{i}: page paragraph {i} uses {o}\'s reporting [{n}] but the script has not '
+                             f'said so yet ("{o} reported..."). Credit it aloud, or Mercer notes why not '
+                             f'(the fact rests on a public record and {o} only pointed to it)')
+    outro = next((b for n, b in secs if n == 'outro'), '')
+    if secs and news_cited:
+        missing = [o for o in news_cited if not named(o, outro, credit.get(squash(o), []))]
+        if missing:
+            flags.append('script outro: thank the newsrooms whose reporting the Read used and point listeners '
+                         'to their stories; not named: ' + ', '.join(missing))
 
     report = {'id': a.id, 'min': a.min, 'fail': a.fail,
               'sources': {n: {k: v for k, v in c.items() if k != '_w'} for n, c in compared.items()},
