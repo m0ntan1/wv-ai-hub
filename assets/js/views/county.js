@@ -91,6 +91,7 @@ export function county(main, slugName) {
       </div>
       <div class="sh-foot"><span>WV AI Hub · Montani Semper Liberi</span><span>Curated by MØNTAN1.com</span></div>
     </article>
+    ${govSection(c)}
     <section class="sec no-print cty-follow">${followBox('counties', c.slug, c.name + ' County')}<div id="ctyLoc"></div></section>
   </div>`;
   // window.print() does nothing in some phone browsers (in-app browsers, some iPhone browsers) and gives no error.
@@ -117,4 +118,39 @@ export function county(main, slugName) {
   });
   mountMap(main.querySelector('#ctyLoc'), { mode: 'counties', county: c.name, layers: ['projects', 'lines'], label: `${c.name} County on the map` });
   return c.name + ' County';
+}
+
+// "County government": when the commission meets, how to watch, agendas, and the latest meeting in brief with
+// time codes into the county's own video (data/meetings.json). Screen only; the printed sheet stays one page.
+const tc = sec => { const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 / 60), x = String(sec % 60).padStart(2, '0'); return h ? `${h}:${String(m).padStart(2, '0')}:${x}` : `${m}:${x}`; };
+const play = (m, t) => `<a class="mt-tc" href="https://www.youtube.com/watch?v=${encodeURIComponent(m.video)}&t=${Number(t) || 0}s" target="_blank" rel="noopener" title="Play from ${tc(t)}">▶ ${tc(t)}</a>`;
+const items = (m, list, key = 'text') => `<ul class="mt-list">${list.map(x => `<li>${play(m, x.t)} ${esc(x[key])}</li>`).join('')}</ul>`;
+
+function govSection(c) {
+  const bodies = c.standing.filter(s => /commission/i.test(s.body));
+  if (!bodies.length) return '';
+  const meets = (D.meetings || []).filter(m => m.county === c.name);
+  const [m, ...older] = meets;
+  const body = bodies[0];
+  const len = m && m.end ? Math.round((m.end - (m.start || 0)) / 60) : 0;
+  return `<section class="sec no-print mt" id="government" aria-label="County government">
+    <div class="sec-h">County government</div>
+    ${bodies.map(s => `<div class="mt-when"><h3>${esc(s.body)}</h3>
+      <p><b>${esc(s.rule)}</b> · ${esc(s.where)}</p>
+      <p class="mt-acts">${s.video ? `<a class="btn" href="${esc(s.video)}" target="_blank" rel="noopener">▶ Watch on YouTube</a>` : ''}<a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Agendas</a></p>
+      ${s.watch_note ? `<p class="mt-note">${esc(s.watch_note)}</p>` : ''}</div>`).join('')}
+    ${m ? `<div class="mt-latest">
+      <p class="mt-lede">Can't make a weekday-morning meeting? Here's the latest one in brief. Every ▶ link plays the county's own video from that moment.</p>
+      <h4>Latest meeting: ${esc(fmtDate(m.date))}${len ? ` · ${len} min` : ''}</h4>
+      <p class="mt-title">${esc(m.title)}</p>
+      <p class="mt-src"><a href="https://www.youtube.com/watch?v=${encodeURIComponent(m.video)}&t=${m.start || 0}s" target="_blank" rel="noopener">Full video</a>${m.agenda ? ` · <a href="${esc(m.agenda)}" target="_blank" rel="noopener">Agenda (PDF)</a>` : ''}${m.work_session_agenda ? ` · <a href="${esc(m.work_session_agenda)}" target="_blank" rel="noopener">Work session agenda</a>` : ''}${m.present ? ` · ${esc(m.present)}` : ''}</p>
+      <div class="mt-beat"><h5>On our beat</h5><p>${esc(m.beat_note || 'Nothing on our beat this week.')}</p>${(m.flags || []).length ? items(m, m.flags) : ''}</div>
+      ${(m.decided || []).length ? `<h5>What they decided</h5>${items(m, m.decided)}` : ''}
+      ${(m.heard || []).length ? `<h5>What they heard</h5>${items(m, m.heard)}` : ''}
+      ${(m.comment || []).length ? `<h5>Public comment</h5>${m.comment_note ? `<p class="mt-note">${esc(m.comment_note)}</p>` : ''}${items(m, m.comment, 'topic')}` : ''}
+      ${(m.coming || []).length ? `<h5>Coming up</h5><ul class="mt-list">${m.coming.map(x => `<li><b>${esc(fmtDate(x.d, { year: false }))}</b>: ${esc(x.text)}</li>`).join('')}</ul>` : ''}
+      ${older.length ? `<h5>Earlier meetings</h5><ul class="mt-list">${older.slice(0, 8).map(o => `<li><a href="https://www.youtube.com/watch?v=${encodeURIComponent(o.video)}&t=${o.start || 0}s" target="_blank" rel="noopener">${esc(fmtDate(o.date))}</a>: ${esc(o.title)}</li>`).join('')}</ul>` : ''}
+      <p class="mt-how">How we make these: we read the meeting's YouTube transcript and the posted agenda, and every ▶ link plays the county's own video. Residents who speak at public comment are listed by topic, not name. Checked ${esc(fmtDate(m.checked))}. Something wrong? <a href="/contact">Tell us</a> and we'll correct it in public.</p>
+    </div>` : `<p class="mt-note">We don't summarize this commission's meetings yet.</p>`}
+  </section>`;
 }
