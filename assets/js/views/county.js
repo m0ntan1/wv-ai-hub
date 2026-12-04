@@ -126,6 +126,12 @@ const tc = sec => { const h = Math.floor(sec / 3600), m = Math.floor(sec % 3600 
 const play = (m, t) => `<a class="mt-tc" href="https://www.youtube.com/watch?v=${encodeURIComponent(m.video)}&t=${Number(t) || 0}s" target="_blank" rel="noopener" title="Play from ${tc(t)}">▶ ${tc(t)}</a>`;
 const items = (m, list, key = 'text') => `<ul class="mt-list">${list.map(x => `<li>${play(m, x.t)} ${esc(x[key])}</li>`).join('')}</ul>`;
 
+// Where the commission's video lives decides the button label.
+const watchLabel = u => /youtube\.com|youtu\.be/.test(u) ? 'Watch on YouTube' : /facebook\.com/.test(u) ? 'Watch on Facebook' : 'Watch meeting video';
+// The commission's own accounts, as the county lists them (site, social, live page, minutes).
+const LINK_NAMES = [['site', 'County website'], ['youtube', 'YouTube'], ['facebook', 'Facebook'], ['x', 'X'], ['instagram', 'Instagram'], ['linkedin', 'LinkedIn'], ['live', 'Live meeting page'], ['minutes', 'Minutes']];
+const officialLinks = l => l ? `<p class="mt-links"><b>Official links:</b> ${LINK_NAMES.filter(([k]) => l[k]).map(([k, n]) => `<a href="${esc(l[k])}" target="_blank" rel="noopener">${n}</a>`).join(' · ')}</p>` : '';
+
 function govSection(c) {
   const bodies = c.standing.filter(s => /commission/i.test(s.body));
   if (!bodies.length) return '';
@@ -137,8 +143,10 @@ function govSection(c) {
     <div class="sec-h">County government</div>
     ${bodies.map(s => `<div class="mt-when"><h3>${esc(s.body)}</h3>
       <p><b>${esc(s.rule)}</b> · ${esc(s.where)}</p>
-      <p class="mt-acts">${s.video ? `<a class="btn" href="${esc(s.video)}" target="_blank" rel="noopener">▶ Watch on YouTube</a>` : ''}<a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Agendas</a></p>
-      ${s.watch_note ? `<p class="mt-note">${esc(s.watch_note)}</p>` : ''}</div>`).join('')}
+      <p class="mt-acts">${s.video ? `<a class="btn" href="${esc(s.video)}" target="_blank" rel="noopener">▶ ${watchLabel(s.video)}</a>` : ''}<a class="btn" href="${esc(s.url)}" target="_blank" rel="noopener">Agendas</a></p>
+      ${s.watch_note ? `<p class="mt-note">${esc(s.watch_note)}</p>` : ''}
+      ${s.verify ? `<p class="mt-note">${vfy(s.verify)} ${esc(s.verify)}</p>` : ''}
+      ${officialLinks(s.links)}</div>`).join('')}
     ${m ? `<div class="mt-latest">
       <p class="mt-lede">Can't make a weekday-morning meeting? Here's the latest one in brief. Every ▶ link plays the county's own video from that moment.</p>
       <h4>Latest meeting: ${esc(fmtDate(m.date))}${len ? ` · ${len} min` : ''}</h4>

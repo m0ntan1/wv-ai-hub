@@ -85,7 +85,7 @@ export function standingCard(s) {
     ${s.next ? `<p><b>Next posted</b>${esc(s.next)}</p>` : ''}
     ${s.note ? `<p>${esc(s.note)}</p>` : ''}
     ${s.verify ? `<p>${vfy(s.verify)} ${esc(s.verify)}</p>` : ''}
-    <div class="srcs"><a class="src" href="${esc(s.url)}" target="_blank" rel="noopener">Agendas &amp; notices ↗</a></div></div>`;
+    <div class="srcs"><a class="src" href="${esc(s.url)}" target="_blank" rel="noopener">Agendas &amp; notices ↗</a>${s.video ? ` <a class="src" href="${esc(s.video)}" target="_blank" rel="noopener">Meeting video ↗</a>` : ''}</div></div>`;
 }
 /** Wire .ics buttons inside a container. */
 export function wireIcs(root, icsDownload) {

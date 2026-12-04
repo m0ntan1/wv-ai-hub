@@ -156,6 +156,10 @@ for s in ST:
         if pid not in PIDS | EXTRA: err(f'{w}: unknown project {pid!r}')
     if not s.get('url', '').startswith('http'): err(f'{w}: missing agenda URL')
     if s.get('verify'): warn(f'{w}: ⚠ Verify still open: {s["verify"][:80]}')
+    if s.get('video') and not s['video'].startswith('http'): err(f'{w}: bad video URL')
+    for k, u in (s.get('links') or {}).items():
+        if k not in {'site', 'youtube', 'facebook', 'x', 'instagram', 'linkedin', 'live', 'minutes'}: err(f'{w}: unknown link kind {k!r}')
+        if not str(u).startswith('http'): err(f'{w}: bad {k} link {u!r}')
     if s.get('next'): warn(f'{w}: "next posted: {s["next"]}" is a one-off date; confirm or clear it each shift')
 
 # ---------------------------------------------------------------- people + network + hubs + desk
