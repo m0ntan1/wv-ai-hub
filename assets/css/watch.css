@@ -989,6 +989,8 @@ a.staff:hover { border-color: var(--fg-3); border-top-color: var(--who); }
 .mt h5 { font-family: var(--mono); font-size: 11.5px; letter-spacing: .12em; text-transform: uppercase; color: var(--fg-2); margin: 20px 0 8px; }
 .mt p { margin: 0 0 8px; font-size: 14.5px; line-height: 1.55; }
 .mt-acts { display: flex; flex-wrap: wrap; gap: 8px; }
+.mt-links { font-size: 13px !important; color: var(--fg-3); }
+.mt-links a { color: inherit; }
 .mt-note, .mt-src, .mt-how { font-size: 13px !important; color: var(--fg-3); }
 .mt-lede { color: var(--fg-2); margin-top: 18px !important; }
 .mt-title { font-size: 16px !important; }

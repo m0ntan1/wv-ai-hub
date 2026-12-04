@@ -1,14 +1,119 @@
 [
  {
+  "body": "Barbour County Commission",
+  "county": "Barbour",
+  "rule": "1st Monday 5:00 p.m. and 3rd Friday 9:00 a.m.",
+  "where": "Commission chambers, 26 N. Main St., Philippi",
+  "projects": [
+   "valleylink"
+  ],
+  "url": "https://barbourcountywv.gov/meeting-agendas/",
+  "video": "https://www.youtube.com/@barbourcountywv",
+  "watch_note": "Streamed live on YouTube; recordings stay on the channel. Call-in: 304-848-6940, conference 1315791.",
+  "links": {
+   "site": "https://barbourcountywv.gov/",
+   "youtube": "https://www.youtube.com/@barbourcountywv"
+  }
+ },
+ {
   "body": "Berkeley County Commission",
   "county": "Berkeley",
-  "rule": "Weekly on Thursdays (the time is on each agenda)",
+  "rule": "Thursdays, 9:30 a.m.",
   "where": "Commission Chambers, 400 W. Stephen St., Suite 205, Martinsburg",
   "projects": [
    "penzance",
    "qts"
   ],
-  "url": "https://www.berkeleywv.org/agendacenter"
+  "url": "https://www.berkeleywv.org/agendacenter",
+  "video": "https://www.youtube.com/@BerkeleyCountyWVLive",
+  "watch_note": "Streamed live on YouTube and Facebook; recordings stay on the YouTube channel.",
+  "links": {
+   "site": "https://www.berkeleywv.org/",
+   "youtube": "https://www.youtube.com/@BerkeleyCountyWVLive",
+   "facebook": "https://www.facebook.com/WVBerkeleyCC/",
+   "x": "https://x.com/wvberkeleycc",
+   "instagram": "https://www.instagram.com/berkeleycountywv/",
+   "linkedin": "https://www.linkedin.com/company/wvberkeleycc"
+  }
+ },
+ {
+  "body": "Braxton County Commission",
+  "county": "Braxton",
+  "rule": "1st and 3rd Fridays, 9:00 a.m.",
+  "where": "Braxton County Courthouse, Sutton",
+  "projects": [],
+  "url": "https://www.braxtoncountywv.gov/county-commission",
+  "verify": "From a January 2023 news report of the year's schedule. Confirm with the county clerk.",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://www.braxtoncountywv.gov/",
+   "facebook": "https://www.facebook.com/pages/Braxton%20County,%20West%20Virginia/138423489508944"
+  }
+ },
+ {
+  "body": "Brooke County Commission",
+  "county": "Brooke",
+  "rule": "Every Tuesday, 10:30 a.m.",
+  "where": "County Courthouse, 3rd floor, 632 Main St., Wellsburg",
+  "projects": [],
+  "url": "https://www.brookecountywv.gov/government/commissions_.php",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://www.brookecountywv.gov/"
+  }
+ },
+ {
+  "body": "Cabell County Commission",
+  "county": "Cabell",
+  "rule": "2nd and 4th Thursdays, 10:00 a.m.",
+  "where": "Cabell County Courthouse, 750 5th Ave., Huntington",
+  "projects": [],
+  "url": "https://www.cabellcounty.org/government/county_commission/index.php",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://www.cabellcounty.org/",
+   "facebook": "https://www.facebook.com/profile.php?id=61556452601112"
+  }
+ },
+ {
+  "body": "Clay County Commission",
+  "county": "Clay",
+  "rule": "2nd and 4th Mondays",
+  "where": "Commission Room, Clay County Courthouse",
+  "projects": [],
+  "url": "https://www.claycountywv.us/government/commission",
+  "verify": "The county's page gives 9:00; an older notice gave 10 a.m. and 5 p.m. Check the agenda.",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://www.claycountywv.us/",
+   "facebook": "https://www.facebook.com/claycountywvcommission"
+  }
+ },
+ {
+  "body": "Doddridge County Commission",
+  "county": "Doddridge",
+  "rule": "1st and 3rd Tuesdays, 4:00 p.m.",
+  "where": "Administrative Annex, 99 Court St., Suite 201, West Union",
+  "projects": [
+   "cpvshay"
+  ],
+  "url": "https://www.doddridgecountywv.gov/county-commission",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://www.doddridgecountywv.gov/"
+  }
+ },
+ {
+  "body": "Fayette County Commission",
+  "county": "Fayette",
+  "rule": "Set dates (posted on the county page), 9:00 a.m.",
+  "where": "Commission Chambers, 1st floor, Fayette County Courthouse, 100 N. Court St., Fayetteville",
+  "projects": [],
+  "url": "https://fayettecounty.wv.gov/commission",
+  "watch_note": "Live by Zoom or phone: (646) 558-8656, meeting ID 304-574-1200. No recordings found.",
+  "links": {
+   "site": "https://fayettecounty.wv.gov/"
+  }
  },
  {
   "body": "Grant County Commission",
@@ -20,7 +125,26 @@
   ],
   "verify": "The county does not publish a schedule; this pattern is inferred from its posted agendas.",
   "url": "https://www.grantcountywv.org/agencies/agendas/CommissionAgendas.php",
-  "note": "Ridgeline could expand into Grant County."
+  "note": "Ridgeline could expand into Grant County.",
+  "links": {
+   "site": "https://www.grantcountywv.org/",
+   "minutes": "https://www.grantcountywv.org/agencies/minutes/CommissionMinutes.php"
+  },
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line."
+ },
+ {
+  "body": "Greenbrier County Commission",
+  "county": "Greenbrier",
+  "rule": "2nd and 4th Tuesdays, 10:00 a.m.",
+  "where": "Greenbrier County Courthouse, Lewisburg",
+  "projects": [],
+  "url": "https://www.greenbrierwv.gov/",
+  "video": "https://www.youtube.com/@GreenbrierCo",
+  "watch_note": "Streamed live on YouTube; recordings stay on the channel.",
+  "links": {
+   "site": "https://www.greenbrierwv.gov/",
+   "youtube": "https://www.youtube.com/@GreenbrierCo"
+  }
  },
  {
   "body": "Hampshire County Commission",
@@ -31,7 +155,81 @@
    "marl",
    "valleylink"
   ],
-  "url": "http://hampshirewv.com/CommAgenda.html"
+  "url": "http://hampshirewv.com/CommAgenda.html",
+  "video": "https://www.youtube.com/@HampshireWV1754",
+  "watch_note": "Streamed live on YouTube (titled \"Hampshire County Commission Livestream\"); recordings stay on the channel.",
+  "links": {
+   "site": "http://hampshirewv.com/",
+   "youtube": "https://www.youtube.com/@HampshireWV1754",
+   "facebook": "https://www.facebook.com/Hampshire-County-Commission-435300656668175",
+   "minutes": "http://hampshirewv.com/images/CommMinutes/minutes2026.pdf"
+  }
+ },
+ {
+  "body": "Hancock County Commission",
+  "county": "Hancock",
+  "rule": "Set each January; check with the county clerk",
+  "where": "Hancock County Courthouse, 102 N. Court St., New Cumberland",
+  "projects": [],
+  "url": "https://www.hancockcountywv.org/commission.html",
+  "verify": "We could not find a published schedule.",
+  "video": "https://www.youtube.com/playlist?list=PL8trW18z_IlBIhzcoCYcXPpEi2slLFTdO",
+  "watch_note": "The county's YouTube playlist has no meetings since October 2022.",
+  "links": {
+   "site": "https://www.hancockcountywv.org/",
+   "youtube": "https://www.youtube.com/playlist?list=PL8trW18z_IlBIhzcoCYcXPpEi2slLFTdO",
+   "facebook": "https://www.facebook.com/profile.php?id=61583351582547",
+   "minutes": "https://www.hancockcountywv.org/commminutes.html"
+  }
+ },
+ {
+  "body": "Hardy County Commission",
+  "county": "Hardy",
+  "rule": "Tuesdays, 5:00 p.m. (pattern not confirmed)",
+  "where": "Hardy County Courthouse, 204 Washington St., Moorefield",
+  "projects": [
+   "valleylink"
+  ],
+  "url": "https://hardycountywv.com/",
+  "verify": "From a February 2025 news report. Confirm with the county clerk.",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://hardycountywv.com/"
+  }
+ },
+ {
+  "body": "Harrison County Commission",
+  "county": "Harrison",
+  "rule": "Wednesdays, 10:00 a.m. (2026 schedule on the county site)",
+  "where": "General Services Building, 3rd floor, 229 S. 3rd St., Clarksburg",
+  "projects": [
+   "fbi-cjis",
+   "wolfsummit"
+  ],
+  "url": "https://www.harrisoncountywv.gov/agenda.aspx",
+  "video": "https://www.youtube.com/@harrisoncounty5979",
+  "watch_note": "Live by Zoom. The county's YouTube channel has no uploads since June 2023.",
+  "links": {
+   "site": "https://harrisoncountywv.gov/",
+   "youtube": "https://www.youtube.com/@harrisoncounty5979",
+   "facebook": "https://www.facebook.com/Harrison-County-WV-103726991762433",
+   "x": "https://x.com/county_wv",
+   "instagram": "https://www.instagram.com/harrisoncountywv",
+   "minutes": "https://www.harrisoncountywv.com/minutes.aspx"
+  }
+ },
+ {
+  "body": "Jackson County Commission",
+  "county": "Jackson",
+  "rule": "Thursdays",
+  "where": "Jackson County Courthouse, 100 Court St., Ripley",
+  "projects": [],
+  "url": "https://jacksoncounty.wv.gov/countygovernmentagencies/Pages/countycommission.aspx",
+  "verify": "From a regional council directory; a May 2026 meeting fell on a Wednesday. Confirm with the county clerk.",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://jacksoncounty.wv.gov/"
+  }
  },
  {
   "body": "Jefferson County Commission",
@@ -42,7 +240,58 @@
    "qts",
    "summit"
   ],
-  "url": "https://www.jeffersoncountywv.org/county-government/elected-officials/county-commission/meeting-session-information"
+  "url": "https://www.jeffersoncountywv.org/county-government/elected-officials/county-commission/meeting-session-information",
+  "video": "https://www.jeffersoncountywv.org/find-it-fast/agendas-minutes-and-webcasts",
+  "watch_note": "Live by GoToWebinar (registration links in county e-mail alerts and on Facebook). Recordings are archived on the county's site.",
+  "links": {
+   "site": "https://www.jeffersoncountywv.org/",
+   "live": "https://www.jeffersoncountywv.org/county-government/elected-officials/county-commission/agendas-minutes-and-webcasts/live-county-commission-meeting-1433"
+  }
+ },
+ {
+  "body": "Kanawha County Commission",
+  "county": "Kanawha",
+  "rule": "Thursdays, 4:00 p.m. (dates on the county page)",
+  "where": "Charleston",
+  "projects": [
+   "valleylink"
+  ],
+  "url": "https://kanawha.us/meeting/",
+  "watch_note": "The county's meeting archive lists agenda, minutes and video for each meeting.",
+  "links": {
+   "site": "https://kanawha.us/",
+   "facebook": "https://www.facebook.com/KanawhaCountyCommission",
+   "x": "https://x.com/kanawhaus",
+   "instagram": "https://www.instagram.com/kanawhacounty/"
+  }
+ },
+ {
+  "body": "Lincoln County Commission",
+  "county": "Lincoln",
+  "rule": "1st and 3rd Thursdays, 6:00 p.m.",
+  "where": "Lincoln County Courthouse, Hamlin",
+  "projects": [],
+  "url": "https://lincolncountywv.org/commission",
+  "verify": "The county page also says 6:30 p.m. in one place. Check the agenda.",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://lincolncountywv.org/"
+  }
+ },
+ {
+  "body": "Logan County Commission",
+  "county": "Logan",
+  "rule": "1st and 3rd Mondays, 3:00 p.m.",
+  "where": "Logan County Courthouse, Logan",
+  "projects": [
+   "adams-h"
+  ],
+  "url": "https://logancounty.wv.gov/countygovernmentagencies/Pages/countycommission.aspx",
+  "verify": "From a January 2021 news report. Confirm with the county clerk.",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://logancounty.wv.gov/"
+  }
  },
  {
   "body": "Marion County Commission",
@@ -52,7 +301,23 @@
   "projects": [
    "hoglick"
   ],
-  "url": "https://www.marioncountywv.com/departments/county_commission/index.php"
+  "url": "https://www.marioncountywv.com/departments/county_commission/index.php",
+  "links": {
+   "site": "https://www.marioncountywv.com/"
+  },
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line."
+ },
+ {
+  "body": "Marshall County Commission",
+  "county": "Marshall",
+  "rule": "1st and 3rd Tuesdays, 9:00 a.m.",
+  "where": "Commission Chambers, basement, Marshall County Courthouse, Moundsville",
+  "projects": [],
+  "url": "https://marshallcountywv.gov/services/county-commission-meetings",
+  "watch_note": "The county's commission page links a live stream.",
+  "links": {
+   "site": "https://marshallcountywv.gov/"
+  }
  },
  {
   "body": "Mason County Commission",
@@ -63,7 +328,26 @@
    "monarch",
    "tamarack"
   ],
-  "url": "https://masoncountywv.gov/calendar/"
+  "url": "https://masoncountywv.gov/calendar/",
+  "links": {
+   "site": "https://masoncountywv.gov/",
+   "minutes": "https://masoncountywv.gov/minutes/"
+  },
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line."
+ },
+ {
+  "body": "Mercer County Commission",
+  "county": "Mercer",
+  "rule": "Tuesdays (10:00 a.m. or 3:30 p.m.; dates on the county site)",
+  "where": "1501 W. Main St., Princeton",
+  "projects": [],
+  "url": "https://mercercountywv.com/",
+  "video": "https://www.facebook.com/820078860310344",
+  "watch_note": "Meeting videos and agendas are posted on the commission's Facebook page.",
+  "links": {
+   "site": "https://mercercountywv.com/",
+   "facebook": "https://www.facebook.com/820078860310344"
+  }
  },
  {
   "body": "Mineral County Commission",
@@ -74,7 +358,13 @@
    "marl"
   ],
   "verify": "The county does not publish a schedule; this pattern is inferred from its posted agendas.",
-  "url": "https://www.mineralwv.gov/agendas-minutes/"
+  "url": "https://www.mineralwv.gov/agendas-minutes/",
+  "video": "https://www.youtube.com/@MineralCountyCommission",
+  "watch_note": "The county's YouTube channel has no uploads since May 2026. Zoom is offered for live meetings.",
+  "links": {
+   "site": "https://www.mineralwv.gov/",
+   "youtube": "https://www.youtube.com/@MineralCountyCommission"
+  }
  },
  {
   "body": "Mingo County Commission",
@@ -86,7 +376,11 @@
    "adams-h"
   ],
   "url": "https://mingocountywv.com/",
-  "verify": "The county website is under construction, and we could not confirm a current schedule. Call the county clerk before attending."
+  "verify": "The county website is under construction, and we could not confirm a current schedule. Call the county clerk before attending.",
+  "links": {
+   "site": "https://mingocountywv.com/"
+  },
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line."
  },
  {
   "body": "Monongalia County Commission",
@@ -99,7 +393,11 @@
   ],
   "url": "https://www.monongaliacounty.gov/commission/meeting_schedule/index.php",
   "video": "https://www.youtube.com/@monongaliacountycommission5650",
-  "watch_note": "Streamed live on YouTube and posted the same day."
+  "watch_note": "Streamed live on YouTube and posted the same day.",
+  "links": {
+   "site": "https://www.monongaliacounty.gov/",
+   "youtube": "https://www.youtube.com/@monongaliacountycommission5650"
+  }
  },
  {
   "body": "Monroe County Commission",
@@ -109,7 +407,38 @@
   "projects": [
    "monroe"
   ],
-  "url": "https://www.monroecountywv.gov/commission/meeting-datespress-releasesminutes/60"
+  "url": "https://www.monroecountywv.gov/commission/meeting-datespress-releasesminutes/60",
+  "links": {
+   "site": "https://www.monroecountywv.gov/"
+  },
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line."
+ },
+ {
+  "body": "Morgan County Commission",
+  "county": "Morgan",
+  "rule": "1st and 3rd Wednesdays, 9:30 a.m.",
+  "where": "77 Fairfax St., Room 101, Berkeley Springs",
+  "projects": [],
+  "url": "https://morgancountywv.gov/county-commission/commission-meetings-agendas/",
+  "video": "https://www.youtube.com/@morgancountycommission7013",
+  "watch_note": "Streamed live on YouTube; recordings stay on the channel.",
+  "links": {
+   "site": "https://morgancountywv.gov/",
+   "youtube": "https://www.youtube.com/@morgancountycommission7013",
+   "facebook": "https://www.facebook.com/MorganCountyWestVirginia"
+  }
+ },
+ {
+  "body": "Nicholas County Commission",
+  "county": "Nicholas",
+  "rule": "1st and 3rd Wednesdays, 9:00 a.m.",
+  "where": "700 Main St., Suite 1, Summersville",
+  "projects": [],
+  "url": "https://www.nicholascountywv.org/",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://www.nicholascountywv.org/"
+  }
  },
  {
   "body": "Ohio County Commission",
@@ -119,7 +448,13 @@
   "projects": [
    "warwood"
   ],
-  "url": "https://www.ohiocountywv.gov/calendar"
+  "url": "https://www.ohiocountywv.gov/calendar",
+  "video": "https://www.youtube.com/@OhioCountyCommissionWV",
+  "watch_note": "Streamed live on YouTube since early 2026; recordings stay on the channel.",
+  "links": {
+   "site": "https://www.ohiocountywv.gov/",
+   "youtube": "https://www.youtube.com/@OhioCountyCommissionWV"
+  }
  },
  {
   "body": "Wheeling City Council",
@@ -133,6 +468,34 @@
   "note": "The Warwood project is described as under 90 MW, so the city, not HB 2014, has oversight."
  },
  {
+  "body": "Pleasants County Commission",
+  "county": "Pleasants",
+  "rule": "1st and 3rd Wednesdays",
+  "where": "Pleasants County Courthouse, St. Marys",
+  "projects": [
+   "bitari"
+  ],
+  "url": "https://www.pleasantscountywv.gov/",
+  "verify": "From a regional council directory; the county site blocks our checks. Confirm the time with the county clerk.",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://www.pleasantscountywv.gov/"
+  }
+ },
+ {
+  "body": "Pocahontas County Commission",
+  "county": "Pocahontas",
+  "rule": "1st Tuesday, 8:45 a.m. (check each agenda)",
+  "where": "Pocahontas County Courthouse, Marlinton",
+  "projects": [],
+  "url": "https://pocahontascountycommission.com/",
+  "watch_note": "Live by Zoom (details on each agenda). No recordings found.",
+  "links": {
+   "site": "https://pocahontascountycommission.com/",
+   "facebook": "https://www.facebook.com/pocahontascountycommission"
+  }
+ },
+ {
   "body": "Preston County Commission",
   "county": "Preston",
   "rule": "Tuesdays 9:30 a.m.; the last Tuesday of the month at 6:00 p.m.",
@@ -140,7 +503,11 @@
   "projects": [
    "marl"
   ],
-  "url": "https://www.prestoncountywv.gov/197/County-Commission"
+  "url": "https://www.prestoncountywv.gov/197/County-Commission",
+  "links": {
+   "site": "https://www.prestoncountywv.gov/"
+  },
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line."
  },
  {
   "body": "Putnam County Commission",
@@ -150,7 +517,14 @@
   "projects": [
    "google"
   ],
-  "url": "https://putnamcountywv.gov/commission/"
+  "url": "https://putnamcountywv.gov/commission/",
+  "video": "https://www.youtube.com/@putnamcountycommissionwv8441",
+  "watch_note": "Streamed live on YouTube; recordings stay on the channel.",
+  "links": {
+   "site": "https://putnamcountywv.gov/",
+   "youtube": "https://www.youtube.com/@putnamcountycommissionwv8441",
+   "facebook": "https://www.facebook.com/putnamcountycommission"
+  }
  },
  {
   "body": "Putnam County Development Authority",
@@ -164,6 +538,43 @@
   "note": "It helped direct Google's first round of community investments."
  },
  {
+  "body": "Randolph County Commission",
+  "county": "Randolph",
+  "rule": "1st and 3rd Thursdays, 1:30 p.m.",
+  "where": "Suite 207, 4 Randolph Ave., Elkins",
+  "projects": [],
+  "url": "https://randolphctywv.gov/",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://randolphctywv.gov/"
+  }
+ },
+ {
+  "body": "Summers County Commission",
+  "county": "Summers",
+  "rule": "2nd Wednesday, 9:00 a.m.",
+  "where": "Summers County Courthouse, 120 Ballengee St., Suite 203, Hinton",
+  "projects": [],
+  "url": "https://www.summerscountywv.gov/countycommission",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://www.summerscountywv.gov/",
+   "facebook": "https://www.facebook.com/SummersCountyWV"
+  }
+ },
+ {
+  "body": "Taylor County Commission",
+  "county": "Taylor",
+  "rule": "1st Tuesday 6:00 p.m. and 3rd Tuesday 10:00 a.m.",
+  "where": "Tony J. Veltri Annex, 128 W. Main St., Grafton",
+  "projects": [],
+  "url": "https://wvcountytaylor.com/taylor-county-commission",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://wvcountytaylor.com/"
+  }
+ },
+ {
   "body": "Tucker County Commission",
   "county": "Tucker",
   "rule": "2nd Wednesday 9:00 a.m. and 4th Wednesday 4:00 p.m.",
@@ -171,7 +582,11 @@
   "projects": [
    "ridgeline"
   ],
-  "url": "https://tuckercountycommission.com/county-commission"
+  "url": "https://tuckercountycommission.com/county-commission",
+  "links": {
+   "site": "https://tuckercountycommission.com/"
+  },
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line."
  },
  {
   "body": "Tucker County Development Authority",
@@ -182,5 +597,100 @@
    "ridgeline"
   ],
   "url": "https://tuckerwv.com/about-us/meeting-information/"
+ },
+ {
+  "body": "Tyler County Commission",
+  "county": "Tyler",
+  "rule": "2nd and 4th Tuesdays, 9:00 a.m.",
+  "where": "Tyler County Senior Center auditorium, 504 Cherry St., Middlebourne",
+  "projects": [
+   "blockchain-power"
+  ],
+  "url": "https://tylercountywv.com/tyler-county-commission/",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://tylercountywv.com/",
+   "facebook": "https://www.facebook.com/Tylerlocalgovernment"
+  }
+ },
+ {
+  "body": "Upshur County Commission",
+  "county": "Upshur",
+  "rule": "Thursdays, 9:00 a.m.",
+  "where": "Upshur County Courthouse Annex, Buckhannon",
+  "projects": [
+   "valleylink"
+  ],
+  "url": "https://www.upshurcounty.org/agenda_and_minutes/index.php",
+  "verify": "From 2020-2024 agenda packets. Confirm with the commission office.",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://www.upshurcounty.org/"
+  }
+ },
+ {
+  "body": "Wayne County Commission",
+  "county": "Wayne",
+  "rule": "Mondays 10:00 a.m.; the first week of the month, Thursday 3:00 p.m.",
+  "where": "Wayne County Courthouse, Wayne",
+  "projects": [],
+  "url": "https://waynecountywv.org/commission.php",
+  "verify": "News reports say the commission scaled back this schedule. Check the agenda page.",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://waynecountywv.org/",
+   "facebook": "https://www.facebook.com/waynecountywv"
+  }
+ },
+ {
+  "body": "Wetzel County Commission",
+  "county": "Wetzel",
+  "rule": "Tuesdays, mornings",
+  "where": "Wetzel County Courthouse, New Martinsville",
+  "projects": [],
+  "url": "https://www.wetzelcountywv.gov/",
+  "verify": "From local news; the county site blocks our checks. Confirm with the county clerk.",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://www.wetzelcountywv.gov/"
+  }
+ },
+ {
+  "body": "Wirt County Commission",
+  "county": "Wirt",
+  "rule": "1st and 3rd Tuesdays",
+  "where": "Wirt County Courthouse, Elizabeth",
+  "projects": [],
+  "url": "https://wirtcounty.wv.gov/countygovernmentagencies/Pages/countycommission.aspx",
+  "verify": "From a regional council directory. Confirm the time with the county clerk.",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://wirtcounty.wv.gov/"
+  }
+ },
+ {
+  "body": "Wood County Commission",
+  "county": "Wood",
+  "rule": "Mondays and Thursdays, 9:30 a.m.",
+  "where": "Wood County Courthouse, Suite 205, 1 Court Square, Parkersburg",
+  "projects": [],
+  "url": "https://woodcountywv.com/county-offices/commission/",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://woodcountywv.com/",
+   "facebook": "https://www.facebook.com/Wood-County-WV-124959304215373"
+  }
+ },
+ {
+  "body": "Wyoming County Commission",
+  "county": "Wyoming",
+  "rule": "1st and 3rd Wednesdays, 9:30 a.m.",
+  "where": "Commission Chambers, Courthouse Annex, Pineville",
+  "projects": [],
+  "url": "https://www.wycowv.gov/county-commission",
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "links": {
+   "site": "https://www.wycowv.gov/"
+  }
  }
 ]
