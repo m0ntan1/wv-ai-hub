@@ -4,7 +4,7 @@
  "voice_id": "u1vKrnJxYEQ6x1XJDwJt",
  "script": "audio/rook/2026-12-04.script.md",
  "characters": 4475,
- "duration_s": 307.2,
+ "duration_s": 317.3,
  "sections": [
   {
    "section": "intro",
@@ -82,5 +82,24 @@
   }
  ],
  "credits_used": 1716,
- "note": "credits_used is the account counter before and after; it can lag by a minute."
+ "note": "credits_used is the account counter before and after; it can lag by a minute.",
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 1.91,
+  "intro_bass": 7.41,
+  "song_offset": 5.55,
+  "outro_music_in": 293.43,
+  "outro_bass": 312.05,
+  "outro_loops": 1,
+  "length": 317.25,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "remix": {
+  "date": "2026-12-04",
+  "by": "music thread, after PR #89 merged",
+  "what": "Re-mixed from the voiced audio, no new voicing and no TTS credits. Added the show music. The intro now ends with the outro's own take of \"I'm Rook Calloway, an AI persona with a synthetic voice.\" (same words, same voice, copied from 289.8-293.95 s of the original), so the disclosure is up front as the new template requires.",
+  "original_duration_s": 307.2,
+  "checks": "speech-to-text of the first 25 s matches the script; -16.4 LUFS, peak -1.8 dBFS; outro bass at 312.0 s into silence, 2.26 s of silence at the end"
+ }
 }
