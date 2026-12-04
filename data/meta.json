@@ -73,6 +73,13 @@
   "category": "News",
   "subcategory": "Daily News",
   "owner_name": "WV AI Hub",
-  "owner_email": ""
+  "owner_email": "",
+  "trailer": {
+   "title": "Welcome to the WV AI Hubcast",
+   "guid": "hubcast-trailer-2026-12",
+   "d": "2026-12-04",
+   "audio": "audio/hubcast/trailer.mp3",
+   "desc": "What the show is, who makes it, and how. West Virginia's data center, gas and transmission buildout, read aloud every weekday from the filings, Public Service Commission dockets and local news, with every claim linked to its source. Disclosure: the human editor, Rick Thomas, works in AI, is a bitcoiner, and owns land on the path of the proposed Mid-Atlantic Resiliency Link (MARL) and has filed a protest against it."
+  }
  }
 }
