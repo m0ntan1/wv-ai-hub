@@ -3,6 +3,11 @@
   "log": "research/2026-11-verification-log.md",
   "items": [
     {
+      "d": "2026-12-04",
+      "what": "Warwood developer's name: we called the company \"Silicon Foundation Energy.\" Its legal name, on the West Virginia Secretary of State record, the site deed and the lawsuit, is Silicon Foundry Energy LLC; it does business as Silicon Foundation. The project, company, case and people pages now give both names, and the name stays marked for clarification until the company confirms it.",
+      "link": "/projects/warwood"
+    },
+    {
       "d": "2026-11-05",
       "what": "44 of 62 stories in the Other AI stories feed said more than their sources do: a plan reported as done, a \"critics say\" line the article does not contain, a vendor's own claim stated as fact. Each was rewritten from its source, and one story was removed because its source never mentioned the place.",
       "link": "/hubs",

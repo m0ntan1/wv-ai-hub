@@ -557,7 +557,7 @@
  {
   "id": "silicon-foundation-energy-stokes-inc",
   "group": "Companies & Counsel",
-  "name": "Silicon Foundation Energy / Stokes Inc.",
+  "name": "Silicon Foundation (Silicon Foundry Energy LLC) / Stokes Inc.",
   "role": "Warwood.",
   "projects": [
    "warwood"
@@ -566,6 +566,10 @@
    {
     "label": "Herald-Star",
     "url": "https://www.heraldstaronline.com/news/local-news/2026/06/company-official-warwood-facility-will-build-modules-for-data-centers/"
+   },
+   {
+    "label": "WV Secretary of State: Silicon Foundry Energy, LLC (org 610123)",
+    "url": "https://apps.sos.wv.gov/business/corporations/organization.aspx?org=610123"
    }
   ],
   "checked": "2026-11-03"

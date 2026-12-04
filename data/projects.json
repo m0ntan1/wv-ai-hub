@@ -1212,7 +1212,7 @@
   ],
   "lat": 40.1,
   "lng": -80.705,
-  "developer": "Silicon Foundation Energy, with Stokes Inc. (SC). Bought the 15-acre former Centre Foundry for $1.5M.",
+  "developer": "Silicon Foundation (legal name Silicon Foundry Energy LLC), with Stokes Inc. (SC). Bought the 15-acre former Centre Foundry for $1.5M.",
   "facts": [
    {
     "k": "Scale",
@@ -1229,6 +1229,11 @@
    {
     "k": "People",
     "v": "Del. Shawn Fluharty (D-Ohio) held town halls at the Warwood Veterans Assn. and Waterfront Hall. Resident Amanda McWhorter (WVDCAP)."
+   },
+   {
+    "k": "Name",
+    "v": "The company goes by Silicon Foundation. Its legal name is Silicon Foundry Energy LLC: that is the name on the West Virginia Secretary of State record (formed Dec 4, 2025, office at 74 Warwood Ave.), on the April 2026 deed for the site as reported by WTOV9, and in the Barks complaint, which names it as doing business as Silicon Foundation. Some outlets, and earlier versions of this page, used \"Silicon Foundation Energy.\"",
+    "verify": "Open for clarification: the state business record, the deed and the lawsuit use the legal name Silicon Foundry Energy LLC; the company and most news reports use Silicon Foundation. The state lists no registered trade name for Silicon Foundation (searched Dec 3, 2026). We'd like the company to confirm which name it wants used."
    }
   ],
   "latest": {
@@ -1339,6 +1344,14 @@
    {
     "label": "WV MetroNews, Dec 1, 2026 (ordinance approved)",
     "url": "https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/"
+   },
+   {
+    "label": "WV Secretary of State: Silicon Foundry Energy, LLC (org 610123)",
+    "url": "https://apps.sos.wv.gov/business/corporations/organization.aspx?org=610123"
+   },
+   {
+    "label": "WTOV9: property records (Deed Book 1108, p. 107)",
+    "url": "https://wtov9.com/news/local/warwood-town-hall-set-as-proposed-data-center-site-draws-scrutiny-warwood-data-center-silicon-foundry-energy-town-hall-ohio-county-property-records-laura-wakim-chapman-house-bill-2014"
    }
   ],
   "checked": "2026-12-02"

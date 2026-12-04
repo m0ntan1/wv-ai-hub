@@ -141,14 +141,18 @@
    "health": {"status": "nodata"}, "checked": "2026-11-03"
   },
   {
-   "id": "silicon-foundation", "name": "Silicon Foundation Energy", "tranche": "companies", "listing": "private",
+   "id": "silicon-foundation", "name": "Silicon Foundation", "tranche": "companies", "listing": "private",
    "projects": ["warwood"], "node": "silicon",
-   "tie": "Developer of the Warwood data center in Wheeling (Ohio County), with Stokes Inc. of South Carolina. Defendant in Barks v. Silicon Foundation, the HB 2014 challenge.",
+   "tie": "Developer of the Warwood data center in Wheeling (Ohio County), with Stokes Inc. of South Carolina. Legal name Silicon Foundry Energy LLC, a West Virginia company formed Dec 4, 2025, with its office at the Warwood site; it does business as Silicon Foundation. Defendant in Barks v. Silicon Foundation, the HB 2014 challenge.",
    "sources": [
     {"label": "WVPB", "url": "https://wvpublic.org/story/energy-environment/states-sixth-data-center-announced-near-wheeling/"},
-    {"label": "Herald-Star: Stokes Inc.", "url": "https://www.heraldstaronline.com/news/local-news/2026/06/company-official-warwood-facility-will-build-modules-for-data-centers/"}
+    {"label": "Herald-Star: Stokes Inc.", "url": "https://www.heraldstaronline.com/news/local-news/2026/06/company-official-warwood-facility-will-build-modules-for-data-centers/"},
+    {"label": "WV Secretary of State: Silicon Foundry Energy, LLC (org 610123)", "url": "https://apps.sos.wv.gov/business/corporations/organization.aspx?org=610123"},
+    {"label": "WTOV9: property records (Deed Book 1108, p. 107)", "url": "https://wtov9.com/news/local/warwood-town-hall-set-as-proposed-data-center-site-draws-scrutiny-warwood-data-center-silicon-foundry-energy-town-hall-ohio-county-property-records-laura-wakim-chapman-house-bill-2014"},
+    {"label": "Intelligencer: complaint names Silicon Foundry Energy LLC d/b/a Silicon Foundation", "url": "https://www.theintelligencer.net/news/top-headlines/2026/08/attorney-general-intervenes-in-suit-against-warwood-data-center-project/"}
    ],
    "unknown": "Privately held. Finances and investors are not public.",
+   "verify": "Open for clarification: the state business record, the deed and the lawsuit use the legal name Silicon Foundry Energy LLC; the company and most news reports use Silicon Foundation. The state lists no registered trade name for Silicon Foundation (searched Dec 3, 2026). We'd like the company to confirm which name it wants used.",
    "health": {"status": "nodata"}, "checked": "2026-11-03"
   },
   {
