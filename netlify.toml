@@ -3,6 +3,7 @@
 # then data/changes.json (tools/changes.py: the date each case card last changed, for its "Updated" line),
 # then one HTML file per page (tools/build_pages.py) so search engines and share previews see real pages,
 # then a calendar and RSS feed per county and project (tools/build_follow.py) for the Follow buttons.
+# then the site-wide calendar, RSS feeds and the WV AI Hubcast podcast feed (tools/build_feeds.py), so a new Read reaches podcast apps on deploy.
 [build]
   publish = "."
-  command = "python3 -I tools/stamp.py && python3 -I tools/changes.py && python3 -I tools/build_pages.py && python3 -I tools/build_follow.py"
+  command = "python3 -I tools/stamp.py && python3 -I tools/changes.py && python3 -I tools/build_pages.py && python3 -I tools/build_follow.py && python3 -I tools/build_feeds.py"

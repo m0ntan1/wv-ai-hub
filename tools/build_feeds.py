@@ -4,6 +4,7 @@
   feed.json             JSON Feed 1.1 of the desk log (what changed, newest first)
   feed.xml              the same desk log as RSS 2.0, for feed readers that don't take JSON Feed
   rook.xml              RSS 2.0 of Rook's Read (cleared Reads only; text, no audio)
+  podcast.xml           the WV AI Hubcast podcast feed (Apple/Spotify/YouTube tags; cleared Reads that have audio)
   assets/qr/<county>.svg  QR codes for the printable county sheets (needs `segno`)
 
 Usage: python3 -I tools/build_feeds.py            (run from the repo root after editing data/)
@@ -15,7 +16,7 @@ from xml.sax.saxutils import escape
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))  # -I leaves the script's folder off the path
-from feedlib import vevent, vcalendar, rss_text, rfc822
+from feedlib import vevent, vcalendar, rss_text, rfc822, podcast_text
 DATA = ROOT / 'data'
 load = lambda n: json.loads((DATA / f'{n}.json').read_text())
 meta, events, desk, projects, lines, standing = load('meta'), load('events'), load('desk'), load('projects'), load('lines'), load('standing')
@@ -64,6 +65,36 @@ rss('rook.xml', "Rook's Read · WV AI Hub", "A daily take on the news and the mo
     SITE + '/reads',
     [{'title': r['title'], 'link': f"{SITE}/reads/{r['id']}", 'guid': 'rook-' + r['id'], 'date': rfc822(r['d']),
       'desc': '\n\n'.join(re.sub(r'\s*(\[\d+\])+', '', p) for p in r.get('body', [])) + '\n\n' + DISCLOSE} for r in reads[:30]])
+
+# ---------------------------------------------------------------- podcast.xml: WV AI Hubcast
+# One show for all audio. Apple guideline 1.11 wants AI use disclosed in the audio AND the metadata of every
+# episode and the show, so the show description and the first line of every episode description say it.
+# Episodes: cleared Reads whose MP3 is in the repo. Byte length comes from the file; duration from the voice receipt.
+POD = meta.get('podcast', {})
+SPOKEN = ('Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas '
+          '(Rook drafts, Mercer Lang audits) and approved by a human editor before release.')
+episodes = []
+for r in reads:
+    mp3 = ROOT / (r.get('audio') or '')
+    if not r.get('audio') or not mp3.is_file(): continue
+    rec = ROOT / 'audio' / 'rook' / f"{r['id']}.voice.json"
+    dur = json.loads(rec.read_text()).get('duration_s') if rec.is_file() else None
+    body = '\n\n'.join(re.sub(r'\s*(\[\d+\])+', '', x) for x in r.get('body', []))
+    episodes.append({'title': f"Rook's Read: {r['title']}", 'link': f"{SITE}/reads/{r['id']}", 'guid': 'rook-' + r['id'], 'date': rfc822(r['d']),
+                     'desc': SPOKEN + '\n\n' + body + '\n\n' + DISCLOSE + f"\n\nSources and full text: {SITE}/reads/{r['id']}",
+                     'url': f"{SITE}/{r['audio']}", 'bytes': mp3.stat().st_size, 'duration': round(dur) if dur else None})
+show_desc = ("West Virginia's data center, AI and power buildout, read aloud with receipts. Every weekday, Rook's Read: "
+             "a short take on the news, filings and money behind the projects. " + SPOKEN +
+             " Analysis and opinion for education, not investment advice. Rook and Mercer run on Claude, made by Anthropic, "
+             "which is Monarch's anchor tenant. Sources for every episode at " + SITE + '/reads')
+(ROOT / 'podcast.xml').write_text(podcast_text(
+    SITE + '/podcast.xml', title='WV AI Hubcast', author='WV AI Hub', link=SITE + '/reads', desc=show_desc,
+    image=SITE + '/assets/podcast-cover.jpg', category=POD.get('category', 'News'), subcategory=POD.get('subcategory', 'Daily News'),
+    owner_name=POD.get('owner_name', 'WV AI Hub'), owner_email=POD.get('owner_email'), entries=episodes))
+print(f'podcast.xml: {len(episodes)} episodes')
+if not POD.get('owner_email'):
+    print('WARNING: data/meta.json podcast.owner_email is not set; podcast.xml has no <itunes:email> '
+          '(Apple and Spotify need it before you submit the feed)', file=sys.stderr)
 
 # ---------------------------------------------------------------- QR codes for county sheets
 counties = set()

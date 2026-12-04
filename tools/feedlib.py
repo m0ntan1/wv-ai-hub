@@ -74,3 +74,32 @@ def rss_text(self_url, title, desc, link, entries):
                 f'<description>{escape(e["desc"])}</description>', '</item>']
     out += ['</channel>', '</rss>']
     return '\n'.join(out) + '\n'
+
+
+def podcast_text(self_url, *, title, author, link, desc, image, category, subcategory, owner_name, owner_email, entries):
+    """Podcast RSS (RSS 2.0 + itunes + podcast namespaces) for Apple Podcasts, Spotify, YouTube and the open apps.
+    entries: dicts with title, link, guid, date (RFC 822), desc, url, bytes, duration (seconds or None). Newest first."""
+    out = ['<?xml version="1.0" encoding="UTF-8"?>',
+           '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" '
+           'xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">', '<channel>',
+           f'<title>{escape(title)}</title>', f'<link>{escape(link)}</link>', f'<description>{escape(desc)}</description>',
+           f'<itunes:summary>{escape(desc)}</itunes:summary>', '<language>en-us</language>',
+           f'<atom:link href="{escape(self_url)}" rel="self" type="application/rss+xml"/>',
+           f'<itunes:author>{escape(author)}</itunes:author>', f'<itunes:image href="{escape(image)}"/>',
+           f'<image><url>{escape(image)}</url><title>{escape(title)}</title><link>{escape(link)}</link></image>',
+           f'<itunes:category text="{escape(category)}"><itunes:category text="{escape(subcategory)}"/></itunes:category>',
+           '<itunes:explicit>false</itunes:explicit>', '<itunes:type>episodic</itunes:type>',
+           '<podcast:locked>no</podcast:locked>', '<podcast:medium>podcast</podcast:medium>']
+    owner = f'<itunes:name>{escape(owner_name)}</itunes:name>' + (f'<itunes:email>{escape(owner_email)}</itunes:email>' if owner_email else '')
+    out.append(f'<itunes:owner>{owner}</itunes:owner>')
+    if entries: out.append(f'<lastBuildDate>{entries[0]["date"]}</lastBuildDate>')
+    for e in entries:
+        out += ['<item>', f'<title>{escape(e["title"])}</title>', f'<link>{escape(e["link"])}</link>',
+                f'<guid isPermaLink="false">{escape(e["guid"])}</guid>', f'<pubDate>{e["date"]}</pubDate>',
+                f'<description>{escape(e["desc"])}</description>',
+                f'<enclosure url="{escape(e["url"])}" length="{int(e["bytes"])}" type="audio/mpeg"/>',
+                '<itunes:episodeType>full</itunes:episodeType>', '<itunes:explicit>false</itunes:explicit>']
+        if e.get('duration'): out.append(f'<itunes:duration>{int(e["duration"])}</itunes:duration>')
+        out.append('</item>')
+    out += ['</channel>', '</rss>']
+    return '\n'.join(out) + '\n'
