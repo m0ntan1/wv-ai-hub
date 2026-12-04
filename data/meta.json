@@ -73,7 +73,8 @@
   "category": "News",
   "subcategory": "Daily News",
   "owner_name": "WV AI Hub",
-  "owner_email": "",
+  "owner_email": "info@wvaihub.com",
+  "first_episode": "2026-12-04",
   "trailer": {
    "title": "Welcome to the WV AI Hubcast",
    "guid": "hubcast-trailer-2026-12",
