@@ -12,6 +12,7 @@ A YouTube explainer in which Rook Calloway (an AI persona, synthetic voice) walk
 | `overlays.js` | Renders captions, callouts, and title cards to transparent PNGs in the site's own typefaces. |
 | `build.py` | Times every sentence from the real voice audio (snapping to Rook's pauses), renders each frame, mixes the audio with the song as intro and outro, normalizes loudness to -14 LUFS, and writes the MP4 and an `.srt` caption file. |
 | `thumbnail.js` | Renders the 1280x720 thumbnail. |
+| `promo/` | The Rook's Read promo: its own script, plan and capture, built with `build.py --cut promo` (see `promo/README.md`). |
 
 ## Run it
 
@@ -33,4 +34,4 @@ The voice folder holds one clip per scene, named by scene id: `1a 1b 2 3 4 5 6 7
 - **The video is a snapshot.** Figures are "as of" the pinned date, on screen and aloud. A published video cannot be corrected, only replaced, so re-cut it when something big changes.
 - **Scroll shots are real frames.** `capture.js` shoots each scroll sequence at 30 fps for as many seconds as the shot lasts in the cut, and `build.py` takes the nearest frame. Blending two scroll positions double-exposes the text. If a re-cut changes a shot's length, change its seconds in `SCROLLS` and re-shoot it.
 - **Zooms never clip a headline.** Gentle zooms keep the crop within 40px of the left edge, where page text starts; close-ups (1.6x and up) are exempt.
-- **Rook is a character.** He has a voice on a waveform, never a face.
+- **Rook is a character.** In this tour he is a voice on a waveform. Since the redesign gave him an illustrated portrait, the promo (`video/promo/`) shows that drawing ringed by his waveform; never a realistic or lip-synced face.

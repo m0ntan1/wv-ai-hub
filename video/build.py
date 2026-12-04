@@ -2,6 +2,9 @@
 """Builds the Rook video: voice clips + footage + plan + song -> MP4, SRT, and QA frames.
 
   python3 video/build.py --footage F --voice V --song S.mp3 --work W --out O [--placeholder] [--dump 12,30] [--draft]
+  python3 video/build.py --cut promo ...      the Rook's Read promo (video/promo/): avatar + waveform ring, song as a
+                                              low bed under the whole walkthrough, bass drop on Rook's name and after
+                                              his last word (see video/promo/README.md)
 
   --voice     folder holding one clip per scene, named by scene id: 1a.mp3 1b.mp3 2.mp3 ... 8.mp3
   --placeholder  makes stand-in voice clips (noise bursts shaped like speech) so the visuals can be tested for free
@@ -26,7 +29,8 @@ OUTRO_START, OUTRO_LEN, END_CARD_S = 180.0, 23.0, 20.5
 INTRO_VOICE_START, DUCK, OUTRO_DUCK = 3.5, 0.25, 0.30
 OUTRO_GAIN = 0.6   # the outro section of the song is its loudest; keep it from swelling well past Rook's voice
 SAY = {'Nscale': '/ˈɛnskeɪl/', 'House Bill 2014': 'House Bill twenty fourteen'}        # how the voice should say it
-SHOW = {'W V A I hub dot com': 'wvaihub.com'}                                        # how captions should write it
+SHOW = {'W V A I hub dot com': 'wvaihub.com', 'W-V-A-I hub dot com': 'wvaihub.com', 'S-E-C': 'SEC'}  # how captions should write it
+CUT = {'name': 'tour', 'dir': HERE, 'out': 'rook-video'}   # replaced by --cut promo (see load_cut)
 
 
 def sh(cmd, **kw):
@@ -144,16 +148,25 @@ def build_timeline(script, plan, voice_dir):
         if p is None: sys.exit(f'missing voice clip for scene {sid} in {voice_dir}')
         a, pauses = prepare_clip(decode(p))
         clips[sid] = {'text': text, 'a': a, 'pauses': pauses, 'dur': len(a) / SR}
-    t1a = INTRO_VOICE_START
-    t1b = max(11.0, t1a + clips['1a']['dur'] + 0.6)
+    order = [n.split(' · ')[0] for n, _ in script if n.split(' · ')[0] not in ('1a', '1b')]
+    last = order[-1]
+    if CUT['name'] == 'promo':
+        # The bass drops right after "I'm Rook Calloway": 1b starts NAME_LEAD s before the drop. The cold open ends
+        # 0.6 s before 1b, so a long cold open simply starts earlier (never before 1.5 s, under the banjo).
+        mc = CUT['music']
+        t1b = mc['drop'] - mc['name_lead']
+        t1a = max(1.5, t1b - 0.6 - clips['1a']['dur'])
+        t1b = max(t1b, t1a + clips['1a']['dur'] + 0.6)
+    else:
+        t1a = INTRO_VOICE_START
+        t1b = max(11.0, t1a + clips['1a']['dur'] + 0.6)
     starts = {'1a': t1a, '1b': t1b}
     cursor = t1b + clips['1b']['dur'] + 0.9
-    order = ['2', '3', '4', '5', '6', '7', '8']
     for sid in order:
         starts[sid] = cursor
         cursor += clips[sid]['dur'] + 0.9
-    end_vo8 = starts['8'] + clips['8']['dur']
-    video_end = end_vo8 + END_CARD_S
+    end_vo8 = starts[last] + clips[last]['dur']
+    video_end = end_vo8 + (CUT['music']['after_last'] + CUT['music']['ring'] + CUT['music']['tail'] if CUT['name'] == 'promo' else END_CARD_S)
     prev_end = t1b + clips['1b']['dur']
     vis = {}
     for i, sid in enumerate(order):
@@ -161,7 +174,7 @@ def build_timeline(script, plan, voice_dir):
         vis[sid] = [vs, None]
         if i: vis[order[i - 1]][1] = vs
         prev_end = starts[sid] + clips[sid]['dur']
-    vis['8'][1] = video_end
+    vis[last][1] = video_end
     # sentence start times and caption chunks, from the real audio
     caps, sent = [], {}
     for sid in ['1a', '1b'] + order:
@@ -236,16 +249,24 @@ CHIPS = {
 }
 
 
-def overlay_specs(caps, asof):
-    spec = [{'id': k, 'html': f'<div class="chip {c}">{t}</div>', 'width': 1180 if k == 'chip_notadvice' else 0} for k, (c, t) in CHIPS.items()]
+def overlay_specs(caps, asof, plan=None):
+    chips = {k: tuple(v) for k, v in plan['chips'].items()} if plan and 'chips' in plan else CHIPS
+    role = html.escape(plan.get('lt_role', 'AI PERSONA · SYNTHETIC VOICE')) if plan else 'AI PERSONA · SYNTHETIC VOICE'
+    spec = [{'id': k, 'html': f'<div class="chip {c}">{t}</div>', 'width': 1180 if k == 'chip_notadvice' else 0} for k, (c, t) in chips.items()]
+    if plan and 'end_card' in plan:
+        e = plan['end_card']
+        spec.append({'id': 'end_card', 'html': '<div class="end"><div class="u">wvaihub<i>.</i>com</div>'
+                     f'<div class="t">{html.escape(e["line"])}</div><div class="m">{html.escape(e["sub"])}</div>'
+                     f'<div class="s">{e["small"]}<br>{html.escape(asof)}.</div></div>'})
     spec += [
-        {'id': 'lt_rook', 'html': '<div class="lt"><div class="n">Rook Calloway</div><div class="r">AI PERSONA · SYNTHETIC VOICE</div></div>'},
+        {'id': 'lt_rook', 'html': f'<div class="lt"><div class="n">Rook Calloway</div><div class="r">{role}</div></div>'},
         {'id': 'bar_disclaimer', 'html': '<div class="bar"><b>◆</b> Analysis for education only. Not investment advice.</div>'},
         {'id': 'asof', 'html': f'<div class="asof">{html.escape(asof)}</div>'},
         {'id': 'title', 'html': '<div class="title"><div class="k">Mapping AI across the Mountain State</div><div class="a">West Virginia\'s</div><div class="b">AI Watch</div></div>'},
+    ] + ([] if plan and 'end_card' in plan else [
         {'id': 'end_card', 'html': '<div class="end"><div class="u">wvaihub<i>.</i>com</div><div class="t">Mountaineers are always free</div><div class="m">Montani semper liberi &middot; West Virginia state motto</div>'
                                    f'<div class="s">Rook is an AI persona. Synthetic voice.<br>{html.escape(asof)}.</div></div>'},
-    ]
+    ])
     for i, c in enumerate(caps):
         spec.append({'id': f'cap{i:03d}', 'html': f'<div class="cap">{html.escape(c["text"])}</div>'})
     return spec
@@ -259,6 +280,8 @@ def init_worker(work, footage):
     G['work'], G['footage'] = Path(work), Path(footage)
     G['tl'] = json.load(open(G['work'] / 'timeline.json'))
     G['scope'] = np.load(G['work'] / 'scope.npy', mmap_mode='r')
+    if (G['work'] / 'voice.npy').exists(): G['voice'] = np.load(G['work'] / 'voice.npy', mmap_mode='r')
+    G['avatar'] = {}
     G['ov'] = {}
     G['sizes'] = json.load(open(G['work'] / 'ov' / 'sizes.json'))
     G['img'] = {}
@@ -427,22 +450,83 @@ def bug(img, t):
     return img
 
 
+AVATAR = HERE.parent / 'assets' / 'rook-avatar.webp'
+
+
+def avatar_disc(d):
+    """Rook's illustrated portrait from the site, cut to a circle of diameter d (cached per size)."""
+    if d not in G['avatar']:
+        if len(G['avatar']) > 40: G['avatar'].clear()
+        # The portrait is a cut-out (transparent around the head): lay it on the site's dark panel colour first.
+        rgba = Image.open(AVATAR).convert('RGBA'); s = min(rgba.size)
+        rgba = rgba.crop(((rgba.width - s) // 2, 0, (rgba.width - s) // 2 + s, s))
+        src = Image.new('RGBA', rgba.size, (21, 24, 29, 255)); src.alpha_composite(rgba)
+        src = src.convert('RGB').resize((d * 2, d * 2), Image.LANCZOS)
+        m = Image.new('L', (d * 2, d * 2), 0); ImageDraw.Draw(m).ellipse([0, 0, d * 2 - 1, d * 2 - 1], fill=255)
+        im = src.copy(); im.putalpha(m)
+        G['avatar'][d] = im.resize((d, d), Image.LANCZOS)
+    return G['avatar'][d]
+
+
+def avatar_ring(img, t, cx, cy, d, alpha):
+    """Rook as a character: his drawn portrait in a circle, ringed by a waveform of his actual voice.
+    Each of the 64 spokes is the loudness of a 25 ms slice of the last 1.6 s, so the ring moves only when he speaks."""
+    if alpha <= 0.01: return img
+    v = G.get('voice', G['scope']); c = int(t * SR); n, win = 64, int(0.025 * SR)
+    seg = np.array(v[max(0, c - n * win):c]) if c > 0 else np.zeros(0, np.float32)
+    seg = np.pad(seg, (n * win - len(seg), 0))
+    lv = np.sqrt((seg.reshape(n, win) ** 2).mean(1))[::-1]
+    lv = np.clip(lv * 6.5, 0, 1)
+    layer = Image.new('RGBA', (W, H), (0, 0, 0, 0)); dr = ImageDraw.Draw(layer)
+    r0 = d / 2 + max(5, d * 0.05); amp = max(12, d * 0.30)
+    dr.ellipse([cx - r0, cy - r0, cx + r0, cy + r0], outline=SILVER + (110,), width=max(2, d // 90))
+    for i in range(n):
+        a = -math.pi / 2 + 2 * math.pi * i / n; L = 2 + lv[i] * amp
+        dr.line([(cx + math.cos(a) * r0, cy + math.sin(a) * r0), (cx + math.cos(a) * (r0 + L), cy + math.sin(a) * (r0 + L))],
+                fill=SILVER + (235,), width=max(2, d // 60))
+    glow = layer.filter(ImageFilter.GaussianBlur(max(3, d // 40)))
+    disc = avatar_disc(d)
+    layer.paste(disc, (int(cx - d / 2), int(cy - d / 2)), disc)
+    out = img.convert('RGBA')
+    for L in (glow, layer):
+        if alpha < 0.99: L = L.copy(); L.putalpha(L.getchannel('A').point(lambda q: int(q * alpha)))
+        out.alpha_composite(L)
+    return out.convert('RGB')
+
+
+def promo_avatar(img, t):
+    """Large beside the map in the cold open, then a small badge in the bottom-left corner for the walkthrough."""
+    tl = G['tl']; t0, t2 = 1.5, tl['t2']
+    if t < t0: return img
+    k = ease((t - (t2 - 0.4)) / 1.0)                        # 0 = big, 1 = small
+    big, small = (380, 440, 270), (96, H - 84, 84)   # the source portrait is 224 px; keep upscaling modest
+    cx, cy, d = (big[i] + (small[i] - big[i]) * k for i in range(3))
+    end_fade = 1 - min(1, max(0, (t - tl['end_card']) / 0.6)) if tl.get('end_card') else 1
+    return avatar_ring(img, t, cx, cy, int(d), min(1, (t - t0) / 0.8) * end_fade)
+
+
 def render_frame(t):
     tl = G['tl']
     img = base_image(t)
+    if CUT['name'] == 'promo':
+        if tl['flash'] <= t < tl['flash'] + 0.4:
+            img = Image.blend(img, Image.new('RGB', (W, H), (255, 255, 255)), 0.25 * (1 - (t - tl['flash']) / 0.4))
+        img = img.convert('RGBA'); img.alpha_composite(G['scrim']); img = img.convert('RGB')
+        img = promo_avatar(img, t)
     # intro: static and the scope, then the title hit at the song's drop
-    if t < 10.4:
+    elif t < 10.4:
         if t < 3.2:
             n = (np.random.default_rng(int(t * FPS)).random((H // 4, W // 4)) * 255).astype(np.uint8)
             noise = Image.fromarray(n, 'L').resize((W, H), Image.NEAREST)
             a = 0.30 * (1 - t / 3.2)
             img = Image.blend(img, Image.merge('RGB', (noise, noise, noise)), a)
         img = scope_frame(img, t, min(1, t / 0.6) * (1 - min(1, max(0, (t - 9.2) / 0.8))))
-    if tl['flash'] <= t < tl['flash'] + 0.4:
-        img = Image.blend(img, Image.new('RGB', (W, H), (255, 255, 255)), 0.35 * (1 - (t - tl['flash']) / 0.4))
-    if t >= 3.0:
-        img = img.convert('RGBA'); img.alpha_composite(G['scrim']); img = img.convert('RGB')
-    if t >= tl['bug0'] and t <= tl['bug1']: img = bug(img, t)
+    if CUT['name'] != 'promo':
+        if tl['flash'] <= t < tl['flash'] + 0.4:
+            img = Image.blend(img, Image.new('RGB', (W, H), (255, 255, 255)), 0.35 * (1 - (t - tl['flash']) / 0.4))
+        if t >= 3.0:
+            img = img.convert('RGBA'); img.alpha_composite(G['scrim']); img = img.convert('RGB')
+        if t >= tl['bug0'] and t <= tl['bug1']: img = bug(img, t)
     for o in tl['ovs']:
         if o['t0'] - 0.01 <= t <= o['t1'] + 0.01:
             fi = 0.25 if o['id'] != 'asof' else 0.6
@@ -494,6 +578,42 @@ def mix_audio(clips, starts, end_vo8, video_end, song, t1b_end):
     return mix.astype(np.float32), voice
 
 
+def mix_promo(clips, starts, end_vo, video_end, song):
+    """The promo's music: the song from its first note, so the bass drops right after "I'm Rook Calloway"; a short swell
+    at the drop; then a low bed under the whole walkthrough, a little lower under the disclosures; and for the close a
+    second copy of the song timed so its drop lands just after Rook's last word, rings out, and ends in silence."""
+    mc = CUT['music']; db = lambda x: 10 ** (x / 20)
+    total = int((video_end + 0.5) * SR)
+    voice = np.zeros(total, np.float32)
+    for sid, c in clips.items():
+        s = int(starts[sid] * SR); voice[s:s + len(c['a'])] += c['a']
+    tt = np.arange(total) / SR
+    drop, first = mc['drop'], starts['1a']
+    t2 = min(v for k, v in starts.items() if k not in ('1a', '1b'))
+    dip0 = starts[mc['dip_scene']]; dip1 = dip0 + clips[mc['dip_scene']]['dur']
+    pts = [(0, db(mc['alone_db'])), (first - 0.3, db(mc['alone_db'])), (first + 0.6, db(mc['under_db'])),
+           (drop - 0.1, db(mc['under_db'])), (drop + 0.15, db(mc['swell_db'])), (drop + 1.6, db(mc['swell_db'])),
+           (t2, db(mc['bed_db'])), (dip0, db(mc['bed_db'])), (dip0 + 1.0, db(mc['dip_db'])), (dip1, db(mc['dip_db'])),
+           (dip1 + 1.0, db(mc['bed_db']))]
+    xs, ys = zip(*pts)
+    g1 = np.interp(tt, xs, ys)
+    # The second copy: its drop lands after_last s after the last word. Crossfade from the first copy over 2 s.
+    drop2 = end_vo + mc['after_last']
+    s2 = drop2 - drop                                   # where the second copy's first note falls
+    xf = np.clip((tt - s2) / 2.0, 0, 1)
+    g1 = g1 * (1 - xf)
+    under_close = db(mc['under_db'])
+    g2 = np.interp(tt, [s2, s2 + 2.0, drop2 - 0.1, drop2 + 0.1], [0, under_close, under_close, db(mc['drop_db'])])
+    g2 = g2 * np.clip((drop2 + mc['ring'] - tt) / mc['ring_fade'], 0, 1)
+    m1 = song[:total] if len(song) >= total else np.pad(song, ((0, total - len(song)), (0, 0)))
+    m2 = np.zeros((total, 2), np.float32)
+    i2 = int(s2 * SR); seg = song[max(0, -i2):max(0, -i2) + total - max(0, i2)]
+    m2[max(0, i2):max(0, i2) + len(seg)] = seg
+    mix = m1 * g1[:, None] + m2 * g2[:, None] + voice[:, None]
+    mix[int((drop2 + mc['ring']) * SR):] = 0              # silence after the ring, as the podcast outro does
+    return mix.astype(np.float32), voice
+
+
 def loudnorm_to_m4a(mix, out):
     raw = out.with_suffix('.f32'); mix.tofile(raw)
     base = ['ffmpeg', '-v', 'error', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', str(raw)]
@@ -518,10 +638,14 @@ def main():
     ap.add_argument('--placeholder', action='store_true'); ap.add_argument('--draft', action='store_true')
     ap.add_argument('--dump', default=''); ap.add_argument('--no-encode', action='store_true')
     ap.add_argument('--reuse-chunks', action='store_true', help='skip rendering video chunks that already exist in --work (same plan and timing only)')
+    ap.add_argument('--cut', default='tour', choices=['tour', 'promo'], help='tour = the Nov 3 site tour (video/); promo = video/promo/')
     a = ap.parse_args()
+    if a.cut == 'promo':
+        CUT.update(name='promo', dir=HERE / 'promo', out='rook-promo')
     work, out, voice_dir = Path(a.work), Path(a.out), Path(a.voice)
     work.mkdir(parents=True, exist_ok=True); out.mkdir(parents=True, exist_ok=True)
-    script = json.load(open(HERE / 'script.json')); plan = json.load(open(HERE / 'plan.json'))
+    script = json.load(open(CUT['dir'] / 'script.json')); plan = json.load(open(CUT['dir'] / 'plan.json'))
+    if a.cut == 'promo': CUT['music'] = plan['music']
     prep_footage(Path(a.footage))
     if a.placeholder: make_placeholder(script, voice_dir)
     clips, starts, vis, sent, caps, end_vo8, video_end = build_timeline(script, plan, voice_dir)
@@ -529,16 +653,19 @@ def main():
     t1b_end = starts['1b'] + clips['1b']['dur']
     print(f'scene starts: ' + ', '.join(f'{k}@{v:.1f}' for k, v in starts.items()) + f' | voice ends {end_vo8:.1f} | video {video_end:.1f}s ({int(video_end // 60)}:{int(video_end % 60):02d})')
     song = decode(a.song, ch=2)
-    mix, voice = mix_audio(clips, starts, end_vo8, video_end, song, t1b_end)
-    mono = (mix.mean(1)).astype(np.float32); np.save(work / 'scope.npy', mono)
+    if a.cut == 'promo': mix, voice = mix_promo(clips, starts, end_vo8, video_end, song)
+    else: mix, voice = mix_audio(clips, starts, end_vo8, video_end, song, t1b_end)
+    mono = (mix.mean(1)).astype(np.float32); np.save(work / 'scope.npy', mono); np.save(work / 'voice.npy', voice)
     caps_all = caps
-    spec = overlay_specs(caps_all, plan['asof'])
+    spec = overlay_specs(caps_all, plan['asof'], plan if a.cut == 'promo' else None)
     json.dump(spec, open(work / 'overlays.json', 'w'), ensure_ascii=False)
     sh(['node', str(HERE / 'overlays.js'), str(work / 'overlays.json'), str(work / 'ov')])
     # captions as .srt for YouTube
-    with open(out / 'rook-video.srt', 'w') as f:
+    with open(out / f"{CUT['out']}.srt", 'w') as f:
         for i, c in enumerate(caps_all): f.write(f"{i + 1}\n{srt_time(c['t0'])} --> {srt_time(c['t1'])}\n{c['text']}\n\n")
     tl = {'shots': shots, 'ovs': ovs, 'caps': caps_all, 't2': vis['2'][0], 'flash': 10.0, 'bug0': 11.0, 'bug1': end_vo8 + 0.6}
+    if a.cut == 'promo':
+        tl.update(flash=plan['music']['drop'], end_card=next((o['t0'] for o in ovs if o['id'] == 'end_card'), None))
     json.dump(tl, open(work / 'timeline.json', 'w'))
     json.dump({'starts': starts, 'vis': vis, 'sent': sent, 'end_vo8': end_vo8, 'video_end': video_end}, open(out / 'timing.json', 'w'), indent=1)
     if a.dump:
@@ -561,7 +688,11 @@ def main():
         for d in done: f.write(f"file '{Path(d).resolve()}'\n")   # absolute: ffmpeg resolves relative paths against the list file
     sh(['ffmpeg', '-v', 'error', '-y', '-f', 'concat', '-safe', '0', '-i', str(work / 'chunks.txt'), '-c', 'copy', str(work / 'video.mp4')])
     ln = loudnorm_to_m4a(mix, work / 'audio.m4a')
-    final = out / ('rook-video-draft.mp4' if a.draft else 'rook-video.mp4')
+    final = out / (f"{CUT['out']}-draft.mp4" if a.draft else f"{CUT['out']}.mp4")
+    if a.cut == 'promo':   # the same mix as a podcast trailer, at the feed's -16 LUFS
+        raw = work / 'trailer.f32'; mix.tofile(raw)
+        sh(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '2', '-i', str(raw), '-af', 'loudnorm=I=-16:TP=-1.5:LRA=11',
+            '-ar', '44100', '-c:a', 'libmp3lame', '-b:a', '128k', str(out / f"{CUT['out']}-audio.mp3")]); raw.unlink()
     sh(['ffmpeg', '-v', 'error', '-y', '-i', str(work / 'video.mp4'), '-i', str(work / 'audio.m4a'), '-c', 'copy', '-shortest', '-movflags', '+faststart', str(final)])
     print('wrote', final, f'{final.stat().st_size / 1e6:.1f} MB', '| loudness before normalizing:', ln['input_i'], 'LUFS')
 
