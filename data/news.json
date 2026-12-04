@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T02:34:45Z",
+ "updated": "2026-12-04T04:29:53Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -19,6 +19,57 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "rgize-buffalo-initiative-to-weatherize-homes-train-residents",
+   "d": "2026-12-03T23:42:35Z",
+   "title": "'Reenergize Buffalo' initiative to weatherize homes, train residents",
+   "url": "https://www.wowktv.com/news/reenergize-buffalo-initiative-to-weatherize-homes-train-residents/",
+   "source": "WOWK 13",
+   "summary": "BUFFALO, W.Va. (WOWK) -- A new initiative tied to a data center project in Putnam County plans to put locals to work. In a press release, Coalfield Development announced the Reenergize Buffalo initiative, a community benefit backed by Google, which plans to bring a data center in",
+   "projects": [
+    "google"
+   ],
+   "via": "wowk",
+   "seen": "2026-12-04T04:29:53Z",
+   "story": "rgize-buffalo-initiative-to-weatherize-homes-train-residents"
+  },
+  {
+   "id": "ited-to-data-center-discussion-in-danville-on-thursday-night",
+   "d": "2026-12-03T13:35:23Z",
+   "title": "Boone County residents invited to data center discussion in Danville",
+   "url": "https://wvmetronews.com/2026/12/03/boone-county-residents-invited-to-data-center-discussion-in-danville-on-thursday-night/",
+   "source": "WV MetroNews",
+   "summary": "Meeting begins at 6 p.m. Thursday at former Danville Elementary School property. The post Boone County residents invited to data center discussion in Danville appeared first on WV MetroNews .",
+   "projects": [],
+   "via": "metronews",
+   "seen": "2026-12-04T04:29:53Z",
+   "story": "ited-to-data-center-discussion-in-danville-on-thursday-night"
+  },
+  {
+   "id": "ut-could-erase-years-of-environmental-gains-in-west-virginia",
+   "d": "2026-12-03T10:55:00Z",
+   "title": "Commentary: Data center build-out could erase years of environmental gains in West Virginia",
+   "url": "https://westvirginiawatch.com/2026/12/03/data-center-build-out-could-erase-years-of-environmental-gains-in-west-virginia/",
+   "source": "West Virginia Watch",
+   "summary": "The last two decades saw real progress on our electric grid. Harmful greenhouse gas emissions declined, and electricity demand stayed relatively flat. Now, in large part due to hyperscale data centers, we’re facing a sharp reversal.",
+   "projects": [],
+   "via": "wvwatch",
+   "seen": "2026-12-04T04:29:53Z",
+   "story": "ut-could-erase-years-of-environmental-gains-in-west-virginia"
+  },
+  {
+   "id": "2026-12-03-695627",
+   "d": "2026-12-03T05:17:32Z",
+   "title": "Capito’s Permitting Bill is Long Overdue",
+   "url": "https://wvmetronews.com/2026/12/03/695627/",
+   "source": "WV MetroNews",
+   "summary": "The TransWest Express high-voltage transmission line, designed to carry massive amounts of wind-generated electricity from Wyoming to the Southwest, is scheduled to go online in the next year or two … or maybe three. Construction on the 700-mile project began in 2023, but only af",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-04T04:29:53Z",
+   "story": "2026-12-03-695627"
+  },
   {
    "id": "2026-12-02-capito-permitting-bill",
    "d": "2026-12-02T21:35:44Z",
