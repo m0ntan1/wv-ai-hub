@@ -38,6 +38,8 @@ For each new id, check the event first: open its sources. If the date, place or 
 
 Rules for the `after` stage: write the card when coverage appears. If none appears, write one card on the window's last day ("No coverage found. Skip or add a note?") and recommend skip. Headlines in `coverage` are leads; open each one before you say what it reported.
 
+**Blocked sites:** if a coverage link or agenda page opts out of automated tools (rule 11 in `docs/update-plan.md`), don't work around it, with Firecrawl or anything else. Append a row to the data-access log at `/mnt/project-files/wvaihub/inbox/data-access-log.md` (`date | site/office | what we need | why blocked | outreach status | next step`, with outreach status `not started`) if you can reach it, and say so in your report (and under "Needs your call" in any pull request).
+
 Statewide events get no `promo` or `reminder` (the script leaves them out). Standing meetings (`needsAgendaCheck: true`) become a card only if the posted agenda has a data-center, zoning, utility or tax item; cite the agenda.
 
 **You may recommend skipping.** A routine meeting with no data-center item, an event the last episode already covered, a third card about the same county in a week: write the card with `recommend: "skip"` and one line on why. The editor decides.
