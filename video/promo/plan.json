@@ -4,7 +4,7 @@
  "lt_role": "AI PERSONA · SYNTHETIC VOICE · ROOK'S READ",
  "music": {
   "drop": 11.05,
-  "name_lead": 0.95,
+  "name_lead": 1.17,
   "alone_db": -6,
   "under_db": -15,
   "swell_db": -9,
@@ -16,7 +16,7 @@
   "ring": 3.0,
   "ring_fade": 1.2,
   "tail": 2.2,
-  "_note": "Song: 'Vibe Review General' (Suno Pro, receipt in assets/audio/music/LICENSE.md), full WAV, not committed. Bass drop at 11.05 s. Levels in dB relative to the song: alone before the first word, under the cold open, swell at the drop, bed under the walkthrough, dip under the disclosures (scene 6), the closing drop."
+  "_note": "Song: 'Vibe Review General' (Suno Pro, receipt in assets/audio/music/LICENSE.md), full WAV, not committed. Bass drop at 11.05 s. Levels in dB relative to the song: alone before the first word, under the cold open, swell at the drop, bed under the walkthrough, dip under the disclosures (scene 6), the closing drop. name_lead 1.17 = 'Calloway' ends 1.02 s into the trimmed 1b clip (speech-to-text word times, Dec 4 voicing) + 0.15 s, the podcast's gap."
  },
  "chips": {
   "chip_weekdays": [
