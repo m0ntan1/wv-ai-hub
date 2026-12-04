@@ -34,6 +34,17 @@ Re-check every number, path, name, command result, and outside fact against its 
 
 "I could not check this" is a finding, not a blank.
 
+## Step 3b: Originality (when the work draws on someone else's writing)
+
+Work built from other people's reporting carries one more load-bearing claim: that the words are ours. Check it like any other claim, against the source.
+
+- Compare the work's own words (everything outside quotation marks) against each source's text. Copied phrasing beyond a proper name or an official title is **CONTRADICTED**: rewrite it, or make it a short quote. A close paraphrase that follows the source sentence by sentence is too.
+- Every quote is short, exact, and attributed where the reader or listener meets it: on the page, and aloud in any audio.
+- A source you could compare only in part (a feed summary, a paywall, a site that bars automated tools) is **UNVERIFIABLE** for originality. Say which, and what was missing.
+- Keep a record of what was compared (which source, how it was accessed, and the check's result), not copies of the sources themselves.
+
+For Rook's Read this step is `tools/originality_check.py` plus a read-through; see `.claude/skills/rooks-read/SKILL.md`, step 4.
+
 ## Step 4: Consistency sweep
 
 Look for a change made in one place and left stale in another, a reference to a file or section that does not exist, two statements that cannot both be true, and a name or unit used two ways.
@@ -79,4 +90,4 @@ If a check could not run, the footer says so. An honest "could not verify X" bea
 
 ---
 
-*makenomistakes v1.0, adapted from Mercer Lang's end-of-run audit at MØNTAN1 (m0ntan1.com).*
+*makenomistakes v1.1 (adds step 3b, originality), adapted from Mercer Lang's end-of-run audit at MØNTAN1 (m0ntan1.com).*
