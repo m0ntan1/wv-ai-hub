@@ -47,7 +47,7 @@
    ],
    "projects": [],
    "anthropic": false,
-   "audio": null,
+   "audio": "audio/rook/2026-12-03.mp3",
    "mercer": {
     "status": "CLEARED",
     "d": "2026-12-03",
