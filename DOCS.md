@@ -34,7 +34,7 @@ tools/check.py             Validator: run before every publish.
 tools/build_feeds.py       Builds calendar.ics, feed.json, QR codes, sitemap.
 tools/build_geo.py         Builds data/geo.json from Census-derived county GeoJSON (run once; rerun only to change the boundaries).
 tools/fetch_filings.py     Money Desk collector: SEC EDGAR filings and figures plus FRED indicators -> data/filings.json (needs SEC_USER_AGENT).
-tools/voice_read.py        Voices a cleared Rook's Read from its spoken script with ElevenLabs eleven_v4, checks each section by transcript (needs ELEVENLABS_API_KEY, ROOK_VOICE_ID, ffmpeg).
+tools/voice_read.py        Voices a cleared Rook's Read from its spoken script with ElevenLabs eleven_v4, checks each section by transcript, mixes the show music from assets/audio/music/ (needs ELEVENLABS_API_KEY, ROOK_VOICE_ID, ffmpeg).
 tools/suggest_content.py   Lists content suggestions due today (10, 3-5 and 1 day before an event, up to 7 after) for the daily suggestions task. Reads data/ only.
 audio/rook/                Per Read: <id>.script.md (spoken script + fidelity table), <id>.mp3 (the audio), <id>.voice.json (voicing receipt).
 tools/migrate/             One-time migration from the old single-file site (kept as a receipt).

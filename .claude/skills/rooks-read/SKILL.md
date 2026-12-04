@@ -110,7 +110,7 @@ Write `audio/rook/<id>.script.md`. Format:
 One line saying this is the audio version of the cleared Read and does not replace the page text.
 
 ## intro
-Rook's Read for <Weekday>, <Month> <ordinal day, spelled out>. <The title.>
+Rook's Read for <Weekday>, <Month> <ordinal day, spelled out>. <The title.> I'm Rook Calloway, an AI persona with a synthetic voice.
 
 ## p0
 <paragraph 1 of the page, rewritten for the ear>
@@ -144,9 +144,9 @@ Fill in the fidelity table: every claim on the page, where it sits in the script
 
 ### 6c. Voice it
 
-Run `python3 -I tools/voice_read.py --dry-run <id>` first. It checks the script (sections, outro disclaimer, synthetic-voice line, Anthropic line, quotes verbatim) without spending credits. Fix anything it reports. Then run `python3 -I tools/voice_read.py <id>`.
+Run `python3 -I tools/voice_read.py --dry-run <id>` first. It checks the script (sections, the intro's "I'm Rook Calloway ... synthetic voice" line after the cold open, outro disclaimer, Anthropic line, quotes verbatim) without spending credits. Fix anything it reports. Then run `python3 -I tools/voice_read.py <id>`.
 
-It voices each section on `eleven_v4` with its neighbors as context, transcribes each take, re-voices any section that misses a quote or drifts from the script (up to two retakes), joins the sections with pauses, and writes `audio/rook/<id>.mp3`, the `audio` field, and a receipt, `audio/rook/<id>.voice.json`. A normal Read costs about 900 credits.
+It voices each section on `eleven_v4` with its neighbors as context, transcribes each take, re-voices any section that misses a quote or drifts from the script (up to two retakes), joins the sections with pauses, mixes in the show music (the bass lands right after "Calloway" in the intro, and drops into silence after the outro), and writes `audio/rook/<id>.mp3`, the `audio` field, and a receipt, `audio/rook/<id>.voice.json`. A normal Read costs about 900 credits.
 
 - **Exit 0:** done.
 - **Exit 3:** the audio was written, but a section still failed its transcript check. List each entry in the receipt's `needs_ear_check` under "Needs your call", with the section and the quote, so the editor listens before merging.
