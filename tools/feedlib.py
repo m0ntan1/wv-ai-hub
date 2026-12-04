@@ -78,7 +78,8 @@ def rss_text(self_url, title, desc, link, entries):
 
 def podcast_text(self_url, *, title, author, link, desc, image, category, subcategory, owner_name, owner_email, entries):
     """Podcast RSS (RSS 2.0 + itunes + podcast namespaces) for Apple Podcasts, Spotify, YouTube and the open apps.
-    entries: dicts with title, link, guid, date (RFC 822), desc, url, bytes, duration (seconds or None). Newest first."""
+    entries: dicts with title, link, guid, date (RFC 822), desc, url, bytes, duration (seconds or None), and optional
+    episode_type ('full' by default, or 'trailer' / 'bonus'). Newest first."""
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" '
            'xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">', '<channel>',
@@ -98,7 +99,7 @@ def podcast_text(self_url, *, title, author, link, desc, image, category, subcat
                 f'<guid isPermaLink="false">{escape(e["guid"])}</guid>', f'<pubDate>{e["date"]}</pubDate>',
                 f'<description>{escape(e["desc"])}</description>',
                 f'<enclosure url="{escape(e["url"])}" length="{int(e["bytes"])}" type="audio/mpeg"/>',
-                '<itunes:episodeType>full</itunes:episodeType>', '<itunes:explicit>false</itunes:explicit>']
+                f'<itunes:episodeType>{e.get("episode_type", "full")}</itunes:episodeType>', '<itunes:explicit>false</itunes:explicit>']
         if e.get('duration'): out.append(f'<itunes:duration>{int(e["duration"])}</itunes:duration>')
         out.append('</item>')
     out += ['</channel>', '</rss>']

@@ -74,7 +74,11 @@ POD = meta.get('podcast', {})
 SPOKEN = ('Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas '
           '(Rook drafts, Mercer Lang audits) and approved by a human editor before release.')
 episodes = []
+# Only Reads from podcast.first_episode on: older MP3s say "synthetic voice" only in the outro (Apple 1.11 wants it up front),
+# so the back catalog stays on the site (/reads) and out of the feed. Owner's call, 2026-12-04.
+FIRST = POD.get('first_episode', '')
 for r in reads:
+    if r['d'] < FIRST: continue
     mp3 = ROOT / (r.get('audio') or '')
     if not r.get('audio') or not mp3.is_file(): continue
     rec = ROOT / 'audio' / 'rook' / f"{r['id']}.voice.json"
@@ -83,6 +87,14 @@ for r in reads:
     episodes.append({'title': f"Rook's Read: {r['title']}", 'link': f"{SITE}/reads/{r['id']}", 'guid': 'rook-' + r['id'], 'date': rfc822(r['d']),
                      'desc': SPOKEN + '\n\n' + body + '\n\n' + DISCLOSE + f"\n\nSources and full text: {SITE}/reads/{r['id']}",
                      'url': f"{SITE}/{r['audio']}", 'bytes': mp3.stat().st_size, 'duration': round(dur) if dur else None})
+# The show trailer (Apple shows it on the show page). Set in data/meta.json podcast.trailer; listed after the episodes.
+TR = POD.get('trailer')
+if TR and (ROOT / TR['audio']).is_file():
+    rec = ROOT / TR['audio'].replace('.mp3', '.voice.json')
+    dur = json.loads(rec.read_text()).get('duration_s') if rec.is_file() else None
+    episodes.append({'title': TR['title'], 'link': SITE + '/reads', 'guid': TR['guid'], 'date': rfc822(TR['d']),
+                     'desc': SPOKEN + '\n\n' + TR['desc'] + '\n\n' + DISCLOSE, 'url': f"{SITE}/{TR['audio']}",
+                     'bytes': (ROOT / TR['audio']).stat().st_size, 'duration': round(dur) if dur else None, 'episode_type': 'trailer'})
 show_desc = ("West Virginia's data center, AI and power buildout, read aloud with receipts. Every weekday, Rook's Read: "
              "a short take on the news, filings and money behind the projects. " + SPOKEN +
              " Analysis and opinion for education, not investment advice. Rook and Mercer run on Claude, made by Anthropic, "
