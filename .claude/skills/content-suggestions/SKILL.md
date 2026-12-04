@@ -67,7 +67,7 @@ Statewide events get no `promo` or `reminder` (the script leaves them out). Stan
   "short": "Short post version (promo and reminder only)",
   "links": [{"label": "County page", "url": "https://wvaihub.com/counties/boone"}, {"label": "Last episode", "url": "..."}],
   "verify": "optional ⚠ note", "recommend": "do"|"skip", "windowCloses": "2026-11-27",
-  "status": "new", "createdAt": <epoch ms> }
+  "status": "new", "createdAt": <epoch ms>, "agent": "declan" }
 ```
 
 Use one batch write for all of today's cards.
@@ -90,6 +90,17 @@ List cards whose status the editor changed since the last run:
 - Run `python3 -I tools/check.py`. Fix every error.
 - Open the pull request titled `Catch-up: <County> before <event short name>`, with the sources listed and the audit line. It says the site lists these articles in the news feed and on the county page once the news-feed change is merged; until then the article is data only.
 
-## 5. Finish
+## 5. Desk sync (every run, last step before Finish)
+
+The Review desk hides done things by itself 24 hours after their timestamp, and its report blocks read report files from project files. This step keeps the PR queue true to GitHub. Full notes: project files `wvaihub/dashboard/desk-sync.md`.
+
+1. `gh api "repos/m0ntan1/wv-ai-hub/pulls?state=all&per_page=50&sort=updated&direction=desc"`.
+2. For each PR that is open, or merged or closed in the last 24 hours, `set` `queue/pr<N>` = `{num, title, url, state: "open"|"merged"|"closed", mergedAt, closedAt, agent, note, tags}`. Read the row first and keep its `note`, `tags` and `reviewedAt`. `agent`: `"rook"` for daily Read PRs, `"declan"` for desk shift and catch-up PRs, else `""`.
+3. Prune: delete `queue` rows merged or closed more than 7 days ago, `updates` with `done: true` and `doneAt` more than 7 days ago, and `suggestions` decided (`decidedAt`) or past `windowCloses` by more than 7 days. Leave `todos` and `clips` alone.
+4. Merge `meta/desk` with `refreshedAt` = now (ISO). If GitHub or the desk can't be reached, say so in the Finish message; the desk header turns red after 24 hours on its own.
+
+Cards and update rows you write carry `agent: "declan"`.
+
+## 6. Finish
 
 Post one short message in this run's thread: how many cards you added (by county), what you built, and anything you could not check. If nothing was due and nothing was approved, say so in one line. Never post to social media, never merge, never edit `data/` except `data/articles.json` in a catch-up PR.
