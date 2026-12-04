@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:59:34Z",
+ "updated": "2026-12-04T22:34:31Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -19,6 +19,19 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday",
+   "d": "2026-12-04T22:19:40Z",
+   "title": "Downtown Morgantown to be without power Wednesday",
+   "url": "https://www.dominionpost.com/2026/12/04/downtown-morgantown-to-be-without-power-wednesday/",
+   "source": "The Dominion Post",
+   "summary": "Mon Power has informed the city of Morgantown and the Monongalia County Commission of a planned power outage scheduled for 8 a.m. to 4 p.m. Wednesday that will include much of the city’s downtown. In addition to some 1,866 customers, the outage will impact a number of government ",
+   "projects": [],
+   "energy": true,
+   "via": "dompost",
+   "seen": "2026-12-04T22:34:31Z",
+   "story": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday"
+  },
   {
    "id": "aise-concerns-over-proposed-west-virginia-data-center-campus",
    "d": "2026-12-04T13:56:20Z",
@@ -54,6 +67,18 @@
    "via": "gnews-gazette",
    "seen": "2026-12-04T14:59:34Z",
    "story": "y3dfpbbjliszzmuuhxbwrscuxna2q3ylpzr3lqwthwsfv2tkx2d2dsyjvhqq"
+  },
+  {
+   "id": "inia-data-center-campus-residents-raise-concerns-ar-aa2iscvt",
+   "d": "2026-12-04T10:33:01Z",
+   "title": "West Virginia data center campus? Residents raise concerns",
+   "url": "https://www.msn.com/en-us/money/general/west-virginia-data-center-campus-residents-raise-concerns/ar-AA2iSCVT",
+   "source": "WTRF on MSN",
+   "summary": "Residents packed the Danville Community Center to discuss a proposed data center campus, voicing concerns about transparency, accountability and environmental impacts.",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-04T22:34:31Z",
+   "story": "aise-concerns-over-proposed-west-virginia-data-center-campus"
   },
   {
    "id": "rgize-buffalo-initiative-to-weatherize-homes-train-residents",
@@ -275,6 +300,20 @@
    "via": "metronews",
    "seen": "2026-12-02T02:55:55Z",
    "story": "-marfork-coal-to-close-two-southern-west-virginia-coal-mines"
+  },
+  {
+   "id": "p-psa-your-comments-are-adding-up",
+   "d": "2026-12-01T11:02:42Z",
+   "title": "PSA: West Virginia, Your Comments Are Adding Up!",
+   "url": "https://valleynorthrecord.substack.com/p/psa-your-comments-are-adding-up",
+   "source": "Valley North Record",
+   "summary": "More than 5,000 expressions of opposition to Valley Link are now in the West Virginia public record. Keep those letters of protest and petitions coming in.",
+   "projects": [
+    "valleylink"
+   ],
+   "via": "valleynorth",
+   "seen": "2026-12-04T22:34:31Z",
+   "story": "p-psa-your-comments-are-adding-up"
   },
   {
    "id": "vy1tourjvfpsefnuytlkyzm4wle0edb0wgs3vgzhuxh4mgszs2t2s1e3oulj",
