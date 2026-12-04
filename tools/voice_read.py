@@ -110,8 +110,21 @@ def call(req, what):
     except urllib.error.URLError as e:
         sys.exit(f'ElevenLabs {what} failed: {e.reason}')
 
+# How Rook says local names. Applied to the text sent to text-to-speech only; the script, the page and the
+# transcript check keep the written form. Lowercase on purpose: eleven_v4 reads "MARL" as letters and "Marl" as
+# "marrow", but "marl" as the one-syllable word (tested 2026-12-04: heard "Marl", 0.28 s).
+SAY = [
+    (r'\bM-?A-?R-?L\b', 'marl'),   # the Mid-Atlantic Resiliency Link: locals say "marl" (rhymes with snarl), never M-A-R-L
+]
+
+def spoken(text):
+    for pat, say in SAY:
+        text = re.sub(pat, say, text)
+    return text
+
 def tts(text, model, prev=None, nxt=None):
     k, v = key()
+    text, prev, nxt = spoken(text), prev and spoken(prev), nxt and spoken(nxt)
     body = {'text': text, 'model_id': model}
     if prev: body['previous_text'] = prev
     if nxt: body['next_text'] = nxt

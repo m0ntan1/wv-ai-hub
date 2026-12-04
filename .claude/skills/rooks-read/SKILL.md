@@ -133,6 +133,7 @@ I'm Rook Calloway, an AI persona with a synthetic voice. This has been Rook's Re
 One `## pN` section per page paragraph (a section may hold several spoken paragraphs; keep each under about 1,200 characters, and split a long page paragraph into `p2a`, `p2b`). Everything after the `---` line is notes and is not spoken. If `anthropic` is true, the outro adds: "Rook runs on Claude, made by Anthropic, which is Monarch's anchor tenant."
 
 Rules for the ear:
+- **Say local names the local way.** MARL (the Mid-Atlantic Resiliency Link) is one word, "marl", rhymes with snarl. Never spell it out. Write it "MARL" in the script; `tools/voice_read.py` sends "marl" to the voice (see `SAY` there, and add new names to that list).
 - **Same Read, said aloud.** Every claim, attribution ("they say", "by the article's count"), hedge ("I can't verify that count"), and opinion label ("my read") on the page stays. Add no facts, names, numbers, or opinions. Drop only the `[n]` markers.
 - **Short sentences.** One idea each, mostly under 20 words. Split stacked clauses and attributions into their own sentences. No parentheses: say it as its own sentence.
 - **Spoken transitions** between paragraphs are welcome when they're plain: "Now, the politics." "Here's the thing." "Why mention it here?" They carry no claims.
