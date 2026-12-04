@@ -74,7 +74,11 @@ POD = meta.get('podcast', {})
 SPOKEN = ('Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas '
           '(Rook drafts, Mercer Lang audits) and approved by a human editor before release.')
 episodes = []
+# Only Reads from podcast.first_episode on: older MP3s say "synthetic voice" only in the outro (Apple 1.11 wants it up front),
+# so the back catalog stays on the site (/reads) and out of the feed. Owner's call, 2026-12-04.
+FIRST = POD.get('first_episode', '')
 for r in reads:
+    if r['d'] < FIRST: continue
     mp3 = ROOT / (r.get('audio') or '')
     if not r.get('audio') or not mp3.is_file(): continue
     rec = ROOT / 'audio' / 'rook' / f"{r['id']}.voice.json"
