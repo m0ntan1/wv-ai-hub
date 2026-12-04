@@ -161,7 +161,8 @@ def seconds(f):
 
 def word_end(ws, word=None, last=False):
     """End time of the last word matching `word` (or of the last word), from speech-to-text word times."""
-    hits = [w for w in ws if word is None or word in squash(w[0])]
+    alts = {'calloway': ('calloway', 'callaway', 'caloway', 'kalloway')}.get(word, (word,))   # speech-to-text spells it several ways
+    hits = [w for w in ws if word is None or any(x in squash(w[0]) for x in alts)]
     return (hits[-1][2] if last or word else hits[0][2]) if hits else None
 
 def music_plan(intro_dur, intro_words, outro_at, outro_dur, outro_words):
