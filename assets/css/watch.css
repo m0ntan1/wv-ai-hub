@@ -937,15 +937,32 @@ a.staff:hover { border-color: var(--fg-3); border-top-color: var(--who); }
 .fp-keys a { text-decoration: none; }
 .fp-nl { padding-top: 22px; }
 .fp-nl .fp-note { margin-top: 4px; }
-/* Get notifications box */
-.nt-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 28px; }
-.nt-grid h3 { font-family: var(--mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-2); font-weight: 400; margin-bottom: 10px; }
-.nt-feeds { list-style: none; padding: 0; margin: 0; }
-.nt-feeds li { display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px 14px; padding: 10px 0; border-bottom: 1px solid var(--rule); font-size: 15px; }
-.nt-acts { display: flex; gap: 6px; flex-wrap: wrap; }
-.nt-form { max-width: none; gap: 14px; }
-.nt-privacy { font-size: 13px; line-height: 1.45; }
-@media (max-width: 760px) { .nt-grid { grid-template-columns: 1fr; } }
+/* Get notifications box: email waitlist (left, one row + optional pills) and no-sign-up feeds (right, a row of buttons) */
+.nt-grid { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 16px 36px; align-items: start; }
+.nt-grid h3 { font-family: var(--mono); font-size: 11.5px; letter-spacing: .14em; text-transform: uppercase; color: var(--fg-2); font-weight: 400; margin-bottom: 8px; }
+.nt-form { display: grid; gap: 10px; position: relative; }
+.nt-form .hp { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
+.nt-row { display: flex; gap: 8px; }
+.nt-email { flex: 1; min-width: 0; }
+.nt-form input[type=email], .nt-form input[type=text] { font: 15px var(--sans); color: var(--fg); background: var(--bg-2); border: 1px solid var(--rule); border-radius: 8px; padding: 9px 12px; width: 100%; }
+.nt-row .btn { padding: 0 16px; font-size: 14px; }
+.nt-wants { border: 0; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.nt-wants legend { font-size: 13px; color: var(--fg-2); padding: 0; margin-bottom: 2px; float: left; width: 100%; }
+.nt-pill { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; line-height: 1; padding: 6px 10px 6px 8px; border: 1px solid var(--rule); border-radius: 999px; cursor: pointer; user-select: none; }
+.nt-pill input { accent-color: var(--cyan); width: 14px; height: 14px; margin: 0; }
+.nt-pill:has(input:checked) { border-color: var(--cyan); background: color-mix(in srgb, var(--cyan) 12%, transparent); }
+.nt-pill:has(input:focus-visible) { outline: 2px solid var(--cyan); outline-offset: 2px; }
+.nt-cty { display: none; gap: 4px; font-size: 13px; color: var(--fg-2); }
+.nt-form:has(input[value=counties]:checked) .nt-cty, .nt-cty:focus-within { display: grid; }
+.nt-form .cform-status:empty { display: none; }
+.nt-privacy { font-size: 12.5px; line-height: 1.45; margin: 0; }
+.nt-privacy a { color: inherit; }
+.nt-done { margin: 0; }
+.nt-feeds { list-style: none; padding: 0; margin: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.nt-feeds .btn .dim { font-size: 11.5px; }
+.nt-hint { font-size: 12.5px; margin: 8px 0 0; }
+@media (max-width: 760px) { .nt-grid { grid-template-columns: 1fr; gap: 22px; } }
+@media (max-width: 600px) { .nt-form input[type=email], .nt-form input[type=text] { font-size: 16px; } .nt-row .btn { padding: 0 12px; } .nt-pill { font-size: 12.5px; padding: 5px 9px 5px 7px; } }
 
 @media (max-width: 860px) {
   .fp-lead { display: flex; flex-direction: column; gap: 0; }
