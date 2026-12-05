@@ -322,11 +322,11 @@
   "title": "Fort Martin 1,200 MW gas plant + 70 MW solar ($2.48B)",
   "where": "Case 26-0108-E-CN",
   "case": "Case 26-0108-E-CN",
-  "status": "Approved Nov 17, 2026; two reconsideration petitions filed Nov 30",
+  "status": "Approved Nov 17, 2026; reopened Nov 30 after two reconsideration petitions; PSC deadline Mar 20, 2027",
   "stage": "awaiting",
   "stamp": "Reconsideration asked",
   "tone": "signal",
-  "summary": "Mon Power / Potomac Edison (FirstEnergy). Ten parties filed initial briefs on Aug 28: PSC Staff, the Consumer Advocate, WVEUG, the Sierra Club, Citizen Action Group / Solar United Neighbors / Energy Efficient WV, the WV Coal Association, Gas & Oil Association, WV Manufacturers Association, and the Building & Construction Trades Council. Reply briefs closed Sep 14. On Nov 17 the PSC approved the gas plant and three solar projects ($182M), with a customer surcharge the companies estimate starts at about $1.18 a month for residential customers. The companies must update the PSC on construction and costs starting January 2027. The PSC's Nov 17 notice describes a final order granting the certificate for the 1,200 MW combined cycle plant and 70 MW of solar, authorizing a surcharge, and closing the case. On Nov 19 WV News reported that the United Mine Workers of America and West Virginians for Energy Freedom criticized the approval, and that the final rate structure will be set in a later proceeding. On Nov 30 two petitions for reconsideration of the final order were filed. The WV Coal Association and the United Mine Workers of America, in a joint filing, question whether the plant is needed and ask the PSC to vacate the order or add conditions, reopen the record, and tie the certificate and surcharge to an executed contract with the data center customer, according to the Dominion Post. The WV Energy Users Group supports the plant but asks the PSC to eliminate the construction-period surcharge or change it, including taking out the solar costs; it estimates the surcharge will cost manufacturing and industrial customers at least $165 million before the plants run. The PSC's docket entry says the case remains closed pending a further Commission order. On Dec 1 the docket added one protest letter.",
+  "summary": "Mon Power / Potomac Edison (FirstEnergy). Ten parties filed initial briefs on Aug 28: PSC Staff, the Consumer Advocate, WVEUG, the Sierra Club, Citizen Action Group / Solar United Neighbors / Energy Efficient WV, the WV Coal Association, Gas & Oil Association, WV Manufacturers Association, and the Building & Construction Trades Council. Reply briefs closed Sep 14. On Nov 17 the PSC approved the gas plant and three solar projects ($182M), with a customer surcharge the companies estimate starts at about $1.18 a month for residential customers. The companies must update the PSC on construction and costs starting January 2027. The PSC's Nov 17 notice describes a final order granting the certificate for the 1,200 MW combined cycle plant and 70 MW of solar, authorizing a surcharge, and closing the case. On Nov 19 WV News reported that the United Mine Workers of America and West Virginians for Energy Freedom criticized the approval, and that the final rate structure will be set in a later proceeding. On Nov 30 two petitions for reconsideration of the final order were filed. The WV Coal Association and the United Mine Workers of America, in a joint filing, question whether the plant is needed and ask the PSC to vacate the order or add conditions, reopen the record, and tie the certificate and surcharge to an executed contract with the data center customer, according to the Dominion Post. The WV Energy Users Group supports the plant but asks the PSC to eliminate the construction-period surcharge or change it, including taking out the solar costs; it estimates the surcharge will cost manufacturing and industrial customers at least $165 million before the plants run. The PSC's docket entry said the case remained closed pending a further Commission order. The PSC case page now shows the case as active, last reopened Nov 30, 2026, with a deadline of Mar 20, 2027. On Dec 1 the docket added one protest letter.",
   "projects": [
    "fortmartin"
   ],
@@ -391,9 +391,13 @@
    {
     "label": "PSC docket activity, Dec 1 (protest letter)",
     "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675359&NotType=WebDocket"
+   },
+   {
+    "label": "PSC case page, viewed by the editor Dec 2, 2026 (active; last reopened Nov 30, 2026; deadline Mar 20, 2027)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85785"
    }
   ],
-  "verify": "The PSC's Nov 17 notice confirms the certificate, the 1,200 MW plant, 70 MW of solar, and the surcharge. The $182M solar figure, the $1.18 a month estimate, and the January 2027 update come from news reports; we have not opened the order itself. The Coal Association / UMWA petition's contents come from the Dominion Post; the PSC docket lists it as filed by counsel for the WV Coal Association, and we have not opened the filing.",
+  "verify": "The reopening date and the Mar 20, 2027 deadline come from the PSC case page as the editor viewed it in a browser on Dec 2, 2026; the page does not say what the deadline is for; we read it as the deadline in the reopened case. The PSC's Nov 17 notice confirms the certificate, the 1,200 MW plant, 70 MW of solar, and the surcharge. The $182M solar figure, the $1.18 a month estimate, and the January 2027 update come from news reports; we have not opened the order itself. The Coal Association / UMWA petition's contents come from the Dominion Post; the PSC docket lists it as filed by counsel for the WV Coal Association, and we have not opened the filing.",
   "checked": "2026-12-05"
  },
  {
@@ -615,7 +619,8 @@
     "url": "https://nearbydatacenters.org/wv/"
    }
   ],
-  "checked": "2026-11-18"
+  "checked": "2026-11-18",
+  "noReview": true
  },
  {
   "id": "monarch-enforcement",
