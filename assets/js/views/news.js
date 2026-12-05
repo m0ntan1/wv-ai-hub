@@ -30,7 +30,7 @@ export function stories({ project, source, q } = {}) {
 export function storyHTML(s, { summary = false, tags = true } = {}) {
   const l = s.lead;
   return `<article class="news-item">
-    <div class="news-meta"><time datetime="${esc(l.d)}">${esc(when(l.d))}</time><span>${esc(l.source)}</span></div>
+    <div class="news-meta"><time datetime="${esc(l.d)}">${esc(when(l.d))}</time><span>${esc(l.source)}</span>${l.by ? `<span class="news-by">by ${esc(l.by)}</span>` : ''}</div>
     <h3><a href="${esc(safeUrl(l.url))}" target="_blank" rel="noopener">${esc(l.title)}</a></h3>
     ${summary && l.summary ? `<p class="news-sum">${esc(l.summary)}</p>` : ''}
     <div class="news-foot">
