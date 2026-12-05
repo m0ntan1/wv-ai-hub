@@ -1,5 +1,5 @@
 {
- "note": "Config for tools/fetch_news.py, run every few hours by .github/workflows/news.yml. An item is kept only if its title or summary (1) matches a 'match' term or an 'energyMatch' term (those items are tagged energy: the coal, gas, utility and grid side of the buildout) and (2) mentions West Virginia: a 'wv' term, any WV county ('<name> county', from data/geo.json), or a tracked project. Add a URL, host, or phrase to 'block' to drop matching items for good. The Gazette-Mail, Herald-Dispatch and WV News run on a platform that refuses automated requests (HTTP 429), so they are read through Google News searches limited to their sites; those links go through news.google.com to the article. Searches marked wvOutlet are limited to a West Virginia outlet, so an item from them does not also need to name the state.",
+ "note": "Config for tools/fetch_news.py, run every few hours by .github/workflows/news.yml. An item is kept only if its title or summary (1) matches a 'match' term or an 'energyMatch' term (those items are tagged energy: the coal, gas, utility and grid side of the buildout) and (2) mentions West Virginia: a 'wv' term, any WV county ('<name> county', from data/geo.json), or a tracked project. Add a URL, host, or phrase to 'block' to drop matching items for good. The Gazette-Mail, Herald-Dispatch and WV News run on a platform that refuses automated requests (HTTP 429), and their robots.txt bars AI crawlers, so they are read through Bing News searches limited to their sites (headline and link only). Google News is not used: its robots.txt disallows /rss/ for all bots (checked Dec 5, 2026). Searches marked wvOutlet are limited to a West Virginia outlet, so an item from them does not also need to name the state.",
  "feeds": [
   {
    "id": "wvwatch",
@@ -124,21 +124,21 @@
  ],
  "searches": [
   {
-   "id": "gnews-gazette",
+   "id": "bing-gazette",
    "name": "Charleston Gazette-Mail",
-   "url": "https://news.google.com/rss/search?q=site%3Awvgazettemail.com+%28%22data+center%22+OR+microgrid+OR+coal+OR+%22power+plant%22+OR+PJM+OR+%22Mon+Power%22+OR+%22Appalachian+Power%22+OR+UMWA+OR+%22natural+gas%22+OR+%22Public+Service+Commission%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+   "url": "https://www.bing.com/news/search?q=site%3Awvgazettemail.com+%28%22data+center%22+OR+microgrid+OR+coal+OR+%22power+plant%22+OR+PJM+OR+%22Mon+Power%22+OR+%22Appalachian+Power%22+OR+UMWA+OR+%22natural+gas%22+OR+%22Public+Service+Commission%22+OR+PSC%29&format=rss",
    "wvOutlet": true
   },
   {
-   "id": "gnews-herald",
+   "id": "bing-herald",
    "name": "The Herald-Dispatch",
-   "url": "https://news.google.com/rss/search?q=site%3Aherald-dispatch.com+%28%22data+center%22+OR+microgrid+OR+coal+OR+%22power+plant%22+OR+PJM+OR+%22Mon+Power%22+OR+%22Appalachian+Power%22+OR+UMWA+OR+%22natural+gas%22+OR+%22Public+Service+Commission%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen",
+   "url": "https://www.bing.com/news/search?q=site%3Aherald-dispatch.com+%28%22data+center%22+OR+microgrid+OR+coal+OR+%22power+plant%22+OR+PJM+OR+%22Mon+Power%22+OR+%22Appalachian+Power%22+OR+UMWA+OR+%22natural+gas%22+OR+%22Public+Service+Commission%22+OR+PSC%29&format=rss",
    "wvOutlet": true
   },
   {
-   "id": "gnews-wvnews",
+   "id": "bing-wvnews",
    "name": "WV News",
-   "url": "https://news.google.com/rss/search?q=site%3Awvnews.com+%28%22data+center%22+OR+microgrid+OR+coal+OR+%22power+plant%22+OR+PJM+OR+%22Mon+Power%22+OR+%22Appalachian+Power%22+OR+UMWA+OR+%22natural+gas%22+OR+%22Public+Service+Commission%22%29+when%3A30d&hl=en-US&gl=US&ceid=US%3Aen"
+   "url": "https://www.bing.com/news/search?q=site%3Awvnews.com+%28%22data+center%22+OR+microgrid+OR+coal+OR+%22power+plant%22+OR+PJM+OR+%22Mon+Power%22+OR+%22Appalachian+Power%22+OR+UMWA+OR+%22natural+gas%22+OR+%22Public+Service+Commission%22+OR+PSC%29&format=rss"
   },
   {
    "id": "bing-dc",
@@ -199,6 +199,11 @@
    "id": "bing-wvrates",
    "name": "Bing News",
    "url": "https://www.bing.com/news/search?q=%22West+Virginia%22+%22Public+Service+Commission%22+electric+rates&format=rss"
+  },
+  {
+   "id": "bing-psc",
+   "name": "Bing News",
+   "url": "https://www.bing.com/news/search?q=%22West+Virginia%22+%22Public+Service+Commission%22&format=rss"
   }
  ],
  "match": [
