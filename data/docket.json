@@ -147,10 +147,10 @@
   "where": "Case 26-0075-E-CN",
   "case": "Case 26-0075-E-CN",
   "status": "Decision due Mar 6, 2027",
-  "stage": "briefing",
+  "stage": "awaiting",
   "stamp": "Decision due Mar 6, 2027",
   "tone": "cyan",
-  "summary": "About 58.9 WV miles through Monongalia, Preston, Mineral, and Hampshire. On Aug 19 PSC Staff moved to make NextEra toll the case or have it dismissed. The Commission denied that on Sep 4, kept the Mar 6, 2027 decision date, and ordered NextEra to study using the existing Gore–Hampshire right-of-way instead. Staff witness <strong>Daniel Egnatoff</strong> recommended denial. The Jefferson County Commission, Hampshire, Mineral, and Harrison County Commissions, Friends of the Cheat, and the Hampshire County Farmland Protection Board weighed in. More than 2,000 protest signatures and letters were filed Aug–Nov. The evidentiary hearing ran five days, Oct 26–30, and ended a day early. It was live-streamed. Between Nov 2 and Nov 6 the docket added hearing transcripts and exhibits, two petitions to protest (199 and 72 signatures), 28 protest letters, three support letters, and one set of comments. Between Nov 9 and Nov 13 the docket added post-hearing exhibits filed by NextEra's counsel, a petition to protest with 513 signatures, four more protest letters, one support letter, and comments from the Hampshire County Commission's counsel, the Preston County Commission, and one individual. PSC Chair <strong>Charlotte Lane</strong> said at the close of testimony that the Commission would try to rule by the end of 2026; the statutory deadline is Mar 6, 2027. WBOY reports the Preston County Commission adopted a second resolution opposing the line Nov 9. Between Nov 18 and Nov 20 the docket added six briefs (three labeled initial briefs and three post-hearing briefs), two protest letters, and a petition to protest with 27 signatures. Between Nov 23 and Nov 24 the docket added (our tally of the PSC digests) 32 initial briefs (including ones from PSC Staff, the Consumer Advocate Division, NextEra's counsel, and counsel for county commissions), 45 protest letters, three support letters, five sets of comments, and a motion by one intervenor to withdraw. The docket logged a third route revision supplement from NextEra's counsel on Nov 24; WV News reports it would reduce the affected West Virginia landowners from seven to six and add $844,297 to construction costs.",
+  "summary": "About 58.9 WV miles through Monongalia, Preston, Mineral, and Hampshire. On Aug 19 PSC Staff moved to make NextEra toll the case or have it dismissed. The Commission denied that on Sep 4, kept the Mar 6, 2027 decision date, and ordered NextEra to study using the existing Gore–Hampshire right-of-way instead. Staff witness <strong>Daniel Egnatoff</strong> recommended denial. The Jefferson County Commission, Hampshire, Mineral, and Harrison County Commissions, Friends of the Cheat, and the Hampshire County Farmland Protection Board weighed in. More than 2,000 protest signatures and letters were filed Aug–Nov. The evidentiary hearing ran five days, Oct 26–30, and ended a day early. It was live-streamed. Between Nov 2 and Nov 6 the docket added hearing transcripts and exhibits, two petitions to protest (199 and 72 signatures), 28 protest letters, three support letters, and one set of comments. Between Nov 9 and Nov 13 the docket added post-hearing exhibits filed by NextEra's counsel, a petition to protest with 513 signatures, four more protest letters, one support letter, and comments from the Hampshire County Commission's counsel, the Preston County Commission, and one individual. PSC Chair <strong>Charlotte Lane</strong> said at the close of testimony that the Commission would try to rule by the end of 2026; the statutory deadline is Mar 6, 2027. WBOY reports the Preston County Commission adopted a second resolution opposing the line Nov 9. Between Nov 18 and Nov 20 the docket added six briefs (three labeled initial briefs and three post-hearing briefs), two protest letters, and a petition to protest with 27 signatures. Between Nov 23 and Nov 24 the docket added (our tally of the PSC digests) 32 initial briefs (including ones from PSC Staff, the Consumer Advocate Division, NextEra's counsel, and counsel for county commissions), 45 protest letters, three support letters, five sets of comments, and a motion by one intervenor to withdraw. The docket logged a third route revision supplement from NextEra's counsel on Nov 24; WV News reports it would reduce the affected West Virginia landowners from seven to six and add $844,297 to construction costs. On Nov 30 the docket added two support letters. Reply briefs came in on Dec 4, the deadline: from PSC Staff, NextEra's counsel, counsel for the Monongalia, Preston, Hampshire, and Mineral County Commissions (one joint brief), counsel for WVEUG, WATI, and Lake O'Woods Club, and two individuals (one joint brief). The Consumer Advocate Division filed a letter in lieu of a reply brief. The docket also added one protest letter that day. The Commission's decision is due by Mar 6, 2027.",
   "projects": [
    "marl"
   ],
@@ -287,9 +287,33 @@
    {
     "label": "PSC docket activity, intervenor withdrawal motion, Nov 23",
     "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674682&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Nov 30 (two support letters)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675241&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 4 (Staff reply brief)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675537&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 4 (NextEra reply brief)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675569&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 4 (county commissions' reply brief)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675573&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 4 (Consumer Advocate Division letter in lieu of reply brief)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675565&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 4 (protest letter)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675574&NotType=WebDocket"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-05",
   "verify": "The Preston second resolution comes from one report (WBOY)."
  },
  {
@@ -302,7 +326,7 @@
   "stage": "awaiting",
   "stamp": "Reconsideration asked",
   "tone": "signal",
-  "summary": "Mon Power / Potomac Edison (FirstEnergy). Ten parties filed initial briefs on Aug 28: PSC Staff, the Consumer Advocate, WVEUG, the Sierra Club, Citizen Action Group / Solar United Neighbors / Energy Efficient WV, the WV Coal Association, Gas & Oil Association, WV Manufacturers Association, and the Building & Construction Trades Council. Reply briefs closed Sep 14. On Nov 17 the PSC approved the gas plant and three solar projects ($182M), with a customer surcharge the companies estimate starts at about $1.18 a month for residential customers. The companies must update the PSC on construction and costs starting January 2027. The PSC's Nov 17 notice describes a final order granting the certificate for the 1,200 MW combined cycle plant and 70 MW of solar, authorizing a surcharge, and closing the case. On Nov 19 WV News reported that the United Mine Workers of America and West Virginians for Energy Freedom criticized the approval, and that the final rate structure will be set in a later proceeding. On Nov 30 two petitions for reconsideration of the final order were filed. The WV Coal Association and the United Mine Workers of America, in a joint filing, question whether the plant is needed and ask the PSC to vacate the order or add conditions, reopen the record, and tie the certificate and surcharge to an executed contract with the data center customer, according to the Dominion Post. The WV Energy Users Group supports the plant but asks the PSC to eliminate the construction-period surcharge or change it, including taking out the solar costs; it estimates the surcharge will cost manufacturing and industrial customers at least $165 million before the plants run. The PSC's docket entry says the case remains closed pending a further Commission order.",
+  "summary": "Mon Power / Potomac Edison (FirstEnergy). Ten parties filed initial briefs on Aug 28: PSC Staff, the Consumer Advocate, WVEUG, the Sierra Club, Citizen Action Group / Solar United Neighbors / Energy Efficient WV, the WV Coal Association, Gas & Oil Association, WV Manufacturers Association, and the Building & Construction Trades Council. Reply briefs closed Sep 14. On Nov 17 the PSC approved the gas plant and three solar projects ($182M), with a customer surcharge the companies estimate starts at about $1.18 a month for residential customers. The companies must update the PSC on construction and costs starting January 2027. The PSC's Nov 17 notice describes a final order granting the certificate for the 1,200 MW combined cycle plant and 70 MW of solar, authorizing a surcharge, and closing the case. On Nov 19 WV News reported that the United Mine Workers of America and West Virginians for Energy Freedom criticized the approval, and that the final rate structure will be set in a later proceeding. On Nov 30 two petitions for reconsideration of the final order were filed. The WV Coal Association and the United Mine Workers of America, in a joint filing, question whether the plant is needed and ask the PSC to vacate the order or add conditions, reopen the record, and tie the certificate and surcharge to an executed contract with the data center customer, according to the Dominion Post. The WV Energy Users Group supports the plant but asks the PSC to eliminate the construction-period surcharge or change it, including taking out the solar costs; it estimates the surcharge will cost manufacturing and industrial customers at least $165 million before the plants run. The PSC's docket entry says the case remains closed pending a further Commission order. On Dec 1 the docket added one protest letter.",
   "projects": [
    "fortmartin"
   ],
@@ -363,10 +387,14 @@
    {
     "label": "Dominion Post, Dec 1, 2026 (both petitions)",
     "url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
+   },
+   {
+    "label": "PSC docket activity, Dec 1 (protest letter)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675359&NotType=WebDocket"
    }
   ],
   "verify": "The PSC's Nov 17 notice confirms the certificate, the 1,200 MW plant, 70 MW of solar, and the surcharge. The $182M solar figure, the $1.18 a month estimate, and the January 2027 update come from news reports; we have not opened the order itself. The Coal Association / UMWA petition's contents come from the Dominion Post; the PSC docket lists it as filed by counsel for the WV Coal Association, and we have not opened the filing.",
-  "checked": "2026-12-02"
+  "checked": "2026-12-05"
  },
  {
   "id": "apco-tariff",
@@ -438,11 +466,11 @@
   "title": "Mon Power / Potomac Edison Integrated Resource Plan",
   "where": "Case 25-0857-E-IRP",
   "case": "Case 25-0857-E-IRP",
-  "status": "Dec 1 data filing not yet on the docket",
+  "status": "Supplemental data logged Dec 2",
   "stage": "open",
-  "stamp": "Data due Dec 1, not posted",
+  "stamp": "Data logged Dec 2",
   "tone": "signal",
-  "summary": "On Aug 28 the Commission ordered the detailed data behind the IRP's summary tables and charts filed by Dec 1, 2026, with an updated plan due Dec 1, 2028. The PSC's daily docket notices through Dec 1 show no filing in this case yet; filings can post a day or more after they arrive.",
+  "summary": "On Aug 28 the Commission ordered the detailed data behind the IRP's summary tables and charts filed by Dec 1, 2026, with an updated plan due Dec 1, 2028. The PSC docket logged Mon Power and Potomac Edison's supplemental information to the IRP, filed under the Aug 28 order, on Dec 2.",
   "projects": [
    "fortmartin"
   ],
@@ -455,10 +483,14 @@
    {
     "label": "PSC order, Aug 28, 2026",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=669562"
+   },
+   {
+    "label": "PSC docket activity, Dec 2 (supplemental information to the IRP)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675364&NotType=WebDocket"
    }
   ],
-  "checked": "2026-12-02",
-  "verify": "We have not seen the Dec 1 data filing on the docket. Recheck the case at the next desk shift and add the filing link when it posts."
+  "checked": "2026-12-05",
+  "verify": "We have not opened the Dec 2 filing to confirm it is the full data set the Aug 28 order required; the docket calls it supplemental information to the IRP."
  },
  {
   "id": "capacity-rule",
@@ -509,7 +541,7 @@
   "stage": "prefiling",
   "stamp": "Pre-filing",
   "tone": "grid",
-  "summary": "On Sep 14, 2026 the PSC opened this file so residents can comment before Valley Link (Dominion / FirstEnergy / Transource) files for a certificate. It is not the official case. The real application will get its own number, expected late 2026 or early 2027, with a preferred route due early 2027. The Barbour, Upshur, Lewis, and Preston County Commissions oppose the line. PJM's latest update puts Valley Link at $5.1 billion, up from $2.9 billion in 2024, and moves in-service past 2029.",
+  "summary": "On Sep 14, 2026 the PSC opened this file so residents can comment before Valley Link (Dominion / FirstEnergy / Transource) files for a certificate. It is not the official case. The real application will get its own number, expected late 2026 or early 2027, with a preferred route due early 2027. The Barbour, Upshur, Lewis, and Preston County Commissions oppose the line. PJM's latest update puts Valley Link at $5.1 billion, up from $2.9 billion in 2024, and moves in-service past 2029. The PSC file added two more protest letters on Dec 3 and Dec 4.",
   "projects": [
    "valleylink"
   ],
@@ -535,9 +567,17 @@
    {
     "label": "RTO Insider, Nov 10, 2026",
     "url": "https://www.rtoinsider.com/151121-valley-link-at-5-1b-who-pays-is-settled/"
+   },
+   {
+    "label": "PSC docket activity, Dec 3 (protest letter)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675490&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 4 (protest letter)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675576&NotType=WebDocket"
    }
   ],
-  "checked": "2026-11-18"
+  "checked": "2026-12-05"
  },
  {
   "id": "monarch-air",
