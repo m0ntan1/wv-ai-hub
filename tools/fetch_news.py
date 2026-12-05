@@ -69,6 +69,19 @@ def clean_url(u):
     scheme = 'https'
     return urllib.parse.urlunparse((scheme, p.netloc.lower(), p.path, '', urllib.parse.urlencode(qs), ''))
 
+def byline(it):
+    """The reporter's name from dc:creator (RSS) or author/name (Atom), so the feed can credit them."""
+    for c in it:
+        tag = c.tag.split('}')[-1]
+        if tag == 'creator' and c.text: name = text(c.text)
+        elif tag == 'author':
+            n = next((x for x in c if x.tag.split('}')[-1] == 'name'), None)
+            name = text(n.text if n is not None and n.text else (c.text or ''))
+        else: continue
+        name = re.sub(r'\s*/\s*The [A-Z].*$', '', name).strip()  # "Ben Conley/ The Dominion Post" -> "Ben Conley"
+        if name and '@' not in name and len(name) <= 80 and not re.search(r'(?i)\bstaff\b|^admin$|^(the |submitted|stories from)', name): return name
+    return None
+
 def items_of(xml_bytes):
     root = ET.fromstring(xml_bytes)
     out = []
@@ -85,6 +98,7 @@ def items_of(xml_bytes):
             'summary': text((get('description') if get('description') is not None else get('summary') if get('summary') is not None else get('content')).text if (get('description') is not None or get('summary') is not None or get('content') is not None) else ''),
             'date': parse_date((get('pubDate') if get('pubDate') is not None else get('published') if get('published') is not None else get('updated')).text if (get('pubDate') is not None or get('published') is not None or get('updated') is not None) else None),
             'outlet': text(src.text) if src is not None else None,
+            'by': byline(it),
         })
     return out
 
@@ -140,10 +154,11 @@ for src_list, search in ((CFG['feeds'], False), (CFG['searches'], True)):
             d = it['date'] or now
             if (now - d).days > KEEP_DAYS or d > now + dt.timedelta(days=1): continue
             nt = norm_title(it['title'])
+            if url in by_url and it.get('by') and not search and 'by' not in by_url[url]: by_url[url]['by'] = it['by']  # credit older items too
             if url in by_url or nt in seen_titles: continue
             rec = {'id': re.sub(r'[^a-z0-9]+', '-', urllib.parse.urlparse(url).path.lower()).strip('-')[-60:] or nt[:40],
                    'd': d.strftime('%Y-%m-%dT%H:%M:%SZ'), 'title': it['title'], 'url': url,
-                   'source': outlet_for(url, it['outlet'] or f['name']), 'summary': it['summary'][:280],
+                   'source': outlet_for(url, it['outlet'] or f['name']), **({'by': it['by']} if it.get('by') and not search else {}), 'summary': it['summary'][:280],
                    'projects': projects_of(blob), **({'energy': True} if energy_of(blob) else {}), 'via': f['id'], 'seen': now.strftime('%Y-%m-%dT%H:%M:%SZ')}
             by_url[url] = rec; seen_titles.add(nt); added.append(rec); kept += 1
         report.append(f"ok   {f['id']}: {len(got)} items, {kept} new")

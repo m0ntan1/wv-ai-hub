@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:36:00Z",
+ "updated": "2026-12-05T18:09:25Z",
  "about": "Collected by tools/fetch_filings.py from SEC EDGAR and FRED. Figures are as reported in each filing; \"derived\" quarters are a year-to-date figure minus the previous one. accn is the SEC accession number.",
  "sec": {
   "nscale": {
@@ -1026,7 +1026,7 @@
      "filed": "2026-04-28"
     }
    },
-   "factsChecked": "2026-12-04"
+   "factsChecked": "2026-12-05"
   },
   "aep": {
    "cik": "0000004904",
@@ -1498,7 +1498,7 @@
      "filed": "2026-05-05"
     }
    },
-   "factsChecked": "2026-12-04"
+   "factsChecked": "2026-12-05"
   },
   "nextera": {
    "cik": "0000753308",
@@ -1890,7 +1890,7 @@
      "filed": "2026-04-23"
     }
    },
-   "factsChecked": "2026-12-04"
+   "factsChecked": "2026-12-05"
   },
   "dominion": {
    "cik": "0000715957",
@@ -2264,7 +2264,7 @@
      "filed": "2026-05-01"
     }
    },
-   "factsChecked": "2026-12-04"
+   "factsChecked": "2026-12-05"
   },
   "anthropic": {
    "cik": "0002130357",
@@ -4301,7 +4301,7 @@
      "filed": "2026-05-07"
     }
    },
-   "factsChecked": "2026-12-04"
+   "factsChecked": "2026-12-05"
   },
   "amazon": {
    "cik": "0001018724",
@@ -10682,7 +10682,7 @@
      "filed": "2026-08-03"
     }
    },
-   "factsChecked": "2026-12-04"
+   "factsChecked": "2026-12-05"
   },
   "nucor": {
    "cik": "0000073309",
@@ -11378,8 +11378,18 @@
    ]
   },
   "Valley Link Transmission": {
-   "total": 26,
+   "total": 27,
    "hits": [
+    {
+     "d": "2026-12-04",
+     "form": "S-4",
+     "who": [
+      "MONONGAHELA POWER CO /OH/"
+     ],
+     "cik": "0000067646",
+     "accn": "0001193125-26-488526",
+     "doc": "d54537ds4.htm"
+    },
     {
      "d": "2026-11-25",
      "form": "424B5",
@@ -11474,16 +11484,6 @@
      "cik": "0001031296",
      "accn": "0001031296-26-000123",
      "doc": "fe-20260630.htm"
-    },
-    {
-     "d": "2026-07-16",
-     "form": "424B3",
-     "who": [
-      "JERSEY CENTRAL POWER & LIGHT CO"
-     ],
-     "cik": "0000053456",
-     "accn": "0001193125-26-305407",
-     "doc": "d298485d424b3.htm"
     }
    ]
   },

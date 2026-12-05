@@ -75,6 +75,51 @@
    "id": "wtap",
    "name": "WTAP",
    "url": "https://www.wtap.com/arc/outboundfeeds/rss/?outputType=xml"
+  },
+  {
+   "id": "wvpb",
+   "name": "WV Public Broadcasting",
+   "url": "https://wvpublic.org/feed/?post_type=story"
+  },
+  {
+   "id": "spotlight-dc",
+   "name": "Mountain State Spotlight",
+   "url": "https://mountainstatespotlight.org/tag/data-centers/feed/"
+  },
+  {
+   "id": "intelligencer",
+   "name": "The Intelligencer",
+   "url": "https://www.theintelligencer.net/feed/"
+  },
+  {
+   "id": "newsandsentinel",
+   "name": "The Parkersburg News and Sentinel",
+   "url": "https://www.newsandsentinel.com/feed/"
+  },
+  {
+   "id": "intermountain",
+   "name": "The Inter-Mountain",
+   "url": "https://www.theintermountain.com/feed/"
+  },
+  {
+   "id": "utilitydive",
+   "name": "Utility Dive",
+   "url": "https://www.utilitydive.com/feeds/news/"
+  },
+  {
+   "id": "vamercury",
+   "name": "Virginia Mercury",
+   "url": "https://virginiamercury.com/feed/"
+  },
+  {
+   "id": "canary",
+   "name": "Canary Media",
+   "url": "https://www.canarymedia.com/rss.rss"
+  },
+  {
+   "id": "icn",
+   "name": "Inside Climate News",
+   "url": "https://insideclimatenews.org/feed/"
   }
  ],
  "searches": [
@@ -154,6 +199,11 @@
    "id": "bing-wvrates",
    "name": "Bing News",
    "url": "https://www.bing.com/news/search?q=%22West+Virginia%22+%22Public+Service+Commission%22+electric+rates&format=rss"
+  },
+  {
+   "id": "bing-psc",
+   "name": "Bing News",
+   "url": "https://www.bing.com/news/search?q=%22West+Virginia%22+%22Public+Service+Commission%22&format=rss"
   }
  ],
  "match": [
@@ -289,6 +339,7 @@
   ]
  },
  "block": [
+  "more headlines",
   "androguider.com",
   "game note gems"
  ],
