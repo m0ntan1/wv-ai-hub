@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T07:58:43Z",
+ "updated": "2026-12-05T18:07:58Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -19,6 +19,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "o-additional-public-input-hearings-on-marl-project-scheduled",
+   "d": "2026-12-05T17:00:30Z",
+   "title": "Two additional public input hearings on MARL project scheduled",
+   "url": "https://www.dominionpost.com/2026/12/05/two-additional-public-input-hearings-on-marl-project-scheduled/",
+   "source": "The Dominion Post",
+   "summary": "Pennsylvania Reps. Charity Grimm Krupa, R-Fayette, and Ben Humble, R-Greene/Washington, are encouraging residents of Greene and Fayette counties to take advantage of two additional public input hearings scheduled by the Pennsylvania Public Utility Commission (PUC) concerning Next",
+   "projects": [
+    "marl"
+   ],
+   "via": "dompost",
+   "seen": "2026-12-05T18:07:58Z",
+   "story": "o-additional-public-input-hearings-on-marl-project-scheduled"
+  },
   {
    "id": "-transformer-oil-spills-in-wyoming-county-apparent-vandalism",
    "d": "2026-12-05T03:46:39Z",
