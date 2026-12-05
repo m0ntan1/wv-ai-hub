@@ -1,5 +1,29 @@
 [
  {
+  "d": "2026-12-04",
+  "t": "PSC docket, MARL case: reply briefs, due Dec 4, come in from PSC Staff, NextEra, four county commissions (Monongalia, Preston, Hampshire, Mineral), WVEUG, and other parties; the Consumer Advocate Division files a letter instead. The decision is due by Mar 6, 2027.",
+  "project": "marl",
+  "src": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675537&NotType=WebDocket"
+ },
+ {
+  "d": "2026-12-03",
+  "t": "Bloomberg reports Nscale, the developer building Monarch for Anthropic, has pushed its IPO to 2027 and is weighing a first-quarter listing, with March the likeliest window.",
+  "project": "monarch",
+  "src": "https://finance.yahoo.com/news/nscale-pushes-planned-ipo-2027-152103362.html"
+ },
+ {
+  "d": "2026-12-03",
+  "t": "Boone County residents question Project Country Roads, the data center LM Core Energy Services plans at the former Hobet mine, at a community meeting in Danville. One asks what happens to property values, flooding, and health. MetroNews reports the project still needs its permits.",
+  "project": "country-roads",
+  "src": "https://wvmetronews.com/2026/12/04/boone-county-residents-ask-questions-at-hobet-data-center-community-meeting/"
+ },
+ {
+  "d": "2026-12-02",
+  "t": "PSC docket: Mon Power and Potomac Edison file the supplemental information the Commission ordered behind their long-term resource plan (Case 25-0857-E-IRP).",
+  "project": "fortmartin",
+  "src": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675364&NotType=WebDocket"
+ },
+ {
   "d": "2026-12-01",
   "t": "Wheeling City Council approves its data center ordinance: closed-loop water, coordinated electric demand, and a special use permit only after a public hearing. It covers Silicon Foundation's Warwood project.",
   "project": "warwood",

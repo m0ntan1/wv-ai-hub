@@ -1605,8 +1605,8 @@
    }
   ],
   "latest": {
-   "d": "Nov 10, 2026",
-   "t": "The Gazette-Mail reports a Dec. 2025 letter in which then-Del. Daniel Linville pitched fast-track permitting to LM Core's CEO. The state still has not announced the Sept. 30 certification, and the DEP has received no permit application."
+   "d": "Dec 3, 2026",
+   "t": "At a community meeting in Danville, residents question the project; one asks about property values, flooding, and health. WV MetroNews reports the project is still in the planning stages and needs its permits."
   },
   "history": [
    {
@@ -1687,6 +1687,12 @@
     "t": "The Gazette-Mail reports Linville's Dec. 2025 letter to LM Core. Linville became the governor's director of special projects in June.",
     "kind": "media",
     "src": "https://www.wvgazettemail.com/news/politics/wv-one-stop-shop-permitting-program-sparks-concern-about-potential-rubber-stamping/article_4a3844f6-11cb-4793-9f64-d339549bed8e.html"
+   },
+   {
+    "d": "2026-12-03",
+    "t": "Residents question the project at a community meeting in Danville; one asks about property values, flooding, and health. MetroNews reports the project is still in planning and needs its permits.",
+    "kind": "community",
+    "src": "https://wvmetronews.com/2026/12/04/boone-county-residents-ask-questions-at-hobet-data-center-community-meeting/"
    },
    {
     "t": "Commerce's formal release of the certification. None yet.",

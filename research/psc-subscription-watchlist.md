@@ -10,14 +10,17 @@ Cases at the Public Service Commission of West Virginia worth adding to your Cas
 
 ## Already in your digests (no action needed)
 
-Your existing "Maidsville / Fort Martin CPCN" subscription already delivers these. *Rechecked Nov 3, 2026 against the latest digest: still the only subscription.* When you add a case, move it into this table. The weekly task drafts a docket card for it the first time it shows up in a digest (see `docs/update-plan.md`, section 1a).
+Your existing "Maidsville / Fort Martin CPCN" subscription already delivers these. *Rechecked Nov 3, 2026 against the latest digest: still the only subscription.* *Dec 5, 2026: the digests now also carry a "Group2" subscription (FP Valley Link 26A) and a "Case type" subscription (R39 special contracts and some telecom cases).* When you add a case, move it into this table. The weekly task drafts a docket card for it the first time it shows up in a digest (see `docs/update-plan.md`, section 1a).
 
 | Case | What it is | Status |
 |---|---|---|
-| 26-0075-E-CN | MARL 500 kV line (NextEra) | Hearing done Nov 2. Decision due Mar 6, 2027 |
-| 26-0108-E-CN | Fort Martin / "Maidsville Energy Center": 1,200 MW gas + 70 MW solar (Mon Power / Potomac Edison) | Fully briefed Sep 14. Order pending, deadline Feb 2027 |
+| 26-0075-E-CN | MARL 500 kV line (NextEra) | Hearing ended Oct 30. Reply briefs logged Dec 4, 2026. Decision due Mar 6, 2027 |
+| 26-0108-E-CN | Fort Martin / "Maidsville Energy Center": 1,200 MW gas + 70 MW solar (Mon Power / Potomac Edison) | Final order Nov 17, 2026. Two petitions for reconsideration logged Nov 30 |
 | 25-0450-E-GI | PJM capacity market / AEP "Fixed Resource Requirement" investigation | Staff recommendation ~Dec 29, 2026 |
-| 25-0857-E-IRP | Mon Power / Potomac Edison long-term resource plan | Detailed data due Dec 1, 2026 |
+| 25-0857-E-IRP | Mon Power / Potomac Edison long-term resource plan | Supplemental data logged Dec 2, 2026. Updated IRP due Dec 1, 2028 |
+| FP Valley Link 26A | Valley Link 765 kV pre-filing protest file | In the "Group2" subscription; protest letters logged Dec 3 and Dec 4, 2026 |
+| R39 Mountaineer Gas 26D, 26E | Mountaineer Gas special contracts (R39) | Seen Dec 3, 2026 in a new "Case type" subscription: both reviewed and removed from the open docket. Purpose not stated in the digest; no docket card |
+| 26-1027-T-T, 26-1042-T-CN | Telecom cases (MetTel tariff; Rover Holdings / MCI certificate tied to a Verizon transaction) | Seen Dec 3, 2026 in the "Case type" subscription. Off this site's beat; no docket card |
 
 ---
 
