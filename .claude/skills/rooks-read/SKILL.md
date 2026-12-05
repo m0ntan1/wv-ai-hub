@@ -203,4 +203,4 @@ Commit `data/reads.json` and `audio/rook/<id>.*` (the script, and the MP3 and re
 4. **Needs your call:** anything you were unsure about, and anything from the window you left out and why.
 5. The Netlify deploy preview will appear on the pull request; tell the editor to read the Read and listen to it there before merging.
 
-Then put the pull request on the Review desk: `set` `queue/pr<NN>` = `{num, title, url, state: "open", mergedAt: null, closedAt: null, agent: "rook", note: "<Mercer outcome, audio yes/no>", tags: []}` (read the row first; never a duplicate). If the desk is unreachable, say so under "Needs your call".
+Then put the pull request on the Review desk: `set` `queue/pr<NN>` = `{num, title, url, state: "open", mergedAt: null, closedAt: null, agent: "rook", note: "<Mercer outcome, audio yes/no>", tags: [], thread: "<this run's project thread id, cmsg_...>"}`. Also merge `meta/desk.threads` = `{read: <id>, audit: <id>}` so the Rook and Mercer blocks link to this run's thread (read the row first; never a duplicate). If the desk is unreachable, say so under "Needs your call".
