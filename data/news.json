@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T22:34:31Z",
+ "updated": "2026-12-05T07:58:43Z",
  "sources": [
   "Bing News search",
   "Country Roads News",
@@ -19,6 +19,19 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "-transformer-oil-spills-in-wyoming-county-apparent-vandalism",
+   "d": "2026-12-05T03:46:39Z",
+   "title": "Transformer oil spills in Wyoming County, apparent vandalism",
+   "url": "https://www.wowktv.com/news/west-virginia/transformer-oil-spills-in-wyoming-county-apparent-vandalism/",
+   "source": "WOWK 13",
+   "summary": "WYOMING COUNTY, W.Va. (WOWK) — The West Virginia Department of Environmental Protection (WVDEP) said they are responding to a non-PCB transformer oil release in Wyoming County. The release said it occurred Friday morning near Toney Fork of Huff Creek in Cyclone following the appa",
+   "projects": [],
+   "energy": true,
+   "via": "wowk",
+   "seen": "2026-12-05T07:58:43Z",
+   "story": "-transformer-oil-spills-in-wyoming-county-apparent-vandalism"
+  },
   {
    "id": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday",
    "d": "2026-12-04T22:19:40Z",
@@ -3809,19 +3822,6 @@
    "via": "bing-microgrid",
    "seen": "2026-11-03T13:03:33Z",
    "story": "-announces-new-microgrid-data-center-application-ar-aa25qfts"
-  },
-  {
-   "id": "babcock-wilcox-support-terraspark-development-103000867-html",
-   "d": "2026-06-08T03:30:00Z",
-   "title": "Babcock & Wilcox to Support TerraSpark’s Development Efforts for 1.6 GW Coal-fired Power Plant Project in West Virginia",
-   "url": "https://finance.yahoo.com/sectors/energy/articles/babcock-wilcox-support-terraspark-development-103000867.html",
-   "source": "Yahoo Finance",
-   "summary": "The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...",
-   "projects": [],
-   "energy": true,
-   "via": "bing-coalplant",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "babcock-wilcox-support-terraspark-development-103000867-html"
   }
  ]
 }
