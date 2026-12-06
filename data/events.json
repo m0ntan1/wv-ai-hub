@@ -348,6 +348,10 @@
    {
     "label": "PSC order, Aug 28, 2026",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=669562"
+   },
+   {
+    "label": "PSC docket activity, Dec 2 (supplemental information filed)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675364&NotType=WebDocket"
    }
   ]
  },
@@ -373,9 +377,17 @@
    {
     "label": "Facebook post (WVFDW)",
     "url": "https://www.facebook.com/WVFDW/posts/communitytown-hall-meetingregarding-the-proposeddata-centertopic-discussionwe-th/1595404139282217/"
+   },
+   {
+    "label": "WV MetroNews, Dec 3, 2026 (meeting notice)",
+    "url": "https://wvmetronews.com/2026/12/03/boone-county-residents-invited-to-data-center-discussion-in-danville/"
+   },
+   {
+    "label": "WV MetroNews, Dec 4, 2026 (meeting report)",
+    "url": "https://wvmetronews.com/2026/12/04/boone-county-residents-ask-questions-at-hobet-data-center-community-meeting/"
    }
   ],
-  "flag": "From the organizers' Facebook listings, seen in search results; the pages need a login, so we could not open them. Confirm before you go."
+  "flag": "WV MetroNews announced the meeting for 6 p.m. Dec 3 at 731 Hopkins Ave. in Danville and reported it was held that night at the Danville Community Center. The hosts named here come only from the organizers' Facebook listings, which we could not open."
  },
  {
   "id": "marl-reply",
@@ -394,6 +406,10 @@
    {
     "label": "WV News",
     "url": "https://www.wvnews.com/news/wvnews/wv-psc-wraps-up-marl-transmission-line-hearings-early-decision-expected-in-march/article_a1fb5fa1-a2f7-4b2f-89d4-cc1670893763.html"
+   },
+   {
+    "label": "PSC docket activity, Dec 4 (reply briefs filed)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675537&NotType=WebDocket"
    }
   ]
  },
@@ -413,6 +429,64 @@
    {
     "label": "Legislature: interim schedule",
     "url": "https://www.wvlegislature.gov/committees/interims/interims.cfm"
+   }
+  ]
+ },
+ {
+  "id": "leg-judiciary-permitting-dec7",
+  "date": "2026-12-07",
+  "start": "09:00",
+  "endt": "11:00",
+  "type": "legislature",
+  "title": "Interim Judiciary: one-stop permitting portal update",
+  "desc": "The Joint Standing Committee on the Judiciary hears an implementation update on the One Stop Shop Permitting Portal (SpeedToBuild.wv.gov) from the Department of Administration.",
+  "venue": "Senate Chamber",
+  "county": "Statewide",
+  "host": "WV Legislature, Joint Standing Committee on the Judiciary",
+  "how": "The Legislature says agendas are subject to change.",
+  "sources": [
+   {
+    "label": "Legislature: Dec 6-8 interim agendas",
+    "url": "https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.cfm?day1=12/06/2026"
+   }
+  ]
+ },
+ {
+  "id": "leg-energy-dec8",
+  "date": "2026-12-08",
+  "start": "14:00",
+  "endt": "16:00",
+  "type": "legislature",
+  "title": "Interim Energy and Public Works: power affordability",
+  "desc": "The Joint Committee on Energy and Public Works takes up \"Power affordability and efforts to retain existing manufacturing and industry,\" with the WV Energy Users Group, the PSC's Consumer Advocate Division, and the WV Manufacturers Association, plus a metallurgical coal market update.",
+  "venue": "House Chamber",
+  "county": "Statewide",
+  "host": "WV Legislature, Joint Committee on Energy and Public Works",
+  "how": "The Legislature says agendas are subject to change.",
+  "sources": [
+   {
+    "label": "Legislature: Dec 6-8 interim agendas",
+    "url": "https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.cfm?day1=12/06/2026"
+   }
+  ]
+ },
+ {
+  "id": "mineral-marl-dec9",
+  "date": "2026-12-09",
+  "start": "08:30",
+  "type": "government",
+  "title": "Mineral County Commission: MARL line update on the agenda",
+  "desc": "The regular meeting agenda lists \"Update -MARL Line Project\" under old business.",
+  "venue": "Commission Annex",
+  "address": "68 Armstrong Street",
+  "county": "Mineral",
+  "host": "Mineral County Commission",
+  "how": "The agenda lists public comments early in the meeting and includes a Zoom link.",
+  "project": "marl",
+  "sources": [
+   {
+    "label": "Mineral County Commission agenda, Dec 9, 2026",
+    "url": "https://www.mineralwv.gov/wp-content/uploads/2026/12/Agenda-12-09-2026.pdf"
    }
   ]
  },
@@ -523,6 +597,27 @@
    {
     "label": "MultiState session calendar",
     "url": "https://www.multistate.us/resources/2027-legislative-session-dates"
+   }
+  ]
+ },
+ {
+  "id": "fm-deadline",
+  "date": "2027-03-20",
+  "type": "psc",
+  "title": "Fort Martin: PSC deadline in the reopened case",
+  "desc": "The PSC reopened Mon Power and Potomac Edison's Fort Martin gas plant case on Nov 30, 2026, the day two petitions asked it to reconsider its Nov 17 approval. The case page lists a deadline of Mar 20, 2027 (Case 26-0108-E-CN).",
+  "county": "Statewide",
+  "host": "PSC, Case 26-0108-E-CN",
+  "project": "fortmartin",
+  "flag": "From the PSC case page as the editor viewed it on Dec 2, 2026. The page does not say what the deadline is for; we read it as the deadline in the reopened case.",
+  "sources": [
+   {
+    "label": "PSC case page, viewed by the editor Dec 2, 2026",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85785"
+   },
+   {
+    "label": "Dominion Post, Dec 1, 2026 (both petitions)",
+    "url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
    }
   ]
  },

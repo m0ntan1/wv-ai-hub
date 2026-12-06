@@ -62,7 +62,7 @@
    },
    {
     "title": "WVU plans a Strategic Compass seed funding initiative.",
-    "html": "President Benson is leading a seed funding initiative for innovative projects meant to turn ideas into action across the Strategic Compass priorities of education, discovery, health, service, and experiences. WVU says it will fully launch later this year and is seeking initial investors now, with a push during the Day of Giving on March 25, 2026.",
+    "html": "President Benson is leading a seed funding initiative for innovative projects meant to turn ideas into action across the Strategic Compass priorities of education, discovery, health, service, and experiences. WVU said in February 2026 that it would fully launch later in the year and was seeking initial investors, with a push during the Day of Giving on March 25, 2026. We have not found a launch announcement since.",
     "sources": [
      {
       "label": "WVU Today, Feb 2026",
@@ -414,7 +414,7 @@
    },
    {
     "title": "WV Digital Government Summit returned to Charleston.",
-    "html": "State and local government leaders, sponsors, and technology partners were set to meet on October 29, 2026. The event page now lists the summit as complete. It describes the summit as a chance to explore new technologies, modernize operations and solve pressing challenges, from cybersecurity and AI to data governance and digital service delivery.",
+    "html": "The summit for state and local government leaders, sponsors, and technology partners was scheduled for October 29, 2026, and the event page now lists it as complete. It describes the summit as a chance to explore new technologies, modernize operations and solve pressing challenges, from cybersecurity and AI to data governance and digital service delivery.",
     "sources": [
      {
       "label": "GovTech Events, Oct 2026",
@@ -427,7 +427,8 @@
     "region": "Kanawha Valley",
     "topics": [
      "public"
-    ]
+    ],
+    "noReview": true
    },
    {
     "title": "Morrisey finishes 2026 bills: 12 vetoes, 10 unsigned.",
@@ -1140,14 +1141,18 @@
   "stories": [
    {
     "title": "WVU Tech to host Governor's Computer Science Institute.",
-    "html": "The residential summer program is set to teach AI, coding, and drone programming to West Virginia 9th and 10th graders. WVU Tech will host it for three summers, starting in summer 2026 on the Beckley campus.",
+    "html": "The residential summer program is set to teach AI, coding, and drone programming to West Virginia 9th and 10th graders. WVU Tech is hosting it for three summers on the Beckley campus; the first, in 2026, was scheduled for July 6 to 12.",
     "sources": [
      {
       "label": "WVU Tech, Oct 2025",
       "url": "https://www.wvutech.edu/news/2025/10/29/wvu-tech-to-host-governor-s-computer-science-institute-for-next-three-years"
+     },
+     {
+      "label": "WVVA, Jan 9, 2026 (2026 dates)",
+      "url": "https://www.wvva.com/2026/01/09/governors-computer-science-institute-opens-applications-rising-9th-10th-graders/"
      }
     ],
-    "d": "2025-10-29",
+    "d": "2026-01-09",
     "place": "beckley",
     "county": "Raleigh",
     "region": "Southern",
