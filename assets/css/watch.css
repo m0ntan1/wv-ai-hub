@@ -520,6 +520,13 @@ a.tag:hover { color: var(--fg); }
 .cform .radio input[type=checkbox] { accent-color: var(--cyan); width: 16px; height: 16px; }
 .nt-protect { margin: 4px 0 0; }
 .nt-protect p + p { margin-top: 8px; }
+.signal-box { max-width: 640px; }
+.signal-box p + p { margin-top: 10px; }
+.signal-row { display: flex; gap: 16px; align-items: flex-start; margin-bottom: 12px; }
+.signal-row p + p { margin-top: 10px; }
+.signal-qr { flex: none; display: block; width: 160px; height: 160px; background: #fff; border-radius: 10px; padding: 6px; }
+.signal-qr img { width: 100%; height: 100%; display: block; }
+@media (max-width: 520px) { .signal-row { flex-direction: column; } .signal-qr { width: 180px; height: 180px; } }
 
 /* ---------- Money Desk ---------- */
 .money-note { border: 1px solid var(--rule); border-left: 3px solid var(--copper); border-radius: 8px; background: var(--bg-2); padding: 12px 14px; font-size: 13.5px; color: var(--fg-2); max-width: 900px; display: grid; gap: 6px; }

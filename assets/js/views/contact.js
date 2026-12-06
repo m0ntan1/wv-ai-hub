@@ -2,6 +2,9 @@
 // Netlify registers the form from the hidden copy in index.html; field names here must match it.
 import { esc } from '../lib.js';
 
+// Community group chat (decoded from the QR the editor shared, 2026-12-06). Not a tip line.
+const SIGNAL_GROUP = 'https://signal.group/#CjQKIHI6RlonuDkD0rFi67WHyPyCpC-1E4upNx75VWIye4osEhBfiujf5KB9eWEUVLGqes9K';
+
 const TOPICS = [['question', 'A question or note'], ['tip', 'A tip: a hearing, filing, or project'], ['correction', 'A correction']];
 
 export function contact(main, q) {
@@ -35,6 +38,19 @@ export function contact(main, q) {
           <p>Messages go privately to the editor through Netlify Forms. Nothing you send is published, and contact details are never shown on the site. Netlify logs technical data with each message, such as your IP address. Once a tip has been read and acted on, we delete the submission and its email copy, so there is little to hand over.</p>
         </div>
       </form>
+    </section>
+    <section class="sec">
+      <div class="side-box signal-box">
+        <h4>Community chat on Signal</h4>
+        <div class="signal-row">
+          <a class="signal-qr" href="${SIGNAL_GROUP}" target="_blank" rel="noopener"><img src="assets/signal-group-qr.png" width="160" height="160" alt="QR code to join the WV AI Hub group chat on Signal"></a>
+          <div>
+            <p><b>Want to talk with other people following the buildout?</b> There's a WV AI Hub group chat on Signal for sharing news, meeting dates, and questions. Scan the code with your phone's camera, or tap the button on your phone.</p>
+            <p><a class="btn" href="${SIGNAL_GROUP}" target="_blank" rel="noopener">Join the Signal group</a></p>
+          </div>
+        </div>
+        <p><b>A group chat is not private from the other people in it.</b> Everyone in the group can read what you post and see your Signal profile name, plus your phone number if your Signal settings share it. Anyone can take a screenshot. So please don't send tips there. Tips go through the form above, which only the editor reads.</p>
+      </div>
     </section>
   </div>`;
 
