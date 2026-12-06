@@ -1,4 +1,4 @@
-# WV AI Watch: How the site works
+# WV AI Hub: How the site works
 
 This file covers the architecture and the data formats. For the update routine (sources, cadence, checklists, verification rules), see [`docs/update-plan.md`](docs/update-plan.md).
 

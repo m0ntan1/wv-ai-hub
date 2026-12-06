@@ -52,7 +52,7 @@ export function receipts(main, q) {
       <div><b style="color:var(--signal)">${S.verify || 0}</b><span>shown with ⚠ Verify and the reason</span></div>
       <div><b>${S.gap || 0}</b><span>unresolved gaps</span></div>
     </div>
-    <p class="dim" style="font-size:14px">Full method and every check: <a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/${esc(R.log)}" target="_blank" rel="noopener">verification log ↗</a> · How the site stays current: <a class="src" href="https://github.com/m0ntan1/WV-AI-HUB/blob/main/docs/update-plan.md" target="_blank" rel="noopener">update plan ↗</a> · Turn on <b>Receipts mode</b> in the header to see sources inline across the site. Spot an error? <a class="src" href="/contact?topic=correction">Send a correction</a>. Fixes are listed under <a class="src" href="#corrections">Corrections</a>.</p>
+    <p class="dim" style="font-size:14px">Full method and every check: <a class="src" href="https://github.com/m0ntan1/wv-ai-hub/blob/main/${esc(R.log)}" target="_blank" rel="noopener">verification log ↗</a> · How the site stays current: <a class="src" href="https://github.com/m0ntan1/wv-ai-hub/blob/main/docs/update-plan.md" target="_blank" rel="noopener">update plan ↗</a> · Turn on <b>Receipts mode</b> in the header to see sources inline across the site. Spot an error? <a class="src" href="/contact?topic=correction">Send a correction</a>. Fixes are listed under <a class="src" href="#corrections">Corrections</a>.</p>
     ${correctionsHTML(R.log)}
     <section class="sec">
       <div class="sec-h">Every item, checked</div>
@@ -85,7 +85,7 @@ export function receipts(main, q) {
 function correctionsHTML(fallbackLog) {
   const C = D.corrections || { items: [] }, log = C.log || fallbackLog;
   const items = (C.items || []).slice().sort((a, b) => a.d < b.d ? 1 : -1);
-  const logUrl = a => `https://github.com/m0ntan1/WV-AI-HUB/blob/main/${esc(log)}${a ? '#' + esc(a) : ''}`;
+  const logUrl = a => `https://github.com/m0ntan1/wv-ai-hub/blob/main/${esc(log)}${a ? '#' + esc(a) : ''}`;
   return `<section class="sec" id="corrections">
       <div class="sec-h">Corrections</div>
       <p class="dim" style="font-size:14px;max-width:760px">When we get something wrong, we fix it on the page and list it here: the date, what was wrong, and what it says now. Who reported an error is never shown.</p>

@@ -1,10 +1,10 @@
 # Security policy
 
-WV AI Watch is a static site: no server, no accounts, no stored visitor data. Its content is public JSON under `data/`.
+WV AI Hub is a static site: no server, no accounts, no stored visitor data. Its content is public JSON under `data/`.
 
 ## Report a problem
 
-- **Security issue** (a way to inject script or links, a leaked credential, a workflow that can be abused): use GitHub's private reporting, **Security > Report a vulnerability**, on this repository. If that is not available, use the contact form at https://wvaihub.com/#/contact and say only that it is a security matter; do not post details publicly.
+- **Security issue** (a way to inject script or links, a leaked credential, a workflow that can be abused): use GitHub's private reporting, **Security > Report a vulnerability**, on this repository. If that is not available, use the contact form at https://wvaihub.com/contact and say only that it is a security matter; do not post details publicly.
 - **Wrong fact or broken source link:** that is not a security issue. Use the contact form's "correction" topic or open an issue.
 
 ## What is in scope
