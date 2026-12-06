@@ -122,7 +122,7 @@ Each card on `/cases` is a collapsed `<details>` (open on a project's own page).
   - the `next.d` date has passed (a `YYYY-MM` date passes when that month ends): "Next step was due …; update pending."
   - `checked` is more than 20 days old: "Not re-checked in N days." Project pages show the same line under Receipts (20 days; 180 for sites already operating).
   - `verify` is open: "One part not confirmed yet."
-  Decided cases (`stage: closed`) skip the first two. `tools/check.py` uses the same rules but warns the runs at 10 days (`--stale-days`), ten days before readers see it. Sites already operating warn at 90 (`--quiet-stale-days`) and Money roster companies at 45 (`--company-stale-days`). It also warns when a dated event is `--event-window` days away (3) and the event's project, or an open case card tied to it, was last checked before that window: re-check before the meeting, not after. An event with no `project` stands for every project in its county. Change the rules in both places.
+  Decided cases (`stage: closed`) skip the first two. `tools/check.py` uses the same rules but warns the runs at 10 days (`--stale-days`), ten days before readers see it. Nothing waits longer than 30 days (`--max-stale-days`): sites already operating, Money roster companies and People entries all warn at 30, and an operating site's page shows the reader line at 30 too. Past 30 days the warning changes to `EDITOR TO INVESTIGATE`: the runs stop carrying the record quietly and put it in front of the editor under "Needs your call". It also warns when a dated event is `--event-window` days away (3) and the event's project, or an open case card tied to it, was last checked before that window: re-check before the meeting, not after. An event with no `project` stands for every project in its county. Change the rules in both places.
 
 ### `events.json`
 `{id, date, end?, start?, endt?, type, title, desc?, venue?, address?, virtual?, county, host?, how?, project?, sources[], flag?, approx?, tbd?, label?}`
@@ -134,7 +134,7 @@ Each card on `/cases` is a collapsed `<details>` (open on a project's own page).
 `{body, county, rule, where, next?, projects[], url, verify?, note?}`. `rule` is the published schedule in plain words. `next` is a one-off posted date that should be confirmed or cleared every shift.
 
 ### `people.json`
-`{id, group, name, role, projects[], sources[], checked}`. `role` may contain simple HTML (links), so only the editor writes it. `group` is one of: Companies & Counsel, Residents & Organizations, State Government, Legislators, Counties & Courts, Journalists (groups show in the order they first appear in the file). `checked` is the date the role was last confirmed; `tools/check.py` warns after 90 days (`--people-stale-days`). A named private person needs a source showing they chose to be public (`docs/update-plan.md`, rule 4).
+`{id, group, name, role, projects[], sources[], checked}`. `role` may contain simple HTML (links), so only the editor writes it. `group` is one of: Companies & Counsel, Residents & Organizations, State Government, Legislators, Counties & Courts, Journalists (groups show in the order they first appear in the file). `checked` is the date the role was last confirmed; `tools/check.py` warns after 30 days (`--people-stale-days`) and sends it to the editor past that. A named private person needs a source showing they chose to be public (`docs/update-plan.md`, rule 4).
 
 ### `network.json`
 `{nodes: [{id, label, kind, sub?, project?}], edges: [{a, b, label, src, note?}], checked}`

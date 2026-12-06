@@ -107,7 +107,7 @@ export const BODIES = { courts: 'Courts', psc: 'PSC', dep: 'DEP', legislature: '
 // change slowly: 90 days in check.py, 180 for readers. Keep these rules in step with
 // check.py and DOCS.md ("Case cards: Updated, Checked, Needs update").
 export const READER_STALE_DAYS = 20;
-export const READER_QUIET_STALE_DAYS = 180;
+export const READER_QUIET_STALE_DAYS = 30;
 /** "Not re-checked in N days." for a project page; empty while the record is current. */
 export function projectStale(p, today) {
   if (!p.checked) return '';

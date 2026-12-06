@@ -17,9 +17,10 @@ ap.add_argument('--links', action='store_true', help='fetch every source URL and
 ap.add_argument('--today', default=datetime.date.today().isoformat())
 ap.add_argument('--stale-days', type=int, default=10, help='warn when an active project or an open case card was last checked longer ago than this (readers see it at twice this)')
 ap.add_argument('--event-window', type=int, default=3, help='days before a dated event in which its project and case cards must have been re-checked')
-ap.add_argument('--quiet-stale-days', type=int, default=90, help='same, for sites already operating (they change slowly)')
-ap.add_argument('--company-stale-days', type=int, default=45, help='same, for Money roster companies (a new SEC filing should prompt a re-check sooner)')
-ap.add_argument('--people-stale-days', type=int, default=90, help='same, for People page entries (roles go stale after elections and job changes)')
+ap.add_argument('--quiet-stale-days', type=int, default=30, help='same, for sites already operating (they change slowly, but nothing waits longer than 30 days)')
+ap.add_argument('--company-stale-days', type=int, default=30, help='same, for Money roster companies')
+ap.add_argument('--people-stale-days', type=int, default=30, help='same, for People page entries (roles go stale after elections and job changes)')
+ap.add_argument('--max-stale-days', type=int, default=30, help='the ceiling: a record of any kind not re-checked in this long goes to the editor to investigate')
 a = ap.parse_args()
 TODAY = a.today
 errors, warnings = [], []
@@ -59,11 +60,19 @@ def sources_ok(lst, where, required=True):
     for s in lst:
         if not isinstance(s, dict) or not s.get('url', '').startswith(('https://', 'http://')) or not s.get('label'):
             err(f'{where}: bad source {s!r}')
+def stale_msg(where, c, days):
+    """One line for a stale record. Past --max-stale-days the runs stop trying quietly and hand it to the editor."""
+    n = (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(c)).days
+    if n > a.max_stale_days:
+        return f'{where}: last checked {c}, {n} days ago, past the {a.max_stale_days}-day limit. EDITOR TO INVESTIGATE: list it under "Needs your call" with its source links'
+    if n > days:
+        return f'{where}: last checked {c}, more than {days} days ago. Open its source before you re-stamp it'
+    return ''
 def stale(rec, where, days=None):
-    days = a.stale_days if days is None else days
+    days = min(a.stale_days if days is None else days, a.max_stale_days)
     c = rec.get('checked')
-    if c and (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(c)).days > days:
-        warn(f'{where}: last checked {c}, more than {days} days ago. Open its source before you re-stamp it')
+    m = stale_msg(where, c, days) if c else ''
+    if m: warn(m)
 def ids_unique(lst, name):
     seen = set()
     for x in lst:
@@ -192,8 +201,9 @@ for x in PPL:
     sources_ok(x.get('sources'), f"people/{x['name']}")
     c = x.get('checked')
     if not c: warn(f"people/{x['name']}: no 'checked' date")
-    elif (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(c)).days > a.people_stale_days:
-        warn(f"people/{x['name']}: last checked {c}, more than {a.people_stale_days} days ago; confirm the role still holds")
+    else:
+        m = stale_msg(f"people/{x['name']}", c, min(a.people_stale_days, a.max_stale_days))
+        if m: warn(m + ('' if 'EDITOR' in m else '; confirm the role still holds'))
 nids = {n['id'] for n in NET['nodes']}
 if len(nids) != len(NET['nodes']): err('network: duplicate node ids')
 for n in NET['nodes']:
