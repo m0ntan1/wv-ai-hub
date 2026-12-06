@@ -1,12 +1,19 @@
 {
- "updated": "2026-12-05T18:07:58Z",
+ "updated": "2026-12-06T00:12:33Z",
  "sources": [
   "Bing News search",
+  "Canary Media",
   "Country Roads News",
+  "Inside Climate News",
   "Mountain State Spotlight",
   "The Dominion Post",
+  "The Intelligencer",
+  "The Inter-Mountain",
   "The Observer",
+  "The Parkersburg News and Sentinel",
+  "Utility Dive",
   "Valley North Record",
+  "Virginia Mercury",
   "WBOY 12",
   "WDTV 5",
   "WOWK 13",
@@ -16,6 +23,7 @@
   "WV Citizen Action Group",
   "WV Highlands Conservancy",
   "WV MetroNews",
+  "WV Public Broadcasting",
   "West Virginia Watch"
  ],
  "items": [
@@ -44,7 +52,8 @@
    "energy": true,
    "via": "wowk",
    "seen": "2026-12-05T07:58:43Z",
-   "story": "-transformer-oil-spills-in-wyoming-county-apparent-vandalism"
+   "story": "-transformer-oil-spills-in-wyoming-county-apparent-vandalism",
+   "by": "Christian Meffert"
   },
   {
    "id": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday",
@@ -60,6 +69,19 @@
    "story": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday"
   },
   {
+   "id": "erization-near-planned-data-center-to-begin-in-putnam-county",
+   "d": "2026-12-04T18:26:55Z",
+   "title": "Weatherization Near Planned Data Center To Begin In Putnam County",
+   "url": "https://wvpublic.org/story/energy-environment/weatherization-near-planned-data-center-to-begin-in-putnam-county/",
+   "source": "WV Public Broadcasting",
+   "by": "Maria Young",
+   "summary": "One hundred low-income homes closest to the data center Google plans to build near Buffalo will get weatherization assistance to help lower energy bills. The post Weatherization Near Planned Data Center To Begin In Putnam County appeared first on West Virginia Public Broadcasting",
+   "projects": [],
+   "via": "wvpb",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "erization-near-planned-data-center-to-begin-in-putnam-county"
+  },
+  {
    "id": "aise-concerns-over-proposed-west-virginia-data-center-campus",
    "d": "2026-12-04T13:56:20Z",
    "title": "Residents raise concerns over proposed West Virginia data center campus",
@@ -69,7 +91,8 @@
    "projects": [],
    "via": "wowk",
    "seen": "2026-12-04T14:59:34Z",
-   "story": "aise-concerns-over-proposed-west-virginia-data-center-campus"
+   "story": "aise-concerns-over-proposed-west-virginia-data-center-campus",
+   "by": "Mitchell Hoy"
   },
   {
    "id": "sidents-ask-questions-at-hobet-data-center-community-meeting",
@@ -81,7 +104,8 @@
    "projects": [],
    "via": "metronews",
    "seen": "2026-12-04T14:59:34Z",
-   "story": "sidents-ask-questions-at-hobet-data-center-community-meeting"
+   "story": "sidents-ask-questions-at-hobet-data-center-community-meeting",
+   "by": "Jeff Jenkins"
   },
   {
    "id": "y3dfpbbjliszzmuuhxbwrscuxna2q3ylpzr3lqwthwsfv2tkx2d2dsyjvhqq",
@@ -119,7 +143,8 @@
    ],
    "via": "wowk",
    "seen": "2026-12-04T04:29:53Z",
-   "story": "rgize-buffalo-initiative-to-weatherize-homes-train-residents"
+   "story": "rgize-buffalo-initiative-to-weatherize-homes-train-residents",
+   "by": "Sarah Davis"
   },
   {
    "id": "ited-to-data-center-discussion-in-danville-on-thursday-night",
@@ -143,7 +168,8 @@
    "projects": [],
    "via": "wvwatch",
    "seen": "2026-12-04T04:29:53Z",
-   "story": "ut-could-erase-years-of-environmental-gains-in-west-virginia"
+   "story": "ut-could-erase-years-of-environmental-gains-in-west-virginia",
+   "by": "Quenton King"
   },
   {
    "id": "news-nscale-pushes-planned-ipo-2027-152103362-html",
@@ -182,7 +208,8 @@
    "projects": [],
    "via": "spotlight",
    "seen": "2026-12-03T02:34:45Z",
-   "story": "2026-12-02-capito-permitting-bill"
+   "story": "2026-12-02-capito-permitting-bill",
+   "by": "Josephine Johnson"
   },
   {
    "id": "utility-bond-deal-aims-to-lower-west-virginia-consumer-rates",
@@ -220,7 +247,22 @@
    "energy": true,
    "via": "wvwatch",
    "seen": "2026-12-03T02:34:45Z",
-   "story": "d-in-urging-supreme-court-to-review-black-lung-benefits-case"
+   "story": "d-in-urging-supreme-court-to-review-black-lung-benefits-case",
+   "by": "Amelia Ferrell Knisely"
+  },
+  {
+   "id": "story-economy-2-southern-w-va-mines-to-close-in-60-days",
+   "d": "2026-12-02T15:32:58Z",
+   "title": "2 Southern W.Va. Mines To Close In 60 Days",
+   "url": "https://wvpublic.org/story/economy/2-southern-w-va-mines-to-close-in-60-days/",
+   "source": "WV Public Broadcasting",
+   "by": "Eric Douglas",
+   "summary": "Two coal mines in southern West Virginia will close in January, according to a WARN notice delivered Tuesday. The post 2 Southern W.Va. Mines To Close In 60 Days appeared first on West Virginia Public Broadcasting .",
+   "projects": [],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "-marfork-coal-to-close-two-southern-west-virginia-coal-mines"
   },
   {
    "id": "nhlwu0ozd0dysvhzvetstkxzn0e3oflkvfp1chjvt0nqrlzlyvhavloxqu1v",
@@ -356,6 +398,22 @@
    "story": "vy1tourjvfpsefnuytlkyzm4wle0edb0wgs3vgzhuxh4mgszs2t2s1e3oulj"
   },
   {
+   "id": "rs-last-chance-for-communities-to-weigh-in-before-scc-filing",
+   "d": "2026-11-30T15:00:18Z",
+   "title": "Valley Link announces route tweaks, offers last chance for communities to weigh in",
+   "url": "https://virginiamercury.com/2026/11/30/valley-link-announces-route-tweaks-offers-last-chance-for-communities-to-weigh-in-before-scc-filing/",
+   "source": "Virginia Mercury",
+   "by": "Shannon Heckt",
+   "summary": "Valley Link Transmission, which is made up of Dominion Energy, Transource and FirstEnergy, is close to finalizing its proposed routes for the 115 miles of transmission lines it wants to build across nine counties. It will file them to the State Corporation Commission in the first",
+   "projects": [
+    "valleylink"
+   ],
+   "energy": true,
+   "via": "vamercury",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "rs-last-chance-for-communities-to-weigh-in-before-scc-filing"
+  },
+  {
    "id": "2026-11-30-metronews-this-morning-11-30-26",
    "d": "2026-11-30T12:11:51Z",
    "title": "MetroNews This Morning 11-30-26",
@@ -447,7 +505,8 @@
    ],
    "via": "wvwatch",
    "seen": "2026-11-27T12:41:03Z",
-   "story": "ta-center-named-one-of-biggest-potential-polluters-in-the-us"
+   "story": "ta-center-named-one-of-biggest-potential-polluters-in-the-us",
+   "by": "Henry Culvyhouse"
   },
   {
    "id": "in-resort-reports-widespread-damage-after-thanksgiving-winds",
@@ -488,6 +547,22 @@
    "via": "gnews-wvnews",
    "seen": "2026-11-25T19:23:59Z",
    "story": "ntd0lvt1hlu19pb3jkaw1ua3m2cc1kx3lumhffnwe0b0jky3lomy1xvxfmzw"
+  },
+  {
+   "id": "rger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11",
+   "d": "2026-11-25T10:25:04Z",
+   "title": "Dominion-NextEra merger hearings wrap up at the SCC, decision expected by Jan. 11",
+   "url": "https://virginiamercury.com/2026/11/25/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/",
+   "source": "Virginia Mercury",
+   "by": "Shannon Heckt",
+   "summary": "The evidentiary hearings for the unprecedented Dominion Energy and NextEra Energy proposal concluded Tuesday with a full day of testimony from supporters and opponents of the deal, leaving three commissioners to decide whether it will materialize in the state. Over the last week,",
+   "projects": [
+    "marl"
+   ],
+   "energy": true,
+   "via": "vamercury",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "rger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11"
   },
   {
    "id": "data-centers-wont-raise-power-bills-he-previews-2027-session",
@@ -630,7 +705,8 @@
    "energy": true,
    "via": "wvwatch",
    "seen": "2026-11-20T20:29:15Z",
-   "story": "-gas-plant-article-adff36ab-c268-4edc-9c21-ec766f3f4910-html"
+   "story": "-power-potomac-edison-plan-for-gas-fired-plant-in-maidsville",
+   "by": "Henry Culvyhouse"
   },
   {
    "id": "uujnawndrmfhtnldyy1nazfoqnjqy0ixblh5wnhrauctc1o0yv91vmutb3lh",
@@ -713,6 +789,21 @@
    "story": "-power-potomac-edison-plan-for-gas-fired-plant-in-maidsville"
   },
   {
+   "id": "lub-lists-mason-county-data-center-as-potential-top-polluter",
+   "d": "2026-11-19T22:04:03Z",
+   "title": "Sierra Club Lists Mason County Data Center As Potential Top Polluter",
+   "url": "https://wvpublic.org/story/energy-environment/sierra-club-lists-mason-county-data-center-as-potential-top-polluter/",
+   "source": "WV Public Broadcasting",
+   "by": "Chris Schulz",
+   "summary": "A new report from the Sierra Club has identified a data center currently under construction in Mason County as a likely major source of pollution if it goes forward as planned. The post Sierra Club Lists Mason County Data Center As Potential Top Polluter appeared first on West Vi",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wvpb",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "lub-lists-mason-county-data-center-as-potential-top-polluter"
+  },
+  {
    "id": "1-19-fayette-county-residents-voice-concerns-at-marl-hearing",
    "d": "2026-11-19T21:44:15Z",
    "title": "Fayette County residents voice concerns at MARL hearing",
@@ -725,6 +816,22 @@
    "via": "dompost",
    "seen": "2026-11-20T02:23:33Z",
    "story": "cer-open-house-for-transmission-line-project-amid-opposition"
+  },
+  {
+   "id": "nergy-environment-2-groups-protest-pscs-fort-martin-decision",
+   "d": "2026-11-19T20:43:25Z",
+   "title": "2 Groups Protest PSC’s Fort Martin Decision",
+   "url": "https://wvpublic.org/story/energy-environment/2-groups-protest-pscs-fort-martin-decision/",
+   "source": "WV Public Broadcasting",
+   "by": "Eric Douglas",
+   "summary": "Two groups are speaking out against the Public Service Commission of West Virginia's decision to allow First Energy to build a new power plant at ratepayer's expense. The post 2 Groups Protest PSC’s Fort Martin Decision appeared first on West Virginia Public Broadcasting .",
+   "projects": [
+    "fortmartin"
+   ],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "-power-potomac-edison-plan-for-gas-fired-plant-in-maidsville"
   },
   {
    "id": "dxz4z3qxaxrvmgt4ovromgxcznjncvfzoxrrtlpmmev6nxzzsvnowc1xekr3",
@@ -892,7 +999,7 @@
    "energy": true,
    "via": "bing-coalplant",
    "seen": "2026-11-19T20:45:59Z",
-   "story": "-gas-plant-article-adff36ab-c268-4edc-9c21-ec766f3f4910-html"
+   "story": "-power-potomac-edison-plan-for-gas-fired-plant-in-maidsville"
   },
   {
    "id": "teacher-pay-data-center-tax-distribution-legislative-session",
@@ -976,6 +1083,19 @@
    "story": "cer-open-house-for-transmission-line-project-amid-opposition"
   },
   {
+   "id": "local-control-lead-treasurers-list-of-legislative-priorities",
+   "d": "2026-11-18T22:04:08Z",
+   "title": "Teacher Pay, Local Control Lead Treasurer’s List Of Legislative Priorities",
+   "url": "https://wvpublic.org/story/government/teacher-pay-local-control-lead-treasurers-list-of-legislative-priorities/",
+   "source": "WV Public Broadcasting",
+   "by": "Chris Schulz",
+   "summary": "State treasurer Larry Pack is proposing raising the base pay for all teachers to $50,000, restoring local control over data center tax revenue and term limits for some of the state's highest offices. The post Teacher Pay, Local Control Lead Treasurer’s List Of Legislative Priorit",
+   "projects": [],
+   "via": "wvpb",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "uts-term-limits-top-legislative-push-by-state-treasurer-pack"
+  },
+  {
    "id": "ng-companies-allegedly-still-owe-benefits-to-retired-workers",
    "d": "2026-11-18T21:52:34Z",
    "title": "UMWA lawsuit: Justice family mining companies allegedly still owe benefits to retired workers",
@@ -999,7 +1119,8 @@
    "energy": true,
    "via": "wvwatch",
    "seen": "2026-11-19T02:38:26Z",
-   "story": "-power-potomac-edison-plan-for-gas-fired-plant-in-maidsville"
+   "story": "-power-potomac-edison-plan-for-gas-fired-plant-in-maidsville",
+   "by": "Henry Culvyhouse"
   },
   {
    "id": "lity-pay-data-centers-tax-cuts-in-his-legislative-priorities",
@@ -1035,7 +1156,8 @@
    "projects": [],
    "via": "wvwatch",
    "seen": "2026-11-18T20:39:37Z",
-   "story": "-centers-teacher-pay-part-of-west-virginia-treasurers-agenda"
+   "story": "-centers-teacher-pay-part-of-west-virginia-treasurers-agenda",
+   "by": "Henry Culvyhouse"
   },
   {
    "id": "yzelxlwvncldfzwpuewxhb09mm0vkcddqn2tnevnnz1vxzhrqv3f0ukzwogg",
@@ -1051,6 +1173,22 @@
    "story": "yzelxlwvncldfzwpuewxhb09mm0vkcddqn2tnevnnz1vxzhrqv3f0ukzwogg"
   },
   {
+   "id": "fort-martin-approved-for-gas-power-plant-with-solar-capacity",
+   "d": "2026-11-18T15:56:57Z",
+   "title": "Fort Martin Approved For Gas Power Plant With Solar Capacity",
+   "url": "https://wvpublic.org/story/energy-environment/fort-martin-approved-for-gas-power-plant-with-solar-capacity/",
+   "source": "WV Public Broadcasting",
+   "by": "Eric Douglas",
+   "summary": "The Public Service Commission of West Virginia granted Monongahela Power Company and the Potomac Edison Company approval Tuesday to move forward with construction of a 1,200-megawatt combined-cycle natural gas plant and 70 MW of solar capacity at the Fort Martin Power Station in ",
+   "projects": [
+    "fortmartin"
+   ],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "-power-potomac-edison-plan-for-gas-fired-plant-in-maidsville"
+  },
+  {
    "id": "jbgpbbzriu1ruoglvnvvmrzmzdhvpuvnbtnzlqy16njdzyxzjs2pnwgfkeue",
    "d": "2026-11-18T10:45:00Z",
    "title": "Justice coal firms scheming to gut retiree healthcare coverage, UMWA and miners say",
@@ -1062,6 +1200,22 @@
    "via": "gnews-gazette",
    "seen": "2026-11-18T11:53:26Z",
    "story": "jbgpbbzriu1ruoglvnvvmrzmzdhvpuvnbtnzlqy16njdzyxzjs2pnwgfkeue"
+  },
+  {
+   "id": "ents-parties-clash-over-potential-risk-ratepayer-protections",
+   "d": "2026-11-18T10:29:26Z",
+   "title": "In Dominion-NextEra merger opening arguments, parties clash over potential risk, protections",
+   "url": "https://virginiamercury.com/2026/11/18/in-dominion-nextera-merger-opening-arguments-parties-clash-over-potential-risk-ratepayer-protections/",
+   "source": "Virginia Mercury",
+   "by": "Shannon Heckt",
+   "summary": "The legal case of the historic proposed merger of Virginia’s largest utility provider, Dominion Energy, and Florida-based NextEra Energy began Tuesday at the State Corporation Commission, with attorneys representing over 30 intervenors presenting their opening arguments in Richmo",
+   "projects": [
+    "marl"
+   ],
+   "energy": true,
+   "via": "vamercury",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "ents-parties-clash-over-potential-risk-ratepayer-protections"
   },
   {
    "id": "c0rtyxexb0ttnv8wswhfz18zqtvkqnuwq2w2ck9oevnzyuxwyy1bvm5uuvpt",
@@ -1196,7 +1350,7 @@
    "energy": true,
    "via": "gnews-wvnews",
    "seen": "2026-11-18T01:00:22Z",
-   "story": "-gas-plant-article-adff36ab-c268-4edc-9c21-ec766f3f4910-html"
+   "story": "wow01bdvczgo5ee1bu1zprevfrljfswnys1djnzhkoxryenezblfvaml1txe"
   },
   {
    "id": "approves-application-for-new-natural-gas-plant-in-mon-county",
@@ -1442,6 +1596,36 @@
    "story": "2026-11-13-davis-v-goliath-small-town-fight-against-big-data"
   },
   {
+   "id": "health-science-msha-proposes-weakening-silica-dust-standards",
+   "d": "2026-11-13T19:51:04Z",
+   "title": "MSHA Proposes Weakening Silica Dust Standards",
+   "url": "https://wvpublic.org/story/health-science/msha-proposes-weakening-silica-dust-standards/",
+   "source": "WV Public Broadcasting",
+   "by": "Eric Douglas",
+   "summary": "The U.S. Mine Safety and Health Administration proposed a rule amending existing provisions for the sampling of silica dust in MNM mines and coal mines. The post MSHA Proposes Weakening Silica Dust Standards appeared first on West Virginia Public Broadcasting .",
+   "projects": [],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "health-science-msha-proposes-weakening-silica-dust-standards"
+  },
+  {
+   "id": "ongress-demand-state-regulators-deny-dominion-nextera-merger",
+   "d": "2026-11-13T17:32:53Z",
+   "title": "5 Virginia members of Congress demand state regulators deny Dominion-NextEra merger",
+   "url": "https://virginiamercury.com/2026/11/13/five-virginia-members-of-congress-demand-state-regulators-deny-dominion-nextera-merger/",
+   "source": "Virginia Mercury",
+   "by": "Shannon Heckt",
+   "summary": "Five sitting members of Congress representing most of Northern and Eastern Virginia wrote to the State Corporation Commission that, concerning the proposed $67 billion Dominion Energy and NextEra Energy merger, “we do not believe the merger is in the public interest.” Democratic ",
+   "projects": [
+    "marl"
+   ],
+   "energy": true,
+   "via": "vamercury",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "ongress-demand-state-regulators-deny-dominion-nextera-merger"
+  },
+  {
    "id": "nscale-says-it-needs-more-cash-after-debt-jumps-ahead-of-ipo",
    "d": "2026-11-13T15:00:00Z",
    "title": "Nscale Says It Needs More Cash After Debt Jumps Ahead Of IPO",
@@ -1479,7 +1663,7 @@
    "energy": true,
    "via": "bing-coalplant",
    "seen": "2026-11-14T01:29:10Z",
-   "story": "ulti-billion-dollar-investment-in-west-virginia-power-plants"
+   "story": "wmakers-approve-69-capacity-rule-for-coal-fired-power-plants"
   },
   {
    "id": "c2xarxfuvhv1sgg4u2vovef1vkhcrtr4aeu0sfzgm0rtodngbzlzefvhtedn",
@@ -1576,6 +1760,20 @@
    "via": "bing-nscale",
    "seen": "2026-11-13T19:49:42Z",
    "story": "news-nscale-ipo-filing-debt-nvidia-anthropic"
+  },
+  {
+   "id": "nment-investments-in-old-coal-new-gas-power-plants-announced",
+   "d": "2026-11-12T22:03:57Z",
+   "title": "Investments In Old Coal, New Gas Power Plants Announced",
+   "url": "https://wvpublic.org/story/energy-environment/investments-in-old-coal-new-gas-power-plants-announced/",
+   "source": "WV Public Broadcasting",
+   "by": "Chris Schulz",
+   "summary": "Appalachian Power will spend $17 billion to construct three new natural gas-fired power plants across the state, and $7.5 billion to upgrade its West Virginia coal-fired power plants. The post Investments In Old Coal, New Gas Power Plants Announced appeared first on West Virginia",
+   "projects": [],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "wmakers-approve-69-capacity-rule-for-coal-fired-power-plants"
   },
   {
    "id": "ulti-billion-dollar-investment-in-west-virginia-power-plants",
@@ -1753,6 +1951,18 @@
    "story": "a4ti1puunhdgrpswjib21emzhqcudpm213zhrnzlflmxfyc2tblwtirwljna"
   },
   {
+   "id": "eck-if-they-have-unclaimed-property-and-more-state-headlines",
+   "d": "2026-11-11T10:05:00Z",
+   "title": "How Virginians can check if they have unclaimed property and more state headlines",
+   "url": "https://virginiamercury.com/2026/11/11/how-virginians-can-check-if-they-have-unclaimed-property-and-more-state-headlines/",
+   "source": "Virginia Mercury",
+   "summary": "• “How the failed Digital Gateway data center project changed Northern Virginia’s future.” — Northern Virginia Magazine • “The U.S. Forest Service wants to get rid of a protection called the ‘roadless rule.’ How will it affect Southwest Virginia?” — Cardinal News • “Child Care Su",
+   "projects": [],
+   "via": "vamercury",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "eck-if-they-have-unclaimed-property-and-more-state-headlines"
+  },
+  {
    "id": "cwfbvm9vyv9jmdzjyxvvswdlehzhck9nsndjztnytkfnym04rhpvngk2x0pc",
    "d": "2026-11-10T17:07:55Z",
    "title": "West Virginia Approves Proposed $9.65B Boone County Data Center Project",
@@ -1763,6 +1973,20 @@
    "via": "gnews-wvnews",
    "seen": "2026-11-10T23:28:52Z",
    "story": "cwfbvm9vyv9jmdzjyxvvswdlehzhck9nsndjztnytkfnym04rhpvngk2x0pc"
+  },
+  {
+   "id": "-health-science-coals-human-cost-highlights-black-lung-today",
+   "d": "2026-11-10T16:57:37Z",
+   "title": "‘Coal’s Human Cost’ Highlights Black Lung Today",
+   "url": "https://wvpublic.org/story/health-science/coals-human-cost-highlights-black-lung-today/",
+   "source": "WV Public Broadcasting",
+   "by": "Eric Douglas",
+   "summary": "Many people wrongly believe black lung disease is a thing of the past, but veteran underground coal miners in central Appalachia are suffering from black lung disease at the highest rates in nearly 50 years. The post ‘Coal’s Human Cost’ Highlights Black Lung Today appeared first ",
+   "projects": [],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "-health-science-coals-human-cost-highlights-black-lung-today"
   },
   {
    "id": "jiaf9koutymlpkvmvweu1wufh1bnpwmlhpanb2z0vvahyyv0fjmfvnujvyyw",
@@ -2026,7 +2250,8 @@
    "projects": [],
    "via": "spotlight",
    "seen": "2026-11-06T01:36:43Z",
-   "story": "2026-11-05-how-west-virginia-democrats-won"
+   "story": "2026-11-05-how-west-virginia-democrats-won",
+   "by": "Josephine Johnson"
   },
   {
    "id": "tucker-tucker-county-coal-mine-to-restart-operations-in-2027",
@@ -2162,6 +2387,19 @@
    "via": "dompost",
    "seen": "2026-11-04T01:27:29Z",
    "story": "2026-11-03-marl-back-on-preston-county-agenda"
+  },
+  {
+   "id": "ourist-destination-are-responding-to-data-center-development",
+   "d": "2026-11-03T18:15:08Z",
+   "title": "How Residents Of A W.Va. Tourist Destination Are Responding To Data Center Development",
+   "url": "https://wvpublic.org/story/energy-environment/how-residents-of-a-w-va-tourist-destination-are-responding-to-data-center-development/",
+   "source": "WV Public Broadcasting",
+   "by": "Mason Adams",
+   "summary": "Dan Parks has been reporting on data center development in Tucker County, West Virginia. Parks writes a Substack called Country Roads News, which covers a rural county that’s home to Dolly Sods, Canaan Valley, Blackwater Falls and about 6,700 people. Inside Appalachia Host Mason ",
+   "projects": [],
+   "via": "wvpb",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "ourist-destination-are-responding-to-data-center-development"
   },
   {
    "id": "ine-pushed-article-308235f2-791f-4317-8c2f-580c8aa21d56-html",
@@ -2566,7 +2804,8 @@
    "projects": [],
    "via": "spotlight",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "2026-10-28-data-center-opposition"
+   "story": "2026-10-28-data-center-opposition",
+   "by": "Josephine Johnson"
   },
   {
    "id": "rty-and-rate-impacts-of-grid-expansion-through-west-virginia",
@@ -2835,7 +3074,7 @@
    "projects": [],
    "via": "wvwatch",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "lic-service-commission-makes-power-rule-a-goal-not-a-mandate"
+   "story": "-commission-releases-proposed-rules-for-power-plant-capacity"
   },
   {
    "id": "erns-surrounding-proposed-mason-county-microgrid-ar-aa2fhby6",
@@ -2955,7 +3194,7 @@
    "energy": true,
    "via": "gnews-wvnews",
    "seen": "2026-11-06T15:12:47Z",
-   "story": "lic-service-commission-makes-power-rule-a-goal-not-a-mandate"
+   "story": "-commission-releases-proposed-rules-for-power-plant-capacity"
   },
   {
    "id": "cale-and-anthropic-reportedly-in-talks-over-second-45bn-deal",
@@ -3022,7 +3261,7 @@
    "energy": true,
    "via": "bing-coalplant",
    "seen": "2026-11-06T15:12:47Z",
-   "story": "lic-service-commission-makes-power-rule-a-goal-not-a-mandate"
+   "story": "-commission-releases-proposed-rules-for-power-plant-capacity"
   },
   {
    "id": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report",
@@ -3402,6 +3641,19 @@
    "story": "gh-costly-upgrades-to-aging-coal-plants-to-meet-power-demand"
   },
   {
+   "id": "2026-09-13-data-center-plan",
+   "d": "2026-09-13T10:00:00Z",
+   "title": "Morrisey’s data center plan includes local involvement. West Virginia communities are still in the dark.",
+   "url": "https://mountainstatespotlight.org/2026/09/13/data-center-plan/",
+   "source": "Mountain State Spotlight",
+   "by": "Josephine Johnson",
+   "summary": "Gov. Patrick Morrisey’s 20-year data center development plan promises protections for communities, water and power bills. But some provisions aren’t backed by law, and local officials say projects are moving ahead without their input. Morrisey’s data center plan includes local in",
+   "projects": [],
+   "via": "spotlight-dc",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "2026-09-13-data-center-plan"
+  },
+  {
    "id": "p-county-commission-debate-with-mike",
    "d": "2026-09-12T19:08:07Z",
    "title": "County Commission Debate with Mike Rosenau and Jon Bush: Editor’s Note",
@@ -3476,7 +3728,8 @@
    ],
    "via": "wvhc",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "ter-procedural-dismissals-in-fundamental-data-permit-appeals"
+   "story": "ter-procedural-dismissals-in-fundamental-data-permit-appeals",
+   "by": "Jordan Howes"
   },
   {
    "id": "ains-momentum-with-reported-45-billion-agreement-ar-aa2b876u",
@@ -3729,6 +3982,21 @@
    "story": "p-fundamental-data-distances-itself"
   },
   {
+   "id": "2026-07-23-data-center-sidestep-oversight",
+   "d": "2026-07-23T10:00:00Z",
+   "title": "Tucker County residents want to know what Fundamental Data is planning. The state’s data center laws let companies avoid scrutiny.",
+   "url": "https://mountainstatespotlight.org/2026/07/23/data-center-sidestep-oversight/",
+   "source": "Mountain State Spotlight",
+   "by": "Henry Culvyhouse",
+   "summary": "The DEP issued Fundamental Data an air pollution permit for its data center project. Then the company told another state agency its project was “conceptual.” The conflicting statements reveal how companies can exploit gaps in state oversight. Tucker County residents want to know ",
+   "projects": [
+    "ridgeline"
+   ],
+   "via": "spotlight-dc",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "2026-07-23-data-center-sidestep-oversight"
+  },
+  {
    "id": "rdrails-in-article-fa600f50-2937-4791-8b26-7b3af8f17016-html",
    "d": "2026-07-23T05:27:00Z",
    "title": "Fundamental Data rep says company wrote W.Va. data center law, urges project guardrails in his own town",
@@ -3768,7 +4036,8 @@
    ],
    "via": "wvhc",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "rding-fundamental-datas-control-of-proposed-power-plant-site"
+   "story": "rding-fundamental-datas-control-of-proposed-power-plant-site",
+   "by": "Olivia Miller"
   },
   {
    "id": "ticles-barbour-county-citizens-voice-concerns-152713000-html",
@@ -3812,6 +4081,33 @@
    "story": "ticles-concerned-barbour-county-citizens-meet-222727000-html"
   },
   {
+   "id": "2026-07-02-power-bills-budget-energy-costs",
+   "d": "2026-07-02T10:00:00Z",
+   "title": "As West Virginians struggle with rising electric bills, here are four ways lawmakers could help bring relief",
+   "url": "https://mountainstatespotlight.org/2026/07/02/power-bills-budget-energy-costs/",
+   "source": "Mountain State Spotlight",
+   "by": "Tre Spencer",
+   "summary": "Rates have risen by 50% in the last decade due to the state’s reliance on coal and new, power-hungry projects. Experts say lawmakers could make electricity more affordable by expanding bill relief, investing in efficiency and curbing utility profits. As West Virginians struggle w",
+   "projects": [],
+   "energy": true,
+   "via": "spotlight-dc",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "2026-07-02-power-bills-budget-energy-costs"
+  },
+  {
+   "id": "2026-06-28-data-centers-landfills-garbage-wars",
+   "d": "2026-06-28T10:00:00Z",
+   "title": "In the garbage wars, West Virginia gave counties a say. Data center opponents say they deserve one, too.",
+   "url": "https://mountainstatespotlight.org/2026/06/28/data-centers-landfills-garbage-wars/",
+   "source": "Mountain State Spotlight",
+   "by": "Henry Culvyhouse",
+   "summary": "40 years ago, communities fought against out-of-state garbage being dumped in West Virginia. Now, they’re fighting against data centers. In the garbage wars, West Virginia gave counties a say. Data center opponents say they deserve one, too. appeared first on Mountain State Spotl",
+   "projects": [],
+   "via": "spotlight-dc",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "2026-06-28-data-centers-landfills-garbage-wars"
+  },
+  {
    "id": "y-disagree-on-tucker-county-data-center-deadline-ar-aa265kns",
    "d": "2026-06-19T12:03:00Z",
    "title": "State, company disagree on Tucker County data center deadline",
@@ -3824,6 +4120,19 @@
    "via": "bing-ridgeline",
    "seen": "2026-11-03T13:03:33Z",
    "story": "y-disagree-on-tucker-county-data-center-deadline-ar-aa265kns"
+  },
+  {
+   "id": "2026-06-16-tucker-county-panel-discussion",
+   "d": "2026-06-16T20:42:44Z",
+   "title": "West Virginia data center head shares plans for advisory council as opposition grows over lack of transparency and oversight",
+   "url": "https://mountainstatespotlight.org/2026/06/16/tucker-county-panel-discussion/",
+   "source": "Mountain State Spotlight",
+   "by": "Henry Culvyhouse",
+   "summary": "Two House delegates, West Virginia’s data economy chief and a community organizer discussed local control, increased public participation and economic impact in a panel discussion on data centers in Tucker County. West Virginia data center head shares plans for advisory council a",
+   "projects": [],
+   "via": "spotlight-dc",
+   "seen": "2026-12-06T00:12:33Z",
+   "story": "2026-06-16-tucker-county-panel-discussion"
   },
   {
    "id": "-announces-new-microgrid-data-center-application-ar-aa25qfts",
