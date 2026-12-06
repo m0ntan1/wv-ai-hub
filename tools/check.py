@@ -20,7 +20,7 @@ ap.add_argument('--event-window', type=int, default=3, help='days before a dated
 ap.add_argument('--quiet-stale-days', type=int, default=30, help='same, for sites already operating (they change slowly, but nothing waits longer than 30 days)')
 ap.add_argument('--company-stale-days', type=int, default=30, help='same, for Money roster companies')
 ap.add_argument('--people-stale-days', type=int, default=30, help='same, for People page entries (roles go stale after elections and job changes)')
-ap.add_argument('--max-stale-days', type=int, default=30, help='the ceiling: a record of any kind not re-checked in this long goes to the editor to investigate')
+ap.add_argument('--max-stale-days', type=int, default=30, help='the ceiling: a record of any kind not re-checked in this long is flagged for editorial review')
 a = ap.parse_args()
 TODAY = a.today
 errors, warnings = [], []
@@ -64,7 +64,7 @@ def stale_msg(where, c, days):
     """One line for a stale record. Past --max-stale-days the runs stop trying quietly and hand it to the editor."""
     n = (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(c)).days
     if n > a.max_stale_days:
-        return f'{where}: last checked {c}, {n} days ago, past the {a.max_stale_days}-day limit. EDITOR TO INVESTIGATE: list it under "Needs your call" with its source links'
+        return f'{where}: last checked {c}, {n} days ago, past the {a.max_stale_days}-day limit. FLAG: EDITORIAL REVIEW: list it under "Needs your call" with its source links'
     if n > days:
         return f'{where}: last checked {c}, more than {days} days ago. Open its source before you re-stamp it'
     return ''
@@ -203,7 +203,7 @@ for x in PPL:
     if not c: warn(f"people/{x['name']}: no 'checked' date")
     else:
         m = stale_msg(f"people/{x['name']}", c, min(a.people_stale_days, a.max_stale_days))
-        if m: warn(m + ('' if 'EDITOR' in m else '; confirm the role still holds'))
+        if m: warn(m + ('' if 'EDITORIAL REVIEW' in m else '; confirm the role still holds'))
 nids = {n['id'] for n in NET['nodes']}
 if len(nids) != len(NET['nodes']): err('network: duplicate node ids')
 for n in NET['nodes']:

@@ -46,12 +46,12 @@ Look back 24 hours (72 on Monday). In order:
 
 The site publishes daily, so its records have to be as current as the Read. After gathering:
 
-1. Run `python3 -I tools/check.py` and read three kinds of WARN line: `Re-check it before the event` (a meeting, hearing or deadline is within 3 days), `last checked ... more than N days ago`, and `EDITOR TO INVESTIGATE` (past the 30-day ceiling).
+1. Run `python3 -I tools/check.py` and read three kinds of WARN line: `Re-check it before the event` (a meeting, hearing or deadline is within 3 days), `last checked ... more than N days ago`, and `FLAG: EDITORIAL REVIEW` (past the 30-day ceiling).
 2. Take every "before the event" record first, then any stale project or case card that today's Read leans on. Open the record's own sources (the same limits apply: 5 Firecrawl calls a shift, never psc.state.wv.us, feed-only outlets stay feed-only).
 3. If the source still says what the record says, set that record's `checked` to today in `data/projects.json` or `data/docket.json`. **Change nothing else in those files.** A stamp means you opened the source today; never stamp a record you could not open.
 4. If the source now says something different, do not edit the record. List it under "Needs your call" with the record id, what changed, and the source link, and do not rest today's Read on the stale version.
 5. Never touch `data/companies.json`, `data/people.json` or a project's `status` here.
-6. Every `EDITOR TO INVESTIGATE` line that is still there when you finish goes under "Needs your call" as an ask to the editor: record id, date last checked, source links, and why the shift could not clear it. Group records that share a file and a date into one line with a count. Do not rest today's Read on any of them.
+6. Every `FLAG: EDITORIAL REVIEW` line that is still there when you finish goes under "Needs your call" as an ask to the editor: record id, date last checked, source links, and why the shift could not clear it. Group records that share a file and a date into one line with a count. Do not rest today's Read on any of them.
 
 In the pull request, add a section **Staleness:** records re-confirmed today (ids), records that changed (ids, under "Needs your call"), the three oldest still-stale records you did not reach, and the count of records past 30 days now waiting on the editor.
 
