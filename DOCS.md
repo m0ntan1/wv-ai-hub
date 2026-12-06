@@ -120,9 +120,9 @@ Each card on `/cases` is a collapsed `<details>` (open on a project's own page).
 - **Checked**: the `checked` field.
 - **Needs update**: computed in the reader's browser by `needsUpdate()` in `assets/js/lib.js`, shown only when a rule fires:
   - the `next.d` date has passed (a `YYYY-MM` date passes when that month ends): "Next step was due …; update pending."
-  - `checked` is more than 60 days old: "Not re-checked in N days."
+  - `checked` is more than 20 days old: "Not re-checked in N days." Project pages show the same line under Receipts (20 days; 180 for sites already operating).
   - `verify` is open: "One part not confirmed yet."
-  Decided cases (`stage: closed`) skip the first two. `tools/check.py` uses the same rules but warns the desk shift at 45 days (`--stale-days`), about two weeks before readers see it. Change the rules in both places.
+  Decided cases (`stage: closed`) skip the first two. `tools/check.py` uses the same rules but warns the runs at 10 days (`--stale-days`), ten days before readers see it. Sites already operating warn at 90 (`--quiet-stale-days`) and Money roster companies at 45 (`--company-stale-days`). It also warns when a dated event is `--event-window` days away (3) and the event's project, or an open case card tied to it, was last checked before that window: re-check before the meeting, not after. An event with no `project` stands for every project in its county. Change the rules in both places.
 
 ### `events.json`
 `{id, date, end?, start?, endt?, type, title, desc?, venue?, address?, virtual?, county, host?, how?, project?, sources[], flag?, approx?, tbd?, label?}`

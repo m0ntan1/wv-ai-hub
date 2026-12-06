@@ -102,10 +102,18 @@ export const STAGES = [
 export const BODIES = { courts: 'Courts', psc: 'PSC', dep: 'DEP', legislature: 'Legislature' };
 
 // ---------------------------------------------------------------- "needs update" rules for case cards
-// Readers see "Not re-checked" after 60 days; the desk shift's to-do list (tools/check.py) warns at 45,
-// so the Monday shift gets about two weeks to catch a card first. Keep these rules in step with
+// Readers see "Not re-checked" after 20 days; the runs' to-do list (tools/check.py) warns at 10,
+// so the daily and weekly runs get about ten days to catch a record first. Sites already operating
+// change slowly: 90 days in check.py, 180 for readers. Keep these rules in step with
 // check.py and DOCS.md ("Case cards: Updated, Checked, Needs update").
-export const READER_STALE_DAYS = 60;
+export const READER_STALE_DAYS = 20;
+export const READER_QUIET_STALE_DAYS = 180;
+/** "Not re-checked in N days." for a project page; empty while the record is current. */
+export function projectStale(p, today) {
+  if (!p.checked) return '';
+  const n = daysBetween(p.checked, today);
+  return n > (p.status === 'operating' ? READER_QUIET_STALE_DAYS : READER_STALE_DAYS) ? `Not re-checked in ${n} days.` : '';
+}
 /** True once a YYYY, YYYY-MM or YYYY-MM-DD date is fully in the past (a month passes when it ends). */
 export const datePassed = (d, today) => !!d && (d.length === 10 ? d < today : d.length === 7 ? d < today.slice(0, 7) : d.length === 4 ? d < today.slice(0, 4) : false);
 /** Calm, factual reasons a case card is due for an update; empty when it's current. */
