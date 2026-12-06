@@ -15,8 +15,12 @@ ROOT = pathlib.Path(__file__).resolve().parents[1]
 ap = argparse.ArgumentParser()
 ap.add_argument('--links', action='store_true', help='fetch every source URL and report failures')
 ap.add_argument('--today', default=datetime.date.today().isoformat())
-ap.add_argument('--stale-days', type=int, default=45, help='warn when a record was last checked longer ago than this')
-ap.add_argument('--people-stale-days', type=int, default=90, help='same, for People page entries (roles go stale after elections and job changes)')
+ap.add_argument('--stale-days', type=int, default=10, help='warn when an active project or an open case card was last checked longer ago than this (readers see it at twice this)')
+ap.add_argument('--event-window', type=int, default=3, help='days before a dated event in which its project and case cards must have been re-checked')
+ap.add_argument('--quiet-stale-days', type=int, default=30, help='same, for sites already operating (they change slowly, but nothing waits longer than 30 days)')
+ap.add_argument('--company-stale-days', type=int, default=30, help='same, for Money roster companies')
+ap.add_argument('--people-stale-days', type=int, default=30, help='same, for People page entries (roles go stale after elections and job changes)')
+ap.add_argument('--max-stale-days', type=int, default=30, help='the ceiling: a record of any kind not re-checked in this long is flagged for editorial review')
 a = ap.parse_args()
 TODAY = a.today
 errors, warnings = [], []
@@ -56,10 +60,19 @@ def sources_ok(lst, where, required=True):
     for s in lst:
         if not isinstance(s, dict) or not s.get('url', '').startswith(('https://', 'http://')) or not s.get('label'):
             err(f'{where}: bad source {s!r}')
-def stale(rec, where):
+def stale_msg(where, c, days):
+    """One line for a stale record. Past --max-stale-days the runs stop trying quietly and hand it to the editor."""
+    n = (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(c)).days
+    if n > a.max_stale_days:
+        return f'{where}: last checked {c}, {n} days ago, past the {a.max_stale_days}-day limit. FLAG: EDITORIAL REVIEW: list it under "Needs your call" with its source links'
+    if n > days:
+        return f'{where}: last checked {c}, more than {days} days ago. Open its source before you re-stamp it'
+    return ''
+def stale(rec, where, days=None):
+    days = min(a.stale_days if days is None else days, a.max_stale_days)
     c = rec.get('checked')
-    if c and (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(c)).days > a.stale_days:
-        warn(f'{where}: last checked {c}, more than {a.stale_days} days ago')
+    m = stale_msg(where, c, days) if c else ''
+    if m: warn(m)
 def ids_unique(lst, name):
     seen = set()
     for x in lst:
@@ -88,7 +101,7 @@ for p in P:
     if not hit: err(f'{w}: marker {p["lat"]},{p["lng"]} is outside West Virginia')
     elif not set(hit) & set(p['counties']): warn(f'{w}: marker falls in {hit[0]} County but counties = {p["counties"]}')
     sources_ok(p.get('sources'), w)
-    stale(p, w)
+    stale(p, w, a.quiet_stale_days if p.get('status') == 'operating' else None)
     if not p.get('history'): err(f'{w}: empty history (the map needs at least one dated status)')
     for h in p.get('history', []):
         is_date(h.get('d'), w + '/history')
@@ -121,7 +134,7 @@ for k in DK:
     if k.get('body') not in {'courts', 'psc', 'dep', 'legislature'}: err(f'{w}: unknown body {k.get("body")!r}')
     for pid in k.get('projects', []):
         if pid not in PIDS | EXTRA: err(f'{w}: unknown project {pid!r}')
-    # Same rules as needsUpdate() in assets/js/lib.js (readers see "Not re-checked" at 60 days; we warn at --stale-days).
+    # Same rules as needsUpdate() in assets/js/lib.js (readers see "Not re-checked" at 20 days; we warn at --stale-days, 10).
     # Decided cases don't need periodic re-checks.
     sources_ok(k.get('sources'), w)
     if k.get('stage') != 'closed': stale(k, w)
@@ -134,6 +147,25 @@ for k in DK:
 
 # ---------------------------------------------------------------- events + standing
 ids_unique(EV, 'events')
+# Before a meeting, hearing or deadline, the records readers will look up must be fresh:
+# anything tied to an event in the next --event-window days should have been re-checked inside that window.
+_today = datetime.date.fromisoformat(TODAY)
+_soon = {}
+for e in EV:
+    d = e.get('date') or ''
+    if len(d) == 10 and DATE.match(d):
+        n = (datetime.date.fromisoformat(d) - _today).days
+        # An event with no project (a county commission meeting) stands for every project in that county.
+        pids = [e['project']] if e.get('project') else [p['id'] for p in P if e.get('county') in p.get('counties', []) and p.get('status') != 'operating']
+        if 0 <= n <= a.event_window:
+            for pid in pids: _soon.setdefault(pid, []).append((d, e['id']))
+for pid, evs in sorted(_soon.items()):
+    d, eid = min(evs)
+    recs = [('projects/' + p['id'], p) for p in P if p['id'] == pid] + [('docket/' + k['id'], k) for k in DK if pid in k.get('projects', []) and k.get('stage') != 'closed']
+    for w, r in recs:
+        c = r.get('checked')
+        if c and (_today - datetime.date.fromisoformat(c)).days > a.event_window:
+            warn(f'{w}: event {eid} is on {d} and this record was last checked {c}. Re-check it before the event')
 for e in EV:
     w = f"events/{e.get('id')}"
     for f in ['id', 'type', 'title']:
@@ -169,8 +201,9 @@ for x in PPL:
     sources_ok(x.get('sources'), f"people/{x['name']}")
     c = x.get('checked')
     if not c: warn(f"people/{x['name']}: no 'checked' date")
-    elif (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(c)).days > a.people_stale_days:
-        warn(f"people/{x['name']}: last checked {c}, more than {a.people_stale_days} days ago; confirm the role still holds")
+    else:
+        m = stale_msg(f"people/{x['name']}", c, min(a.people_stale_days, a.max_stale_days))
+        if m: warn(m + ('' if 'EDITORIAL REVIEW' in m else '; confirm the role still holds'))
 nids = {n['id'] for n in NET['nodes']}
 if len(nids) != len(NET['nodes']): err('network: duplicate node ids')
 for n in NET['nodes']:
@@ -289,7 +322,7 @@ if CO:
         for kid in c.get('docket', []):
             if kid not in {k['id'] for k in DK}: err(f'{w}: unknown docket id {kid!r}')
         if '—' in json.dumps(c, ensure_ascii=False): err(f'{w}: em dash in site text')
-        stale(c, w)
+        stale(c, w, a.company_stale_days)
         if c.get('verify'): warn(f'{w}: ⚠ Verify still open: {c["verify"][:80]}')
     for s in CO.get('signals', []):
         if not s.get('source', {}).get('url', '').startswith('https://'): err(f"companies/signals/{s.get('id')}: needs a source URL")

@@ -23,6 +23,8 @@ python3 -I tools/suggest_content.py            # JSON; add --text for a quick lo
 
 It lists every suggestion whose window is open today (Eastern), with a stable `id` (`<event id>--<stage>`), the county page, the county calendar feed, the last episode (the newest CLEARED Rook's Read tagged to the county, or to one of its projects), the desk-log items since that episode (catch-up), and headlines since the event (after). The script only reads `data/`.
 
+**Before a meeting, the page has to be right.** Also run `python3 -I tools/check.py` and collect every WARN line ending `Re-check it before the event`. For each `catchup` or `reminder` card you write, add to its note the records that line names ("Page check due before this event: projects/google, docket/google-air"), so the editor sees it beside the post. You do not edit those records; Rook's morning shift re-checks and stamps them (rooks-read step 1b).
+
 Then list the desk's `suggestions` collection. **Skip any id that is already there**, whatever its status. A window stays open for several days so a missed morning is caught the next day; it must not make a second card.
 
 ## 2. Decide and draft (one card per new suggestion)
