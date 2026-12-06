@@ -22,7 +22,7 @@ The public site says what this process is (`/desk`). Keep the work matching that
    2. For each, `git fetch origin <its head branch>` and read its `data/reads.json` with `git show origin/<head>:data/reads.json`. The Reads to carry are the entries whose `id` is not in `origin/main`'s `data/reads.json`.
    3. If one of those entries already has **today's id**, stop and report that pull request's link. Today's Read is already drafted.
    4. Carry only entries whose `mercer.status` is `CLEARED`. Copy each whole, Mercer's fields untouched, into your branch's `data/reads.json` in date order, newest first. Bring its audio files too, whichever exist: `git checkout origin/<head> -- audio/rook/<id>.script.md audio/rook/<id>.mp3 audio/rook/<id>.voice.json`. Do not merge or rebase the other branch: it probably started from an older `main`, and its `reads.json` will conflict. A HOLD or CONDITIONAL entry stays on its own pull request; list it under "Needs your call".
-   5. Check what else that pull request changes: `git diff --stat origin/main...origin/<head>`. If it touches anything besides `data/reads.json` and `audio/rook/`, do not copy those files. List them under "Needs your call" so the editor can decide.
+   5. Check what else that pull request changes: `git diff --stat origin/main...origin/<head>`. If it touches anything besides `data/reads.json` and `audio/rook/`, do not copy those files (`checked`-only stamps from step 1b are redone fresh in your own run, never copied). List them under "Needs your call" so the editor can decide.
    6. Never close, edit, or merge the other pull request. Your pull request says `Replaces #<number>` for each one whose Reads you carried, and tells the editor to close it after merging yours (step 7).
    7. If you cannot list or fetch pull requests, start from `origin/main` anyway. Say so at the top of the pull request description, and put "Check for an open Rook's Read pull request before merging" under "Needs your call".
 5. Read `docs/update-plan.md` (verification rules) and `.claude/skills/makenomistakes/SKILL.md` (Mercer's audit). Follow both.
@@ -41,6 +41,19 @@ Look back 24 hours (72 on Monday). In order:
 - To confirm a fact, open the source: the article, the filing on sec.gov (send the `SEC_USER_AGENT` environment variable as the User-Agent if it is set), the court record, or the PSC docket listing **as linked from the site's data**. Use Firecrawl for pages that block plain fetching, at most 5 calls per shift. Never fetch or scrape psc.state.wv.us.
 - **Blocked sites:** if a site opts out of automated tools (rule 11 in `docs/update-plan.md`), don't work around it, with Firecrawl or anything else. Append a row to the data-access log at `/mnt/project-files/wvaihub/inbox/data-access-log.md` (`date | site/office | what we need | why blocked | outreach status | next step`, with outreach status `not started`) if you can reach it, and list the site under "Needs your call" either way.
 - **Feed-only outlets:** never open story pages from West Virginia Watch, WOWK, WTRF, WBOY, WSAZ, WDTV, WTAP, countryroads.substack.com or valleynorthrecord.substack.com, with Firecrawl or any other tool. Use their RSS item (headline, link, feed summary) only. Confirm the fact from another source, or list the story under "Needs your call" for the editor to open by hand (rule 11 in `docs/update-plan.md`).
+
+## 1b. Staleness pass (every shift)
+
+The site publishes daily, so its records have to be as current as the Read. After gathering:
+
+1. Run `python3 -I tools/check.py` and read three kinds of WARN line: `Re-check it before the event` (a meeting, hearing or deadline is within 3 days), `last checked ... more than N days ago`, and `FLAG: EDITORIAL REVIEW` (past the 30-day ceiling).
+2. Take every "before the event" record first, then any stale project or case card that today's Read leans on. Open the record's own sources (the same limits apply: 5 Firecrawl calls a shift, never psc.state.wv.us, feed-only outlets stay feed-only).
+3. If the source still says what the record says, set that record's `checked` to today in `data/projects.json` or `data/docket.json`. **Change nothing else in those files.** A stamp means you opened the source today; never stamp a record you could not open.
+4. If the source now says something different, do not edit the record. List it under "Needs your call" with the record id, what changed, and the source link, and do not rest today's Read on the stale version.
+5. Never touch `data/companies.json`, `data/people.json` or a project's `status` here.
+6. Every `FLAG: EDITORIAL REVIEW` line that is still there when you finish goes under "Needs your call" as an ask to the editor: record id, date last checked, source links, and why the shift could not clear it. Group records that share a file and a date into one line with a count. Do not rest today's Read on any of them.
+
+In the pull request, add a section **Staleness:** records re-confirmed today (ids), records that changed (ids, under "Needs your call"), the three oldest still-stale records you did not reach, and the count of records past 30 days now waiting on the editor.
 
 ## 2. Decide what the day is about
 
@@ -193,7 +206,7 @@ It voices each section on `eleven_v4` with its neighbors as context, transcribes
 
 ## 7. Open the pull request
 
-Commit `data/reads.json` and `audio/rook/<id>.*` (the script, and the MP3 and receipt if voiced) and push the branch. Never commit the source ledger, the saved source texts or the originality report: they stay private. Open a pull request titled `Rook's Read: <Day, Mon D>: <title>`, or update the open one as described in step 0.1. Never merge it. The body has:
+Commit `data/reads.json`, any `checked`-only stamps from step 1b (`data/projects.json`, `data/docket.json`) and `audio/rook/<id>.*` (the script, and the MP3 and receipt if voiced) and push the branch. Never commit the source ledger, the saved source texts or the originality report: they stay private. Open a pull request titled `Rook's Read: <Day, Mon D>: <title>`, or update the open one as described in step 0.1. Never merge it. The body has:
 
 0. If you carried Reads over in step 0.4, open with one line per pull request: `Replaces #<number>. Merging is the editor's approval; close #<number> after merging this.` and name the carried Reads by date and title. Then the Read from item 1 below.
 1. The Read as it will appear, with its numbered sources, and the word count.

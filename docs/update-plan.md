@@ -98,12 +98,12 @@ The checker's warnings are the shift's to-do list. Run it first:
 python3 -I tools/check.py
 ```
 
-1. **Pull and check.** Read every WARN line: a docket "next" date that has passed, a record not re-checked in 45+ days, an open ⚠ Verify, a "next posted" county meeting date that needs confirming.
+1. **Pull and check.** Read every WARN line: a docket "next" date that has passed, a record not re-checked in 10+ days (90 for operating sites, 45 for companies), a record tied to a meeting or hearing in the next 3 days that has not been re-checked since the window opened, an open ⚠ Verify, a "next posted" county meeting date that needs confirming.
 2. **PSC.** Work through new digests. Move docket cards (`stage`, `stamp`, `next`), add hearings and deadlines to `events.json`, and add one `desk.json` line per real development.
 3. **DEP and Legislature.** Add hearings and comment deadlines. Update permit cards.
 4. **Counties.** Open the agenda link for each of the 17 standing meetings. Update or clear `next`. Any data-center item becomes an event.
 5. **News sweep.** Run `python3 -I tools/fetch_news.py`, then read the new headlines on `/news`. Promote what matters into 3–5 desk items (with the story itself as the source), and add any off-topic URL or phrase to `block` in `data/news-sources.json`. Update `latest` on the projects that moved. Add timeline items, each with its own `src`.
-6. **Stamp what you re-checked.** Set `checked` to today on every record you confirmed against its source, and bump `meta.updated` Don't add an "updated" date: the site works out when a case card last changed from git history. Readers see "Not re-checked in N days" on a case card after 60 days, so clear the 45-day warnings first.
+6. **Stamp what you re-checked.** Set `checked` to today on every record you confirmed against its source, and bump `meta.updated` Don't add an "updated" date: the site works out when a case card last changed from git history. Readers see "Not re-checked in N days" on a case card or project page after 20 days, so clear the 10-day warnings first, oldest first, and the "before the event" warnings before anything else. **A stamp means you opened the source today.** Never set `checked` on a record whose source you did not open in this run; if you could not reach it (cap, block, time), leave the date alone and list the record under "Still stale" in the pull request with the reason. **30 days is the ceiling for every kind of record.** A checker line ending `FLAG: EDITORIAL REVIEW` means the record has gone past it: re-check it this run if you can, and if you cannot, put it under "Needs your call" with the record id, the date it was last checked, its source links and what blocked you, flagged for editorial review. Group them (one line per file is fine when many share a date) and never stamp one to make the line go away.
 7. **Check again** until it reports 0 errors.
 8. **Build the published files:**
    ```bash

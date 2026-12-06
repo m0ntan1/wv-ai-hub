@@ -1,9 +1,53 @@
 [
  {
+  "d": "2026-12-04",
+  "t": "PSC docket, MARL case: reply briefs, due Dec 4, come in from PSC Staff, NextEra, four county commissions (Monongalia, Preston, Hampshire, Mineral), WVEUG, and other parties; the Consumer Advocate Division files a letter instead. The decision is due by Mar 6, 2027.",
+  "project": "marl",
+  "src": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675537&NotType=WebDocket"
+ },
+ {
+  "d": "2026-12-03",
+  "t": "Bloomberg reports Nscale, the developer building Monarch for Anthropic, has pushed its IPO to 2027 and is weighing a first-quarter listing, with March the likeliest window.",
+  "project": "monarch",
+  "src": "https://finance.yahoo.com/news/nscale-pushes-planned-ipo-2027-152103362.html"
+ },
+ {
+  "d": "2026-12-03",
+  "t": "Boone County residents question Project Country Roads, the data center LM Core Energy Services plans at the former Hobet mine, at a community meeting in Danville. One asks what happens to property values, flooding, and health. MetroNews reports the project still needs its permits.",
+  "project": "country-roads",
+  "src": "https://wvmetronews.com/2026/12/04/boone-county-residents-ask-questions-at-hobet-data-center-community-meeting/"
+ },
+ {
+  "d": "2026-12-03",
+  "t": "President Trump signs Sen. Capito's Bipartisan American Affordability and Jobs Act, the federal permitting overhaul, into law, her office announces.",
+  "src": "https://www.capito.senate.gov/news/press-releases/president-trump-signs-capitos-bipartisan-american-affordability-and-jobs-act-into-law"
+ },
+ {
+  "d": "2026-12-02",
+  "t": "PSC docket: Mon Power and Potomac Edison file the supplemental information the Commission ordered behind their long-term resource plan (Case 25-0857-E-IRP).",
+  "project": "fortmartin",
+  "src": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675364&NotType=WebDocket"
+ },
+ {
+  "d": "2026-12-02",
+  "t": "The PSC says Appalachian Power and Wheeling Power finalized the bonds that finance $2.7 billion in utility assets (securitization). New rates took effect Dec 1: an average residential customer using 1,000 kWh pays $189.01 a month instead of $199.80, a 5.4 percent decrease.",
+  "src": "http://www.psc.state.wv.us/press/2026/Press_20261202094515.pdf"
+ },
+ {
+  "d": "2026-12-02",
+  "t": "Mountain State Spotlight reports Capito's permitting bill would require lawsuits within 150 days after a permit or environmental impact statement is made public, instead of roughly six years, and would strengthen federal authority over certain transmission lines.",
+  "src": "https://mountainstatespotlight.org/2026/12/02/capito-permitting-bill/"
+ },
+ {
   "d": "2026-12-01",
   "t": "Wheeling City Council approves its data center ordinance: closed-loop water, coordinated electric demand, and a special use permit only after a public hearing. It covers Silicon Foundation's Warwood project.",
   "project": "warwood",
   "src": "https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/"
+ },
+ {
+  "d": "2026-12-01",
+  "t": "The U.S. House passes the Bipartisan American Affordability and Jobs Act, Sen. Capito's federal permitting overhaul, 249 to 176, sending it to the president. The Senate passed it Nov 19.",
+  "src": "https://www.electric.coop/house-passage-of-permitting-reform-bill-marks-major-win-for-electric-co-ops"
  },
  {
   "d": "2026-11-30",
