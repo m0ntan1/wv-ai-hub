@@ -95,12 +95,12 @@ List cards whose status the editor changed since the last run:
 The Review desk hides done things by itself 24 hours after their timestamp, and its report blocks read report files from project files. This step keeps the PR queue true to GitHub. Full notes: project files `wvaihub/dashboard/desk-sync.md`.
 
 1. `gh api "repos/m0ntan1/wv-ai-hub/pulls?state=all&per_page=50&sort=updated&direction=desc"`.
-2. For each PR that is open, or merged or closed in the last 24 hours, `set` `queue/pr<N>` = `{num, title, url, state: "open"|"merged"|"closed", mergedAt, closedAt, agent, note, tags}`. Read the row first and keep its `note`, `tags` and `reviewedAt`. `agent`: `"rook"` for daily Read PRs, `"declan"` for desk shift and catch-up PRs, else `""`.
+2. For each PR that is open, or merged or closed in the last 24 hours, `set` `queue/pr<N>` = `{num, title, url, state: "open"|"merged"|"closed", mergedAt, closedAt, agent, note, tags}`. Read the row first and keep its `note`, `tags`, `reviewedAt` and `thread`. `agent`: `"rook"` for daily Read PRs, `"declan"` for desk shift and catch-up PRs, else `""`.
 3. Prune: delete `queue` rows merged or closed more than 7 days ago, `updates` with `done: true` and `doneAt` more than 7 days ago, and `suggestions` decided (`decidedAt`) or past `windowCloses` by more than 7 days. Leave `todos`, `clips` and `outreach_contacts` alone (never delete them).
 4. Outreach contacts: for each `outreach_contacts` row with no `syncedAt`, copy it into the "Contact log" table of project file `wvaihub/inbox/outreach/<source>.md` (first blank row, or append), move that source's status in `wvaihub/inbox/data-access-log.md` from `not started` to `reached out` (never backward), then set `syncedAt` = now. Never copy anything said off the record: write "off-record part not logged" instead and add an update row asking the editor to edit the desk entry. Details in `desk-sync.md` step 5.
 5. Merge `meta/desk` with `refreshedAt` = now (ISO). If GitHub or the desk can't be reached, say so in the Finish message; the desk header turns red after 24 hours on its own.
 
-Cards and update rows you write carry `agent: "declan"`.
+Cards and update rows you write carry `agent: "declan"` and `thread`: this run's own project thread id (`cmsg_...`), so the editor can open the thread from the card and comment. Also merge `meta/desk.threads.sugg` = that id.
 
 ## 6. Finish
 
