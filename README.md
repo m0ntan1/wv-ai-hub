@@ -25,6 +25,8 @@ The site reports the record. The one exception is the [About page](https://wvaih
 
 Knowing all that, judge the site by its sources. Every claim links to one, and anything we couldn't confirm is marked ⚠ Verify.
 
+**Reviewing the code or the facts?** Start with [CONTRIBUTING.md](CONTRIBUTING.md). Corrections and missing records go in an issue; tips go to the [private form](https://wvaihub.com/contact), never a public issue.
+
 **House rules** (in short; the full list is on the [About page](https://wvaihub.com/about#house-rules)): try to stay calm; facts first, opinion labelled; no accusations without an official finding; every side gets its strongest version; show the deal, not just the dispute; disclose our stake; your rights, your call; Educate, Disintermediate, Innovate, Build.
 
 ---
@@ -85,7 +87,7 @@ data/               The content: projects, docket, events, standing, people, net
 tools/              check.py, build_feeds.py, and the deploy scripts above; fetch_news.py and fetch_filings.py collect
 assets/scripts/     Image scripts for the share card, favicons, README banner and GitHub card
 docs/  research/    How the site is kept current; sourced dossier and verification logs
-.claude/skills/     The rooks-read and makenomistakes skills used by the scheduled desk
+.claude/skills/     The rooks-read, makenomistakes and content-suggestions skills used by the scheduled runs
 ```
 
 Images: `pip install Pillow`, then `python3 assets/scripts/generate_og.py` (share card), `generate_github_card.py` (this banner and the GitHub social preview), and `generate_favicons.py`.
@@ -121,6 +123,8 @@ The editor's workflows also run on **[Hermes Agent](https://hermes-agent.nousres
 ## License
 
 [MIT](LICENSE). The fonts in `assets/scripts/fonts/` (Instrument Serif, JetBrains Mono, DM Sans) stay under the SIL Open Font License 1.1.
+
+**About the data.** The facts in `data/` come from public records, and every entry links its source. Headlines and short summaries in `data/news.json` belong to the outlets that published them; they are here to point readers to the original reporting. The MIT license covers our code and our own writing, not those outlets' work. If you fork, keep the source links.
 
 ## Credits
 

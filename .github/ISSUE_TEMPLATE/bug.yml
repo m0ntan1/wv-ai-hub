@@ -1,0 +1,21 @@
+name: Bug or code review
+description: Something broken on the site, or a suggestion about the code, data format, accessibility, or forking.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: "Security problems go to [private reporting](https://github.com/m0ntan1/wv-ai-hub/security/advisories/new), not here."
+  - type: input
+    id: where
+    attributes:
+      label: Page or file
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens, and what you expected
+    validations:
+      required: true
+  - type: input
+    id: browser
+    attributes:
+      label: Browser and device (if it's a display bug)

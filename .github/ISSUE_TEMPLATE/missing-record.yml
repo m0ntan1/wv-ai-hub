@@ -1,0 +1,28 @@
+name: Missing record or source
+description: A project, hearing, filing, case, meeting, or news source we should add.
+title: "Add: "
+labels: ["missing-record"]
+body:
+  - type: markdown
+    attributes:
+      value: "**Issues are public.** Public records and published reporting only. For tips, use [wvaihub.com/contact](https://wvaihub.com/contact)."
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind
+      options: [Project, Hearing or meeting, Filing or court case, News source or feed, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What's missing
+      description: County, date, case number, or anything that helps us find it.
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Public link
+    validations:
+      required: true
