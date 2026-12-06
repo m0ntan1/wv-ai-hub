@@ -25,6 +25,8 @@ The site reports the record. The one exception is the [About page](https://wvaih
 
 Knowing all that, judge the site by its sources. Every claim links to one, and anything we couldn't confirm is marked ⚠ Verify.
 
+**Reviewing the code or the facts?** Start with [CONTRIBUTING.md](CONTRIBUTING.md). Corrections and missing records go in an issue; tips go to the [private form](https://wvaihub.com/contact), never a public issue.
+
 **House rules** (in short; the full list is on the [About page](https://wvaihub.com/about#house-rules)): try to stay calm; facts first, opinion labelled; no accusations without an official finding; every side gets its strongest version; show the deal, not just the dispute; disclose our stake; your rights, your call; Educate, Disintermediate, Innovate, Build.
 
 ---

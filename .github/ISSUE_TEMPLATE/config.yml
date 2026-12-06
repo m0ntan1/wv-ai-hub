@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Send a tip (private)
+    url: https://wvaihub.com/contact
+    about: Tips, documents, or anything that could identify you. Issues are public. This form is private, and name and email are optional.
+  - name: Report a security problem (private)
+    url: https://github.com/m0ntan1/wv-ai-hub/security/advisories/new
+    about: Leaked credentials, script injection, abusable workflows. Please don't post details in a public issue.
