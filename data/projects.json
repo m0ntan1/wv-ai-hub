@@ -1699,6 +1699,18 @@
     "src": "https://www.wvgazettemail.com/news/politics/wv-one-stop-shop-permitting-program-sparks-concern-about-potential-rubber-stamping/article_4a3844f6-11cb-4793-9f64-d339549bed8e.html"
    },
    {
+    "d": "2026-11-30",
+    "t": "The governor's new water-projects dashboard lists a $5.45 million Boone County PSD waterline to Rock Creek Development Park, \"located on the former Hobet surface mine,\" in planning (2023W-2491). It does not say who the service is for.",
+    "kind": "government",
+    "src": "https://experience.arcgis.com/experience/578a8968bd514b3cb73e0bb086940b79"
+   },
+   {
+    "d": "2026-12-02",
+    "t": "A new Boone County PSD application to the state Infrastructure and Jobs Development Council, for a package wastewater plant at the Rock Creek industrial park (2026E-2853), is listed on the council's Dec. 2 agenda. The agenda does not say who it would serve.",
+    "kind": "government",
+    "src": "https://www.wvinfrastructure.com/agenda/12.02.2026%20Council%20Meeting%20Agenda.pdf"
+   },
+   {
     "d": "2026-12-03",
     "t": "Residents question the project at a community meeting in Danville; one asks about property values, flooding, and health. MetroNews reports the project is still in planning and needs its permits.",
     "kind": "community",
@@ -1721,6 +1733,12 @@
     "kind": "community",
     "next": true,
     "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-certified-boone-county-data-center-campus-project-without-public-announcement/article_71b7db6a-652f-44fb-a6ba-b3cd7f17babf.html"
+   },
+   {
+    "t": "IJDC council, Jan. 6: whether Boone County PSD's Rock Creek park wastewater application (2026E-2853) moves forward.",
+    "kind": "government",
+    "next": true,
+    "src": "https://www.wvinfrastructure.com/agenda/12.02.2026%20Council%20Meeting%20Agenda.pdf"
    }
   ],
   "redactions": [
