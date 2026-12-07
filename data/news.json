@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:20:53Z",
+ "updated": "2026-12-07T13:45:08Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -28,6 +28,47 @@
  ],
  "items": [
   {
+   "id": "ytdwb2jdai1ys1diz1r4zepnyudhemfsvju5ynfusi1wshpnovhfmfrmrte0",
+   "d": "2026-12-07T11:29:00Z",
+   "title": "Mason County Commission considers calls for greater oversight of data center development",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxQajBjRmZGY0pvMzAyQ005ZzdPYXBtQ2t0VnJ2UHk1MUFwZjFIYjhjdVJfZHdPZWJMSGZHd0FPNWxNXzVWWnE2dWw3Q2tNLUtkQXEzOWo0R3pCazZMTkpobnFHendwZTA1UDQ3bGIzSGVoa1U5T0hnRDF4M1dYME1OT29hVVdlbFBIWmdPdzFvM21ZX1VrWUc0Ymx6cTZhUW1ZX1dMVW1MNk4tdzN5dTM2LUdnc3ctZU9nX0VPUFkzMWRXejBLaFI3dVdwdWx1MU5tUjR3c1lHYTdwb2JDai1yS1diZ1R4ZEpnYUdhemFSVjU5YnFuSi1wSHpNOVhFMFRMRTE0?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-07T13:45:08Z",
+   "story": "ytdwb2jdai1ys1diz1r4zepnyudhemfsvju5ynfusi1wshpnovhfmfrmrte0"
+  },
+  {
+   "id": "-taxes-organizers-say-about-google-donation-to-west-virginia",
+   "d": "2026-12-07T11:00:42Z",
+   "title": "‘Charity in lieu of taxes,’ organizers say about Google donation to West Virginia",
+   "url": "https://westvirginiawatch.com/2026/12/07/charity-in-lieu-of-taxes-organizers-say-about-google-donation-to-west-virginia/",
+   "source": "West Virginia Watch",
+   "by": "Henry Culvyhouse",
+   "summary": "Organizers fighting a data center coming to Buffalo, West Virginia, are calling a recent announcement to weatherize 100 homes in the area “charity in lieu of taxes.”",
+   "projects": [
+    "google"
+   ],
+   "via": "wvwatch",
+   "seen": "2026-12-07T13:45:08Z",
+   "story": "-taxes-organizers-say-about-google-donation-to-west-virginia"
+  },
+  {
+   "id": "ology-ai-articles-nscale-dead-one-way-another-053230702-html",
+   "d": "2026-12-06T21:32:00Z",
+   "title": "Nscale Is “Dead One Way or Another,” Warns Ed Zitron. Anthropic Is Counting on Its West Virginia Campus",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nscale-dead-one-way-another-053230702.html",
+   "source": "Yahoo Finance",
+   "summary": "Key TakeawaysNscale pushed its IPO to next year, and Ed Zitron says it can’t raise the roughly $30 billion it needs to build 2GW in time. Anthropic’s growth depends on builders like Nscale and ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-07T13:45:08Z",
+   "story": "ology-ai-articles-nscale-dead-one-way-another-053230702-html"
+  },
+  {
    "id": "ng-after-2-7-billion-securitization-agreement-on-wall-street",
    "d": "2026-12-06T18:02:20Z",
    "title": "Appalachian Power bills decreasing after $2.7 billion securitization agreement on Wall Street",
@@ -40,6 +81,20 @@
    "via": "metronews",
    "seen": "2026-12-07T00:20:53Z",
    "story": "ng-after-2-7-billion-securitization-agreement-on-wall-street"
+  },
+  {
+   "id": "news-business-nscale-postpones-ipo-to-q1-2027-2026-12",
+   "d": "2026-12-06T16:00:00Z",
+   "title": "Nscale postpones IPO to Q1 2027",
+   "url": "https://www.electronicsweekly.com/news/business/nscale-postpones-ipo-to-q1-2027-2026-12/",
+   "source": "Electronics Weekly",
+   "summary": "The planned IPO of Nscale, the London neo-cloud with Nick Clegg on the board, has been pushed back to March 2027, reports Bloomberg. Nscale had hoped for a valuation of $30 billion+ on the NYSE but ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-07T13:45:08Z",
+   "story": "news-business-nscale-postpones-ipo-to-q1-2027-2026-12"
   },
   {
    "id": "o-additional-public-input-hearings-on-marl-project-scheduled",
@@ -197,7 +252,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-12-04T14:59:34Z",
-   "story": "news-nscale-pushes-planned-ipo-2027-152103362-html"
+   "story": "news-business-nscale-postpones-ipo-to-q1-2027-2026-12"
   },
   {
    "id": "2026-12-03-695627",
