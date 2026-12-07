@@ -108,7 +108,9 @@ All dates are `YYYY-MM-DD`, or `YYYY-MM` / `YYYY` when only the month or year is
 | `sources[]`, `checked`, `verify?` | Sources for the facts, the date they were last confirmed, and an optional project-level flag |
 
 ### `docket.json`
-`{id, body, title, where, case, status, stage, stamp, tone, summary, projects[], counties[], next?, sources[], verify?, checked}`
+`{id, body, title, where, case, pscCaseId?, status, stage, stamp, tone, summary, projects[], counties[], next?, sources[], verify?, checked}`
+
+- `pscCaseId` (PSC cases only): the PSC's own numeric case id, the `CaseID=` in its case-page address. When set, the card and the project page's "Case numbers" box link to the PSC case page and its full activity list (every filing).
 - `body`: `courts` · `psc` · `dep` · `legislature`
 - `stage`: `prefiling` · `open` · `briefing` · `awaiting` · `closed`
 - `stamp` is the short rubber-stamp text; `tone` picks its color (`alarm`, `cyan`, `legal`, `signal`, `ok`, `grid`, `dim`)
