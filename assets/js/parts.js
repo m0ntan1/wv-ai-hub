@@ -105,6 +105,12 @@ function docketAge(k) {
   return `<div class="dk-age">${esc(bits)}${why.length ? `<span class="dk-need">Needs update: ${esc(why.join(' '))}</span>` : ''}</div>`;
 }
 /** A case card. Closed by default (click the heading to read it); `open` starts it expanded. */
+// PSC docket links for a case card that carries `pscCaseId` (the PSC's own case id): the case page and its full Activity List.
+export function pscLinks(k) {
+  if (k.body !== 'psc' || !k.pscCaseId) return '';
+  const base = 'https://www.psc.state.wv.us/scripts/WebDocket/';
+  return `<p class="dk-psc"><a href="${base}viewCaseForWebViewForm.cfm?CaseID=${encodeURIComponent(k.pscCaseId)}" target="_blank" rel="noopener">PSC case page ↗</a> · <a href="${base}tblCaseActivitiesList.cfm?CaseID=${encodeURIComponent(k.pscCaseId)}" target="_blank" rel="noopener">Every filing (PSC activity list) ↗</a></p>`;
+}
 export function docketCard(k, { compact, open } = {}) {
   const tone = k.tone || 'dim';
   const nextTxt = k.next ? `NEXT · ${esc(k.next.t)}${k.next.d ? ' · ' + esc(fmtDate(k.next.d)) + (k.next.d.length === 10 && k.next.d >= D.today ? ' (' + plural(D.daysTo(k.next.d), 'day') + ')' : '') : ' · date TBD'}` : '';
@@ -126,6 +132,7 @@ export function docketCard(k, { compact, open } = {}) {
       ${docketAge(k)}
     </summary>
     <div class="sum">${k.summary} ${vfy(k.verify)}</div>
+    ${pscLinks(k)}
     ${rel}
     ${srcLinks(k.sources)}
   </details>`;

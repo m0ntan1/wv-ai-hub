@@ -1,7 +1,7 @@
 import { D } from '../data.js';
-import { projectStale, esc, fmtDate, STATUS, stamp, vfy, srcLink, srcLinks, rx, countyHref, plural, icsDownload, hostOf } from '../lib.js';
+import { projectStale, BODIES, esc, fmtDate, STATUS, stamp, vfy, srcLink, srcLinks, rx, countyHref, plural, icsDownload, hostOf } from '../lib.js';
 import { mountMap } from '../map.js';
-import { docketCard, eventRow, standingCard, wireIcs, statusStamp, followBox } from '../parts.js';
+import { docketCard, pscLinks, eventRow, standingCard, wireIcs, statusStamp, followBox } from '../parts.js';
 import { stories, storyHTML } from './news.js';
 import { projectMoney } from './money.js';
 
@@ -93,6 +93,7 @@ export function project(main, id) {
           ${standing[0] ? `<p style="margin-top:8px"><b>${esc(standing[0].body)}:</b> ${esc(standing[0].rule)}. ${esc(standing[0].where)}.</p>` : ''}
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">${upcoming[0] && upcoming[0].date && !upcoming[0].approx ? `<button type="button" class="btn pri" data-ics="${esc(upcoming[0].id)}">+ Add to calendar</button>` : ''}${p.counties.map(c => `<a class="btn" href="${countyHref(c)}">⎙ ${esc(c)} sheet</a>`).join('')}</div>
         </div>
+        ${docket.length ? `<div class="side-box"><h4>Case numbers</h4>${docket.map(k => `<p style="margin-top:6px"><a href="#dk-${esc(k.id)}" class="mono" style="font-size:12.5px">${esc(BODIES[k.body])} · ${esc((k.case || k.where || '').replace(/^Case /, ''))}</a>${k.stage === 'closed' ? ' <span class="dim" style="font-size:12px">(decided)</span>' : ''}<br><span style="font-size:13px">${esc(k.title)}</span></p>${pscLinks(k)}`).join('')}</div>` : ''}
         ${followBox('projects', p.id, p.short || p.name)}
         <div class="side-box"><h4>Where</h4><div id="locator"></div><p style="font-size:12.5px;margin-top:6px">${esc(p.place)}. Marker is approximate.</p></div>
         ${(p.redactions || []).map(r => `<div class="np-note"><b>Not public: ${esc(r.label)}</b>${esc(r.why)} ${srcLink({ label: 'source', url: r.src })}</div>`).join('')}
