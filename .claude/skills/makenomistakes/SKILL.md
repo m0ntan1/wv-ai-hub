@@ -42,6 +42,7 @@ Work built from other people's reporting carries one more load-bearing claim: th
 - Every quote is short, exact, and attributed where the reader or listener meets it: on the page, and aloud in any audio.
 - A source you could compare only in part (a feed summary, a paywall, a site that bars automated tools) is **UNVERIFIABLE** for originality. Say which, and what was missing.
 - Keep a record of what was compared (which source, how it was accessed, and the check's result), not copies of the sources themselves.
+- **Public audit text names methods, not tools** (editor, Dec 7, 2026). Anything that lands on the site (a Read's audit footer and notes, a ⚠ Verify reason, a source label) says "opened directly", "from a saved copy", "feed item" or "email notice". Never a tool, proxy or vendor name: those go in the private ledger.
 
 For Rook's Read this step is `tools/originality_check.py` plus a read-through; see `.claude/skills/rooks-read/SKILL.md`, step 4.
 
