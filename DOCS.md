@@ -39,6 +39,7 @@ tools/voice_read.py        Voices a cleared Rook's Read from its spoken script w
 tools/originality_check.py Mercer's originality pass on a Read: copied phrasing vs. source texts, quote limits, and quotes named aloud in the spoken script. Source texts and its report stay out of the repo (private ledger).
 tools/suggest_content.py   Lists content suggestions due today (10, 3-5 and 1 day before an event, up to 7 after) for the daily suggestions task. Reads data/ only.
 tools/water_watch.py      Desk shift: diffs the governor's water and wastewater projects dashboard (public ArcGIS layer) week to week into private project files.
+tools/ijdc_agenda.py      Desk shift: saves each monthly IJDC council agenda (only the current one is posted) and pulls applications and binding-commitment votes.
 audio/rook/                Per Read: <id>.script.md (spoken script + fidelity table), <id>.mp3 (the audio), <id>.voice.json (voicing receipt).
 tools/migrate/             One-time migration from the old single-file site (kept as a receipt).
 research/                  Sourced dossier, calendar receipts, PSC watchlist, verification log and scripts.
