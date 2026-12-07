@@ -491,26 +491,6 @@
   ]
  },
  {
-  "id": "pa-puc-marl-dec16",
-  "date": "2026-12-16",
-  "start": "13:00",
-  "type": "hearing",
-  "title": "Pennsylvania PUC: two virtual public input hearings on the MARL line",
-  "desc": "Pennsylvania's Public Utility Commission holds two added public input hearings on NextEra's MARL line, at 1 p.m. and 6 p.m., both on Microsoft Teams. They concern the Pennsylvania part of the line, not the West Virginia PSC case (26-0075-E-CN).",
-  "county": "Statewide",
-  "host": "Pennsylvania Public Utility Commission",
-  "virtual": "Microsoft Teams (meeting details in the Dominion Post report)",
-  "how": "Anyone can watch without registering. To testify, preregistration with the PUC is encouraged but not required (by 10 a.m. Dec 16); written exhibits are due Dec 14. Contact details are in the Dominion Post report.",
-  "project": "marl",
-  "sources": [
-   {
-    "label": "Dominion Post, Dec 5, 2026",
-    "url": "https://www.dominionpost.com/2026/12/05/two-additional-public-input-hearings-on-marl-project-scheduled/"
-   }
-  ],
-  "flag": "From one news report; we have not found the Pennsylvania PUC's own notice or its docket number."
- },
- {
   "id": "frr-staff",
   "date": "2026-12-29",
   "label": "~Dec 29",

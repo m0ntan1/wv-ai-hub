@@ -28,7 +28,7 @@ END:STANDARD
 END:VTIMEZONE
 BEGIN:VEVENT
 UID:election@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261103T063000
 DTEND;TZID=America/New_York:20261103T193000
 SUMMARY:General Election Day
@@ -43,7 +43,7 @@ URL:https://wvmetronews.com/2026/10/30/data-centers-transmission-lines-hig
 END:VEVENT
 BEGIN:VEVENT
 UID:vl-fisher@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261104T160000
 DTEND;TZID=America/New_York:20261104T190000
 SUMMARY:Valley Link open house: Fisher
@@ -63,7 +63,7 @@ URL:https://vltransmission.com/valley-north/
 END:VEVENT
 BEGIN:VEVENT
 UID:vl-hambleton@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261104T170000
 DTEND;TZID=America/New_York:20261104T200000
 SUMMARY:Valley Link open house: Hambleton
@@ -82,7 +82,7 @@ URL:https://vltransmission.com/valley-north/
 END:VEVENT
 BEGIN:VEVENT
 UID:vl-sissonville@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261105T170000
 DTEND;TZID=America/New_York:20261105T200000
 SUMMARY:Valley Link open house: Sissonville
@@ -101,7 +101,7 @@ URL:https://vltransmission.com/valley-north/
 END:VEVENT
 BEGIN:VEVENT
 UID:interims-nov@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261109
 DTEND;VALUE=DATE:20261112
 SUMMARY:Legislative interim meetings
@@ -116,7 +116,7 @@ URL:https://www.wvlegislature.gov/committees/interims/interims.cfm
 END:VEVENT
 BEGIN:VEVENT
 UID:rmr-150csr41@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261110T120000
 DTEND;TZID=America/New_York:20261110T170000
 SUMMARY:Rule-Making Review Committee: the PSC's HB 2014 capacity rule
@@ -137,7 +137,7 @@ URL:https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.c
 END:VEVENT
 BEGIN:VEVENT
 UID:vl-buckhannon@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261112T160000
 DTEND;TZID=America/New_York:20261112T190000
 SUMMARY:Valley Link open house: Buckhannon
@@ -156,7 +156,7 @@ URL:https://vltransmission.com/valley-north/
 END:VEVENT
 BEGIN:VEVENT
 UID:vl-spencer@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261117T160000
 DTEND;TZID=America/New_York:20261117T190000
 SUMMARY:Valley Link open house: Spencer
@@ -174,7 +174,7 @@ URL:https://vltransmission.com/valley-north/
 END:VEVENT
 BEGIN:VEVENT
 UID:vl-capon@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261117T160000
 DTEND;TZID=America/New_York:20261117T190000
 SUMMARY:Valley Link open house: Capon Bridge
@@ -193,7 +193,7 @@ URL:https://vltransmission.com/valley-north/
 END:VEVENT
 BEGIN:VEVENT
 UID:tu-smallbiz@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261117T170000
 DTEND;TZID=America/New_York:20261117T190000
 SUMMARY:Tucker United small business meeting
@@ -206,7 +206,7 @@ URL:https://www.tuckerunited.com/about-7
 END:VEVENT
 BEGIN:VEVENT
 UID:vl-roanoke@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261118T160000
 DTEND;TZID=America/New_York:20261118T190000
 SUMMARY:Valley Link open house: Roanoke
@@ -225,7 +225,7 @@ URL:https://vltransmission.com/valley-north/
 END:VEVENT
 BEGIN:VEVENT
 UID:vl-ranson@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261118T160000
 DTEND;TZID=America/New_York:20261118T190000
 SUMMARY:Valley Link open house: Ranson
@@ -243,7 +243,7 @@ URL:https://vltransmission.com/valley-north/
 END:VEVENT
 BEGIN:VEVENT
 UID:vl-glenville@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261119T160000
 DTEND;TZID=America/New_York:20261119T190000
 SUMMARY:Valley Link open house: Glenville
@@ -262,7 +262,7 @@ URL:https://vltransmission.com/valley-north/
 END:VEVENT
 BEGIN:VEVENT
 UID:marl-briefs@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:MARL initial briefs and proposed orders due
@@ -280,7 +280,7 @@ URL:https://valleynorthrecord.substack.com/p/regional-osint-db7
 END:VEVENT
 BEGIN:VEVENT
 UID:irp-data@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Mon Power IRP data due
@@ -298,7 +298,7 @@ URL:https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseAct
 END:VEVENT
 BEGIN:VEVENT
 UID:boone-town-hall-dec3@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261203T180000
 DTEND;TZID=America/New_York:20261203T200000
 SUMMARY:Community town hall on data center development (Danville)
@@ -326,7 +326,7 @@ URL:https://www.facebook.com/events/danville-community-center-city-hall/co
 END:VEVENT
 BEGIN:VEVENT
 UID:marl-reply@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261204
 DTEND;VALUE=DATE:20261205
 SUMMARY:MARL reply briefs due
@@ -342,7 +342,7 @@ URL:https://valleynorthrecord.substack.com/p/regional-osint-db7
 END:VEVENT
 BEGIN:VEVENT
 UID:interims-dec@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261209
 SUMMARY:Legislative interim meetings
@@ -356,7 +356,7 @@ URL:https://www.wvlegislature.gov/committees/interims/interims.cfm
 END:VEVENT
 BEGIN:VEVENT
 UID:leg-judiciary-permitting-dec7@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261207T090000
 DTEND;TZID=America/New_York:20261207T110000
 SUMMARY:Interim Judiciary: one-stop permitting portal update
@@ -373,7 +373,7 @@ URL:https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.c
 END:VEVENT
 BEGIN:VEVENT
 UID:leg-energy-dec8@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261208T140000
 DTEND;TZID=America/New_York:20261208T160000
 SUMMARY:Interim Energy and Public Works: power affordability
@@ -391,7 +391,7 @@ URL:https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.c
 END:VEVENT
 BEGIN:VEVENT
 UID:mineral-marl-dec9@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261209T083000
 DTEND;TZID=America/New_York:20261209T103000
 SUMMARY:Mineral County Commission: MARL line update on the agenda
@@ -406,30 +406,8 @@ URL:https://www.mineralwv.gov/wp-content/uploads/2026/12/Agenda-12-09-2026
  .pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:pa-puc-marl-dec16@wvaihub.com
-DTSTAMP:20261207T105311Z
-DTSTART;TZID=America/New_York:20261216T130000
-DTEND;TZID=America/New_York:20261216T150000
-SUMMARY:Pennsylvania PUC: two virtual public input hearings on the MARL li
- ne
-LOCATION:Microsoft Teams (meeting details in the Dominion Post report)
-DESCRIPTION:Pennsylvania's Public Utility Commission holds two added publi
- c input hearings on NextEra's MARL line\, at 1 p.m. and 6 p.m.\, both on 
- Microsoft Teams. They concern the Pennsylvania part of the line\, not the
-  West Virginia PSC case (26-0075-E-CN).\nHow to take part: Anyone can wat
- ch without registering. To testify\, preregistration with the PUC is enco
- uraged but not required (by 10 a.m. Dec 16)\; written exhibits are due De
- c 14. Contact details are in the Dominion Post report.\nNote: From one ne
- ws report\; we have not found the Pennsylvania PUC's own notice or its do
- cket number.\nDominion Post\, Dec 5\, 2026: https://www.dominionpost.com/
- 2026/12/05/two-additional-public-input-hearings-on-marl-project-scheduled
- /\nVia WV AI Hub: https://wvaihub.com/calendar?e=pa-puc-marl-dec16
-URL:https://www.dominionpost.com/2026/12/05/two-additional-public-input-he
- arings-on-marl-project-scheduled/
-END:VEVENT
-BEGIN:VEVENT
 UID:session-open@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20270113T120000
 DTEND;TZID=America/New_York:20270113T140000
 SUMMARY:2027 Regular Session convenes
@@ -444,7 +422,7 @@ URL:https://home.wvlegislature.gov/
 END:VEVENT
 BEGIN:VEVENT
 UID:affordable-rally@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20270126T100000
 DTEND;TZID=America/New_York:20270126T120000
 SUMMARY:WV Rally for Affordable Energy
@@ -459,7 +437,7 @@ URL:https://valleynorthrecord.substack.com/p/regional-osint-db7
 END:VEVENT
 BEGIN:VEVENT
 UID:marl-decision@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
 SUMMARY:MARL decision due
@@ -473,7 +451,7 @@ URL:https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseAct
 END:VEVENT
 BEGIN:VEVENT
 UID:session-end@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270314
 SUMMARY:2027 Regular Session ends (Day 60)
@@ -484,7 +462,7 @@ URL:https://www.multistate.us/resources/2027-legislative-session-dates
 END:VEVENT
 BEGIN:VEVENT
 UID:fm-deadline@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
 SUMMARY:Fort Martin: PSC deadline in the reopened case
@@ -504,7 +482,7 @@ URL:https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.c
 END:VEVENT
 BEGIN:VEVENT
 UID:mp-rate2@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20270601
 DTEND;VALUE=DATE:20270602
 SUMMARY:Mon Power rate increase\, step 2
@@ -520,7 +498,7 @@ URL:https://wvlegals.com/public-service-commission-of-west-virginia-charle
 END:VEVENT
 BEGIN:VEVENT
 UID:p-stopvl@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261102T140000
 DTEND;TZID=America/New_York:20261102T180000
 SUMMARY:Stop Valley Link peaceful protest
@@ -532,7 +510,7 @@ URL:https://valleynorthrecord.substack.com/p/regional-osint-db7
 END:VEVENT
 BEGIN:VEVENT
 UID:p-marl-hearing@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261103
 SUMMARY:MARL evidentiary hearing
@@ -547,7 +525,7 @@ URL:https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseAct
 END:VEVENT
 BEGIN:VEVENT
 UID:p-monarch-deadline@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261113
 DTEND;VALUE=DATE:20261114
 SUMMARY:Monarch air permit: written comments due before 5 p.m.
@@ -565,7 +543,7 @@ URL:https://dep.wv.gov/news/Pages/Public-Comment-Period-and-Public-Partici
 END:VEVENT
 BEGIN:VEVENT
 UID:p-monarch-virtual@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:DEP virtual hearing: Monarch air permit R14-0042
@@ -580,7 +558,7 @@ URL:https://www.wvgazettemail.com/news/energy_and_environment/health-conce
 END:VEVENT
 BEGIN:VEVENT
 UID:p-digigov@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261029
 DTEND;VALUE=DATE:20261030
 SUMMARY:WV Digital Government Summit
@@ -593,7 +571,7 @@ URL:https://events.govtech.com/West-Virginia-Digital-Government-Summit
 END:VEVENT
 BEGIN:VEVENT
 UID:p-monarch-water@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261026T170000
 DTEND;TZID=America/New_York:20261026T200000
 SUMMARY:DEP water-permit workshop and hearing: Monarch
@@ -607,7 +585,7 @@ URL:https://wchstv.com/news/local/public-hearing-input-used-in-massive-dat
 END:VEVENT
 BEGIN:VEVENT
 UID:p-monroe@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261026
 DTEND;VALUE=DATE:20261027
 SUMMARY:Monroe County data center protest
@@ -622,7 +600,7 @@ URL:https://www.wvtf.org/news/2026-10-26/residents-gather-in-giles-to-prot
 END:VEVENT
 BEGIN:VEVENT
 UID:p-monarch-air@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:DEP air-permit workshop: Monarch
@@ -639,7 +617,7 @@ URL:https://www.wvgazettemail.com/news/energy_and_environment/health-conce
 END:VEVENT
 BEGIN:VEVENT
 UID:p-tu-townhall@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261019T180000
 DTEND;TZID=America/New_York:20261019T200000
 SUMMARY:Tucker United town hall on Ridgeline
@@ -650,7 +628,7 @@ URL:https://www.tuckerunited.com/about-7
 END:VEVENT
 BEGIN:VEVENT
 UID:p-capitol-protest@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20260914
 DTEND;VALUE=DATE:20260915
 SUMMARY:Data center protest at the State Capitol
@@ -663,7 +641,7 @@ URL:https://mountainstatespotlight.org/2026/10/28/data-center-opposition/
 END:VEVENT
 BEGIN:VEVENT
 UID:p-wvdcap@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20260908
 DTEND;VALUE=DATE:20260909
 SUMMARY:WV Data Center Accountability Project launches
@@ -676,7 +654,7 @@ URL:https://wvcag.org/?p=16377
 END:VEVENT
 BEGIN:VEVENT
 UID:p-marl-order@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260905
 SUMMARY:PSC refuses to pause or dismiss MARL
@@ -690,7 +668,7 @@ URL:https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseAct
 END:VEVENT
 BEGIN:VEVENT
 UID:p-greenbrier@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20260903
 DTEND;VALUE=DATE:20260904
 SUMMARY:Monarch and Tamarack certified at The Greenbrier
@@ -707,7 +685,7 @@ URL:https://www.herald-dispatch.com/business/morrisey-hails-state-certific
 END:VEVENT
 BEGIN:VEVENT
 UID:p-ica@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20260826
 DTEND;VALUE=DATE:20260827
 SUMMARY:ICA dismisses Ridgeline air-permit appeals
@@ -720,7 +698,7 @@ URL:https://www.wtap.com/2026/08/26/state-appeals-court-dismisses-environm
 END:VEVENT
 BEGIN:VEVENT
 UID:p-putnam-res@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20260825T170000
 DTEND;TZID=America/New_York:20260825T190000
 SUMMARY:Putnam United resolution at the County Commission
@@ -736,7 +714,7 @@ URL:https://www.wvgazettemail.com/news/energy_and_environment/monarch-goog
 END:VEVENT
 BEGIN:VEVENT
 UID:p-naacp@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20260814
 DTEND;VALUE=DATE:20260816
 SUMMARY:WV NAACP convention calls for a moratorium
@@ -751,7 +729,7 @@ URL:https://blackbygod.org/articles/news/wv-naacp-demands-moratorium-on-da
 END:VEVENT
 BEGIN:VEVENT
 UID:p-govplan@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20260811
 DTEND;VALUE=DATE:20260812
 SUMMARY:Governor unveils the Responsible Data Center Development Plan
@@ -763,7 +741,7 @@ URL:https://www.wdtv.com/2026/08/11/west-virginia-unveils-20-year-responsi
 END:VEVENT
 BEGIN:VEVENT
 UID:p-fm-hearing@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20260715T173000
 DTEND;TZID=America/New_York:20260715T193000
 SUMMARY:Fort Martin public comment hearing (virtual and in person)
@@ -778,7 +756,7 @@ URL:https://www.wdtv.com/2026/05/15/public-hearing-set-monpowers-proposed-
 END:VEVENT
 BEGIN:VEVENT
 UID:p-psc-rule-hearing@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20260928T093000
 DTEND;TZID=America/New_York:20260928T120000
 SUMMARY:PSC public hearing on HB 2014 generating-capacity rules
@@ -794,7 +772,7 @@ URL:https://www.wdtv.com/2026/08/20/state-psc-schedules-public-hearing-pow
 END:VEVENT
 BEGIN:VEVENT
 UID:p-canaan@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20260614
 DTEND;VALUE=DATE:20260617
 SUMMARY:Interims at Canaan Valley\, with Tucker United picnic and Davis pa
@@ -810,7 +788,7 @@ URL:https://www.wvhighlands.org/?p=15053
 END:VEVENT
 BEGIN:VEVENT
 UID:p-monarch-sw@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20260615T180000
 DTEND;TZID=America/New_York:20260615T200000
 SUMMARY:DEP hearing: Monarch pipeline stormwater permit (WVR312628)
@@ -826,7 +804,7 @@ URL:https://www.wvgazettemail.com/news/energy_and_environment/new-permits-
 END:VEVENT
 BEGIN:VEVENT
 UID:wheeling-datacenter-vote@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;VALUE=DATE:20261201
 DTEND;VALUE=DATE:20261202
 SUMMARY:Wheeling City Council approves data center ordinance
@@ -844,7 +822,7 @@ URL:https://www.wtrf.com/top-stories/wheeling-city-council-reads-first-ord
 END:VEVENT
 BEGIN:VEVENT
 UID:apco-manilla-open-house@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261209T170000
 DTEND;TZID=America/New_York:20261209T190000
 SUMMARY:Appalachian Power open house: Manilla Ridge transmission project
@@ -869,7 +847,7 @@ URL:https://www.wvgazettemail.com/news/energy_and_environment/appalachian-
 END:VEVENT
 BEGIN:VEVENT
 UID:mon-commission-2026-12-10@wvaihub.com
-DTSTAMP:20261207T105311Z
+DTSTAMP:20261207T133748Z
 DTSTART;TZID=America/New_York:20261210T100000
 DTEND;TZID=America/New_York:20261210T120000
 SUMMARY:Monongalia County Commission (moved to Thursday)
