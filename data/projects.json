@@ -400,8 +400,8 @@
    }
   ],
   "latest": {
-   "d": "Sep 29, 2026",
-   "t": "The County Commission adopted a resolution saying data center developers should fund all water, sewer, and power upgrades. The DEP air permit application (R13-3782) is still pending, with no comment period posted."
+   "d": "Dec 3, 2026",
+   "t": "Coalfield Development says it will lead Reenergize Buffalo, a Google-funded effort to weatherize the 100 low-income homes closest to the planned campus. The DEP air permit application (R13-3782) is still pending, with no comment period posted."
   },
   "history": [
    {
@@ -454,6 +454,12 @@
     "src": "https://www.wvgazettemail.com/news/energy_and_environment/appalachian-power-company-to-host-open-house-for-project-tied-to-buffalo-data-center/article_82d1c01c-753f-4b66-8412-9f1edb2d3ae4.html"
    },
    {
+    "d": "2026-12-03",
+    "t": "Coalfield Development says it will lead Reenergize Buffalo, a Google-funded effort to weatherize the 100 low-income homes closest to the planned campus. The average upgrade is $20,000 a home; a public kickoff could come as early as January.",
+    "kind": "community",
+    "src": "https://wvpublic.org/story/energy-environment/weatherization-near-planned-data-center-to-begin-in-putnam-county/"
+   },
+   {
     "t": "DEP preliminary determination and public comment period on air permit application R13-3782 (none posted yet).",
     "kind": "permit",
     "next": true,
@@ -490,7 +496,7 @@
     "url": "https://wvpublic.org/story/energy-environment/google-to-source-solar-power-for-planned-putnam-data-center/"
    }
   ],
-  "checked": "2026-11-30",
+  "checked": "2026-12-07",
   "scale": {
    "n": 288,
    "unit": "diesel emergency generators",
@@ -1550,7 +1556,7 @@
     "url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
    }
   ],
-  "checked": "2026-12-02"
+  "checked": "2026-12-07"
  },
  {
   "id": "country-roads",
@@ -2179,7 +2185,7 @@
    }
   ],
   "verify": "No completion date found. Check whether it has opened.",
-  "checked": "2026-12-02"
+  "checked": "2026-12-07"
  },
  {
   "id": "wolfsummit",
@@ -2359,7 +2365,7 @@
    }
   ],
   "verify": "A secondary registry says the PSC extended the siting certificate to start by Apr 2029; we have not opened the PSC order.",
-  "checked": "2026-12-02"
+  "checked": "2026-12-07"
  },
  {
   "id": "shadyspring",
