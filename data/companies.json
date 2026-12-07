@@ -69,7 +69,7 @@
     "The Nov 12 amended S-1 says it placed new GPU and equipment purchase orders, partly to avoid delay penalties in the Anthropic agreements, that raised its near-term capital commitments, some of which cannot be deferred or cancelled, and that it \"will be required to obtain additional financing to meet our forecast obligations in 2027.\""
    ],
    "catalysts": [
-    {"t": "Whether Nvidia's $1.0 billion note purchase closed: the Nov 12 amended S-1 said it would close on or around Nov 16, and no later filing on EDGAR as of Dec 5 reports it (Nscale's EDGAR filing list shows nothing after the Nov 12 amendment)", "src": {"label": "Nscale S-1/A, Nov 12, 2026", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"}, "verify": "The closing date has passed; we found no filing or report confirming that the sale closed."},
+    {"t": "Whether Nvidia's $1.0 billion note purchase closed: the Nov 12 amended S-1 said it would close on or around Nov 16, and no later filing on EDGAR as of Dec 7 reports it (Nscale's EDGAR filing list shows nothing after the Nov 12 amendment)", "src": {"label": "Nscale S-1/A, Nov 12, 2026", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"}, "verify": "The closing date has passed; we found no filing or report confirming that the sale closed."},
     {"t": "IPO pricing: the Nov 12 amended S-1 still has no price range; a further amendment with one, then a final prospectus (form 424B4), comes next", "src": {"label": "Nscale S-1/A, Nov 12, 2026", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"}},
     {"t": "IPO timing: Bloomberg reported Dec 3, 2026 that Nscale has pushed its IPO to 2027 and is weighing a first-quarter listing, with March the likeliest window", "d": "2027-03", "approx": true, "src": {"label": "Bloomberg via Yahoo Finance, Dec 3, 2026", "url": "https://finance.yahoo.com/news/nscale-pushes-planned-ipo-2027-152103362.html"}, "verify": "Only a news report (Bloomberg, citing people familiar with the plans); no SEC filing gives the new timing."},
     {"t": "Financing for the Anthropic build at Monarch: none committed as of the S-1; watch for an 8-K or amendment announcing it", "src": {"label": "Nscale S-1, Sep 18, 2026", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"}},
@@ -252,6 +252,9 @@
    "sources": [
     {"label": "PSC case 26-0075-E-CN", "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"}
    ],
+   "catalysts": [
+    {"t": "Virginia's State Corporation Commission decides whether to approve the Dominion-NextEra merger: evidentiary hearings ended Nov 24, and Virginia Mercury reports a decision is expected by Jan 11, 2027", "d": "2027-01-11", "approx": true, "src": {"label": "Virginia Mercury, Nov 25, 2026 (headline and feed summary)", "url": "https://virginiamercury.com/2026/11/25/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/"}, "verify": "Only the outlet's headline and feed summary: the article page refuses automated requests, so we have not read it."}
+   ],
    "health": {"status": "stable", "why": "Revenue of $6.1 billion in the quarter ended Mar 31, 2026, up 2% from a year earlier, with a profit in each of the last four quarters. Like most regulated utilities, it carries large long-term debt ($93.9 billion). Figures run through Mar 31, 2026, the latest in the SEC's structured data; a newer report was filed Oct 21, 2026.", "approved": "2026-11-03"}, "checked": "2026-11-03"
   },
   {
@@ -260,6 +263,9 @@
    "tie": "A partner in the Valley Link 765 kV line, with FirstEnergy and Transource.",
    "sources": [
     {"label": "Dominion Post: Valley Link", "url": "https://www.dominionpost.com/2026/09/16/psc-opens-case-file-for-valley-link-transmission-line-protests/"}
+   ],
+   "catalysts": [
+    {"t": "Virginia's State Corporation Commission decides whether to approve the Dominion-NextEra merger: evidentiary hearings ended Nov 24, and Virginia Mercury reports a decision is expected by Jan 11, 2027", "d": "2027-01-11", "approx": true, "src": {"label": "Virginia Mercury, Nov 25, 2026 (headline and feed summary)", "url": "https://virginiamercury.com/2026/11/25/dominion-nextera-merger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11/"}, "verify": "Only the outlet's headline and feed summary: the article page refuses automated requests, so we have not read it."}
    ],
    "health": {"status": "stable", "why": "Revenue of $5.0 billion in the quarter ended Mar 31, 2026, up 23% from a year earlier, with a profit in each of the last four quarters. Like most regulated utilities, it carries large long-term debt ($45.1 billion). Figures run through Mar 31, 2026, the latest in the SEC's structured data; a newer report was filed Oct 30, 2026.", "approved": "2026-11-03"}, "checked": "2026-11-03"
   },

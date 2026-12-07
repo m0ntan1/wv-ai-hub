@@ -617,9 +617,13 @@
    {
     "label": "Tracker (R14-0042)",
     "url": "https://nearbydatacenters.org/wv/"
+   },
+   {
+    "label": "DEP DAQ: NSR permit applications (R14-0042)",
+    "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-07",
   "noReview": true
  },
  {
@@ -660,7 +664,7 @@
   "stage": "open",
   "stamp": "Application filed Jul 22",
   "tone": "signal",
-  "summary": "Application received Jul 22, 2026 (DEP permit R13-3782, facility 079-00208). Projected 249 tons/yr of NOx. The Army Corps application shows 34+ acres of wetlands and 45,000+ feet of streams affected. As of Nov 18 the DEP lists no preliminary determination or comment deadline.",
+  "summary": "Application received Jul 22, 2026 (DEP permit R13-3782, facility 079-00208). Projected 249 tons/yr of NOx. The Army Corps application shows 34+ acres of wetlands and 45,000+ feet of streams affected. As of Dec 7 the DEP lists no preliminary determination or comment deadline.",
   "projects": [
    "google"
   ],
@@ -679,7 +683,7 @@
     "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
    }
   ],
-  "checked": "2026-11-18"
+  "checked": "2026-12-07"
  },
  {
   "id": "adams-air",

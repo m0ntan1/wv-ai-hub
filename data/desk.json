@@ -1,9 +1,21 @@
 [
  {
+  "d": "2026-12-05",
+  "t": "Pennsylvania's Public Utility Commission adds two virtual public input hearings on the MARL line for Dec 16, at 1 p.m. and 6 p.m., the Dominion Post reports. A Pennsylvania state representative asked for them, citing residents' complaints about notice at earlier hearings.",
+  "project": "marl",
+  "src": "https://www.dominionpost.com/2026/12/05/two-additional-public-input-hearings-on-marl-project-scheduled/"
+ },
+ {
   "d": "2026-12-04",
   "t": "PSC docket, MARL case: reply briefs, due Dec 4, come in from PSC Staff, NextEra, four county commissions (Monongalia, Preston, Hampshire, Mineral), WVEUG, and other parties; the Consumer Advocate Division files a letter instead. The decision is due by Mar 6, 2027.",
   "project": "marl",
   "src": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675537&NotType=WebDocket"
+ },
+ {
+  "d": "2026-12-03",
+  "t": "Coalfield Development says it will lead Reenergize Buffalo, a Google-funded effort to weatherize the 100 low-income homes closest to Google's planned data center near Buffalo. WVPB reports the average upgrade costs $20,000 a home and a public kickoff could come as early as January.",
+  "project": "google",
+  "src": "https://wvpublic.org/story/energy-environment/weatherization-near-planned-data-center-to-begin-in-putnam-county/"
  },
  {
   "d": "2026-12-03",
