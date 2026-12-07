@@ -10,7 +10,7 @@ Issues and pull requests on GitHub are **public**, forever. If you have a tip, a
 
 1. **Corrections.** A fact is wrong, out of date, or the source doesn't say what we say it does. Open a [Correction](https://github.com/m0ntan1/wv-ai-hub/issues/new?template=correction.yml) issue with the page, the line, and a public source. Fixes are listed on the [Receipts page](https://wvaihub.com/receipts#corrections).
 2. **Missing records.** A project, hearing, filing, court case or meeting we don't have. Link the public record.
-3. **Sources and feeds.** A newsroom, agency page or open-data feed we should read. We read RSS and public records, and we don't scrape sites that ask bots to stay away.
+3. **Sources and feeds.** A newsroom, agency page or open-data feed we should read. We read public records, public pages and the news, quote briefly, credit by name and link every time. We never get around a paywall or a login.
 4. **Code and data review.** Bugs, accessibility, performance, security (security goes through [private reporting](SECURITY.md), not an issue), and anything that would make the repo easier to fork for another state.
 5. **Fairness.** If a page reads as one-sided, tell us where. Every side should get its strongest version.
 

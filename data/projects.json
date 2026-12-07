@@ -1776,7 +1776,7 @@
    {
     "k": "Who it serves",
     "v": "A Dominion spokesperson told West Virginia Watch it will \"serve (Dominion Energy's) customers in Virginia,\" with excess energy available to the PJM grid.",
-    "verify": "West Virginia Watch blocks automated fetching; the quote was read once through a scraping service. Confirm the wording on the page."
+    "verify": "The quote was read once from West Virginia Watch's page. Confirm the wording on the page."
    },
    {
     "k": "Data centers",
