@@ -21,8 +21,9 @@ Environment (never commit these; in the cloud they live in the environment's set
   ELEVENLABS_API_KEY   required
   ROOK_VOICE_ID        required: the saved voice for Rook (made once in ElevenLabs Voice Design)
   DECLAN_VOICE_ID, MERCER_VOICE_ID, PIPER_VOICE_ID
-                       optional: override the saved desk voices in VOICES below (Hubcast episodes with more
-                       than one voice, such as The Road So Far). Voice IDs are not secrets.
+                       optional: override the saved desk voices in VOICES below. Voice IDs are not secrets.
+                       The Road So Far is voiced by Rook alone (editor, Dec 7 2026); the desk voices are
+                       kept for a later episode that calls for them.
   ELEVENLABS_MODEL     optional, default eleven_v4. On this account v4 bills about 0.22 credits per
                        character (flash about 0.11): a 3,900-character script is roughly 860 credits.
 
@@ -32,9 +33,12 @@ Usage:
   python3 -I tools/voice_read.py --test           # voice one short line to /tmp; touches nothing in the repo
   python3 -I tools/voice_read.py --episode SCRIPT.md OUT.mp3 [--dry-run]
                                                    # voice a standalone Hubcast script (any path), e.g. a Road So Far
-                                                   # piece; writes OUT.mp3 and OUT.voice.json, touches no Read
+                                                   # piece; writes OUT.mp3 and OUT.voice.json, touches no Read.
+                                                   # Rook reads every section unless a header names another voice
 
-VOICES. A section header may name its speaker in brackets: "## card [Declan]". No bracket means Rook.
+VOICES. A section header may name its speaker in brackets: "## card [Declan]". No bracket means Rook,
+which is the house format for The Road So Far: Rook reads every section and credits the research team
+(Declan, Mercer, Piper) by name in the script.
 Every voice gets the same SAY list (MARL = "marl") and the same transcript check. The desk voices were
 designed Dec 7, 2026 in Rook's family (mostly neutral American, faint West Virginia lilt): see VOICES.
   --no-music (or ROOK_MUSIC=off)                   # voice without the intro/outro music
@@ -73,9 +77,9 @@ TEST_LINE = ("Up in Barbour County, folks spent Monday telling a transmission co
 # (ElevenLabs Voice Design, Dec 7 2026, picked by the editor) that an environment variable can override.
 VOICES = {
     'rook':   ('ROOK_VOICE_ID', None),
-    'declan': ('DECLAN_VOICE_ID', 'iA5o3PKmvt8mxjqQaWpZ'),   # "DECLAN CROSS": record and data cards
-    'mercer': ('MERCER_VOICE_ID', 'ipGFETLlkMlBoUcs5xO2'),   # "MERCER LANG": what we can't confirm, disclosures
-    'piper':  ('PIPER_VOICE_ID', 'wx5S2arA8rcpsdTgp4UI'),    # "PIPER COMBS": how we got it
+    'declan': ('DECLAN_VOICE_ID', 'iA5o3PKmvt8mxjqQaWpZ'),   # "DECLAN CROSS"
+    'mercer': ('MERCER_VOICE_ID', 'ipGFETLlkMlBoUcs5xO2'),   # "MERCER LANG"
+    'piper':  ('PIPER_VOICE_ID', 'wx5S2arA8rcpsdTgp4UI'),    # "PIPER COMBS"
 }
 
 def voice_id(who):
