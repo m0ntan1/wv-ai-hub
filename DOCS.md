@@ -35,7 +35,7 @@ tools/build_feeds.py       Builds calendar.ics, feed.json, rook.xml, podcast.xml
 podcast.xml, assets/podcast-cover.jpg  The podcast feed and its 3000x3000 show art. Owner email for Apple/Spotify: data/meta.json podcast.owner_email.
 tools/build_geo.py         Builds data/geo.json from Census-derived county GeoJSON (run once; rerun only to change the boundaries).
 tools/fetch_filings.py     Money Desk collector: SEC EDGAR filings and figures plus FRED indicators -> data/filings.json (needs SEC_USER_AGENT).
-tools/voice_read.py        Voices a cleared Rook's Read from its spoken script with ElevenLabs eleven_v4, checks each section by transcript, mixes the show music from assets/audio/music/ (needs ELEVENLABS_API_KEY, ROOK_VOICE_ID, ffmpeg).
+tools/voice_read.py        Voices a cleared Rook's Read from its spoken script with ElevenLabs eleven_v4, checks each section by transcript, mixes the show music from assets/audio/music/ (needs ELEVENLABS_API_KEY, ROOK_VOICE_ID, ffmpeg). --episode voices any multi-voice Hubcast script ("## name [Declan]" picks the speaker: Rook, Declan, Mercer or Piper).
 tools/originality_check.py Mercer's originality pass on a Read: copied phrasing vs. source texts, quote limits, and quotes named aloud in the spoken script. Source texts and its report stay out of the repo (private ledger).
 tools/suggest_content.py   Lists content suggestions due today (10, 3-5 and 1 day before an event, up to 7 after) for the daily suggestions task. Reads data/ only.
 tools/water_watch.py      Desk shift: diffs the governor's water and wastewater projects dashboard (public ArcGIS layer) week to week into private project files.

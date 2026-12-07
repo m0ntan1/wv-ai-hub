@@ -20,6 +20,9 @@ audio/rook/<id>.voice.json (model, takes, match scores, credits used). Standard 
 Environment (never commit these; in the cloud they live in the environment's settings):
   ELEVENLABS_API_KEY   required
   ROOK_VOICE_ID        required: the saved voice for Rook (made once in ElevenLabs Voice Design)
+  DECLAN_VOICE_ID, MERCER_VOICE_ID, PIPER_VOICE_ID
+                       optional: override the saved desk voices in VOICES below (Hubcast episodes with more
+                       than one voice, such as The Road So Far). Voice IDs are not secrets.
   ELEVENLABS_MODEL     optional, default eleven_v4. On this account v4 bills about 0.22 credits per
                        character (flash about 0.11): a 3,900-character script is roughly 860 credits.
 
@@ -27,6 +30,13 @@ Usage:
   python3 -I tools/voice_read.py --dry-run [id]   # parse and check the script; no API calls
   python3 -I tools/voice_read.py [id]             # voice one Read (default: newest cleared Read with no audio)
   python3 -I tools/voice_read.py --test           # voice one short line to /tmp; touches nothing in the repo
+  python3 -I tools/voice_read.py --episode SCRIPT.md OUT.mp3 [--dry-run]
+                                                   # voice a standalone Hubcast script (any path), e.g. a Road So Far
+                                                   # piece; writes OUT.mp3 and OUT.voice.json, touches no Read
+
+VOICES. A section header may name its speaker in brackets: "## card [Declan]". No bracket means Rook.
+Every voice gets the same SAY list (MARL = "marl") and the same transcript check. The desk voices were
+designed Dec 7, 2026 in Rook's family (mostly neutral American, faint West Virginia lilt): see VOICES.
   --no-music (or ROOK_MUSIC=off)                   # voice without the intro/outro music
 
 MUSIC (assets/audio/music/rook-bed.flac, the first 20 s of "Vibe Review General", made on Suno Pro;
@@ -59,11 +69,33 @@ TEST_LINE = ("Up in Barbour County, folks spent Monday telling a transmission co
 
 
 # ------------------------------------------------------------------ script
-def parse_script(path):
-    """Sections of a spoken script: [(name, text)]. Everything after a line '---' is notes, not spoken."""
+# Who can speak. Rook's ID comes from the environment (required); the desk voices have saved defaults
+# (ElevenLabs Voice Design, Dec 7 2026, picked by the editor) that an environment variable can override.
+VOICES = {
+    'rook':   ('ROOK_VOICE_ID', None),
+    'declan': ('DECLAN_VOICE_ID', 'iA5o3PKmvt8mxjqQaWpZ'),   # "DECLAN CROSS": record and data cards
+    'mercer': ('MERCER_VOICE_ID', 'ipGFETLlkMlBoUcs5xO2'),   # "MERCER LANG": what we can't confirm, disclosures
+    'piper':  ('PIPER_VOICE_ID', 'wx5S2arA8rcpsdTgp4UI'),    # "PIPER COMBS": how we got it
+}
+
+def voice_id(who):
+    env, default = VOICES[who]
+    v = os.environ.get(env) or default
+    if not v: sys.exit(f'Set {env} first.')
+    return v
+
+def parse_script(path, with_voice=False):
+    """Sections of a spoken script: [(name, text)], or [(name, text, voice)] with with_voice.
+    Everything after a line '---' is notes, not spoken. "## name [Declan]" sets the speaker; default Rook."""
     txt = re.split(r'^---\s*$', path.read_text(), maxsplit=1, flags=re.M)[0]
-    secs = [(n, b.strip()) for n, b in re.findall(r'^## (\S+)[^\n]*\n(.*?)(?=^## |\Z)', txt, re.S | re.M)]
-    return [(n, b) for n, b in secs if b]
+    out = []
+    for n, head, b in re.findall(r'^## (\S+)([^\n]*)\n(.*?)(?=^## |\Z)', txt, re.S | re.M):
+        b = b.strip()
+        if not b: continue
+        m = re.search(r'\[(\w+)\]', head)
+        who = m.group(1).lower() if m else 'rook'
+        out.append((n, b, who) if with_voice else (n, b))
+    return out
 
 def quotes(text):
     return [q.strip() for q in re.findall(r'["“]([^"”]{3,})["”]', text)]
@@ -122,8 +154,9 @@ def spoken(text):
         text = re.sub(pat, say, text)
     return text
 
-def tts(text, model, prev=None, nxt=None):
-    k, v = key()
+def tts(text, model, prev=None, nxt=None, who='rook'):
+    k, _ = key()
+    v = voice_id(who)
     text, prev, nxt = spoken(text), prev and spoken(prev), nxt and spoken(nxt)
     body = {'text': text, 'model_id': model}
     if prev: body['previous_text'] = prev
@@ -264,11 +297,81 @@ def join(clips, out, words=None, music=True):
 
 
 # ------------------------------------------------------------------ main
+def check_episode(secs):
+    """Checks for a standalone Hubcast script (no Read behind it). Problems stop the run before credits."""
+    probs, names = [], [n for n, _, _ in secs]
+    if not secs: probs.append('the script has no "## name" sections')
+    if names and names[-1] != 'outro': probs.append('the last section must be "outro"')
+    for n, b, who in secs:
+        if who not in VOICES: probs.append(f'section {n} names an unknown voice [{who}]; use one of {", ".join(VOICES)}')
+        if len(b) > 4500: probs.append(f'section {n} is {len(b)} characters; split it (limit 4,500)')
+    intro = secs[0][1].lower() if secs else ''
+    if 'rook calloway' not in intro or 'synthetic voice' not in intro:
+        probs.append('the intro must say "I\'m Rook Calloway, an AI persona with a synthetic voice." (Apple AI disclosure; the music cues on his name)')
+    others = sorted({who for _, _, who in secs if who != 'rook'})
+    if others and not all(w in intro for w in others):
+        probs.append(f'the intro must name the other AI voices in this episode ({", ".join(o.title() for o in others)}) so the AI disclosure covers them')
+    if secs and 'synthetic voice' not in ' '.join(b for _, b, _ in secs).lower():
+        probs.append('the script must say the voices are synthetic')
+    return probs
+
+def episode(path, out, model, dry, music):
+    """Voice a standalone multi-voice script to OUT, with a receipt beside it. Touches no Read."""
+    log = lambda *m: print(*m, file=sys.stderr)
+    secs = parse_script(Path(path), with_voice=True)
+    probs = check_episode(secs)
+    chars = sum(len(b) for _, b, _ in secs)
+    log(f'Episode {Path(path).name}: {len(secs)} sections, {chars} characters, model {model}.')
+    if probs:
+        for p in probs: log('  SCRIPT: ' + p)
+        sys.exit('Fix the script before voicing it. No credits spent.')
+    if dry:
+        for n, b, who in secs: log(f'  {n:10} {who:7} {len(b):5} chars  {len(quotes(b))} quote(s)')
+        return
+    before = credits_used()
+    work = Path(tempfile.mkdtemp(prefix='hubcast-voice-'))
+    clips, receipt, ear, heard_words = [], [], [], []
+    for i, (n, b, who) in enumerate(secs):
+        # Context only from the same speaker, so one voice's delivery doesn't bleed into another's.
+        prev = secs[i - 1][1] if i and secs[i - 1][2] == who else None
+        nxt = secs[i + 1][1] if i + 1 < len(secs) and secs[i + 1][2] == who else None
+        takes = []
+        for t in range(1 + MAX_RETAKES):
+            mp3 = tts(b, model, prev, nxt, who)
+            heard, ws = stt(mp3)
+            ratio, missed = score(b, heard)
+            takes.append((ratio, missed, mp3, ws))
+            log(f'  {n:10} {who:7} take {t + 1}: match {ratio:.3f}' + (f', MISSED QUOTE {missed}' if missed else ''))
+            if good(ratio, missed): break
+        best = max(takes, key=lambda x: (not x[1], x[0]))
+        p = work / f'{i:02d}-{n}.mp3'; p.write_bytes(best[2]); clips.append(p); heard_words.append(best[3])
+        receipt.append({'section': n, 'voice': who, 'chars': len(b), 'takes': len(takes), 'match': round(best[0], 3), 'missed_quotes': best[1]})
+        if not good(best[0], best[1]): ear.append({'section': n, 'match': round(best[0], 3), 'missed_quotes': best[1]})
+    out = Path(out); out.parent.mkdir(parents=True, exist_ok=True)
+    dur, music_rec = join(clips, out, heard_words, music)
+    shutil.rmtree(work, ignore_errors=True)
+    after = credits_used()
+    rec = {'script': str(path), 'model': model, 'voices': {w: voice_id(w) for w in sorted({w for _, _, w in secs})},
+           'characters': chars, 'duration_s': dur, 'sections': receipt, 'needs_ear_check': ear, 'music': music_rec,
+           'credits_used': (after - before) if before is not None and after is not None else None,
+           'note': 'credits_used is the account counter before and after; it can lag by a minute.'}
+    out.with_suffix('.voice.json').write_text(json.dumps(rec, indent=1) + '\n')
+    m, s = divmod(int(dur), 60)
+    log(f'Wrote {out} ({m}:{s:02d}, {out.stat().st_size // 1024} KB) and its receipt. Credits used: {rec["credits_used"]}.')
+    if ear:
+        log('NEEDS EAR CHECK: ' + '; '.join(f'{e["section"]} (match {e["match"]}, missed {e["missed_quotes"]})' for e in ear))
+        sys.exit(3)
+
 def main():
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry-run' in sys.argv
     model = os.environ.get('ELEVENLABS_MODEL', 'eleven_v4')
     log = lambda *m: print(*m, file=sys.stderr)
+
+    if '--episode' in sys.argv:
+        if len(args) != 2: sys.exit('Usage: voice_read.py --episode SCRIPT.md OUT.mp3 [--dry-run] [--no-music]')
+        music = '--no-music' not in sys.argv and os.environ.get('ROOK_MUSIC', 'on').lower() != 'off'
+        return episode(args[0], args[1], model, dry, music)
 
     if '--test' in sys.argv:
         out = Path(tempfile.gettempdir()) / 'rook-voice-test.mp3'
