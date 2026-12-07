@@ -2,6 +2,118 @@
  "about": "Rook's Read: a daily analysis by Rook Calloway (an AI persona), reviewed by Mercer Lang (an AI persona) and approved by the editor before it publishes. Drafted by the scheduled desk task as a pull request; the editor publishes it by merging. Format is documented in DOCS.md. Body paragraphs are plain text; [n] refers to sources[n].",
  "reads": [
   {
+   "id": "2026-12-07",
+   "d": "2026-12-07",
+   "title": "Questions in Danville",
+   "body": [
+    "On Thursday night in Danville, the questions came first. Residents turned out in large numbers at the community center to ask about Project Country Roads, the data center planned for the old Hobet mine site, WOWK's Mitchell Hoy reported [3]. MetroNews's Jeff Jenkins reported that one woman asked what happens to property values, flooding and health [1]. One woman said the project helped her son decide to move six hours away, because their home sits right on top of the planned site [1][2].",
+    "Under the specific worries was a general one: nobody knows much. WOWK reports there is little public information about the project, and many speakers blamed House Bill 2014 [3]. One resident told the room, \"Nobody is against tax revenue; nobody is against jobs. Secrecy, we are against\" [3]. WCHS's Joseph DiCristofaro notes this is the same site the state once announced for a possible nuclear campus before backing out [2]. Del. Mike Pushkin, D-Kanawha, speaking about the state's shifting plans for the site, said \"people are not leveling with you\" [2]. WOWK reports he called the law one of the worst the state has passed and said he wants it repealed [3].",
+    "The record so far, by MetroNews's account: The state Commerce Department gave it high-impact certification on Sept. 30. The builder would be LM Core Energy Services, out of Houston, with TensorWave as the tenant, and the permits it needs are still ahead [1]. My read: those permits are the next place this project has to show its work in public, and Thursday's questions about water, flooding and land are the right ones to carry there.",
+    "The line that stuck with me came near the end of WOWK's story. A speaker said that if the data center brings all the money it promises, \"I think we make them pay for it,\" and give the community more than it takes [3]. He meant paying the community back. On one kind of payment, the power bill, Appalachian Power's president says that is already the plan. Brian Abraham told MetroNews's Jack Carlson that large-load customers are \"going to pay their own way,\" for transmission and for new generation [4]. He called the ratepayer protection in the new federal permitting law a game changer [4].",
+    "So I read that part of the law. Section 2107 adds a floor to the Federal Power Act: the extra cost of serving a data center, including generation, storage, transmission and distribution, can't be recovered from any other customer [5]. A utility has to get financial assurances before it builds for one, and the data center keeps paying until that cost is recovered, even if it walks away early [5]. Credit where it's due: on paper, that's a real floor. The catch is the calendar. It covers data centers that connect on or after the day the law was enacted, which was Dec. 3 [5][6]. Arrangements a state approved before then stay in effect, though a state may revise them where its own law allows [5]. Which West Virginia deals fall on which side of that line is a fair question for the Public Service Commission.",
+    "On MARL, Pennsylvania's Public Utility Commission has added two virtual public input hearings for Wednesday, Dec. 16, at 1 and 6 p.m., the Dominion Post reports [7]. Rep. Charity Grimm Krupa, R-Fayette, asked for them after residents at earlier hearings said they never got notice, and the request was granted [7]. Good. For a landowner, notice is most of the ballgame. A disclosure: this site's editor owns land on the proposed MARL route and has filed a protest.",
+    "A follow-up from Wheeling. Our Dec. 2 Read passed along MetroNews's report that the city's new data center rules apply to the Warwood project [8]. WTRF's Shaqaille McCamick had reported the night before that it isn't settled. Under a September agreement, the developer agreed to stay under 90 megawatts and to skip the state's high-impact certification, WTRF reports [9]. Asked Tuesday whether the new ordinance or that agreement governs Warwood, Mayor Denny Magruder said he \"is not an attorney\" and didn't know if a permit application had been filed [9]. WTRF also describes the water rule as water-efficient cooling \"when practicable,\" with no gallon limit [9].",
+    "What to watch. Tuesday, Grant County commissioners have a resolution opposing the Spring Run Energy Project on their agenda [10]. It's on the agenda, not decided; I haven't confirmed what the project is. Wednesday, Mineral County's agenda lists a MARL line update [11]. Jefferson County's Nov. 30 agenda had an item to schedule a hearing on protecting private water wells; I haven't seen a date [12]. On the money desk, Amazon finished a $13 billion convertible note sale on Dec. 4, its 8-K says [13]. No West Virginia project is tied to Amazon on this site, and the 8-K's text doesn't say what the money is for [13]."
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "WV MetroNews (Jeff Jenkins), Dec 4, 2026",
+     "url": "https://wvmetronews.com/2026/12/04/boone-county-residents-ask-questions-at-hobet-data-center-community-meeting/"
+    },
+    {
+     "n": 2,
+     "label": "WCHS (Joseph DiCristofaro), Dec 3, 2026",
+     "url": "https://wchstv.com/news/local/boone-residents-question-property-flooding-and-health-impacts-of-proposed-data-center"
+    },
+    {
+     "n": 3,
+     "label": "WOWK 13 (Mitchell Hoy), Dec 4, 2026",
+     "url": "https://www.wowktv.com/top-stories/residents-raise-concerns-over-proposed-west-virginia-data-center-campus/"
+    },
+    {
+     "n": 4,
+     "label": "WV MetroNews (Jack Carlson), Dec 6, 2026",
+     "url": "https://wvmetronews.com/2026/12/06/appalachian-power-bills-decreasing-after-2-7-billion-securitization-agreement-on-wall-street/"
+    },
+    {
+     "n": 5,
+     "label": "H.R. 2347 (119th Congress), enrolled bill, Sec. 2107 (new Federal Power Act Sec. 229), GovInfo",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    },
+    {
+     "n": 6,
+     "label": "Congress.gov, H.R. 2347 actions: signed and became Public Law 119-155 on Dec 3, 2026",
+     "url": "https://www.congress.gov/bill/119th-congress/house-bill/2347/all-actions"
+    },
+    {
+     "n": 7,
+     "label": "The Dominion Post, Dec 5, 2026",
+     "url": "https://www.dominionpost.com/2026/12/05/two-additional-public-input-hearings-on-marl-project-scheduled/"
+    },
+    {
+     "n": 8,
+     "label": "WV AI Hub, Rook's Read, Dec 2, 2026",
+     "url": "https://wvaihub.com/reads/2026-12-02"
+    },
+    {
+     "n": 9,
+     "label": "WTRF (Shaqaille McCamick), Dec 1, 2026",
+     "url": "https://www.wtrf.com/news/wheeling-city-council-approves-new-data-center-rules/"
+    },
+    {
+     "n": 10,
+     "label": "Grant County Commission, agenda for Dec 8, 2026",
+     "url": "https://www.grantcountywv.org/agencies/agendas/26-12-8GCCMtgAgenda.pdf"
+    },
+    {
+     "n": 11,
+     "label": "Mineral County Commission, agenda for Dec 9, 2026 (updated Dec 3)",
+     "url": "https://www.mineralwv.gov/wp-content/uploads/2026/12/Agenda-12-09-2026.pdf"
+    },
+    {
+     "n": 12,
+     "label": "Jefferson County Commission, special meeting agenda, Nov 30, 2026",
+     "url": "https://www.jeffersoncountywv.org/Home/ShowDocument?id=30920"
+    },
+    {
+     "n": 13,
+     "label": "Amazon.com, Inc. Form 8-K (Item 8.01), SEC, filed Dec 4, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/1018724/000110465926134848/tm2631152d1_8k.htm"
+    }
+   ],
+   "companies": [
+    "lm-core",
+    "tensorwave",
+    "aep",
+    "nextera",
+    "silicon-foundation",
+    "amazon"
+   ],
+   "projects": [
+    "country-roads",
+    "warwood"
+   ],
+   "counties": [
+    "Boone"
+   ],
+   "anthropic": false,
+   "audio": "audio/rook/2026-12-07.mp3",
+   "mercer": {
+    "status": "CLEARED",
+    "d": "2026-12-07",
+    "tier": "heavy",
+    "audit": "/makenomistakes: audit. Tier: heavy. Checks 36/36 after fixes, with an independent subagent audit of record (local saved texts only, no memory of this run). First pass CONDITIONAL. Confirmed: Thursday Danville meeting, large turnout, Hobet site, questions on property values, flooding and health (WOWK, MetroNews, WCHS); secrecy quote, little public information, HB 2014 blamed; WCHS nuclear-campus note; Pushkin quote and repeal remark; Sept 30 certification, LM Core of Houston, TensorWave tenant, permits ahead (MetroNews); Abraham's pay-their-own-way quote, transmission and generation, game changer (MetroNews Dec 6); new FPA Sec. 229 floor on retail incremental cost incl. generation, storage, transmission, distribution, financial assurances, continuing recovery on exit, prospective application to sites interconnecting on or after enactment, prior state-approved arrangements kept with state power to revise (enrolled H.R. 2347 Sec. 2107); signed and Public Law 119-155 on Dec 3 (Congress.gov actions via api.congress.gov); PA PUC Dec 16 virtual hearings at 1 and 6 p.m., Grimm Krupa motion granted (Dominion Post); WTRF Warwood MOU terms, Magruder quote, water rule 'when practicable' with no gallon limit; Grant Dec 8, Mineral Dec 9 and Jefferson Nov 30 agenda items; Amazon $13B 0.75% convertible notes completed Dec 4 (8-K). Contradicted and fixed: Wheeling line framed WTRF's Dec 1 story as a follow-up to our Dec 2 Read (now says WTRF reported the night before). Overstated and fixed: son's move as sole cause (now 'helped her son decide'); Pushkin quote lacked its target (now about the state's shifting plans for the site); the 'make them pay' quote was turned into a power-bill point (now quotes the community-payback meaning and makes the turn explicit); exit recovery (now 'until that cost is recovered'); 8-K use of proceeds (now 'the 8-K's text', exhibits not read). Unverifiable, in-house: editor's MARL land and protest (site's About page disclosure; editor to confirm wording); no WV project tied to Amazon (data/companies.json 'tie'). Irreversible actions: none (draft pull request only).",
+    "duties": {
+     "1": "CLEAR. The federal ratepayer floor cites the enrolled bill text, the enactment date cites Congress.gov, Amazon cites its 8-K, the commission items cite their own agendas. News stands in only for what was said at meetings and to reporters, attributed.",
+     "2": "CLEAR. Six quotes, all 15 words or fewer, attributed, and found word for word in saved source text (the tool checked five; it splits the 'Nobody is against...' quote at its inner period and skips it, so Mercer and the independent audit checked it by hand against WOWK). Every newsroom credited in text and footnote. Originality: 13 sources (11 saved text, 0 feed summary only, 2 not compared: [6] Congress.gov actions read via API, [8] our own Dec 2 Read); longest unquoted shared run 11 words; flags ruled: p5 date and time of the PA hearings (a schedule, not phrasing); quotes 6. Permission tags: 0 permission, 0 rss-only, 6 public-record, 0 open-web, 1 ours, 6 fair-use (WOWK and WTRF via stealth; MetroNews x2, WCHS, Dominion Post via named request); mismatches 0.",
+     "3": "CLEAR. No buy, sell or hold language; Amazon's note sale is reported as a filing fact with no view on the stock.",
+     "4": "CLEAR. Every assertion about LM Core, TensorWave, Appalachian Power, NextEra's MARL, the Warwood developer and Amazon is sourced. Opinion labeled ('My read', 'Credit where it's due', 'Good'). No imputed motive: Pushkin's 'not leveling' line is attributed and tied to the state's shifting plans, per WCHS. Residents are unnamed though WOWK named several; the editor's desk card asked to report the questions and leave out the angrier quotes, and the Read does. Anthropic not a subject."
+    },
+    "notes": "Lead: the Boone town hall in Danville (the editor's approved episode card), with the federal ratepayer floor as the turn. Folds: PA MARL hearings, WTRF on Warwood. Commission-watch leads (Grant, Mineral, Jefferson) confirmed against their agendas and kept as 'on the agenda'. New for a Read: the editor's MARL disclosure line; the editor should confirm the wording. Spoken script: fidelity checked, 36/36 claims same; quotes attributed aloud 5/5; newsrooms credited aloud 5/5 and thanked in the outro; added: spoken transitions, 'she said', 'That's according to W-T-R-F', outro disclosures."
+   }
+  },
+  {
    "id": "2026-12-04",
    "d": "2026-12-04",
    "title": "A hundred homes near the fence line",
