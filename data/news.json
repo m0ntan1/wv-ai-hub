@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:12:33Z",
+ "updated": "2026-12-07T00:20:53Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "ng-after-2-7-billion-securitization-agreement-on-wall-street",
+   "d": "2026-12-06T18:02:20Z",
+   "title": "Appalachian Power bills decreasing after $2.7 billion securitization agreement on Wall Street",
+   "url": "https://wvmetronews.com/2026/12/06/appalachian-power-bills-decreasing-after-2-7-billion-securitization-agreement-on-wall-street/",
+   "source": "WV MetroNews",
+   "by": "Jack Carlson",
+   "summary": "Average customer in West Virginia will see a 5.4-percent decrease on monthly bills. The post Appalachian Power bills decreasing after $2.7 billion securitization agreement on Wall Street appeared first on WV MetroNews .",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-07T00:20:53Z",
+   "story": "ng-after-2-7-billion-securitization-agreement-on-wall-street"
+  },
   {
    "id": "o-additional-public-input-hearings-on-marl-project-scheduled",
    "d": "2026-12-05T17:00:30Z",
