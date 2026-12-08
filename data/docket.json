@@ -590,6 +590,34 @@
   "checked": "2026-12-05"
  },
  {
+  "id": "darrah-barnett",
+  "body": "psc",
+  "title": "Darrah-Barnett 69-kV line rebuild in Huntington ($24.6M)",
+  "where": "Case 26-0965-E-CN",
+  "case": "Case 26-0965-E-CN",
+  "pscCaseId": 86892,
+  "status": "Filed Nov 2, 2026; PSC Staff recommended further investigation on Dec 7",
+  "stage": "open",
+  "stamp": "Staff: investigate further",
+  "tone": "grid",
+  "summary": "AEP West Virginia Transmission Company and Appalachian Power applied on Nov 2, 2026 for a certificate to rebuild about three miles of 69-kV transmission line between the Darrah and Barnett substations in Huntington, Cabell County. The application also covers rebuilding parts of a 34.5-kV circuit on new double-circuit poles built to 69-kV standards, replacing two circuit breakers at the West Huntington substation, and replacing two miles of 12-kV distribution wire along the route. The companies put the cost at about $24.6 million and estimate a rate impact of $0.00434 a month for a customer using 1,000 kWh. They are not asking for cost recovery in this case. They say the work fixes an overload and other planning violations identified through the regional grid operator PJM, which lists it as a baseline project, and renews aging equipment. Construction would start in the third quarter of 2028 and take about six months. The companies held an open house on Mar 18, 2026. In an initial memo on Dec 7, 2026, PSC Staff said it had reviewed the filings, recommended further investigation, and asked the Commission to enter a procedural order. Staff said its final recommendations will follow on the schedule the Commission sets. The companies may respond to the memo in writing within 10 days.",
+  "projects": [],
+  "counties": [
+   "Cabell"
+  ],
+  "next": {
+   "t": "Commission procedural order setting the schedule (no date set)",
+   "d": ""
+  },
+  "sources": [
+   {
+    "label": "PSC Staff, Initial Joint Staff Memorandum, Dec 7, 2026 (on the PSC case page)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=86892"
+   }
+  ],
+  "checked": "2026-12-08"
+ },
+ {
   "id": "monarch-air",
   "body": "dep",
   "title": "Monarch Cloud Campus LLC: 2.16 GW, 864 gas engines",
