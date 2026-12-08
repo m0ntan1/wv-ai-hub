@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T04:28:01Z",
+ "updated": "2026-12-08T18:42:59Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -28,6 +28,87 @@
  ],
  "items": [
   {
+   "id": "nxzzpt1rfouhkeehrv0xpotnlencyqjztqnq5x2dtsi15zjn3ck1numhocu0",
+   "d": "2026-12-08T15:43:06Z",
+   "title": "Kentucky Coal Miner Killed in Underground Mining Accident in Logan County, West Virginia",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQXkwNTRraFlsSi02MFM0TmlCSm5WcmJUWEZoci1HaEpXd1VWcEljQWRKZkhVMDNnMVAxT2tMWjcyLTEyOGJGWnpycmNWaENpTk5zNFVWZDI0WFNYV29mUnMwQjhFdUhEN0FCbVdzTE1Cb1JkNTF3d1JiZkJoUnR4ZjQtX3pTcFZYTVg4X09GVENxVHR6dG9UbE9QemJuSkpIMEJ3WncxdzRoZjlrRGpFTWV6UG9GZ0N6ZktIUGJabnYzZTlyWk1NXzZPT1RfOUhKeEhRV0xpOTNLencyQjZtQnQ5X2dtSi15ZjN3ck1NUmhOcU0?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-08T18:42:59Z",
+   "story": "-kentucky-miner-dies-following-accident-at-logan-county-mine"
+  },
+  {
+   "id": "west-virginia-1-worker-left-dead-after-incident-at-coal-mine",
+   "d": "2026-12-08T14:29:49Z",
+   "title": "Fatal mining accident in West Virginia: 1 worker left dead after incident at coal mine",
+   "url": "https://www.wtrf.com/news/fatal-mining-accident-in-west-virginia-1-worker-left-dead-after-incident-at-coal-mine/",
+   "source": "WTRF 7",
+   "by": "Mary Kate McNamee",
+   "summary": "CHARLESTON, W.Va. (WTRF) - Governor Patrick Morrisey issued the following statement following the death of Nicholas Kelly Mills, 42, of Tomahawk, Kentucky, who lost his life Monday night in a mining accident at the Lynn Branch No. 2 mine in Logan County. “Denise and I are deeply ",
+   "projects": [],
+   "energy": true,
+   "via": "wtrf",
+   "seen": "2026-12-08T18:42:59Z",
+   "story": "west-virginia-1-worker-left-dead-after-incident-at-coal-mine"
+  },
+  {
+   "id": "an-power-provides-status-report-on-black-diamond-acquisition",
+   "d": "2026-12-08T14:27:49Z",
+   "title": "Appalachian Power provides status report on Black Diamond acquisition",
+   "url": "https://wvmetronews.com/2026/12/08/appalachian-power-provides-status-report-on-black-diamond-acquisition/",
+   "source": "WV MetroNews",
+   "by": "Daniel Woods",
+   "summary": "State PSC ordered negotiations earlier this year. The post Appalachian Power provides status report on Black Diamond acquisition appeared first on WV MetroNews .",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-08T18:42:59Z",
+   "story": "an-power-provides-status-report-on-black-diamond-acquisition"
+  },
+  {
+   "id": "-kentucky-miner-dies-following-accident-at-logan-county-mine",
+   "d": "2026-12-08T14:13:35Z",
+   "title": "Kentucky miner dies following accident at Logan County mine",
+   "url": "https://www.wowktv.com/news/kentucky-miner-dies-following-accident-at-logan-county-mine/",
+   "source": "WOWK 13",
+   "by": "Keith Conner",
+   "summary": "LOGAN COUNTY, W.Va. (WOWK) - A Kentucky miner is dead following an accident at a West Virginia coal mine. The coal mining company, Alpha Resources, says Nicholas K. \"Kelly\" Mills, 42, of Tomahawk, Kentucky, died after being struck by a piece of rock at the Lynn Branch Mine in Log",
+   "projects": [],
+   "energy": true,
+   "via": "wowk",
+   "seen": "2026-12-08T18:42:59Z",
+   "story": "-kentucky-miner-dies-following-accident-at-logan-county-mine"
+  },
+  {
+   "id": "xnwkxwhbgbvlcykfanhlqugvksej2nel4n3owqy1mdu96vghtsgvfwurxmgc",
+   "d": "2026-12-08T10:45:00Z",
+   "title": "New study: Locals to pay steep costs from Tucker Co. data center, power plant project",
+   "url": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOWHFVRFREd1o1WVpfNHNNdnRvUHkxMEdWUy1wa2RRb2luakJTZUxoMldBbExIZmpPNG95ZkI5WS1xdGV1Vm1qQ3JzYU80bUpNNldEcTltdGVlQ0FyS2oyWGlCOXNOcFF0X3JZSlAxblFDa3Nqd3BQamFUd0p4U0dhUGw5VlAtQUlReXhWVkQzTXBhajVVaUlpTV96VXIzenVMYlp4cG9McGRweVgzQ19lNV9zaFg2Y2FCcVQ1eUJQMEpFdEc1bGVHQlJaYnNaamlTbnloX2lDNDVHWkd5U1pXNUI1cUVjM0REUlhkc28xNWkxWHBGbVlCYkFaNHlQUGVKSEJ2NEl4N3owQy1MdU96VGhTSGVfWURXMGc?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-gazette",
+   "seen": "2026-12-08T18:42:59Z",
+   "story": "xnwkxwhbgbvlcykfanhlqugvksej2nel4n3owqy1mdu96vghtsgvfwurxmgc"
+  },
+  {
+   "id": "dpeudywmdsa241nfl2oc1ymfjpquhjbwprve9px0k4zulxnkfqt184dg8ycw",
+   "d": "2026-12-08T10:15:00Z",
+   "title": "DEP issues key permit for Mason County gas-fired plant to support data center campus",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQUzlES0hnYk4xOTRKbkxkajFnblN2NU5lSGxMNnVhV1JheDZvc183SXdmdE9tQXVwWW9kRWNmS1A0VHkwbU9DOE9kbDczNzNMVkNvU2lqaXBiaUllQlN6TlkyVzFlUlNhN194WWc5VEJPZm10aUtkb1piTlFOR1dwLWd5V1JNTmJEUFhqTk1KbF9aeGR2THpxZG56LWpIVnI5Qlo4b3ViemVNMDU5MmRvdHM2Z19rYzNDdmtRT1VMQzlHaFI0WFI5T1l6dEVJQ2E3VC1nYkc0YnFGTEpsVkRYWXN1d3JfNDRmX2xkNDN1akdpeUdyWmdSa241NFl2OC1yMFJPQUhJbWprVE9PX0k4ZUlXNkFQT184dG8ycw?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-gazette",
+   "seen": "2026-12-08T18:42:59Z",
+   "story": "dpeudywmdsa241nfl2oc1ymfjpquhjbwprve9px0k4zulxnkfqt184dg8ycw"
+  },
+  {
    "id": "ower-planning-power-outage-wednesday-for-downtown-morgantown",
    "d": "2026-12-07T19:57:48Z",
    "title": "Mon Power planning power outage Wednesday for downtown Morgantown",
@@ -40,6 +121,33 @@
    "via": "metronews",
    "seen": "2026-12-08T04:28:01Z",
    "story": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday"
+  },
+  {
+   "id": "z3pgtmrvemxkthduuxfuvdzkcejjafdvtmhmc241neywm2vfwfrnx3r3skl3",
+   "d": "2026-12-07T18:09:00Z",
+   "title": "Property value losses projected from Fundamental Data project",
+   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPVG5lRmNXMF9fSEY4OXJQOGkzZmJaRnhqTUJnaldtNkZpNVg4TFI2ZzMyYklpa1Vvc3VlcEcyS2ZGcnVBNGhZM3piYXFxR2h6TXNJR2QwaTB3MzhGeVBueG9DVUhfajM4RlIxOHhwM3N3Y1llbkdTUWVLdUlRU3dkRUNyX2tRZlkxajFiVWxaaTQ2cDA0cU9fOTQ3MTdxNW1NbHJhSm56YWdSZ3pGTmRvemxKTHdUUXFUVDZkcEJjaFdVTmhMc241NEYwM2VFWFRNX3R3Skl3?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [
+    "ridgeline"
+   ],
+   "via": "gnews-gazette",
+   "seen": "2026-12-08T18:42:59Z",
+   "story": "z3pgtmrvemxkthduuxfuvdzkcejjafdvtmhmc241neywm2vfwfrnx3r3skl3"
+  },
+  {
+   "id": "hwq3fysw4wbxrzlvb2sefxmezjluswukz0ovduuwjxadvyqkxynvrdujrwuq",
+   "d": "2026-12-07T17:53:00Z",
+   "title": "West Virginia natural gas production reaches record 3.49 trillion cubic feet in 2025, industry report says",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQWkNYMnFIMnVCOVlack5uVDFZbGlkUHFDdF9CekhoeFBJN1UzNS10cm1hdUw0eGM1bWJ2My1XcUdpb3c3SUhoMldfdG9uZzVIYnJuRHVNdG5fSTEtVUdCLS1IaE9xZnB2bGhuZmVPQnJmejJmeTF4cEMyMm45UDVNX0FwcExzYzg2dDlPcXJKTXFRakFoMXk4SU5PYVZxQXMtaGozQXV2T3M5UHlrUHlUVlRVVEdiVDJpTEttdzBPam82dkJDRU5nakwtWFJvdkdFajIwTjJFU0NyOGdiTWhWQ3FYSW4wbXRZLVB2SEFxMEZjLUswUkZ0OVduUWJxaDVYQkxyNVRDUjRwUQ?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-08T18:42:59Z",
+   "story": "hwq3fysw4wbxrzlvb2sefxmezjluswukz0ovduuwjxadvyqkxynvrdujrwuq"
   },
   {
    "id": "ytdwb2jdai1ys1diz1r4zepnyudhemfsvju5ynfusi1wshpnovhfmfrmrte0",
@@ -4221,18 +4329,6 @@
    "via": "spotlight-dc",
    "seen": "2026-12-06T00:12:33Z",
    "story": "2026-06-16-tucker-county-panel-discussion"
-  },
-  {
-   "id": "-announces-new-microgrid-data-center-application-ar-aa25qfts",
-   "d": "2026-06-11T18:17:00Z",
-   "title": "West Virginia data center government liaison addresses concerns, announces new microgrid data center application",
-   "url": "https://www.msn.com/en-us/news/us/west-virginia-data-center-government-liaison-addresses-concerns-announces-new-microgrid-data-center-application/ar-AA25qFTS",
-   "source": "MSN",
-   "summary": "CHARLESTON, W.Va. (WSAZ) - As neighbors of the data center construction site in Mason County say they face issues with a lack of communication, disruptions and damage from the construction, and a lack ...",
-   "projects": [],
-   "via": "bing-microgrid",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "-announces-new-microgrid-data-center-application-ar-aa25qfts"
   }
  ]
 }
