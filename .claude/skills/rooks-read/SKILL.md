@@ -218,3 +218,16 @@ Commit `data/reads.json`, any `checked`-only stamps from step 1b (`data/projects
 5. The Netlify deploy preview will appear on the pull request; tell the editor to read the Read and listen to it there before merging.
 
 Then put the pull request on the Review desk: `set` `queue/pr<NN>` = `{num, title, url, state: "open", mergedAt: null, closedAt: null, agent: "rook", note: "<Mercer outcome, audio yes/no>", tags: [], thread: "<this run's project thread id, cmsg_...>"}`. Also merge `meta/desk.threads` = `{read: <id>, audit: <id>}` so the Rook and Mercer blocks link to this run's thread (read the row first; never a duplicate). If the desk is unreachable, say so under "Needs your call".
+
+**Run note (every scheduled run).** Last thing before you finish, append this block to project file `wvaihub/aar/runs/<today ET, YYYY-MM-DD>.md` (create it if missing; never rewrite other runs' blocks). If project files aren't mounted, put the block in your finish message instead.
+
+```
+## Rook's Read, <HH:MM> ET · thread <cmsg_...>
+- Did: <output and PR link, or "none">
+- Blocked: <sites, tools or permissions that stopped you, or "none">
+- Fetches: <Firecrawl calls used> of <cap>
+- Open calls: <what the editor must decide, or "none">
+- Lesson: <one line, or "none">
+```
+
+No separate AAR file. The 6:47 AM content-suggestions run rolls these notes into one daily AAR (its step 6).
