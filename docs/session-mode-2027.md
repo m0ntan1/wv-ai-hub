@@ -21,6 +21,7 @@ The regular session runs **Jan 13 to Mar 13, 2027** (section 6 of `update-plan.m
    - water withdrawal or notice requirements tied to large industrial users;
    - **new:** tax credits, property-tax treatment, or sales-and-use-tax exemptions for data center equipment, servers, or the power plants that serve them;
    - **new:** any bill number you pass along (tell the thread; it goes on the board in `data/session-2027.json`).
+   - **added Dec 8, 2026:** large-load electric choice and utility-rate bills. Watch terms: "Energy Freedom and Fairness", "Electric Choice and Competition", "large load", "retail choice", "competitive supplier", "Stable Energy Rates", "Utility Charge Transparency", "interconnection" (with permit or deadline), retirement or sale of a "generating unit" or power plant, sunset of energy or solar/wind tax credits, and "judicial deference" (it changes how courts review PSC and DEP decisions). See "Bills likely to return" below.
 4. **Draft a docket card** for each new qualifying bill: `id` (bill number, lowercase), `body: legislature`, `title` (the bill's own short title), `where` and `case` (bill number), `stage` (`prefiling` for introduced, `open` once in committee, `awaiting` on the governor, `closed` when passed or dead), `stamp`, `next`, a plain-language `summary` drawn only from the bill text or the Legislature's own summary, and `sources` (the bill status page first). New cards go under **Needs your call** in the PR, as the desk shift does for new PSC cases.
 5. **Move existing cards.** For each tracked bill, compare the status page with the card: committee referrals, committee votes, readings, floor votes (with the tally, from the journal or the status page), amendments adopted, and the other chamber's action. Update `stage`, `stamp`, `next`.
 6. **Write the play-by-play.** One entry per real movement into `data/session-2027.json` (format below), in the order it happened. This replaces the one-line `desk.json` entry per movement; the desk log gets one summary line per day instead ("Session day 12: 4 bills moved. Play-by-play →").
@@ -30,6 +31,19 @@ The regular session runs **Jan 13 to Mar 13, 2027** (section 6 of `update-plan.m
 10. **Open a pull request** titled `Session desk: <date>`. Description: every change with its source, Needs your call, remaining checker warnings, Firecrawl calls used, the audit footer. Never merge. If nothing moved, open no PR and say "no movement" in the summary.
 
 **Fenced in the same way as the desk shift:** no project status changes, no network connections, no named private people, no edits to `reads.json`. Never fetch `psc.state.wv.us`. Quotes from floor debate only with a link to where they were said (the Legislature's video archive or a news report). Inform, don't accuse: the play-by-play reports what happened and who voted how, not motives.
+
+## Bills likely to return (added Dec 8, 2026)
+
+These died in committee in 2026 and are expected back under new numbers. Match them by short title and code section, not by number. The first Monday preview (Jan 11) lists any that were prefiled.
+
+| 2026 bill | Short title | Lead sponsor | Last action (2026) | Code it would create |
+|---|---|---|---|---|
+| [SB 733](https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=733&year=2026&sessiontype=RS&btype=bill) | Energy Freedom and Fairness Act | Sen. Rucker | To Energy, Industry and Mining, then Judiciary, Feb 3 | new §24-9-1 to -9 |
+| [HB 5411](https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5411&year=2026&sessiontype=RS&btype=bill) | Energy Freedom and Fairness Act (similar to SB 733) | Del. Leavitt | To Energy and Public Works, Feb 10 | new §24-9-1 to -9 |
+| [HB 5657](https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5657&year=2026&sessiontype=RS&btype=bill) | Electric Choice and Competition Act | Del. Anders | To Energy and Public Works, then Judiciary, Feb 17 | new §24-9-1 to -9 |
+| [HB 4684](https://bills.wvlegislature.gov/bill/history/2026/RS/HB4684) | Ends the corporate solar tax credit for systems installed after Jul 1, 2025 | (check) | To Energy and Public Works, Jan 21 | Chapter 11 credit |
+
+Why: Americans for Prosperity-WV's 2027 agenda (released Dec 1, 2026) names the Energy Freedom and Fairness Act, a Stable Energy Rates Protection Act, a Utility Charge Transparency Act, permitting and interconnection deadlines, power-plant retirement reform and a sunset of green-energy credits. No 2026 bill was found for the last four under those titles, so the watch terms above carry them. Agenda PDF: https://americansforprosperity.org/wp-content/uploads/2026/11/2027_Pathway_to_Prosperity_Legislative_Agenda_AFP-WV-v7.pdf . Other groups' 2027 agendas go in this table the same way as they come out.
 
 ## New: Monday "Week ahead" preview
 
