@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T13:45:08Z",
+ "updated": "2026-12-08T04:28:01Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "ower-planning-power-outage-wednesday-for-downtown-morgantown",
+   "d": "2026-12-07T19:57:48Z",
+   "title": "Mon Power planning power outage Wednesday for downtown Morgantown",
+   "url": "https://wvmetronews.com/2026/12/07/mon-power-planning-power-outage-wednesday-for-downtown-morgantown/",
+   "source": "WV MetroNews",
+   "by": "Mike Nolting",
+   "summary": "Eight-hour outage scheduled to begin at 8 a.m. The post Mon Power planning power outage Wednesday for downtown Morgantown appeared first on WV MetroNews .",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-08T04:28:01Z",
+   "story": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday"
+  },
   {
    "id": "ytdwb2jdai1ys1diz1r4zepnyudhemfsvju5ynfusi1wshpnovhfmfrmrte0",
    "d": "2026-12-07T11:29:00Z",
@@ -451,7 +465,8 @@
    ],
    "via": "valleynorth",
    "seen": "2026-12-04T22:34:31Z",
-   "story": "p-psa-your-comments-are-adding-up"
+   "story": "p-psa-your-comments-are-adding-up",
+   "by": "Valley North Record"
   },
   {
    "id": "vy1tourjvfpsefnuytlkyzm4wle0edb0wgs3vgzhuxh4mgszs2t2s1e3oulj",
@@ -3668,7 +3683,8 @@
    "projects": [],
    "via": "countryroads",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "p-old-shop-n-save-property-in-davis"
+   "story": "p-old-shop-n-save-property-in-davis",
+   "by": "Dan Parks"
   },
   {
    "id": "ublic-comment-on-west-virginia-s-microgrid-rules-ar-aa2d9kye",
@@ -3732,7 +3748,8 @@
    "projects": [],
    "via": "countryroads",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "p-county-commission-debate-with-mike"
+   "story": "p-county-commission-debate-with-mike",
+   "by": "Dan Parks"
   },
   {
    "id": "row-membership-while-keeping-west-virginia-roots-ar-aa2bkswd",
@@ -3759,7 +3776,8 @@
    ],
    "via": "countryroads",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "p-geologists-study-cites-abandoned"
+   "story": "p-geologists-study-cites-abandoned",
+   "by": "Dan Parks"
   },
   {
    "id": "-center-impact-report-released-by-treasurer-pack-ar-aa2bn258",
@@ -3924,7 +3942,8 @@
    ],
    "via": "countryroads",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "p-top-county-officials-plead-not-guilty"
+   "story": "p-top-county-officials-plead-not-guilty",
+   "by": "Dan Parks"
   },
   {
    "id": "center-complex-in-west-virginia-clears-site-control-question",

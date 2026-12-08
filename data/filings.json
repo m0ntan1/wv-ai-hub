@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T00:22:40Z",
+ "updated": "2026-12-08T04:30:26Z",
  "about": "Collected by tools/fetch_filings.py from SEC EDGAR and FRED. Figures are as reported in each filing; \"derived\" quarters are a year-to-date figure minus the previous one. accn is the SEC accession number.",
  "sec": {
   "nscale": {
@@ -1026,7 +1026,7 @@
     }
    },
    "factsFrom": "0001031296-26-000144",
-   "factsChecked": "2026-12-07"
+   "factsChecked": "2026-12-08"
   },
   "aep": {
    "cik": "0000004904",
@@ -1498,7 +1498,7 @@
     }
    },
    "factsFrom": "0000004904-26-000072",
-   "factsChecked": "2026-12-07"
+   "factsChecked": "2026-12-08"
   },
   "nextera": {
    "cik": "0000753308",
@@ -1890,7 +1890,7 @@
     }
    },
    "factsFrom": "0000753308-26-000081",
-   "factsChecked": "2026-12-07"
+   "factsChecked": "2026-12-08"
   },
   "dominion": {
    "cik": "0000715957",
@@ -2264,7 +2264,7 @@
     }
    },
    "factsFrom": "0001193125-26-440697",
-   "factsChecked": "2026-12-07"
+   "factsChecked": "2026-12-08"
   },
   "anthropic": {
    "cik": "0002130357",
@@ -4301,7 +4301,7 @@
     }
    },
    "factsFrom": "0001711269-26-000117",
-   "factsChecked": "2026-12-07"
+   "factsChecked": "2026-12-08"
   },
   "amazon": {
    "cik": "0001018724",
@@ -9194,6 +9194,18 @@
    "filings": [
     {
      "form": "8-K",
+     "d": "2026-12-07",
+     "accn": "0001193125-26-489854",
+     "doc": "d193180d8k.htm",
+     "period": "2026-12-07",
+     "items": [
+      "1.01",
+      "2.03",
+      "9.01"
+     ]
+    },
+    {
+     "form": "8-K",
      "d": "2026-12-01",
      "accn": "0001193125-26-483788",
      "doc": "d504280d8k.htm",
@@ -9311,16 +9323,6 @@
       "3.02",
       "5.02",
       "9.01"
-     ]
-    },
-    {
-     "form": "8-K",
-     "d": "2026-05-22",
-     "accn": "0001193125-26-236909",
-     "doc": "d78092d8k.htm",
-     "period": "2026-05-21",
-     "items": [
-      "5.07"
      ]
     }
    ],
@@ -10682,7 +10684,7 @@
     }
    },
    "factsFrom": "0000107263-26-000036",
-   "factsChecked": "2026-12-07"
+   "factsChecked": "2026-12-08"
   },
   "nucor": {
    "cik": "0000073309",
@@ -11618,7 +11620,7 @@
   },
   "DFF": {
    "last": {
-    "d": "2026-12-03",
+    "d": "2026-12-04",
     "v": 3.89
    },
    "monthly": [
@@ -11724,14 +11726,14 @@
     ]
    ],
    "yearAgo": {
-    "d": "2025-12-03",
+    "d": "2025-12-04",
     "v": 3.89
    }
   },
   "DGS10": {
    "last": {
-    "d": "2026-12-03",
-    "v": 5.08
+    "d": "2026-12-04",
+    "v": 5.01
    },
    "monthly": [
     [
@@ -11832,12 +11834,12 @@
     ],
     [
      "2026-12",
-     5.07
+     5.055
     ]
    ],
    "yearAgo": {
-    "d": "2025-12-03",
-    "v": 4.06
+    "d": "2025-12-04",
+    "v": 4.11
    }
   }
  }
