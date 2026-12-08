@@ -47,7 +47,8 @@ for l in lines:
 for s in standing: addc(s['county'])
 for e in events: addc(e.get('county'))
 
-# ---- regular meetings from data/standing.json `schedule`: [{day: MO..SU, time: "HH:MM", nth?: [1..5 | -1], except?: [...]}]
+# ---- regular meetings from data/standing.json `schedule`: [{day: MO..SU, time: "HH:MM", nth?: [1..5 | -1], except?: [...]}],
+#      minus `skip` dates (YYYY-MM-DD, posted cancellations) plus `extra` dates [{date, time, title?}] (posted special or moved meetings)
 REG_DAYS = 91
 DAYS = ['MO', 'TU', 'WE', 'TH', 'FR', 'SA', 'SU']
 NY = datetime.timezone(datetime.timedelta(hours=-5))
@@ -65,15 +66,20 @@ def occurrences(rule, start, days=REG_DAYS):
     return out
 
 def regular_events(st, start):
-    evs = []
-    for r in st.get('schedule') or []:
-        for d in occurrences(r, start):
-            evs.append({'id': f"reg-{slug(st['body'])}-{d.isoformat()}", 'date': d.isoformat(), 'start': r['time'],
-                        'title': f"{st['body']} (regular meeting)", 'venue': st.get('where'), 'county': st['county'],
-                        'desc': f"Regular schedule: {st['rule']}" + ('' if st['rule'].endswith('.') else '.'),
-                        'via': f"{SITE}/counties/{slug(st['county'])}",
-                        'flag': 'This date comes from the regular schedule, not a posted agenda. Meetings can move or be cancelled (holidays especially). Check the agenda before you go.',
-                        'sources': [{'label': 'Agendas and notices', 'url': st['url']}], 'regular': True})
+    evs, skip = [], set(st.get('skip') or [])
+    end = start + datetime.timedelta(days=REG_DAYS)
+    dates = [(d, r['time'], None) for r in st.get('schedule') or [] for d in occurrences(r, start) if d.isoformat() not in skip]
+    for x in st.get('extra') or []:
+        d = datetime.date.fromisoformat(x['date'])
+        if start <= d < end: dates.append((d, x['time'], x.get('title')))
+    for d, t, title in dates:
+        posted = title is not None
+        evs.append({'id': f"reg-{slug(st['body'])}-{d.isoformat()}", 'date': d.isoformat(), 'start': t,
+                    'title': f"{st['body']} ({title or 'regular meeting'})", 'venue': st.get('where'), 'county': st['county'],
+                    'desc': 'Posted by the county.' if posted else f"Regular schedule: {st['rule']}" + ('' if st['rule'].endswith('.') else '.'),
+                    'via': f"{SITE}/counties/{slug(st['county'])}",
+                    'flag': 'Check the agenda before you go.' if posted else 'This date comes from the regular schedule, not a posted agenda. Meetings can move or be cancelled (holidays especially). Check the agenda before you go.',
+                    'sources': [{'label': 'Agendas and notices', 'url': st['url']}], 'regular': True})
     return evs
 
 TODAY_NY = datetime.datetime.now(NY).date()

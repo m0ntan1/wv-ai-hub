@@ -678,7 +678,19 @@
      -1
     ]
    }
-  ]
+  ],
+  "skip": [
+   "2026-12-22",
+   "2027-01-05"
+  ],
+  "extra": [
+   {
+    "date": "2027-01-04",
+    "time": "09:30",
+    "title": "statutory meeting"
+   }
+  ],
+  "note": "Holiday dates from the Dec 8, 2026 agenda (https://www.prestoncountywv.gov/AgendaCenter/ViewFile/Agenda/_12082026-148): no meeting the week of Dec 21; Dec 29 at 6 p.m.; statutory meeting Monday, Jan 4, 2027 at 9:30 a.m."
  },
  {
   "body": "Putnam County Commission",
