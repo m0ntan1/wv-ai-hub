@@ -1192,5 +1192,43 @@
     "url": "https://www.monongaliacounty.gov/commission/meeting_schedule/index.php"
    }
   ]
+ },
+ {
+  "id": "p-monarch-pipeline-hearing",
+  "date": "2026-12-22",
+  "start": "18:00",
+  "type": "hearing",
+  "title": "DEP virtual hearing: Monarch gas pipeline stormwater permit (Putnam)",
+  "desc": "Monarch Cloud Campus applied for construction-stormwater coverage (WVR312808) for 315.5 acres of work in Putnam County's Poca and Union districts: a 30-inch natural gas pipeline and a fiber line. DEP says the pipeline will carry gas to a proposed natural gas power plant. This permit covers only erosion, sediment and runoff during construction, not the pipeline, the plant or air emissions. Written comments are due by 5 p.m. Jan 4, 2027.",
+  "county": "Putnam",
+  "virtual": "Online (pre-registration required)",
+  "host": "WV DEP Division of Water and Waste Management",
+  "project": "monarch",
+  "how": "Pre-register on DEP's form (forms.gle/YynfEPCGhM7dm81w7), or call 304-926-0499 ext. 41922. Written comments go to Billy Shirley, DEP Permitting Section (Billy.T.Shirley@wv.gov). Include your name, address, email and phone. The application is available from him on request.",
+  "sources": [
+   {
+    "label": "DEP public notice LMD-182-2026 (Nov 19, 2026), DEP notice archive",
+    "url": "https://apps.dep.wv.gov/listserv/"
+   }
+  ]
+ },
+ {
+  "id": "p-tamarack-stormwater-hearing",
+  "date": "2027-01-04",
+  "start": "18:00",
+  "type": "hearing",
+  "title": "DEP virtual hearing: Tamarack data center stormwater permit (Mason)",
+  "desc": "Tamarack Investment Holdings applied for construction-stormwater coverage (WVR113632) for 227.03 acres of building pads for a data center along US Route 62 near Mason. DEP says the permit covers only construction runoff, not the data center, its infrastructure or air emissions. Written comments are due by 5 p.m. Jan 14, 2027.",
+  "county": "Mason",
+  "virtual": "Online (pre-registration required)",
+  "host": "WV DEP Division of Water and Waste Management",
+  "project": "tamarack",
+  "how": "Pre-register on DEP's form (forms.gle/EF5Y2NprDJqNoCyg7), or email DEPCommunications@wv.gov or call 304-926-0499 ext. 41922.",
+  "sources": [
+   {
+    "label": "DEP public notice LMD-187-2026 (Dec 1, 2026), DEP notice archive",
+    "url": "https://apps.dep.wv.gov/listserv/"
+   }
+  ]
  }
 ]
