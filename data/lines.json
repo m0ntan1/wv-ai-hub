@@ -57,7 +57,7 @@
  {
   "id": "valleylink",
   "name": "Valley Link 765 kV (preliminary corridor)",
-  "note": "Dominion / FirstEnergy / Transource JV. From the Amos plant (Putnam) east to Frederick Co., MD. Barbour, Upshur, Lewis, and Preston commissions opposed. No formal PSC application yet. Comments go to PSC file FP Valley Link 26A (opened Sep 14).",
+  "note": "Dominion / FirstEnergy / Transource JV. From the Amos plant (Putnam) east to Frederick Co., MD. Barbour, Upshur, Lewis, Preston, and Jefferson commissions opposed (Jefferson passed two resolutions unanimously on Aug 6, 2026). No formal PSC application yet. Comments go to PSC file FP Valley Link 26A (opened Sep 14).",
   "pts": [
    [
     -81.82,
@@ -138,6 +138,10 @@
    {
     "label": "WMRA (county opposition)",
     "url": "https://www.wmra.org/2026-08-25/the-growing-county-government-opposition-to-valley-link"
+   },
+   {
+    "label": "Spirit of Jefferson, Aug 11, 2026 (Jefferson County Commission resolutions)",
+    "url": "https://www.spiritofjefferson.com/news/article_6f805a13-7e7f-42df-8846-b04f27a41fb3.html"
    }
   ]
  }
