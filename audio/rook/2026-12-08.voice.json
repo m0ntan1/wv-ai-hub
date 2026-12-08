@@ -1,0 +1,125 @@
+{
+ "id": "2026-12-08",
+ "model": "eleven_v4",
+ "voice_id": "u1vKrnJxYEQ6x1XJDwJt",
+ "script": "audio/rook/2026-12-08.script.md",
+ "characters": 5171,
+ "duration_s": 355.3,
+ "sections": [
+  {
+   "section": "intro",
+   "chars": 144,
+   "takes": 1,
+   "match": 0.958,
+   "missed_quotes": []
+  },
+  {
+   "section": "p0",
+   "chars": 327,
+   "takes": 1,
+   "match": 0.981,
+   "missed_quotes": []
+  },
+  {
+   "section": "p1",
+   "chars": 712,
+   "takes": 1,
+   "match": 0.947,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2",
+   "chars": 593,
+   "takes": 1,
+   "match": 1.0,
+   "missed_quotes": []
+  },
+  {
+   "section": "p3",
+   "chars": 332,
+   "takes": 1,
+   "match": 0.973,
+   "missed_quotes": []
+  },
+  {
+   "section": "p4",
+   "chars": 636,
+   "takes": 1,
+   "match": 0.991,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5",
+   "chars": 259,
+   "takes": 1,
+   "match": 0.945,
+   "missed_quotes": []
+  },
+  {
+   "section": "p6",
+   "chars": 677,
+   "takes": 1,
+   "match": 0.905,
+   "missed_quotes": []
+  },
+  {
+   "section": "p7",
+   "chars": 402,
+   "takes": 3,
+   "match": 0.899,
+   "missed_quotes": []
+  },
+  {
+   "section": "p8",
+   "chars": 360,
+   "takes": 3,
+   "match": 0.649,
+   "missed_quotes": []
+  },
+  {
+   "section": "p9",
+   "chars": 384,
+   "takes": 3,
+   "match": 0.899,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "chars": 345,
+   "takes": 1,
+   "match": 0.918,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [
+  {
+   "section": "p7",
+   "match": 0.899,
+   "missed_quotes": []
+  },
+  {
+   "section": "p8",
+   "match": 0.649,
+   "missed_quotes": []
+  },
+  {
+   "section": "p9",
+   "match": 0.899,
+   "missed_quotes": []
+  }
+ ],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 2.05,
+  "intro_bass": 7.55,
+  "song_offset": 5.55,
+  "outro_music_in": 323.19,
+  "outro_bass": 350.07,
+  "outro_loops": 2,
+  "length": 355.27,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "credits_used": 2403,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}
