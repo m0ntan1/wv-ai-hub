@@ -744,10 +744,10 @@
  {
   "id": "p-marl-hearing",
   "date": "2026-10-26",
-  "end": "2026-11-02",
+  "end": "2026-10-30",
   "type": "psc",
   "title": "MARL evidentiary hearing",
-  "desc": "Six hearing days on NextEra's 500 kV line. NextEra settled with Lake O' Woods Club on Oct 23.",
+  "desc": "Five hearing days on NextEra's 500 kV line (Oct 26 to 30; Nov 2 was also set aside but not used). NextEra testified it had worked out a compromise route option with Lake O' Woods Club; no settlement was filed, and the club filed its own reply brief Dec 4.",
   "venue": "Howard M. Cunningham Hearing Room, PSC",
   "address": "201 Brooks St., Charleston, WV 25301",
   "county": "Kanawha",
@@ -758,6 +758,14 @@
    {
     "label": "PSC order, Sep 30",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=671382"
+   },
+   {
+    "label": "Hearing transcript, Oct 26, p. 104",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=673423&NotType=WebDocket"
+   },
+   {
+    "label": "WV News, Nov 25",
+    "url": "https://www.wvnews.com/news/wvnews/new-marl-route-revision-would-reduce-affected-landowners-add-844k-in-costs-according-to-psc/article_b105dab6-3bfc-4dc9-9f6f-c50b5f2348d7.html"
    }
   ]
  },
