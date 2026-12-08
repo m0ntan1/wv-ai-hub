@@ -120,6 +120,7 @@ python3 -I tools/check.py
    ```
    Open `http://localhost:8000`. Check the front-page countdowns and every case file you touched. Add `?today=YYYY-MM-DD` to the URL to see the site as of another day.
 10. **Commit and push.** List the sources in the commit message. Netlify deploys from `main`.
+11. **Run note.** Append a five-line run note (did, blocked, fetches of cap, open calls, lesson) to project file `wvaihub/aar/runs/<today ET>.md`, in the format in `.claude/skills/rooks-read/SKILL.md` step 7. No separate AAR file: the 6:47 AM content-suggestions run writes one daily AAR from all the day's notes.
 
 ### Same-day updates (don't wait for Monday)
 A PSC order or decision, a DEP permit decision, a new state certification, a court ruling, a hearing announced less than 10 days out, or a correction.
