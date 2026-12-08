@@ -38,10 +38,10 @@ These died in committee in 2026 and are expected back under new numbers. Match t
 
 | 2026 bill | Short title | Lead sponsor | Last action (2026) | Code it would create |
 |---|---|---|---|---|
-| [SB 733](https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=733&year=2026&sessiontype=RS&btype=bill) | Energy Freedom and Fairness Act | Sen. Rucker | To Energy, Industry and Mining, then Judiciary, Feb 3 | new §24-9-1 to -9 |
+| [SB 733](https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=733&year=2026&sessiontype=RS&btype=bill) | Energy Freedom and Fairness Act (nonresidential customers over 1 MW; PSC load allowance of at least 20%; itemized bills) | Sen. Rucker | To Energy, Industry and Mining, then Judiciary, Feb 3 | new §24-9-1 to -9 |
 | [HB 5411](https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5411&year=2026&sessiontype=RS&btype=bill) | Energy Freedom and Fairness Act (similar to SB 733) | Del. Leavitt | To Energy and Public Works, Feb 10 | new §24-9-1 to -9 |
 | [HB 5657](https://www.wvlegislature.gov/Bill_Status/Bills_history.cfm?input=5657&year=2026&sessiontype=RS&btype=bill) | Electric Choice and Competition Act | Del. Anders | To Energy and Public Works, then Judiciary, Feb 17 | new §24-9-1 to -9 |
-| [HB 4684](https://bills.wvlegislature.gov/bill/history/2026/RS/HB4684) | Ends the corporate solar tax credit for systems installed after Jul 1, 2025 | (check) | To Energy and Public Works, Jan 21 | Chapter 11 credit |
+| [HB 4684](https://bills.wvlegislature.gov/bill/history/2026/RS/HB4684) | Ends corporate renewable credits (solar systems installed after Jul 1, 2025); also a one-mile setback and $400M liability cover per 100 acres for corporate renewable sites | Del. Anders | To Energy and Public Works, then Finance, Jan 21 | new §11-13NN |
 
 Why: Americans for Prosperity-WV's 2027 agenda (released Dec 1, 2026) names the Energy Freedom and Fairness Act, a Stable Energy Rates Protection Act, a Utility Charge Transparency Act, permitting and interconnection deadlines, power-plant retirement reform and a sunset of green-energy credits. No 2026 bill was found for the last four under those titles, so the watch terms above carry them. Agenda PDF: https://americansforprosperity.org/wp-content/uploads/2026/11/2027_Pathway_to_Prosperity_Legislative_Agenda_AFP-WV-v7.pdf . Other groups' 2027 agendas go in this table the same way as they come out.
 
