@@ -74,7 +74,7 @@ SECURITY.md, _headers      carried over from the fixes in this branch
 ## Assumptions and risks (disclosed up front)
 
 **Hard blocks**
-- **Per-state regulators and docket systems differ.** The PSC link/format logic (and "never scrape psc.state.wv.us") is WV-specific. A new state means new source rules, and these cannot be auto-generated. The skeleton gives you slots and a checklist, not the answer. The scaffolder cannot do the human work of finding each state's dockets.
+- **Per-state regulators and docket systems differ.** The PSC link/format logic (and the PSC's own access limits) is WV-specific. A new state means new source rules, and these cannot be auto-generated. The skeleton gives you slots and a checklist, not the answer. The scaffolder cannot do the human work of finding each state's dockets.
 - **SEC/FRED "Money Desk" is data-center-specific.** For non-finance topics it should be a feature flag (`features.moneyDesk: false`), and the Money tab and `fetch_filings.py` drop out cleanly. Needs verifying that nothing else imports it.
 - **Network:** `build_geo.py` needs Census downloads and the live news test needs outbound RSS. This sandbox's proxy may block some outlets, so Run B–E news counts can be partial here and need re-running in your CI.
 

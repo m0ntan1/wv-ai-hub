@@ -30,7 +30,7 @@ The regular session runs **Jan 13 to Mar 13, 2027** (section 6 of `update-plan.m
 9. **Mercer's audit** (makenomistakes, Heavy tier, independent subagent), same as the desk shift. Vote counts, bill numbers, committee names, and the time on each play-by-play entry are the load-bearing facts.
 10. **Open a pull request** titled `Session desk: <date>`. Description: every change with its source, Needs your call, remaining checker warnings, Firecrawl calls used, the audit footer. Never merge. If nothing moved, open no PR and say "no movement" in the summary.
 
-**Fenced in the same way as the desk shift:** no project status changes, no network connections, no named private people, no edits to `reads.json`. Never fetch `psc.state.wv.us`. Quotes from floor debate only with a link to where they were said (the Legislature's video archive or a news report). Inform, don't accuse: the play-by-play reports what happened and who voted how, not motives.
+**Fenced in the same way as the desk shift:** no project status changes, no network connections, no named private people, no edits to `reads.json`. PSC pages follow rule 11 in `docs/update-plan.md`; the session desk rarely needs them. Quotes from floor debate only with a link to where they were said (the Legislature's video archive or a news report). Inform, don't accuse: the play-by-play reports what happened and who voted how, not motives.
 
 ## Bills likely to return (added Dec 8, 2026)
 
