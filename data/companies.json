@@ -237,11 +237,11 @@
    "sources": [
     {"label": "WOWK: Tamarack", "url": "https://www.wowktv.com/news/west-virginia/mason-county-wv/second-mason-co-data-center-will-land-in-west-columbia/"},
     {"label": "MetroNews: 765 kV line", "url": "https://wvmetronews.com/2026/03/29/googles-proposed-data-center-in-buffalo-draws-both-support-and-concern/"},
-    {"label": "West Virginia Watch: Appalachian Power $24B announcement", "url": "https://westvirginiawatch.com/2026/11/12/gov-morrisey-announces-multi-billion-dollar-investment-in-west-virginia-power-plants/"},
+    {"label": "West Virginia Watch (Henry Culvyhouse): Appalachian Power $24B announcement", "url": "https://westvirginiawatch.com/2026/11/12/gov-morrisey-announces-multi-billion-dollar-investment-in-west-virginia-power-plants/"},
     {"label": "Transource Energy", "url": "https://www.transourceenergy.com/"}
    ],
    "catalysts": [
-    {"t": "Appalachian Power's announced $17 billion for new gas generation (3.3 GW, three projects, completion in 2031): locations and further details are still to come", "src": {"label": "West Virginia Watch, Nov 12, 2026", "url": "https://westvirginiawatch.com/2026/11/12/gov-morrisey-announces-multi-billion-dollar-investment-in-west-virginia-power-plants/"}}
+    {"t": "Appalachian Power's announced $17 billion for new gas generation (3.3 GW, three projects, completion in 2031): locations and further details are still to come", "src": {"label": "West Virginia Watch (Henry Culvyhouse), Nov 12, 2026", "url": "https://westvirginiawatch.com/2026/11/12/gov-morrisey-announces-multi-billion-dollar-investment-in-west-virginia-power-plants/"}}
    ],
    "health": {"status": "stable", "why": "Revenue of $6.0 billion in the quarter ended Mar 31, 2026, up 10% from a year earlier, with a profit in each of the last four quarters. Like most regulated utilities, it carries large long-term debt ($46.9 billion). Figures run through Mar 31, 2026, the latest in the SEC's structured data; a newer report was filed Oct 28, 2026.", "approved": "2026-11-03"}, "checked": "2026-11-03"
   },
