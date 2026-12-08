@@ -226,7 +226,7 @@
     "unit": "diesel generators",
     "color": "alarm"
    },
-   "caption": "Each orange dot is one gas engine in the 2.16 GW off-grid microgrid. The 12 red dots are its diesel generators.",
+   "caption": "Gas engines in the 2.16 GW off-grid microgrid, plus 12 diesel generators.",
    "src": "https://www.wvgazettemail.com/news/energy_and_environment/new-permits-eyed-for-mason-co-data-center-tied-project-after-eight-figure-wv-support/article_6a2e5e86-a19e-442d-831c-24f1760bbf80.html",
    "bars": {
     "title": "Projected emissions, tons per year",
@@ -506,7 +506,7 @@
     "unit": "cooling towers",
     "color": "grid"
    },
-   "caption": "Each red dot is one 2,750 kW diesel emergency generator in the DEP air application. Blue dots are its 128 cooling towers.",
+   "caption": "Diesel emergency generators (2,750 kW each) in the DEP air application, plus 128 cooling towers.",
    "src": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
   },
   "redactions": [
@@ -688,7 +688,7 @@
    "unit": "million gallons of diesel storage",
    "color": "gas",
    "big": true,
-   "caption": "Each block is 1 million gallons of diesel storage: three 10-million-gallon tanks backing a 785 MW gas plant.",
+   "caption": "Million gallons of diesel storage: three 10-million-gallon tanks backing a 785 MW gas plant.",
    "src": "https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/"
   },
   "redactions": [
@@ -800,7 +800,7 @@
    "n": 117,
    "unit": "gas engines at this plant",
    "color": "gas",
-   "caption": "Each dot is one of the 117 engines in the Twisted Gun plant. The Harless plant has another 117.",
+   "caption": "Gas engines in the Twisted Gun plant. The Harless plant has another 117.",
    "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
   }
  },
@@ -886,7 +886,7 @@
    "n": 117,
    "unit": "gas engines at this plant",
    "color": "gas",
-   "caption": "Each dot is one of the 117 engines in the Harless plant. The Twisted Gun plant has another 117.",
+   "caption": "Gas engines in the Harless plant. The Twisted Gun plant has another 117.",
    "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
   }
  },

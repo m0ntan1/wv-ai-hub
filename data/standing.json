@@ -13,7 +13,23 @@
   "links": {
    "site": "https://barbourcountywv.gov/",
    "youtube": "https://www.youtube.com/@barbourcountywv"
-  }
+  },
+  "schedule": [
+   {
+    "day": "MO",
+    "time": "17:00",
+    "nth": [
+     1
+    ]
+   },
+   {
+    "day": "FR",
+    "time": "09:00",
+    "nth": [
+     3
+    ]
+   }
+  ]
  },
  {
   "body": "Berkeley County Commission",
@@ -34,7 +50,13 @@
    "x": "https://x.com/wvberkeleycc",
    "instagram": "https://www.instagram.com/berkeleycountywv/",
    "linkedin": "https://www.linkedin.com/company/wvberkeleycc"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TH",
+    "time": "09:30"
+   }
+  ]
  },
  {
   "body": "Braxton County Commission",
@@ -60,7 +82,13 @@
   "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
   "links": {
    "site": "https://www.brookecountywv.gov/"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "10:30"
+   }
+  ]
  },
  {
   "body": "Cabell County Commission",
@@ -73,7 +101,17 @@
   "links": {
    "site": "https://www.cabellcounty.org/",
    "facebook": "https://www.facebook.com/profile.php?id=61556452601112"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TH",
+    "time": "10:00",
+    "nth": [
+     2,
+     4
+    ]
+   }
+  ]
  },
  {
   "body": "Clay County Commission",
@@ -101,7 +139,17 @@
   "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
   "links": {
    "site": "https://www.doddridgecountywv.gov/"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "16:00",
+    "nth": [
+     1,
+     3
+    ]
+   }
+  ]
  },
  {
   "body": "Fayette County Commission",
@@ -144,7 +192,17 @@
   "links": {
    "site": "https://www.greenbrierwv.gov/",
    "youtube": "https://www.youtube.com/@GreenbrierCo"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "10:00",
+    "nth": [
+     2,
+     4
+    ]
+   }
+  ]
  },
  {
   "body": "Hampshire County Commission",
@@ -246,7 +304,24 @@
   "links": {
    "site": "https://www.jeffersoncountywv.org/",
    "live": "https://www.jeffersoncountywv.org/county-government/elected-officials/county-commission/agendas-minutes-and-webcasts/live-county-commission-meeting-1433"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TH",
+    "time": "09:30",
+    "nth": [
+     1,
+     5
+    ]
+   },
+   {
+    "day": "TH",
+    "time": "18:00",
+    "nth": [
+     3
+    ]
+   }
+  ]
  },
  {
   "body": "Kanawha County Commission",
@@ -305,7 +380,17 @@
   "links": {
    "site": "https://www.marioncountywv.com/"
   },
-  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line."
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "schedule": [
+   {
+    "day": "WE",
+    "time": "10:00",
+    "nth": [
+     2,
+     4
+    ]
+   }
+  ]
  },
  {
   "body": "Marshall County Commission",
@@ -317,7 +402,17 @@
   "watch_note": "The county's commission page links a live stream.",
   "links": {
    "site": "https://marshallcountywv.gov/"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "09:00",
+    "nth": [
+     1,
+     3
+    ]
+   }
+  ]
  },
  {
   "body": "Mason County Commission",
@@ -397,7 +492,13 @@
   "links": {
    "site": "https://www.monongaliacounty.gov/",
    "youtube": "https://www.youtube.com/@monongaliacountycommission5650"
-  }
+  },
+  "schedule": [
+   {
+    "day": "WE",
+    "time": "10:00"
+   }
+  ]
  },
  {
   "body": "Monroe County Commission",
@@ -411,7 +512,16 @@
   "links": {
    "site": "https://www.monroecountywv.gov/"
   },
-  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line."
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "schedule": [
+   {
+    "day": "WE",
+    "time": "09:00",
+    "nth": [
+     1
+    ]
+   }
+  ]
  },
  {
   "body": "Morgan County Commission",
@@ -426,7 +536,17 @@
    "site": "https://morgancountywv.gov/",
    "youtube": "https://www.youtube.com/@morgancountycommission7013",
    "facebook": "https://www.facebook.com/MorganCountyWestVirginia"
-  }
+  },
+  "schedule": [
+   {
+    "day": "WE",
+    "time": "09:30",
+    "nth": [
+     1,
+     3
+    ]
+   }
+  ]
  },
  {
   "body": "Nicholas County Commission",
@@ -438,7 +558,17 @@
   "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
   "links": {
    "site": "https://www.nicholascountywv.org/"
-  }
+  },
+  "schedule": [
+   {
+    "day": "WE",
+    "time": "09:00",
+    "nth": [
+     1,
+     3
+    ]
+   }
+  ]
  },
  {
   "body": "Ohio County Commission",
@@ -454,7 +584,13 @@
   "links": {
    "site": "https://www.ohiocountywv.gov/",
    "youtube": "https://www.youtube.com/@OhioCountyCommissionWV"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "08:00"
+   }
+  ]
  },
  {
   "body": "Wheeling City Council",
@@ -465,7 +601,17 @@
    "warwood"
   ],
   "url": "https://www.wheelingwv.gov/departments/citycouncil/councilmeetings",
-  "note": "The Warwood project is described as under 90 MW, so the city, not HB 2014, has oversight."
+  "note": "The Warwood project is described as under 90 MW, so the city, not HB 2014, has oversight.",
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "17:30",
+    "nth": [
+     1,
+     3
+    ]
+   }
+  ]
  },
  {
   "body": "Pleasants County Commission",
@@ -493,7 +639,16 @@
   "links": {
    "site": "https://pocahontascountycommission.com/",
    "facebook": "https://www.facebook.com/pocahontascountycommission"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "08:45",
+    "nth": [
+     1
+    ]
+   }
+  ]
  },
  {
   "body": "Preston County Commission",
@@ -507,7 +662,23 @@
   "links": {
    "site": "https://www.prestoncountywv.gov/"
   },
-  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line."
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "09:30",
+    "except": [
+     -1
+    ]
+   },
+   {
+    "day": "TU",
+    "time": "18:00",
+    "nth": [
+     -1
+    ]
+   }
+  ]
  },
  {
   "body": "Putnam County Commission",
@@ -524,7 +695,23 @@
    "site": "https://putnamcountywv.gov/",
    "youtube": "https://www.youtube.com/@putnamcountycommissionwv8441",
    "facebook": "https://www.facebook.com/putnamcountycommission"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "09:00",
+    "nth": [
+     2
+    ]
+   },
+   {
+    "day": "TU",
+    "time": "17:00",
+    "nth": [
+     -1
+    ]
+   }
+  ]
  },
  {
   "body": "Putnam County Development Authority",
@@ -535,7 +722,16 @@
    "google"
   ],
   "url": "https://pcda.org/meetings/",
-  "note": "It helped direct Google's first round of community investments."
+  "note": "It helped direct Google's first round of community investments.",
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "16:30",
+    "nth": [
+     3
+    ]
+   }
+  ]
  },
  {
   "body": "Randolph County Commission",
@@ -547,7 +743,17 @@
   "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
   "links": {
    "site": "https://randolphctywv.gov/"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TH",
+    "time": "13:30",
+    "nth": [
+     1,
+     3
+    ]
+   }
+  ]
  },
  {
   "body": "Summers County Commission",
@@ -560,7 +766,16 @@
   "links": {
    "site": "https://www.summerscountywv.gov/",
    "facebook": "https://www.facebook.com/SummersCountyWV"
-  }
+  },
+  "schedule": [
+   {
+    "day": "WE",
+    "time": "09:00",
+    "nth": [
+     2
+    ]
+   }
+  ]
  },
  {
   "body": "Taylor County Commission",
@@ -572,7 +787,23 @@
   "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
   "links": {
    "site": "https://wvcountytaylor.com/"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "18:00",
+    "nth": [
+     1
+    ]
+   },
+   {
+    "day": "TU",
+    "time": "10:00",
+    "nth": [
+     3
+    ]
+   }
+  ]
  },
  {
   "body": "Tucker County Commission",
@@ -586,7 +817,23 @@
   "links": {
    "site": "https://tuckercountycommission.com/"
   },
-  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line."
+  "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
+  "schedule": [
+   {
+    "day": "WE",
+    "time": "09:00",
+    "nth": [
+     2
+    ]
+   },
+   {
+    "day": "WE",
+    "time": "16:00",
+    "nth": [
+     4
+    ]
+   }
+  ]
  },
  {
   "body": "Tucker County Development Authority",
@@ -596,7 +843,16 @@
   "projects": [
    "ridgeline"
   ],
-  "url": "https://tuckerwv.com/about-us/meeting-information/"
+  "url": "https://tuckerwv.com/about-us/meeting-information/",
+  "schedule": [
+   {
+    "day": "TH",
+    "time": "18:00",
+    "nth": [
+     3
+    ]
+   }
+  ]
  },
  {
   "body": "Tyler County Commission",
@@ -611,7 +867,17 @@
   "links": {
    "site": "https://tylercountywv.com/",
    "facebook": "https://www.facebook.com/Tylerlocalgovernment"
-  }
+  },
+  "schedule": [
+   {
+    "day": "TU",
+    "time": "09:00",
+    "nth": [
+     2,
+     4
+    ]
+   }
+  ]
  },
  {
   "body": "Upshur County Commission",
@@ -679,7 +945,17 @@
   "links": {
    "site": "https://woodcountywv.com/",
    "facebook": "https://www.facebook.com/Wood-County-WV-124959304215373"
-  }
+  },
+  "schedule": [
+   {
+    "day": "MO",
+    "time": "09:30"
+   },
+   {
+    "day": "TH",
+    "time": "09:30"
+   }
+  ]
  },
  {
   "body": "Wyoming County Commission",
@@ -691,6 +967,16 @@
   "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
   "links": {
    "site": "https://www.wycowv.gov/"
-  }
+  },
+  "schedule": [
+   {
+    "day": "WE",
+    "time": "09:30",
+    "nth": [
+     1,
+     3
+    ]
+   }
+  ]
  }
 ]

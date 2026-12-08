@@ -250,9 +250,6 @@ body.receipts .rx { display: block; }
 .tl li time { display: block; font-family: var(--mono); font-size: 10.5px; color: var(--c, var(--fg-3)); letter-spacing: .06em; text-transform: uppercase; margin-bottom: 1px; }
 .tl li.next::before { background: var(--signal); border-color: var(--signal); box-shadow: 0 0 0 5px color-mix(in srgb, var(--signal) 20%, transparent); }
 .tl li .src { margin-left: 6px; font-size: 10.5px; }
-.dots { display: grid; gap: 3px; padding: 14px; background: var(--bg-2); border: 1px solid var(--rule); border-radius: 10px; }
-.dots i { aspect-ratio: 1; border-radius: 50%; display: block; }
-.dots.big i { border-radius: 3px; }
 .scale-cap { display: flex; align-items: baseline; gap: 16px; margin-top: 10px; }
 .scale-cap b { font-family: var(--mono); font-size: 44px; line-height: 1; }
 .scale-cap span { font-size: 13px; color: var(--fg-2); line-height: 1.4; }

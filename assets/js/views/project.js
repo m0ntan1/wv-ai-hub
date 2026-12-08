@@ -113,10 +113,8 @@ export function project(main, id) {
 }
 
 function scaleHTML(s) {
-  const cols = s.big ? 10 : s.n > 300 ? 48 : s.n > 100 ? 24 : 15;
-  const dot = (n, color) => Array.from({ length: n }, () => `<i style="background:var(--${color})"></i>`).join('');
-  return `<div class="sec-h" style="margin-top:26px">Scale, made physical ${srcLink({ label: hostOf(s.src), url: s.src })}</div>
-    <div class="dots${s.big ? ' big' : ''}" style="grid-template-columns:repeat(${cols},1fr)" role="img" aria-label="${s.n} ${esc(s.unit)}${s.extra ? ' and ' + s.extra.n + ' ' + esc(s.extra.unit) : ''}">${dot(s.n, s.color)}${s.extra ? dot(s.extra.n, s.extra.color) : ''}</div>
+  // The dot grid ("scale, made physical") was removed at the editor's request (Dec 8, 2026): the number and caption carry it.
+  return `<div class="sec-h" style="margin-top:26px">Scale ${srcLink({ label: hostOf(s.src), url: s.src })}</div>
     <div class="scale-cap"><b style="color:var(--${s.color})">${s.n}</b><span>${esc(s.caption)}</span></div>
     ${s.bars ? `<div class="bars"><div class="sec-h" style="margin:8px 0 0">${esc(s.bars.title)} ${srcLink({ label: hostOf(s.bars.src), url: s.bars.src })}</div>${(() => { const max = Math.max(...s.bars.rows.map(r => r[1])); return s.bars.rows.map(([k, v]) => `<div class="bar"><span>${esc(k)}</span><span class="b"><i style="width:${(v / max * 100).toFixed(1)}%"></i></span><span class="v">${v.toLocaleString()} t</span></div>`).join(''); })()}</div>` : ''}`;
 }
