@@ -744,10 +744,10 @@
  {
   "id": "p-marl-hearing",
   "date": "2026-10-26",
-  "end": "2026-11-02",
+  "end": "2026-10-30",
   "type": "psc",
   "title": "MARL evidentiary hearing",
-  "desc": "Six hearing days on NextEra's 500 kV line. NextEra settled with Lake O' Woods Club on Oct 23.",
+  "desc": "Five hearing days, Oct 26 to 30, on NextEra's 500 kV line. The PSC had also set aside Nov 2, but the transcripts end Oct 30. On Oct 23, NextEra told the PSC it had reached an agreement in principle with Lake O' Woods Club on a compromise route. That is not a settlement: the details were unfinished, and the club still asks the PSC to deny the line.",
   "venue": "Howard M. Cunningham Hearing Room, PSC",
   "address": "201 Brooks St., Charleston, WV 25301",
   "county": "Kanawha",
@@ -758,6 +758,14 @@
    {
     "label": "PSC order, Sep 30",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=671382"
+   },
+   {
+    "label": "NextEra letter to the PSC, Oct 23 (agreement in principle with Lake O' Woods Club)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=672934"
+   },
+   {
+    "label": "Lake O' Woods Club reply brief, Dec 4 (still asks the PSC to deny)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675542"
    }
   ]
  },
