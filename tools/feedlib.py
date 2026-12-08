@@ -44,7 +44,7 @@ def vevent(e, stamp, site):
     loc = ', '.join(x for x in [e.get('venue'), e.get('address'), e.get('virtual')] if x)
     if loc: L.append('LOCATION:' + ics_esc(loc))
     desc = '\n'.join(x for x in [e.get('desc'), e.get('how') and 'How to take part: ' + e['how'], e.get('flag') and 'Note: ' + e['flag'],
-                                 *[f"{s['label']}: {s['url']}" for s in e.get('sources', [])], f"Via WV AI Hub: {site}/calendar?e={e['id']}"] if x)
+                                 *[f"{s['label']}: {s['url']}" for s in e.get('sources', [])], "Via WV AI Hub: " + (e.get('via') or f"{site}/calendar?e={e['id']}")] if x)
     L.append('DESCRIPTION:' + ics_esc(desc))
     if e.get('sources'): L.append('URL:' + e['sources'][0]['url'])
     L.append('END:VEVENT')

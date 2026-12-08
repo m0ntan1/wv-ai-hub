@@ -8,8 +8,11 @@
   feeds/projects/<id>.xml     desk-log updates tagged to the project
 
 Statewide-only events (an election, a legislative session) stay in the main calendar.ics, so county
-feeds stay local. Standing commission meetings are left out: several schedules are inferred, and a wrong
-recurring meeting in someone's calendar is worse than none. They stay on the county page.
+feeds stay local. Regular commission meetings go in the county feed only when data/standing.json gives
+the meeting a `schedule` (its rule is confirmed, no ⚠ Verify): each one becomes dated entries for the
+next REG_DAYS days, labeled "regular meeting" with a note to check the agenda. Every deploy rolls the
+window forward, so subscribed calendars keep getting new dates. Inferred schedules get no `schedule`
+and stay on the county page only.
 
 Run at deploy (netlify.toml) and in CI. Output is NOT committed (see .gitignore), so the scheduled
 tasks keep editing only data/.
@@ -44,6 +47,38 @@ for l in lines:
 for s in standing: addc(s['county'])
 for e in events: addc(e.get('county'))
 
+# ---- regular meetings from data/standing.json `schedule`: [{day: MO..SU, time: "HH:MM", nth?: [1..5 | -1], except?: [...]}]
+REG_DAYS = 91
+DAYS = ['MO', 'TU', 'WE', 'TH', 'FR', 'SA', 'SU']
+NY = datetime.timezone(datetime.timedelta(hours=-5))
+def occurrences(rule, start, days=REG_DAYS):
+    out, wd = [], DAYS.index(rule['day'])
+    for i in range(days):
+        d = start + datetime.timedelta(days=i)
+        if d.weekday() != wd: continue
+        nth = (d.day - 1) // 7 + 1
+        last = (d + datetime.timedelta(days=7)).month != d.month
+        tags = {nth} | ({-1} if last else set())
+        if rule.get('nth') and not tags & set(rule['nth']): continue
+        if rule.get('except') and tags & set(rule['except']): continue
+        out.append(d)
+    return out
+
+def regular_events(st, start):
+    evs = []
+    for r in st.get('schedule') or []:
+        for d in occurrences(r, start):
+            evs.append({'id': f"reg-{slug(st['body'])}-{d.isoformat()}", 'date': d.isoformat(), 'start': r['time'],
+                        'title': f"{st['body']} (regular meeting)", 'venue': st.get('where'), 'county': st['county'],
+                        'desc': f"Regular schedule: {st['rule']}" + ('' if st['rule'].endswith('.') else '.'),
+                        'via': f"{SITE}/counties/{slug(st['county'])}",
+                        'flag': 'This date comes from the regular schedule, not a posted agenda. Meetings can move or be cancelled (holidays especially). Check the agenda before you go.',
+                        'sources': [{'label': 'Agendas and notices', 'url': st['url']}], 'regular': True})
+    return evs
+
+TODAY_NY = datetime.datetime.now(NY).date()
+REGULAR = [e for st in standing for e in regular_events(st, TODAY_NY)]
+
 desk_sorted = sorted(desk, key=lambda x: x['d'], reverse=True)
 by_id = {p['id']: p for p in projects}
 
@@ -63,7 +98,7 @@ def write(rel, text, newline=None):
 
 n = {'ics': 0, 'xml': 0, 'events': 0}
 def emit(kind, key, name, page, evs, ids):
-    vev = [vevent(e, stamp, SITE) for e in evs if on_calendar(e)]
+    vev = [vevent(e, stamp, SITE) for e in sorted(evs, key=lambda e: (e.get('date') or '', e.get('start') or '')) if on_calendar(e)]
     write(f'feeds/{kind}/{key}.ics', vcalendar(f'{name} · WV AI Hub',
           f'Hearings, deadlines and public meetings for {name}, from WV AI Hub. Every item links to its source. {page}', vev), newline='')
     write(f'feeds/{kind}/{key}.xml', rss_text(f'{SITE}/feeds/{kind}/{key}.xml', f'{name} · WV AI Hub',
@@ -77,6 +112,7 @@ def reaches_everyone(e):
 
 for c in sorted(counties.values(), key=lambda c: c['name']):
     evs = [e for e in events if e.get('county') == c['name'] or (e.get('project') in c['ids'] and reaches_everyone(e))]
+    evs += [e for e in REGULAR if e['county'] == c['name']]
     emit('counties', c['slug'], f"{c['name']} County", f"{SITE}/counties/{c['slug']}", evs, c['ids'])
 for p in projects:
     emit('projects', p['id'], p['name'], f"{SITE}/projects/{p['id']}", [e for e in events if e.get('project') == p['id']], {p['id']})

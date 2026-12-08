@@ -137,6 +137,8 @@ Each card on `/cases` is a collapsed `<details>` (open on a project's own page).
 ### `standing.json`
 `{body, county, rule, where, next?, projects[], url, verify?, note?}`. `rule` is the published schedule in plain words. `next` is a one-off posted date that should be confirmed or cleared every shift.
 
+`schedule?` is the same rule in machine form, for the county calendars: `[{day: "MO".."SU", time: "HH:MM", nth?: [1-5 or -1 for last], except?: [...]}]`. Example (Preston): `[{day: "TU", time: "09:30", except: [-1]}, {day: "TU", time: "18:00", nth: [-1]}]` means every Tuesday at 9:30 a.m. except the last one, which is at 6 p.m. Only give a meeting a `schedule` when its rule is confirmed (no `verify`). `tools/build_follow.py` turns it into dated "(regular meeting)" entries for the next 91 days in that county's calendar, each with a note to check the agenda. Every deploy moves the window forward, so subscribers keep getting dates. When a rule changes, update `rule` and `schedule` together.
+
 ### `people.json`
 `{id, group, name, role, projects[], sources[], checked}`. `role` may contain simple HTML (links), so only the editor writes it. `group` is one of: Companies & Counsel, Residents & Organizations, State Government, Legislators, Counties & Courts, Journalists (groups show in the order they first appear in the file). `checked` is the date the role was last confirmed; `tools/check.py` warns after 30 days (`--people-stale-days`) and sends it to the editor past that. A named private person needs a source showing they chose to be public (`docs/update-plan.md`, rule 4).
 
