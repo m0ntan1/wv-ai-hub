@@ -68,12 +68,16 @@ rss('rook.xml', "Rook's Read · WV AI Hub", "A daily take on the news and the mo
       'desc': '\n\n'.join(re.sub(r'\s*(\[\d+\])+', '', p) for p in r.get('body', [])) + '\n\n' + DISCLOSE} for r in reads[:30]])
 
 # ---------------------------------------------------------------- podcast.xml: WV AI Hubcast
-# One show for all audio. Apple guideline 1.11 wants AI use disclosed in the audio AND the metadata of every
-# episode and the show, so the show description and the first line of every episode description say it.
+# One show for all audio. Apple guideline 1.11 wants AI use "prominently" disclosed in the audio AND the metadata of every
+# episode and the show. The audio says it in the first sentence and the cover art prints it. In the descriptions it is the
+# closing paragraph, labeled "AI disclosure:", so the opening lines apps show in search and lists describe the episode
+# (editor's call, 2026-12-09). If Apple ever asks for more prominence, move AI_NOTE back to the top here.
 # Episodes: cleared Reads whose MP3 is in the repo. Byte length comes from the file; duration from the voice receipt.
 POD = meta.get('podcast', {})
 SPOKEN = ('Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas '
           '(Rook drafts, Mercer Lang audits) and approved by a human editor before release.')
+AI_NOTE = ('AI disclosure: ' + SPOKEN + ' Analysis and opinion, for education only; not investment advice. '
+           "Rook and Mercer run on Claude, made by Anthropic, which is Monarch's anchor tenant.")
 episodes = []
 
 
@@ -102,7 +106,7 @@ for r in reads:
     body = '\n\n'.join(re.sub(r'\s*(\[\d+\])+', '', x) for x in r.get('body', []))
     episodes.append({'title': f"Rook's Read: {r['title']}", 'link': f"{SITE}/reads/{r['id']}", 'guid': 'rook-' + r['id'], 'date': pod_date(r['d']),
                      'transcript': transcript(r['audio'], f"Rook's Read: {r['title']}", f"{SITE}/reads/{r['id']}"),
-                     'desc': SPOKEN + '\n\n' + body + '\n\n' + DISCLOSE + f"\n\nSources and full text: {SITE}/reads/{r['id']}",
+                     'desc': body + f"\n\nSources and full text: {SITE}/reads/{r['id']}\n\n" + AI_NOTE,
                      'url': f"{SITE}/{r['audio']}", 'bytes': mp3.stat().st_size, 'duration': round(dur) if dur else None})
 # The show trailer (Apple shows it on the show page). Set in data/meta.json podcast.trailer; listed after the episodes.
 TR = POD.get('trailer')
@@ -111,12 +115,11 @@ if TR and (ROOT / TR['audio']).is_file():
     dur = json.loads(rec.read_text()).get('duration_s') if rec.is_file() else None
     episodes.append({'title': TR['title'], 'link': SITE + '/podcast', 'guid': TR['guid'], 'date': pod_date(TR['d'], 5),
                      'transcript': transcript(TR['audio'], TR['title'], SITE + '/podcast'),
-                     'desc': SPOKEN + '\n\n' + TR['desc'] + '\n\n' + DISCLOSE, 'url': f"{SITE}/{TR['audio']}",
+                     'desc': TR['desc'] + '\n\n' + AI_NOTE, 'url': f"{SITE}/{TR['audio']}",
                      'bytes': (ROOT / TR['audio']).stat().st_size, 'duration': round(dur) if dur else None, 'episode_type': 'trailer'})
 show_desc = ("West Virginia's data center, AI and power buildout, read aloud with receipts. Every weekday, Rook's Read: "
-             "a short take on the news, filings and money behind the projects. " + SPOKEN +
-             " Analysis and opinion for education, not investment advice. Rook and Mercer run on Claude, made by Anthropic, "
-             "which is Monarch's anchor tenant. Sources for every episode at " + SITE + '/reads')
+             "a short take on the news, filings and money behind the projects. Sources for every episode at " + SITE + '/reads. '
+             + AI_NOTE)
 (ROOT / 'podcast.xml').write_text(podcast_text(
     SITE + '/podcast.xml', title='WV AI Hubcast', author='WV AI Hub', link=SITE + '/podcast', desc=show_desc,
     # podcast:guid per the Podcasting 2.0 spec: UUIDv5 of the feed address without its scheme, in the podcast namespace.
