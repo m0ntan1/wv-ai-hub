@@ -314,7 +314,7 @@
     "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675574&NotType=WebDocket"
    }
   ],
-  "checked": "2026-12-05",
+  "checked": "2026-12-09",
   "verify": "The Preston second resolution comes from one report (WBOY)."
  },
  {
@@ -400,7 +400,7 @@
    }
   ],
   "verify": "The reopening date and the Mar 20, 2027 deadline come from the PSC case page as the editor viewed it in a browser on Dec 2, 2026; the page does not say what the deadline is for; we read it as the deadline in the reopened case. The PSC's Nov 17 notice confirms the certificate, the 1,200 MW plant, 70 MW of solar, and the surcharge. The $182M solar figure, the $1.18 a month estimate, and the January 2027 update come from news reports; we have not opened the order itself. The Coal Association / UMWA petition's contents come from the Dominion Post; the PSC docket lists it as filed by counsel for the WV Coal Association, and we have not opened the filing.",
-  "checked": "2026-12-05"
+  "checked": "2026-12-09"
  },
  {
   "id": "apco-tariff",
