@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T18:42:59Z",
+ "updated": "2026-12-09T05:54:12Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,74 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "nvjnoxv5ue5hugjyluo0tly0qjvjumowvxbtu1eybhjbcgrwdkmtrglmtxjj",
+   "d": "2026-12-09T05:00:00Z",
+   "title": "Curtis T. Hill: Data centers should be decided by the data (Opinion)",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOVDlGdXczSDRNNTRmREJ5TlQzcGRTSURwaVd0cTlnN0RzZDZjdDhOcTZRVHBVRXNrLThRQzZOc3dfX1AtNGVaMWpMZjNheENoVFl0NU0xOE41dXRoeW1uMFBoMVVYRnVxUGJUd1Yzb3BYcHRzcDBhOFRIRlhKRUE1M3AwbEphTTBBQ1VJTk40TEdCdTFEWkRhWmZhXzBoeVpuSmJXVEo0ODVaeVdWbmw4aFV0TUI2dWlYcDRqZ1ZRZW85VTlNbTlXUWtpaUQ1WTdiaTFvNVJnOXV5UE5HUGJYLUo0TlY0QjVJUmowVXBtU1EybHJBcGRWdkMtRGlmTXJj?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-gazette",
+   "seen": "2026-12-09T05:54:12Z",
+   "story": "nvjnoxv5ue5hugjyluo0tly0qjvjumowvxbtu1eybhjbcgrwdkmtrglmtxjj"
+  },
+  {
+   "id": "wx2vzmgzymjhpcmplqvl5v2dmcnzodxvad2flagznnghnz05rsfloblnxzdy",
+   "d": "2026-12-09T03:30:17Z",
+   "title": "WV Film Team: New short film shines a light on coal miners’ musical heritage",
+   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQTnZrTXZwN2s5bmFOUHlCYm53M0FSRkdsaW9WVVFvQzYwVWtDcTFtR3p3bklCb1ZrV0x2Y2lZUW5ENmpaaWx1ZGZtZ0F0S0RpZ08tamszSzhpb1Y1ZlhVRDhVSmlMdDNhMDRvTTB4MDV6cWFWdjJpZ1JDbmJSdzRxcGJGR25SU2pBZzdCT2FUelRSOWR6TXZhWi1lR1VqOFB5WUxCS05jWnBrcGJJOEhTNGpOQ3FmeDFaam1MUmhBOHgwWHRwX2VzMGZyMjhPcmpLQVl5V2dMcnZodXVad2FlaGZnNGhNZ05rSFloblNxZDY?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-gazette",
+   "seen": "2026-12-09T05:54:12Z",
+   "story": "wx2vzmgzymjhpcmplqvl5v2dmcnzodxvad2flagznnghnz05rsfloblnxzdy"
+  },
+  {
+   "id": "-result-in-no-jobs-plummeting-home-values-according-to-study",
+   "d": "2026-12-08T20:41:15Z",
+   "title": "Tucker County data center could result in no jobs, plummeting home values, according to study",
+   "url": "https://westvirginiawatch.com/2026/12/08/tucker-county-data-center-could-result-in-no-jobs-plummeting-home-values-according-to-study/",
+   "source": "West Virginia Watch",
+   "by": "Henry Culvyhouse",
+   "summary": "A data center proposed between Thomas and Davis in West Virginia’s highlands region could cause a net negative effect for the area’s economic outlook, a recent study shows.",
+   "projects": [
+    "ridgeline"
+   ],
+   "via": "wvwatch",
+   "seen": "2026-12-09T05:54:12Z",
+   "story": "-result-in-no-jobs-plummeting-home-values-according-to-study"
+  },
+  {
+   "id": "jeklhzmhkcllcoguwbhbezgu4bgrxzktjt1zot1n0u3nhrld3sewzvunkmnm",
+   "d": "2026-12-08T19:53:00Z",
+   "title": "West Virginia DEP issues air permit for Mason County data center power plant",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQZDM3MWJvMHpuaW9SS0xJMUZNVVlkS2hZVWlLVUFPbHNtelZaaFlia3VpWFcxTG9PdnZlanZNcXhhaHkyaUlkV0UzWEQ3SFJzdGQ4NXAzcGZmVC1BR2tQQWl5dUNrekNWRXFVNnRad1FLUUdKOFd3VERXd3lyTlNvWjFCTjJQZUR3bFNKWVVQVGVpX09WcUNRYW1MLTJ4YmZEQ2JYMldVaHpEU08xOUNDa0l0bkxRRlF3WVU4QlpJMEhRbXVpYXBJeklHZmhKcllCOGUwbHBEZGU4bGRxZktJT1ZoT1N0U3NHRld3SEwzVUNKMnM?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-09T05:54:12Z",
+   "story": "dpeudywmdsa241nfl2oc1ymfjpquhjbwprve9px0k4zulxnkfqt184dg8ycw"
+  },
+  {
+   "id": "tslc5nflunnrobdu2x3g2mjdxbxrjag1pv25kngfqstfsm2hqzgf0r3pxbky",
+   "d": "2026-12-08T19:15:00Z",
+   "title": "Planned Mon Power outage to affect nearly 1,900 downtown Morgantown customers Wednesday",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQdzB5eE1Qam0tWHlCLW5rYjZBLWN1aTNoMlYtYmlUYnRWZzByaVR3dUF5MXJfaXhDX0N3bmM4Wl9lTkhJUWJtZVhaUFM5WDRzOF96NVdWUmhNYTJKMUdKR0xhbm1RZTIwOG5XSkJTY0kzalBMOHVtMjJaWDZHZFlTUDJVeFZ3Q2h1cWNhXzJwYVJrS0hvdmhROWJSQkpWSkY1Y19BOC1zTzNwMmpvclc3Znh4QU5NWXJtODlQT2o1QmZxRFRsWkFjejIyb0ctWmR4X1BFRjJhQjFrTlZBUjVaMkJLYW90cmltSlc5NFluNnRobDU2X3g2MjdxbXRJaG1PV25KNGFqSTFsM2hQZGF0R3pxbkY?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-09T05:54:12Z",
+   "story": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday"
+  },
   {
    "id": "nxzzpt1rfouhkeehrv0xpotnlencyqjztqnq5x2dtsi15zjn3ck1numhocu0",
    "d": "2026-12-08T15:43:06Z",
