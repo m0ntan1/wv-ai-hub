@@ -81,6 +81,16 @@ AI_NOTE = ('AI disclosure: ' + SPOKEN + ' Analysis and opinion, for education on
 episodes = []
 
 
+def local_lead(r):
+    """The first line of an episode description: the place, then the title, so the local hook is what apps show first
+    (editor's call, 2026-12-09). Place: the Read's optional "place" text (e.g. "Buffalo, Putnam County"), else the first
+    county in its "counties" list (the lead story's county goes first), else statewide. It is a line of its own so the
+    Read's cleared text below it is not reworded."""
+    place = r.get('place') or (f"{r['counties'][0]} County" if r.get('counties') else '')
+    t = r['title'] + ('' if r['title'][-1] in '.?!' else '.')
+    return f'In {place}, WV: {t}' if place else f'Across West Virginia: {t}'
+
+
 def transcript(mp3_rel, title, day_link):
     """Write a plain-text transcript beside the MP3 from its spoken script (the text the voice read) and return its URL.
     Not committed (.gitignore); rebuilt at deploy. Everything after a '---' line in a script is notes, not spoken."""
@@ -106,7 +116,7 @@ for r in reads:
     body = '\n\n'.join(re.sub(r'\s*(\[\d+\])+', '', x) for x in r.get('body', []))
     episodes.append({'title': f"Rook's Read: {r['title']}", 'link': f"{SITE}/reads/{r['id']}", 'guid': 'rook-' + r['id'], 'date': pod_date(r['d']),
                      'transcript': transcript(r['audio'], f"Rook's Read: {r['title']}", f"{SITE}/reads/{r['id']}"),
-                     'desc': body + f"\n\nSources and full text: {SITE}/reads/{r['id']}\n\n" + AI_NOTE,
+                     'desc': local_lead(r) + '\n\n' + body + f"\n\nSources and full text: {SITE}/reads/{r['id']}\n\n" + AI_NOTE,
                      'url': f"{SITE}/{r['audio']}", 'bytes': mp3.stat().st_size, 'duration': round(dur) if dur else None})
 # The show trailer (Apple shows it on the show page). Set in data/meta.json podcast.trailer; listed after the episodes.
 TR = POD.get('trailer')
