@@ -327,7 +327,7 @@
   "where": "Case 26-0108-E-CN",
   "case": "Case 26-0108-E-CN",
   "pscCaseId": 85785,
-  "status": "Approved Nov 17, 2026; reopened Nov 30 after two reconsideration petitions; PSC deadline Mar 20, 2027",
+  "status": "Approved Nov 17, 2026; reopened Nov 30 after two reconsideration petitions; case deadline Mar 20, 2027",
   "stage": "awaiting",
   "stamp": "Reconsideration asked",
   "tone": "signal",
@@ -398,11 +398,15 @@
     "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675359&NotType=WebDocket"
    },
    {
+    "label": "PSC order, Mar 17, 2026 (states the Mar 20, 2027 deadline; copy posted by WBOY)",
+    "url": "https://www.wboy.com/wp-content/uploads/sites/43/2026/03/MonPower.pdf"
+   },
+   {
     "label": "PSC case page, viewed by the editor Dec 2, 2026 (active; last reopened Nov 30, 2026; deadline Mar 20, 2027)",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85785"
    }
   ],
-  "verify": "The reopening date and the Mar 20, 2027 deadline come from the PSC case page as the editor viewed it in a browser on Dec 2, 2026; the page does not say what the deadline is for; we read it as the deadline in the reopened case. The PSC's Nov 17 notice confirms the certificate, the 1,200 MW plant, 70 MW of solar, and the surcharge. The $182M solar figure, the $1.18 a month estimate, and the January 2027 update come from news reports; we have not opened the order itself. The Coal Association / UMWA petition's contents come from the Dominion Post; the PSC docket lists it as filed by counsel for the WV Coal Association, and we have not opened the filing.",
+  "verify": "The reopening date and the Mar 20, 2027 deadline come from the PSC case page as the editor viewed it in a browser on Dec 2, 2026; the page does not say what the deadline is for. The PSC's Mar 17, 2026 order already stated that date, eight months before the approval (the order's words: \"The statuary deadline is March 20, 2027\"), so it is the case's original deadline, not a new one for the reopened case. We have found no posted deadline for ruling on the petitions. The PSC's Nov 17 notice confirms the certificate, the 1,200 MW plant, 70 MW of solar, and the surcharge. The $182M solar figure, the $1.18 a month estimate, and the January 2027 update come from news reports; we have not opened the order itself. The Coal Association / UMWA petition's contents come from the Dominion Post; the PSC docket lists it as filed by counsel for the WV Coal Association, and we have not opened the filing.",
   "checked": "2026-12-09"
  },
  {
@@ -833,7 +837,7 @@
   "stage": "closed",
   "stamp": "Adopted Aug 11",
   "tone": "dim",
-  "summary": "Seven principles over 20 years, run by the Data Economy Office (Director <strong>Chris Morris</strong>). It promises a Data Center Advisory Council on setbacks and noise. No roster has been published.",
+  "summary": "Seven principles over 20 years, run by the Data Economy Office. On Nov 10, 2026 the governor's office named <strong>Chris Morris</strong>, the office's former director, to chair a new Advisory Council on Responsible Digital Manufacturing Development, and said Commerce Deputy Secretary <strong>Nick Preservati</strong> would lead the office for now. The plan promises a Data Center Advisory Council on setbacks and noise. No roster has been published.",
   "projects": [
    "hb2014"
   ],
@@ -843,6 +847,10 @@
    {
     "label": "Plan (PDF)",
     "url": "https://westvirginia.gov/wp-content/uploads/2026/08/Data-Center-Principles-August-2026-FINAL-8-26.pdf"
+   },
+   {
+    "label": "Governor's office, Nov 10, 2026",
+    "url": "https://governor.wv.gov/article/governor-morrisey-names-chris-morris-lead-advisory-council-responsible-digital"
    }
   ],
   "checked": "2026-11-03"

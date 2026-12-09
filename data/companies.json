@@ -145,17 +145,18 @@
   {
    "id": "silicon-foundation", "name": "Silicon Foundation", "tranche": "companies", "listing": "private",
    "projects": ["warwood"], "node": "silicon",
-   "tie": "Developer of the Warwood data center in Wheeling (Ohio County), with Stokes Inc. of South Carolina. Legal name Silicon Foundry Energy LLC, a West Virginia company formed Dec 4, 2025, with its office at the Warwood site; it does business as Silicon Foundation. Defendant in Barks v. Silicon Foundation, the HB 2014 challenge.",
+   "tie": "Developer of the Warwood data center in Wheeling (Ohio County). The Herald-Star reports it has partnered with Stokes Inc. of South Carolina. Legal name Silicon Foundry Energy LLC, a West Virginia company formed Dec 4, 2025, with its office at the Warwood site. The Intelligencer reports the lawsuit names it as Silicon Foundry Energy LLC, doing business as Silicon Foundation; it is a defendant in that suit, the HB 2014 challenge known as Barks v. Silicon Foundation. We have not read the court file.",
    "sources": [
     {"label": "WVPB", "url": "https://wvpublic.org/story/energy-environment/states-sixth-data-center-announced-near-wheeling/"},
     {"label": "Herald-Star: Stokes Inc.", "url": "https://www.heraldstaronline.com/news/local-news/2026/06/company-official-warwood-facility-will-build-modules-for-data-centers/"},
     {"label": "WV Secretary of State: Silicon Foundry Energy, LLC (org 610123)", "url": "https://apps.sos.wv.gov/business/corporations/organization.aspx?org=610123"},
     {"label": "WTOV9: property records (Deed Book 1108, p. 107)", "url": "https://wtov9.com/news/local/warwood-town-hall-set-as-proposed-data-center-site-draws-scrutiny-warwood-data-center-silicon-foundry-energy-town-hall-ohio-county-property-records-laura-wakim-chapman-house-bill-2014"},
-    {"label": "Intelligencer: complaint names Silicon Foundry Energy LLC d/b/a Silicon Foundation", "url": "https://www.theintelligencer.net/news/top-headlines/2026/08/attorney-general-intervenes-in-suit-against-warwood-data-center-project/"}
+    {"label": "Intelligencer: complaint names Silicon Foundry Energy LLC d/b/a Silicon Foundation", "url": "https://www.theintelligencer.net/news/top-headlines/2026/08/attorney-general-intervenes-in-suit-against-warwood-data-center-project/"},
+    {"label": "WV MetroNews, Oct 26, 2026 (case name)", "url": "https://wvmetronews.com/2026/10/26/county-wants-more-specifics-on-local-control-of-high-impact-data-centers-but-ag-declines/"}
    ],
    "unknown": "Privately held. Finances and investors are not public.",
    "verify": "Open for clarification: the state business record, the deed and the lawsuit use the legal name Silicon Foundry Energy LLC; the company and most news reports use Silicon Foundation. The state lists no registered trade name for Silicon Foundation (searched Dec 3, 2026). We'd like the company to confirm which name it wants used.",
-   "health": {"status": "nodata"}, "checked": "2026-11-03"
+   "health": {"status": "nodata"}, "checked": "2026-12-09"
   },
   {
    "id": "hoglick", "name": "Hog Lick Aggregates", "tranche": "companies", "listing": "private",
@@ -412,7 +413,11 @@
   {"id": "mastec", "name": "MasTec", "tranche": "shovels", "group": "Construction and transmission", "listing": "public", "ticker": "MTZ", "sec": {"cik": "0000015615"},
    "tie": "Builds power, pipeline, and communications infrastructure.", "sources": [], "health": {"status": "stable", "why": "Revenue of $5.2 billion in the quarter ended Sep 30, 2026, up 30% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-11-03"},
   {"id": "eqt", "name": "EQT", "tranche": "shovels", "group": "Appalachian gas", "listing": "public", "ticker": "EQT", "sec": {"cik": "0000033213"},
-   "tie": "A major natural gas producer in the Appalachian Basin.", "sources": [], "health": {"status": "stable", "why": "Revenue of $1.8 billion in the quarter ended Sep 30, 2026, down 10% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-11-03"},
+   "tie": "A major natural gas producer in the Appalachian Basin.", "sources": [],
+   "catalysts": [
+    {"t": "EQT agreed on Oct 25, 2026 to acquire Range Resources in a merger. It filed 14 merger communications (Form 425) with the SEC from Oct 26 to Dec 7, 2026; we have read only the Oct 26 report", "src": {"label": "EQT 8-K, filed Oct 26, 2026", "url": "https://www.sec.gov/Archives/edgar/data/33213/000121390026112245/ea0309601-8k425_eqtcorp.htm"}}
+   ],
+   "health": {"status": "stable", "why": "Revenue of $1.8 billion in the quarter ended Sep 30, 2026, down 10% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-11-03"},
   {"id": "williams", "name": "Williams", "tranche": "shovels", "group": "Appalachian gas", "listing": "public", "ticker": "WMB", "sec": {"cik": "0000107263"},
    "tie": "Gas pipelines, including lines that serve the Appalachian Basin.", "sources": [], "health": {"status": "stable", "why": "Revenue of $3.1 billion in the quarter ended Jun 30, 2026, up 10% from a year earlier, with a profit in each of the last four quarters. Like most pipeline companies, it carries large long-term debt ($28.1 billion). Figures run through Jun 30, 2026, the latest in the SEC's structured data; a newer report was filed Nov 2, 2026.", "approved": "2026-11-03"}, "checked": "2026-11-03"},
   {"id": "nucor", "name": "Nucor", "tranche": "shovels", "group": "Steel", "listing": "public", "ticker": "NUE", "sec": {"cik": "0000073309"},

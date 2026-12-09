@@ -604,16 +604,20 @@
   "id": "fm-deadline",
   "date": "2027-03-20",
   "type": "psc",
-  "title": "Fort Martin: PSC deadline in the reopened case",
-  "desc": "The PSC reopened Mon Power and Potomac Edison's Fort Martin gas plant case on Nov 30, 2026, the day two petitions asked it to reconsider its Nov 17 approval. The case page lists a deadline of Mar 20, 2027 (Case 26-0108-E-CN).",
+  "title": "Fort Martin: PSC case deadline",
+  "desc": "The PSC reopened Mon Power and Potomac Edison's Fort Martin gas plant case on Nov 30, 2026, the day two petitions asked it to reconsider its Nov 17 approval. The case page lists a deadline of Mar 20, 2027 (Case 26-0108-E-CN). The PSC's Mar 17, 2026 order already stated that date, before the approval; it is not a new deadline for the petitions.",
   "county": "Statewide",
   "host": "PSC, Case 26-0108-E-CN",
   "project": "fortmartin",
-  "flag": "From the PSC case page as the editor viewed it on Dec 2, 2026. The page does not say what the deadline is for; we read it as the deadline in the reopened case.",
+  "flag": "From the PSC case page as the editor viewed it on Dec 2, 2026. The page does not say what the deadline is for. The Mar 17, 2026 order reads \"The statuary deadline is March 20, 2027\"; we have found no posted deadline for ruling on the reconsideration petitions.",
   "sources": [
    {
     "label": "PSC case page, viewed by the editor Dec 2, 2026",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85785"
+   },
+   {
+    "label": "PSC order, Mar 17, 2026 (copy posted by WBOY)",
+    "url": "https://www.wboy.com/wp-content/uploads/sites/43/2026/03/MonPower.pdf"
    },
    {
     "label": "Dominion Post, Dec 1, 2026 (both petitions)",
