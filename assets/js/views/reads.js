@@ -24,7 +24,7 @@ export function readCard(r, { compact = false, h1 = false } = {}) {
     <div class="rr-top"><span class="rr-kick">Rook's Read</span><time datetime="${esc(r.d)}">${esc(dayLine(r.d))}</time>${mercerStamp(r)}</div>
     <${h1 ? 'h1' : 'h3'} class="rr-title">${compact ? `<a href="/reads/${esc(r.id)}">${esc(r.title)}</a>` : esc(r.title)}</${h1 ? 'h1' : 'h3'}>
     <div class="rr-by">By <a href="/desk/rook">Rook Calloway</a> · Daily Vibe Check WV · ${mins} min read${r.anthropic ? ' · <span class="rr-flag">Anthropic: conflict disclosed</span>' : ''}</div>
-    ${r.audio ? `<audio class="rr-audio" controls preload="none" src="${esc(r.audio)}"><a href="${esc(r.audio)}">Listen (MP3)</a></audio><p class="rr-voice">Audio: Rook's voice is synthetic (ElevenLabs).</p>` : ''}
+    ${r.audio ? `<audio class="rr-audio" controls preload="none" src="${esc(r.audio)}"><a href="${esc(r.audio)}">Listen (MP3)</a></audio><p class="rr-voice">Audio: Rook's voice is synthetic (ElevenLabs). <a href="/podcast">Get it as a podcast →</a></p>` : ''}
     <div class="rr-body">${shown.map(p => `<p>${paraHTML(r, p)}</p>`).join('')}</div>
     ${compact && body.length > shown.length ? `<p><a class="btn" href="/reads/${esc(r.id)}">Keep reading →</a></p>` : ''}
     ${compact ? '' : `<ol class="rr-src">${(r.sources || []).map(s => `<li id="rs-${esc(r.id)}-${esc(s.n)}" value="${esc(s.n)}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)} ↗</a></li>`).join('')}</ol>`}
@@ -74,7 +74,7 @@ export function readsRail({ n = 3, more = false } = {}) {
     <div class="fp-rbanner">
       <a class="fp-av" href="/desk/rook"><img src="assets/rook-avatar.webp" width="112" height="112" alt="Rook Calloway, illustrated"></a>
       <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="/desk/rook">Rook Calloway</a><br><span class="brand-mark">M<span class="slash">Ø</span>NTAN1</span> AI columnist<br>checked by <a href="/desk/mercer">Mercer Lang</a></div></div>
-      <div class="fp-acts"><a class="fp-rss" href="rook.xml" title="RSS feed of Rook's Read">RSS</a></div>
+      <div class="fp-acts"><a class="fp-rss" href="/podcast" title="Follow the WV AI Hubcast in your podcast app">Podcast</a><a class="fp-rss" href="rook.xml" title="RSS feed of Rook's Read">RSS</a></div>
     </div>
     <div class="fp-allr"><a href="/reads">All Reads →</a></div>
     ${reads.length ? reads.map(railReadHTML).join('') : '<p class="fp-note">No Reads yet.</p>'}

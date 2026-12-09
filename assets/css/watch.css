@@ -1100,3 +1100,23 @@ a.staff:hover { border-color: var(--fg-3); border-top-color: var(--who); }
 .cty-quiet a { color: var(--link); }
 .print-only { display: none; }
 @media print { .print-only { display: inline; } }
+
+/* /podcast: the WV AI Hubcast page */
+.pc-head { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 28px; align-items: center; padding-top: 28px; }
+.pc-art { width: 100%; height: auto; border-radius: 14px; border: 1px solid var(--rule); }
+.pc-ai { font-size: 14.5px; color: var(--fg-2); max-width: 760px; margin-top: 10px; padding: 10px 12px; border-left: 3px solid var(--rook); background: var(--bg-2); border-radius: 0 8px 8px 0; }
+.pc-ai b { color: var(--fg); }
+.pc-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; align-items: start; padding: 24px 0 56px; }
+.pc-ep { padding: 14px 0; border-bottom: 1px solid var(--rule); }
+.pc-ep time { font-size: 13px; color: var(--fg-2); }
+.pc-ep h3 { font-family: var(--serif); font-weight: 400; font-size: 24px; margin: 2px 0 8px; }
+.pc-ep h3 a { color: var(--fg); text-decoration: none; }
+.pc-ep h3 a:hover { color: var(--cyan); }
+.pc-ep .rr-audio, .pc-grid .side-box .rr-audio { width: 100%; }
+.pc-links, .pc-older { font-size: 13.5px; margin-top: 6px; }
+.pc-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.pc-feed code { display: block; font-family: var(--mono); font-size: 12.5px; padding: 8px 10px; border: 1px solid var(--rule); border-radius: 7px; background: var(--bg); color: var(--fg); overflow-wrap: anywhere; user-select: all; margin-top: 8px; }
+.pc-app { font-size: 13px; }
+.pc-grid .side-box p + p { margin-top: 8px; }
+@media (max-width: 860px) { .pc-grid { grid-template-columns: 1fr; gap: 20px; } .pc-grid aside { order: -1; } }
+@media (max-width: 600px) { .pc-head { grid-template-columns: 1fr; gap: 14px; } .pc-art { max-width: 200px; } .pc-btns .btn { min-height: 44px; } }

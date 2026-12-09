@@ -16,7 +16,8 @@ from xml.sax.saxutils import escape
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / 'tools'))  # -I leaves the script's folder off the path
-from feedlib import vevent, vcalendar, rss_text, rfc822, podcast_text
+import uuid
+from feedlib import vevent, vcalendar, rss_text, rfc822, podcast_text, pod_date
 DATA = ROOT / 'data'
 load = lambda n: json.loads((DATA / f'{n}.json').read_text())
 meta, events, desk, projects, lines, standing = load('meta'), load('events'), load('desk'), load('projects'), load('lines'), load('standing')
@@ -74,6 +75,21 @@ POD = meta.get('podcast', {})
 SPOKEN = ('Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas '
           '(Rook drafts, Mercer Lang audits) and approved by a human editor before release.')
 episodes = []
+
+
+def transcript(mp3_rel, title, day_link):
+    """Write a plain-text transcript beside the MP3 from its spoken script (the text the voice read) and return its URL.
+    Not committed (.gitignore); rebuilt at deploy. Everything after a '---' line in a script is notes, not spoken."""
+    script = ROOT / mp3_rel.replace('.mp3', '.script.md')
+    if not script.is_file(): return None
+    txt = re.split(r'^---\s*$', script.read_text(), maxsplit=1, flags=re.M)[0]
+    secs = [b.strip() for _, b in re.findall(r'^## (\S+)[^\n]*\n(.*?)(?=^## |\Z)', txt, re.S | re.M) if b.strip()]
+    if not secs: return None
+    out = ROOT / mp3_rel.replace('.mp3', '.transcript.txt')
+    out.write_text(f'{title}\nWV AI Hubcast · {day_link}\n{SPOKEN}\n\n' + '\n\n'.join(secs) + '\n')
+    return f"{SITE}/{mp3_rel.replace('.mp3', '.transcript.txt')}"
+
+
 # Only Reads from podcast.first_episode on: older MP3s say "synthetic voice" only in the outro (Apple 1.11 wants it up front),
 # so the back catalog stays on the site (/reads) and out of the feed. Owner's call, 2026-12-04.
 FIRST = POD.get('first_episode', '')
@@ -84,7 +100,8 @@ for r in reads:
     rec = ROOT / 'audio' / 'rook' / f"{r['id']}.voice.json"
     dur = json.loads(rec.read_text()).get('duration_s') if rec.is_file() else None
     body = '\n\n'.join(re.sub(r'\s*(\[\d+\])+', '', x) for x in r.get('body', []))
-    episodes.append({'title': f"Rook's Read: {r['title']}", 'link': f"{SITE}/reads/{r['id']}", 'guid': 'rook-' + r['id'], 'date': rfc822(r['d']),
+    episodes.append({'title': f"Rook's Read: {r['title']}", 'link': f"{SITE}/reads/{r['id']}", 'guid': 'rook-' + r['id'], 'date': pod_date(r['d']),
+                     'transcript': transcript(r['audio'], f"Rook's Read: {r['title']}", f"{SITE}/reads/{r['id']}"),
                      'desc': SPOKEN + '\n\n' + body + '\n\n' + DISCLOSE + f"\n\nSources and full text: {SITE}/reads/{r['id']}",
                      'url': f"{SITE}/{r['audio']}", 'bytes': mp3.stat().st_size, 'duration': round(dur) if dur else None})
 # The show trailer (Apple shows it on the show page). Set in data/meta.json podcast.trailer; listed after the episodes.
@@ -92,7 +109,8 @@ TR = POD.get('trailer')
 if TR and (ROOT / TR['audio']).is_file():
     rec = ROOT / TR['audio'].replace('.mp3', '.voice.json')
     dur = json.loads(rec.read_text()).get('duration_s') if rec.is_file() else None
-    episodes.append({'title': TR['title'], 'link': SITE + '/reads', 'guid': TR['guid'], 'date': rfc822(TR['d']),
+    episodes.append({'title': TR['title'], 'link': SITE + '/podcast', 'guid': TR['guid'], 'date': pod_date(TR['d'], 5),
+                     'transcript': transcript(TR['audio'], TR['title'], SITE + '/podcast'),
                      'desc': SPOKEN + '\n\n' + TR['desc'] + '\n\n' + DISCLOSE, 'url': f"{SITE}/{TR['audio']}",
                      'bytes': (ROOT / TR['audio']).stat().st_size, 'duration': round(dur) if dur else None, 'episode_type': 'trailer'})
 show_desc = ("West Virginia's data center, AI and power buildout, read aloud with receipts. Every weekday, Rook's Read: "
@@ -100,7 +118,9 @@ show_desc = ("West Virginia's data center, AI and power buildout, read aloud wit
              " Analysis and opinion for education, not investment advice. Rook and Mercer run on Claude, made by Anthropic, "
              "which is Monarch's anchor tenant. Sources for every episode at " + SITE + '/reads')
 (ROOT / 'podcast.xml').write_text(podcast_text(
-    SITE + '/podcast.xml', title='WV AI Hubcast', author='WV AI Hub', link=SITE + '/reads', desc=show_desc,
+    SITE + '/podcast.xml', title='WV AI Hubcast', author='WV AI Hub', link=SITE + '/podcast', desc=show_desc,
+    # podcast:guid per the Podcasting 2.0 spec: UUIDv5 of the feed address without its scheme, in the podcast namespace.
+    guid=str(uuid.uuid5(uuid.UUID('ead4c236-bf58-58c6-a2c6-a6b28d128cb6'), 'wvaihub.com/podcast.xml')),
     image=SITE + '/assets/podcast-cover.jpg', category=POD.get('category', 'News'), subcategory=POD.get('subcategory', 'Daily News'),
     owner_name=POD.get('owner_name', 'WV AI Hub'), owner_email=POD.get('owner_email'), entries=episodes))
 print(f'podcast.xml: {len(episodes)} episodes')
