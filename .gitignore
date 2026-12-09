@@ -47,3 +47,6 @@ data/changes.json
 
 # Written at deploy time by tools/build_follow.py (a calendar and RSS feed per county and project)
 /feeds/
+
+# Written at deploy time by tools/build_feeds.py (plain-text podcast transcripts, from the spoken scripts)
+/audio/**/*.transcript.txt

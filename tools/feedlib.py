@@ -62,6 +62,14 @@ def rfc822(d):
     return format_datetime(datetime.datetime(int(y), int(m), int(dd), 12, tzinfo=datetime.timezone(datetime.timedelta(hours=-5))))
 
 
+def pod_date(d, hour=6):
+    """RFC 822 date for a podcast episode: `hour` o'clock Eastern on day d. Early morning, not noon, so an episode
+    merged before lunch is never dated in the future (apps can hide future-dated episodes)."""
+    from zoneinfo import ZoneInfo
+    y, m, dd = map(int, d.split('-'))
+    return format_datetime(datetime.datetime(y, m, dd, hour, tzinfo=ZoneInfo('America/New_York')))
+
+
 def rss_text(self_url, title, desc, link, entries):
     """entries: dicts with title, link, guid, date (RFC 822), desc. Newest first."""
     out = ['<?xml version="1.0" encoding="UTF-8"?>', '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">', '<channel>',
@@ -76,10 +84,11 @@ def rss_text(self_url, title, desc, link, entries):
     return '\n'.join(out) + '\n'
 
 
-def podcast_text(self_url, *, title, author, link, desc, image, category, subcategory, owner_name, owner_email, entries):
+def podcast_text(self_url, *, title, author, link, desc, image, category, subcategory, owner_name, owner_email, entries, guid=None):
     """Podcast RSS (RSS 2.0 + itunes + podcast namespaces) for Apple Podcasts, Spotify, YouTube and the open apps.
     entries: dicts with title, link, guid, date (RFC 822), desc, url, bytes, duration (seconds or None), and optional
-    episode_type ('full' by default, or 'trailer' / 'bonus'). Newest first."""
+    episode_type ('full' by default, or 'trailer' / 'bonus') and transcript (URL of a plain-text transcript). Newest first.
+    guid: the show's podcast:guid (a UUID that stays the same if the feed ever moves)."""
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" '
            'xmlns:atom="http://www.w3.org/2005/Atom" xmlns:content="http://purl.org/rss/1.0/modules/content/">', '<channel>',
@@ -91,6 +100,7 @@ def podcast_text(self_url, *, title, author, link, desc, image, category, subcat
            f'<itunes:category text="{escape(category)}"><itunes:category text="{escape(subcategory)}"/></itunes:category>',
            '<itunes:explicit>false</itunes:explicit>', '<itunes:type>episodic</itunes:type>',
            '<podcast:locked>no</podcast:locked>', '<podcast:medium>podcast</podcast:medium>']
+    if guid: out.append(f'<podcast:guid>{escape(guid)}</podcast:guid>')
     owner = f'<itunes:name>{escape(owner_name)}</itunes:name>' + (f'<itunes:email>{escape(owner_email)}</itunes:email>' if owner_email else '')
     out.append(f'<itunes:owner>{owner}</itunes:owner>')
     if entries: out.append(f'<lastBuildDate>{entries[0]["date"]}</lastBuildDate>')
@@ -101,6 +111,7 @@ def podcast_text(self_url, *, title, author, link, desc, image, category, subcat
                 f'<enclosure url="{escape(e["url"])}" length="{int(e["bytes"])}" type="audio/mpeg"/>',
                 f'<itunes:episodeType>{e.get("episode_type", "full")}</itunes:episodeType>', '<itunes:explicit>false</itunes:explicit>']
         if e.get('duration'): out.append(f'<itunes:duration>{int(e["duration"])}</itunes:duration>')
+        if e.get('transcript'): out.append(f'<podcast:transcript url="{escape(e["transcript"])}" type="text/plain" language="en"/>')
         out.append('</item>')
     out += ['</channel>', '</rss>']
     return '\n'.join(out) + '\n'
