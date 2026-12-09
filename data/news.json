@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T05:54:12Z",
+ "updated": "2026-12-09T21:17:08Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -28,6 +28,106 @@
  ],
  "items": [
   {
+   "id": "for-audit-of-justice-energy-over-unpaid-coal-worker-benefits",
+   "d": "2026-12-09T21:07:33Z",
+   "title": "UMWA asks court for audit of Justice Energy over unpaid coal worker benefits",
+   "url": "https://www.wowktv.com/news/umwa-asks-court-for-audit-of-justice-energy-over-unpaid-coal-worker-benefits/",
+   "source": "WOWK 13",
+   "by": "Maddy Sperling",
+   "summary": "Video is of previous coverage CHARLESTON, W.Va (WOWK) -- The United Mine Workers of America (UMWA) is asking the Southern District of West Virginia to hold Sen. Jim Justice (R-W.Va.)'s family's coal companies in contempt over unpaid benefits to retired employees. In its latest fi",
+   "projects": [],
+   "energy": true,
+   "via": "wowk",
+   "seen": "2026-12-09T21:17:08Z",
+   "story": "for-audit-of-justice-energy-over-unpaid-coal-worker-benefits"
+  },
+  {
+   "id": "rhvpvm9plwz2sm5vmzvyevdlndrfdwvsotztwc0wshhta1b1dwlvnxhqcmhv",
+   "d": "2026-12-09T19:00:00Z",
+   "title": "Mason United voices disappointment over Monarch data center air permit approval",
+   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNckNLUTcwdmx3LU4yZnZVY0FiTE1QdHJDaWVsbWs2M0JzM2pheGQ2bDVIeHRmbGxkWjMwYXM2WkpZMnNFR0VpSGkzWWVIMG5TSEpTYlRTdS1oSWhXVF9VTk9jY0dGRkdiaGdkMFhaeE5iaGF6NEF0OHk2TnZ2X2RiQVJnVmRjRG9qTEhpQXljTTBjWElQak81NGtnY24wOWJmd3hUNW8xbjlpUmpfT2xKdl90SG5LeFV4TjlObFNpekJoYUp3d1hXTnBkRHVPVm9PLWZ2Sm5vMzVyeVdlNDRFdWVsOTZtWC0wSHhTa1B1dWlVNXhqcmhv?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-09T21:17:08Z",
+   "story": "rhvpvm9plwz2sm5vmzvyevdlndrfdwvsotztwc0wshhta1b1dwlvnxhqcmhv"
+  },
+  {
+   "id": "ke-final-pitches-to-psc-regarding-proposed-transmission-line",
+   "d": "2026-12-09T17:10:22Z",
+   "title": "NextEra and MARL opponents make final pitches to PSC regarding proposed transmission line",
+   "url": "https://www.dominionpost.com/2026/12/09/nextera-and-marl-opponents-make-final-pitches-to-psc-regarding-proposed-transmission-line/",
+   "source": "The Dominion Post",
+   "by": "David Beard",
+   "summary": "MORGANTOWN – Various interest groups have made their final pitches to the Public Service Commission opposing NextEra Energy Transmission MidAtlantic’s application for its MidAtlantic Resiliency Link Project. And NextEra has made its final pitch supporting its case. Now everyone a",
+   "projects": [
+    "marl"
+   ],
+   "energy": true,
+   "via": "dompost",
+   "seen": "2026-12-09T21:17:08Z",
+   "story": "ke-final-pitches-to-psc-regarding-proposed-transmission-line"
+  },
+  {
+   "id": "z1dibvpds3q3ck5wbwhrtghvzgfqrwnuzkhkovhecel2zxfkmlzfwktdvgvr",
+   "d": "2026-12-09T17:05:00Z",
+   "title": "Report projects property value losses, health costs from Tucker County data center",
+   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNOEFwZ3VJRWJVeXNkQTJ1N3QyaC1sNkRLN3VRTHFrOFVlT0hxQUtsQVVKMTlCTkJWeUhlZGFSMTlVUHdDaGFBRnRRNDI1cUhubThtZWdWTTRLR1VGdnJ0Tk9mTHI3NmNVS3BoZzNWTzR5dkV4YzJDR1ZmV21walpTcU4yUGtPekJ0Y05jdzNrRFhQUWFWRFBrcTYwcGktSENEQjFieXZBdmI1M2gwYWNibmhBOGRkUmRQZV9RSzNkSGhtbUNLZGpEU1RLbUk0Z1dibVpDS3Q3ck5WbWhrTGhvZGFqRWNuZkhKOVhEcEl2ZXFkMlZFWktDVGVR?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [
+    "ridgeline"
+   ],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-09T21:17:08Z",
+   "story": "z1dibvpds3q3ck5wbwhrtghvzgfqrwnuzkhkovhecel2zxfkmlzfwktdvgvr"
+  },
+  {
+   "id": "ata-center-project-will-provide-no-net-job-growth-study-says",
+   "d": "2026-12-09T16:52:27Z",
+   "title": "Tucker County data center project will provide 'no net job growth,' study says",
+   "url": "https://www.wboy.com/news/tucker/tucker-county-data-center-project-will-provide-no-net-job-growth-study-says/",
+   "source": "WBOY 12",
+   "by": "Joey Rather",
+   "summary": "Video is a full interview with a representative of Fundamental Data on the Tucker County project THOMAS, W.Va. (WBOY) — As local pushback continues against Fundamental Data's Ridgeline data center project in Tucker County, local advocacy group \"Tucker United\" has shared an indepe",
+   "projects": [
+    "ridgeline"
+   ],
+   "via": "wboy",
+   "seen": "2026-12-09T21:17:08Z",
+   "story": "-result-in-no-jobs-plummeting-home-values-according-to-study"
+  },
+  {
+   "id": "tnvmwmryohrttzhxrffgnnyywf9izeppatq4c3bhum1kzellem0tuwfweuzv",
+   "d": "2026-12-09T11:15:00Z",
+   "title": "Former UMWA regional director pleads guilty to union embezzlement, faces prison term",
+   "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxNZHRuSzZLcjdEbmdJYkVUV2tsbzdHOXRzNkdRSXE2cDRTOGlvdmhWVXBMeko1TXZkMUVyUnNpdmJaY2x1QjNreE8zTHowWG42dFFXMlE2c21TNFM2Q3VoQ1VFWXU4d3lXcUdHTnVLdlJtMUpLWFRlbldSdmRvV0FWUVFHeERfT01pMDBDQUlqMWlNWjRYMS1tSXdyV1hlN3QzVUVQdEVpcWZmeS1hYUZKYUt2eFFjZVJsNTNBOVhUaDMzVlRyaUFqeUViX3ZPcmdfOS1wT0c2WGtJaXV6WElsN3JqTnVMWmRYOHRtTzhXRFFGNnYyWF9IZEppaTQ4c3BHUm1kZEllem0tUWFWeUZv?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-gazette",
+   "seen": "2026-12-09T21:17:08Z",
+   "story": "tnvmwmryohrttzhxrffgnnyywf9izeppatq4c3bhum1kzellem0tuwfweuzv"
+  },
+  {
+   "id": "ale-reportedly-drops-1-65bn-anyscale-deal-over-cost-concerns",
+   "d": "2026-12-09T06:32:00Z",
+   "title": "Nscale reportedly drops $1.65bn Anyscale deal over cost concerns",
+   "url": "https://www.siliconrepublic.com/business/nscale-reportedly-drops-1-65bn-anyscale-deal-over-cost-concerns",
+   "source": "Silicon Republic",
+   "summary": "AI infrastructure company Nscale is reportedly backing away from its $1.65bn Anyscale acquisition in a bid to control spending.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-09T21:17:08Z",
+   "story": "ale-reportedly-drops-1-65bn-anyscale-deal-over-cost-concerns"
+  },
+  {
    "id": "nvjnoxv5ue5hugjyluo0tly0qjvjumowvxbtu1eybhjbcgrwdkmtrglmtxjj",
    "d": "2026-12-09T05:00:00Z",
    "title": "Curtis T. Hill: Data centers should be decided by the data (Opinion)",
@@ -38,6 +138,20 @@
    "via": "gnews-gazette",
    "seen": "2026-12-09T05:54:12Z",
    "story": "nvjnoxv5ue5hugjyluo0tly0qjvjumowvxbtu1eybhjbcgrwdkmtrglmtxjj"
+  },
+  {
+   "id": "65b-anyscale-buyout-as-financing-pressures-mount-ar-aa2jc6ew",
+   "d": "2026-12-09T04:01:49Z",
+   "title": "Nscale calls off $1.65B Anyscale buyout as financing pressures mount",
+   "url": "https://www.msn.com/en-us/money/technology/nscale-calls-off-1-65b-anyscale-buyout-as-financing-pressures-mount/ar-AA2jc6EW",
+   "source": "Seeking Alpha on MSN",
+   "summary": "Nscale (NSCL) has abandoned its planned $1.65B acquisition of AI software startup Anyscale, several media outlets have reported. The British data center company has been facing financial pressure and ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-09T21:17:08Z",
+   "story": "65b-anyscale-buyout-as-financing-pressures-mount-ar-aa2jc6ew"
   },
   {
    "id": "wx2vzmgzymjhpcmplqvl5v2dmcnzodxvad2flagznnghnz05rsfloblnxzdy",
@@ -51,6 +165,20 @@
    "via": "gnews-gazette",
    "seen": "2026-12-09T05:54:12Z",
    "story": "wx2vzmgzymjhpcmplqvl5v2dmcnzodxvad2flagznnghnz05rsfloblnxzdy"
+  },
+  {
+   "id": "technology-articles-nscale-axes-1-65-billion-092442824-html",
+   "d": "2026-12-09T01:25:00Z",
+   "title": "Nscale Axes $1.65 Billion Anyscale Deal in Deepening Cash Crunch",
+   "url": "https://finance.yahoo.com/technology/articles/nscale-axes-1-65-billion-092442824.html",
+   "source": "Yahoo Finance",
+   "summary": "Nscale Plc is dropping a $1.65 billion deal for software startup Anyscale to help alleviate a cash crunch after the British data center startup hit delays in a crucial credit backstop with Nvidia Corp ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-09T21:17:08Z",
+   "story": "technology-articles-nscale-axes-1-65-billion-092442824-html"
   },
   {
    "id": "-result-in-no-jobs-plummeting-home-values-according-to-study",
