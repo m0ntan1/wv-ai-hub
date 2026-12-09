@@ -15,7 +15,7 @@ export function podcast(main) {
   const T = P.trailer;
   main.innerHTML = `<div class="wrap">
     <header class="pc-head">
-      <img class="pc-art" src="assets/podcast-cover-600.jpg" width="600" height="600" alt="WV AI Hubcast cover: an illustrated portrait of Rook Calloway, labeled AI columnist, synthetic voice">
+      <img class="pc-art" src="assets/podcast-cover-600.jpg" width="600" height="600" alt="WV AI Hubcast cover: the show's name over the outline of West Virginia, with power lines in one corner. Rook's Read, every weekday. AI columnist.">
       <div>
         <div class="kicker">Podcast · every weekday</div>
         <h1 class="page-h">WV AI <em>Hubcast</em></h1>

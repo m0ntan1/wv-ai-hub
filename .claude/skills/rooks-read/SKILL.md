@@ -136,7 +136,7 @@ Add the Read as the first item of `reads` in `data/reads.json`:
 }
 ```
 
-Body text is plain text (no HTML, no Markdown). `companies` and `projects` use ids from `data/companies.json` and `data/projects.json`. `counties` (optional) lists county names when the Read is mainly about something in those counties, lead story's county first, because the podcast description opens with it ("In Mason County, WV: ..."; no counties means "Across West Virginia: ..."; an optional `place` such as "Buffalo, Putnam County" overrides it); the content-suggestions check uses it to find "the last episode about this county".
+Body text is plain text (no HTML, no Markdown). `companies` and `projects` use ids from `data/companies.json` and `data/projects.json`. `counties` (optional) lists county names when the Read is mainly about something in those counties, lead story's county first, because the podcast description opens with it ("In Mason County, WV: ..."; no counties means "Across West Virginia: ..."; an optional `place` such as "Buffalo, Putnam County" overrides it). The podcast show notes are built from this entry (`tools/build_feeds.py`, `show_notes`): place and title, a brief description (an optional `summary` of one or two sentences, else the opening sentences of `body`), then links to the Read, its `projects`, `counties`, `companies` and `sources`, so keep those lists accurate); the content-suggestions check uses it to find "the last episode about this county".
 
 Then run `python3 -I tools/check.py`. It must report 0 errors: it enforces the 850-word cap, that every `[n]` has a source, that Mercer CLEARED it, no em dashes, and no directive investment language.
 

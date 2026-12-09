@@ -81,14 +81,53 @@ AI_NOTE = ('AI disclosure: ' + SPOKEN + ' Analysis and opinion, for education on
 episodes = []
 
 
-def local_lead(r):
-    """The first line of an episode description: the place, then the title, so the local hook is what apps show first
-    (editor's call, 2026-12-09). Place: the Read's optional "place" text (e.g. "Buffalo, Putnam County"), else the first
-    county in its "counties" list (the lead story's county goes first), else statewide. It is a line of its own so the
-    Read's cleared text below it is not reworded."""
+def place_of(r):
+    """Where an episode is: the Read's optional "place" text (e.g. "Buffalo, Putnam County"), else the first county in its
+    "counties" list (the lead story's county goes first), else statewide."""
     place = r.get('place') or (f"{r['counties'][0]} County" if r.get('counties') else '')
-    t = r['title'] + ('' if r['title'][-1] in '.?!' else '.')
-    return f'In {place}, WV: {t}' if place else f'Across West Virginia: {t}'
+    return f'In {place}, WV' if place else 'Across West Virginia'
+
+
+def brief(r, limit=320):
+    """A short description: the Read's optional "summary", else its opening sentences (cleared text, not reworded)."""
+    if r.get('summary'): return r['summary']
+    p = re.sub(r'\s*(\[\d+\])+', '', (r.get('body') or [''])[0])
+    out = ''
+    for sent in re.findall(r'.+?(?:[.!?](?=\s|$)|$)', p):
+        if out and len(out) + len(sent) > limit: break
+        out += sent
+        if len(out) >= 140: break
+    return out.strip()
+
+
+PROJ = {p['id']: p for p in projects}
+CO_NAMES = {c['id']: c['name'] for c in (load('companies').get('companies', []) if (DATA / 'companies.json').exists() else [])}
+cslug = lambda s: re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', s.lower()))
+
+
+def show_notes(r):
+    """Show notes for one Read, as (plain text, HTML). Layout (editor's call, 2026-12-09):
+    place and TITLE, a brief description, the page with the full text and sources, then links to the projects,
+    county sheets and companies in the episode, the sources credited, a few standing links, and the AI disclosure last."""
+    page = f"{SITE}/reads/{r['id']}"
+    lead = f"{place_of(r)}: {r['title'].upper()}"
+    groups = [
+        ('Projects in this episode', [(PROJ[x].get('name') or x, f'{SITE}/projects/{x}') for x in r.get('projects', []) if x in PROJ]),
+        ('County sheets (one printable page each)', [(f'{c} County', f'{SITE}/counties/{cslug(c)}') for c in r.get('counties', [])]),
+        ('Who is behind it (companies and filings)', [(CO_NAMES[x], f'{SITE}/companies/{x}') for x in r.get('companies', []) if x in CO_NAMES]),
+        ('Sources credited', [(x['label'], x['url']) for x in r.get('sources', []) if x.get('url')]),
+        ('More', [('Hearings and meetings calendar', SITE + '/calendar'), ('Follow the show', SITE + '/podcast'),
+                  ('Send a tip or a correction', SITE + '/contact')]),
+    ]
+    groups = [(h, items) for h, items in groups if items]
+    text = [f'{lead}. {brief(r)}', f'Full text and sources: {page}']
+    text += [h + ':\n' + '\n'.join(f'- {n}: {u}' for n, u in items) for h, items in groups]
+    text.append(AI_NOTE)
+    esc = lambda x: x.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
+    html = [f'<p><strong>{esc(lead)}.</strong> {esc(brief(r))}</p>', f'<p><a href="{page}">Full text and sources</a></p>']
+    html += [f'<p>{esc(h)}:</p><ul>' + ''.join(f'<li><a href="{esc(u)}">{esc(n)}</a></li>' for n, u in items) + '</ul>' for h, items in groups]
+    html.append(f'<p>{esc(AI_NOTE)}</p>')
+    return '\n\n'.join(text), '\n'.join(html)
 
 
 def transcript(mp3_rel, title, day_link):
@@ -113,10 +152,10 @@ for r in reads:
     if not r.get('audio') or not mp3.is_file(): continue
     rec = ROOT / 'audio' / 'rook' / f"{r['id']}.voice.json"
     dur = json.loads(rec.read_text()).get('duration_s') if rec.is_file() else None
-    body = '\n\n'.join(re.sub(r'\s*(\[\d+\])+', '', x) for x in r.get('body', []))
+    notes, notes_html = show_notes(r)
     episodes.append({'title': f"Rook's Read: {r['title']}", 'link': f"{SITE}/reads/{r['id']}", 'guid': 'rook-' + r['id'], 'date': pod_date(r['d']),
                      'transcript': transcript(r['audio'], f"Rook's Read: {r['title']}", f"{SITE}/reads/{r['id']}"),
-                     'desc': local_lead(r) + '\n\n' + body + f"\n\nSources and full text: {SITE}/reads/{r['id']}\n\n" + AI_NOTE,
+                     'desc': notes, 'html': notes_html,
                      'url': f"{SITE}/{r['audio']}", 'bytes': mp3.stat().st_size, 'duration': round(dur) if dur else None})
 # The show trailer (Apple shows it on the show page). Set in data/meta.json podcast.trailer; listed after the episodes.
 TR = POD.get('trailer')
