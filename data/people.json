@@ -15,9 +15,13 @@
    {
     "label": "Herald-Dispatch",
     "url": "https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html"
+   },
+   {
+    "label": "Gazette-Mail (HB 2014's chief proponent)",
+    "url": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "ag-j-b-mccuskey",
@@ -35,13 +39,13 @@
     "url": "https://wvmetronews.com/2026/10/26/county-wants-more-specifics-on-local-control-of-high-impact-data-centers-but-ag-declines/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "speaker-roger-hanshaw",
   "group": "State Government",
   "name": "Speaker Roger Hanshaw",
-  "role": "(R-Clay) Bowles Rice counsel to Fundamental Data since Mar 2026.",
+  "role": "(R-Clay) House Speaker; House Republicans chose him again in a Dec 6, 2026 caucus vote. The Gazette-Mail reports that he joined a court filing for Fundamental Data as a lawyer with Bowles Rice.",
   "projects": [
    "ridgeline"
   ],
@@ -49,15 +53,19 @@
    {
     "label": "Gazette-Mail",
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   },
+   {
+    "label": "WV MetroNews, Dec 7, 2026 (caucus leadership votes)",
+    "url": "https://wvmetronews.com/2026/12/07/gop-leadership-reelected-democrats-keep-hornbuckle-in-house-and-name-garcia-as-senate-leader/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "chris-morris",
   "group": "State Government",
   "name": "Chris Morris",
-  "role": "Director, Commerce Dept. Data Economy Office.",
+  "role": "Named chair of the governor's Advisory Council on Responsible Digital Manufacturing Development on Nov 10, 2026. The governor's office said that day that he had been director of the Commerce Department's Data Economy Office and was going back to a job outside state government.",
   "projects": [
    "hb2014"
   ],
@@ -65,6 +73,10 @@
    {
     "label": "State plan (PDF)",
     "url": "https://westvirginia.gov/wp-content/uploads/2026/08/Data-Center-Principles-August-2026-FINAL-8-26.pdf"
+   },
+   {
+    "label": "Governor's office, Nov 10, 2026",
+    "url": "https://governor.wv.gov/article/governor-morrisey-names-chris-morris-lead-advisory-council-responsible-digital"
    }
   ],
   "checked": "2026-11-03"
@@ -73,7 +85,7 @@
   "id": "nick-preservati",
   "group": "State Government",
   "name": "Nick Preservati",
-  "role": "Commerce Deputy Secretary. Issued, then rescinded, a notice to Fundamental Data.",
+  "role": "Commerce Deputy Secretary and Director of the Office of Energy. The governor's office said on Nov 10, 2026 that he would lead the Data Economy Office for now. Issued, then rescinded, a notice to Fundamental Data.",
   "projects": [
    "ridgeline"
   ],
@@ -81,6 +93,10 @@
    {
     "label": "Gazette-Mail",
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   },
+   {
+    "label": "Governor's office, Nov 10, 2026",
+    "url": "https://governor.wv.gov/article/governor-morrisey-names-chris-morris-lead-advisory-council-responsible-digital"
    }
   ],
   "checked": "2026-11-03"
@@ -99,7 +115,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "joe-kessler-edward-andrews",
@@ -115,7 +131,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/health-concerns-aired-during-meeting-on-mason-data-center-permit-request/article_58c63958-762f-4a29-a524-87d3b91ed179.html"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "daniel-egnatoff",
@@ -159,7 +175,7 @@
   "id": "sen-randy-smith",
   "group": "State Government",
   "name": "Sen. Randy Smith",
-  "role": "(R-Tucker) Called opponents \"vacation homeowners.\"",
+  "role": "(R-Tucker) Senate President; Senate Republicans chose him again in a Dec 6, 2026 caucus vote, for a second two-year term. Country Roads News reported that he described opponents as vacation homeowners; we have not confirmed the wording.",
   "projects": [
    "ridgeline"
   ],
@@ -167,6 +183,10 @@
    {
     "label": "Country Roads News",
     "url": "https://countryroads.substack.com/p/data-center-story-archive"
+   },
+   {
+    "label": "WV MetroNews, Dec 7, 2026 (caucus leadership votes)",
+    "url": "https://wvmetronews.com/2026/12/07/gop-leadership-reelected-democrats-keep-hornbuckle-in-house-and-name-garcia-as-senate-leader/"
    }
   ],
   "checked": "2026-11-03"
@@ -175,7 +195,7 @@
   "id": "sen-robbie-morris",
   "group": "State Government",
   "name": "Sen. Robbie Morris",
-  "role": "Opposes Valley Link.",
+  "role": "Opposes the Valley North transmission line.",
   "projects": [
    "valleylink"
   ],
@@ -185,7 +205,7 @@
     "url": "https://www.mybuckhannon.com/state-sen-robbie-morris-opposes-valley-north-transmission-line/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "kent-leonhardt",
@@ -201,7 +221,7 @@
     "url": "https://wvmetronews.com/2026/10/30/data-centers-transmission-lines-highlight-issues-driving-voter-turnout-in-west-virginia/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "del-shawn-fluharty",
@@ -248,7 +268,7 @@
     "url": "https://www.wvhighlands.org/?p=15053"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "rep-riley-moore-ace-parsi",
@@ -284,7 +304,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "eddie-gochenour",
@@ -300,7 +320,7 @@
     "url": "https://governor.wv.gov/article/governor-morrisey-announces-4-billion-private-investment-west-virginias-first-high-impact"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "cara-keys",
@@ -317,7 +337,7 @@
     "url": "https://observerwv.com/state-proposes-rule-for-fast-tracking-data-center-projects/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "sean-sikora",
@@ -334,18 +354,22 @@
     "url": "https://www.dominionpost.com/2026/08/17/data-centers-in-monongalia-county-unlikely/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "jefferson-hampshire-mineral-harrison-cou",
   "group": "Legislators, Counties & Courts",
-  "name": "Jefferson, Hampshire, Mineral & Harrison County Commissions",
-  "role": "Filed protests or testimony in the MARL case.",
+  "name": "County commissions in the MARL case",
+  "role": "The Monongalia, Preston, Hampshire and Mineral County Commissions filed a joint reply brief through their lawyer on Dec 4, 2026. This entry earlier also listed the Jefferson and Harrison County Commissions as filing protests or testimony; we are re-checking those two against the docket.",
   "projects": [],
   "sources": [
    {
     "label": "PSC docket",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+   },
+   {
+    "label": "PSC docket activity list (Dec 4, 2026 reply brief)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/tblCaseActivitiesList.cfm?CaseID=85745"
    }
   ],
   "checked": "2026-11-03"
@@ -365,7 +389,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "chief-justice-c-haley-bunn",
@@ -379,7 +403,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "nscale",
@@ -403,7 +427,7 @@
     "url": "https://www.banthebots.org/explainers/ai-data-centers-in-west-virginia"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "anthropic",
@@ -471,7 +495,7 @@
     "url": "https://www.banthebots.org/explainers/ai-data-centers-in-west-virginia"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "starwood-digital-ventures",
@@ -487,7 +511,7 @@
     "url": "https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "google-cumulus-group-llc",
@@ -503,7 +527,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "penzance-bedington-owner-llc",
@@ -519,7 +543,7 @@
     "url": "https://observerwv.com/bedington-data-center-project-seeks-construction-permit/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "fundamental-data",
@@ -535,7 +559,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "transgas-development-systems",
@@ -558,7 +582,7 @@
   "id": "silicon-foundation-energy-stokes-inc",
   "group": "Companies & Counsel",
   "name": "Silicon Foundation (Silicon Foundry Energy LLC) / Stokes Inc.",
-  "role": "Warwood.",
+  "role": "Warwood. The Herald-Star reports the developer is working with Stokes Inc. of South Carolina.",
   "projects": [
    "warwood"
   ],
@@ -572,7 +596,7 @@
     "url": "https://apps.sos.wv.gov/business/corporations/organization.aspx?org=610123"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "hog-lick-aggregates",
@@ -588,7 +612,7 @@
     "url": "https://www.wdtv.com/2026/05/05/local-company-proposes-data-center-marion-county/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "qts-ryan-stuart-development",
@@ -609,7 +633,7 @@
     "url": "https://nearbydatacenters.org/wv/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "bowles-rice",
@@ -630,7 +654,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/new-permits-eyed-for-mason-co-data-center-tied-project-after-eight-figure-wv-support/article_6a2e5e86-a19e-442d-831c-24f1760bbf80.html"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "fort-martin-intervenors",
@@ -723,7 +747,7 @@
   "id": "wv-highlands-conservancy",
   "group": "Residents & Organizations",
   "name": "WV Highlands Conservancy",
-  "role": "Olivia Miller (Interim Executive Director; elected to the House of Delegates, District 80, Nov 2026), Luanne McGovern.",
+  "role": "Olivia Miller (Interim Executive Director; won the House of Delegates District 80 race in Nov 2026 in unofficial results; we have not yet seen the certified result), Luanne McGovern.",
   "projects": [
    "ridgeline"
   ],
@@ -854,7 +878,7 @@
   "id": "marl-intervenors",
   "group": "Residents & Organizations",
   "name": "MARL intervenors",
-  "role": "WATI (Tony Campbell), Friends of the Cheat, Hampshire County Farmland Protection Board, Lake O' Woods Club, and 190+ landowners.",
+  "role": "WATI (Tony Campbell), Friends of the Cheat, Hampshire County Farmland Protection Board, Lake O' Woods Club, and individual landowners. WV News reported that more than 190 \"landowners and other interested parties\" had intervenor status; the PSC's Sep 30 order counts about 64 intervenor witnesses. We have not matched the 190 figure to a PSC list.",
   "projects": [
    "marl"
   ],
@@ -866,6 +890,14 @@
    {
     "label": "PSC docket",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+   },
+   {
+    "label": "WV News, Nov 13, 2026 (more than 190 granted intervenor status)",
+    "url": "https://www.wvnews.com/news/wvnews/nexteras-past-political-tactics-in-maine-raise-questions-amid-west-virginia-transmission-fight/article_9e601271-69d4-4903-a89a-9eca7030cb7e.html"
+   },
+   {
+    "label": "PSC scheduling order, Sep 30, 2026 (copy posted by WV Public Broadcasting)",
+    "url": "https://wvpublic.org/wp-content/uploads/2026/10/093026-PSC-MARL-Scheduling-Order.pdf"
    }
   ],
   "checked": "2026-12-02"
