@@ -97,9 +97,13 @@
    {
     "label": "Governor's office, Nov 10, 2026",
     "url": "https://governor.wv.gov/article/governor-morrisey-names-chris-morris-lead-advisory-council-responsible-digital"
+   },
+   {
+    "label": "WV MetroNews, Jul 2, 2026 (notice rescinded)",
+    "url": "https://wvmetronews.com/2026/07/02/state-rescinds-violation-notice-against-fundamental-data-because-project-is-in-conceptual-phase/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "laura-crowder",
@@ -244,7 +248,7 @@
   "id": "mike-pushkin",
   "group": "Legislators, Counties & Courts",
   "name": "Mike Pushkin",
-  "role": "WV Democratic Party Chair. Wants HB 2014 repealed.",
+  "role": "WV Democratic Party Chair. Says people are upset that HB 2014 takes local control over data centers away.",
   "projects": [
    "hb2014"
   ],
@@ -254,7 +258,7 @@
     "url": "https://wvmetronews.com/2026/10/30/data-centers-transmission-lines-highlight-issues-driving-voter-turnout-in-west-virginia/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-09"
  },
  {
   "id": "dels-evan-hansen-jb-akers-sean-hornbuckl",
