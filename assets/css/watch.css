@@ -1114,7 +1114,10 @@ a.staff:hover { border-color: var(--fg-3); border-top-color: var(--who); }
 .pc-ep h3 a:hover { color: var(--cyan); }
 .pc-ep .rr-audio, .pc-grid .side-box .rr-audio { width: 100%; }
 .pc-links, .pc-older { font-size: 13.5px; margin-top: 6px; }
-.pc-btns { display: flex; flex-wrap: wrap; gap: 8px; margin: 10px 0; }
+.pc-btns { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+.pc-badge { display: inline-flex; line-height: 0; border-radius: 8px; }
+.pc-badge img { height: 44px; width: auto; display: block; }
+.pc-badge:hover { opacity: .85; }
 .pc-feed code { display: block; font-family: var(--mono); font-size: 12.5px; padding: 8px 10px; border: 1px solid var(--rule); border-radius: 7px; background: var(--bg); color: var(--fg); overflow-wrap: anywhere; user-select: all; margin-top: 8px; }
 .pc-app { font-size: 13px; }
 .pc-grid .side-box p + p { margin-top: 8px; }
