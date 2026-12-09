@@ -7,6 +7,11 @@ import { esc, safeUrl, DAYS, fmtDate, toDate } from '../lib.js';
 const FEED = 'https://wvaihub.com/podcast.xml';
 const DIRS = [['apple', 'Apple Podcasts'], ['spotify', 'Spotify'], ['youtube', 'YouTube'], ['amazon', 'Amazon Music'],
   ['pocketcasts', 'Pocket Casts'], ['overcast', 'Overcast'], ['fountain', 'Fountain'], ['podcastindex', 'Podcast Index']];
+// Official "Listen on" badges, used as supplied by each directory. A directory without one here gets a plain button.
+const BADGES = { amazon: 'assets/badges/amazon-music.png', pocketcasts: 'assets/badges/pocket-casts.svg' };
+const dirBtn = (k, label, url) => BADGES[k]
+  ? `<a class="pc-badge" href="${esc(safeUrl(url))}" target="_blank" rel="noopener"><img src="${BADGES[k]}" height="44" alt="Listen on ${esc(label)}"></a>`
+  : `<a class="btn pri" href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(label)} ↗</a>`;
 
 export function podcast(main) {
   const P = D.meta.podcast || {}, links = P.links || {};
@@ -38,7 +43,7 @@ export function podcast(main) {
       <aside>
         <div class="side-box">
           <h4>Follow the show</h4>
-          ${dirs.length ? `<div class="pc-btns">${dirs.map(([k, label]) => `<a class="btn pri" href="${esc(safeUrl(links[k]))}" target="_blank" rel="noopener">${esc(label)} ↗</a>`).join('')}</div>` : ''}
+          ${dirs.length ? `<div class="pc-btns">${dirs.map(([k, label]) => dirBtn(k, label, links[k])).join('')}</div>` : ''}
           <p>${dirs.length ? 'Or add' : 'Add'} the show to any podcast app with its feed address. Look for "Add by URL" or "Follow a show by URL" in your app.</p>
           <p class="pc-feed"><code>${FEED}</code></p>
           <div class="pc-btns"><button type="button" class="btn${dirs.length ? '' : ' pri'}" id="pcCopy">Copy feed address</button><a class="btn" href="/podcast.xml">Open the feed</a></div>
