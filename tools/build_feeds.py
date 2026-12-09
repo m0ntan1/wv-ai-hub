@@ -108,7 +108,7 @@ cslug = lambda s: re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', s.lower()))
 def show_notes(r):
     """Show notes for one Read, as (plain text, HTML). Layout (editor's call, 2026-12-09):
     place and TITLE, a brief description, the page with the full text and sources, then links to the projects,
-    county sheets and companies in the episode, the sources credited, a few standing links, and the AI disclosure last."""
+    county sheets and companies in the episode, the sources credited, a short guide to what you can do and track on the site, and the AI disclosure last."""
     page = f"{SITE}/reads/{r['id']}"
     lead = f"{place_of(r)}: {r['title'].upper()}"
     groups = [
@@ -116,8 +116,16 @@ def show_notes(r):
         ('County sheets (one printable page each)', [(f'{c} County', f'{SITE}/counties/{cslug(c)}') for c in r.get('counties', [])]),
         ('Who is behind it (companies and filings)', [(CO_NAMES[x], f'{SITE}/companies/{x}') for x in r.get('companies', []) if x in CO_NAMES]),
         ('Sources credited', [(x['label'], x['url']) for x in r.get('sources', []) if x.get('url')]),
-        ('More', [('Hearings and meetings calendar', SITE + '/calendar'), ('Follow the show', SITE + '/podcast'),
-                  ('Send a tip or a correction', SITE + '/contact')]),
+        # A short guide to the site: what a listener can do and track there. Same on every episode.
+        ('What you can do at WV AI Hub (free, no account)', [
+            ('Track a project: timeline, permits, court cases and sources', SITE + '/projects'),
+            ("Print your county's one-page sheet: meetings, dates, what to watch", SITE + '/counties'),
+            ('See what is coming: hearings and meetings, and add them to your calendar', SITE + '/calendar'),
+            ('Follow the cases at the PSC, DEP and the courts', SITE + '/cases'),
+            ('Follow the money: the companies and their SEC filings', SITE + '/money'),
+            ('See how we check, and the corrections log', SITE + '/receipts'),
+            ('Send a tip or a correction', SITE + '/contact'),
+            ('Follow the show in your podcast app', SITE + '/podcast')]),
     ]
     groups = [(h, items) for h, items in groups if items]
     text = [f'{lead}. {brief(r)}', f'Full text and sources: {page}']
