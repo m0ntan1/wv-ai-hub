@@ -8,8 +8,8 @@
 <language>en-us</language>
 <atom:link href="https://wvaihub.com/podcast.xml" rel="self" type="application/rss+xml"/>
 <itunes:author>WV AI Hub</itunes:author>
-<itunes:image href="https://wvaihub.com/assets/podcast-cover.jpg"/>
-<image><url>https://wvaihub.com/assets/podcast-cover.jpg</url><title>WV AI Hubcast</title><link>https://wvaihub.com/podcast</link></image>
+<itunes:image href="https://wvaihub.com/assets/podcast-cover-v2.jpg"/>
+<image><url>https://wvaihub.com/assets/podcast-cover-v2.jpg</url><title>WV AI Hubcast</title><link>https://wvaihub.com/podcast</link></image>
 <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>

@@ -306,7 +306,7 @@ page('/podcast', 'WV AI Hubcast: the West Virginia data center podcast',
      + ul([a(f'/reads/{r["id"]}', r['title']) + f' ({esc(r["d"])})' for r in pod_eps]),
      pod_eps[0]['d'] if pod_eps else UPDATED,
      {'@type': 'PodcastSeries', 'name': 'WV AI Hubcast', 'url': SITE + '/podcast', 'webFeed': SITE + '/podcast.xml',
-      'image': SITE + '/assets/podcast-cover.jpg', 'inLanguage': 'en-US',
+      'image': SITE + '/assets/podcast-cover-v2.jpg', 'inLanguage': 'en-US',
       'description': "West Virginia's data center, AI and power buildout, read aloud with receipts. Hosted by Rook Calloway, an AI persona with a synthetic voice.",
       'publisher': {'@type': 'Organization', 'name': 'WV AI Hub', 'url': SITE + '/'}},
      [('Home', '/'), ('Podcast', '/podcast')])
