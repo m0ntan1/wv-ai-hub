@@ -55,7 +55,7 @@ Statewide events get no `promo` or `reminder` (the script leaves them out). Stan
 - Link `https://wvaihub.com/counties/<slug>` (never the old `/#/county/` links). Add the county calendar feed (`countyFeed`) as "Add the dates to your calendar" on promo posts.
 - If the event has a `verify` note, the post says so ("Organizers' listing; confirm before you go.").
 - Naming rule: no private residents unless they spoke publicly in published reporting.
-- **MARL disclosure:** any draft that mentions MARL ends with "Disclosure: I own land on the proposed MARL route and filed a protest."
+- **MARL disclosure (once per piece; editor's call, Dec 9, 2026):** a draft that mentions MARL carries "Disclosure: I own land on the proposed MARL route and filed a protest." one time: as the last line of a social post, or at the top of an article or pitch. Never repeat it on later MARL mentions in the same piece. Episode hand-offs to Rook leave it out: it is in every episode's show notes, not in the audio.
 - The editor posts these as himself. Write in plain first person plural or neutral voice ("Here's what's coming up in Boone County"), not as Rook. Rook's voice is for episodes.
 - No em dashes.
 

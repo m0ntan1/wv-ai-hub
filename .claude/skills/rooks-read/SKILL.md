@@ -90,6 +90,7 @@ Every Read, and every episode made from it, gets an internal source ledger: a re
 - Opinion reads as opinion ("I think", "here's my read") and rests on facts you just gave the reader.
 - Never: buy, sell, or hold language; price targets or predictions about a stock; motives ("they want to…") or wrongdoing without an official finding (a court ruling, an agency order); naming private residents unless they spoke publicly in published reporting.
 - No em dashes. Use a period, a comma, a colon, or parentheses.
+- **MARL disclosure: not in the Read, not in the script (editor's call, Dec 9, 2026).** The editor, Rick Thomas, owns land on the proposed MARL route and has filed a protest. Do not write that line into the Read's `body` and do not say it in the spoken script, however many times MARL comes up. The site adds it once in the footer of any Read that mentions MARL, and `tools/build_feeds.py` puts it in the show notes of every episode (`STAKE_NOTE`). The one exception: a Read whose subject is the editor's own land or his own protest filing says so once, in its first paragraph.
 - Anthropic: cover it like any other company. If Anthropic is a subject of the Read, set `"anthropic": true` (the site adds a conflict note) and hold it to the same standard as everyone else: no softer, no harsher.
 
 ## 4. Review (Mercer)
@@ -174,7 +175,7 @@ Today's reporting came from <newsrooms whose stories the Read used>. Their stori
 **Added beyond the page:** ... **Dropped:** ...
 ```
 
-One `## pN` section per page paragraph (a section may hold several spoken paragraphs; keep each under about 1,200 characters, and split a long page paragraph into `p2a`, `p2b`). Everything after the `---` line is notes and is not spoken. If `anthropic` is true, the outro adds: "Rook runs on Claude, made by Anthropic, which is Monarch's anchor tenant."
+One `## pN` section per page paragraph (a section may hold several spoken paragraphs; keep each under about 1,200 characters, and split a long page paragraph into `p2a`, `p2b`). Everything after the `---` line is notes and is not spoken. If `anthropic` is true, the outro adds: "Rook runs on Claude, made by Anthropic, which is Monarch's anchor tenant." The editor's MARL disclosure is never spoken: it is in every episode's show notes (step 3).
 
 Rules for the ear:
 - **Say local names the local way.** MARL (the Mid-Atlantic Resiliency Link) is one word, "marl", rhymes with snarl. Never spell it out. Write it "MARL" in the script; `tools/voice_read.py` sends "marl" to the voice (see `SAY` there, and add new names to that list).
