@@ -181,7 +181,7 @@ show_desc = ("West Virginia's data center, AI and power buildout, read aloud wit
     SITE + '/podcast.xml', title='WV AI Hubcast', author='WV AI Hub', link=SITE + '/podcast', desc=show_desc,
     # podcast:guid per the Podcasting 2.0 spec: UUIDv5 of the feed address without its scheme, in the podcast namespace.
     guid=str(uuid.uuid5(uuid.UUID('ead4c236-bf58-58c6-a2c6-a6b28d128cb6'), 'wvaihub.com/podcast.xml')),
-    image=SITE + '/assets/podcast-cover.jpg', category=POD.get('category', 'News'), subcategory=POD.get('subcategory', 'Daily News'),
+    image=SITE + '/assets/podcast-cover-v2.jpg', category=POD.get('category', 'News'), subcategory=POD.get('subcategory', 'Daily News'),
     owner_name=POD.get('owner_name', 'WV AI Hub'), owner_email=POD.get('owner_email'), entries=episodes))
 print(f'podcast.xml: {len(episodes)} episodes')
 if not POD.get('owner_email'):
