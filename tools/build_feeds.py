@@ -58,6 +58,10 @@ def rss(path, title, desc, link, entries):
 rss('feed.xml', 'WV AI Hub: on the desk', "Dated, sourced updates on West Virginia's data center and AI power projects.", SITE + '/',
     [{'title': i['title'], 'link': i['url'], 'guid': i['id'], 'date': rfc822(i['date_published'][:10]), 'desc': i['content_text']} for i in items])
 
+# The editor's stake in MARL. Editor's call, 2026-12-09: say it once per piece, not on every MARL mention. For the show it
+# lives in the show notes of EVERY episode (and the show description), not in the spoken audio. The text feed carries it too.
+STAKE_NOTE = ("Editor's disclosure: Rick Thomas, the human editor of WV AI Hub, owns land on the proposed MARL power line route "
+              'and has filed a protest in that case at the West Virginia Public Service Commission. More: ' + SITE + '/about#stake')
 reads_doc = load('reads') if (DATA / 'reads.json').exists() else {'reads': []}
 reads = sorted([r for r in reads_doc.get('reads', []) if (r.get('mercer') or {}).get('status') == 'CLEARED'], key=lambda r: r['d'], reverse=True)
 DISCLOSE = ('Rook Calloway is an AI persona; each Read is checked by Mercer Lang (also AI) and approved by the editor before it appears. '
@@ -65,7 +69,7 @@ DISCLOSE = ('Rook Calloway is an AI persona; each Read is checked by Mercer Lang
 rss('rook.xml', "Rook's Read · WV AI Hub", "A daily take on the news and the money behind West Virginia's data centers, by Rook Calloway, a MØNTAN1 AI columnist.",
     SITE + '/reads',
     [{'title': r['title'], 'link': f"{SITE}/reads/{r['id']}", 'guid': 'rook-' + r['id'], 'date': rfc822(r['d']),
-      'desc': '\n\n'.join(re.sub(r'\s*(\[\d+\])+', '', p) for p in r.get('body', [])) + '\n\n' + DISCLOSE} for r in reads[:30]])
+      'desc': '\n\n'.join(re.sub(r'\s*(\[\d+\])+', '', p) for p in r.get('body', [])) + '\n\n' + DISCLOSE + '\n\n' + STAKE_NOTE} for r in reads[:30]])
 
 # ---------------------------------------------------------------- podcast.xml: WV AI Hubcast
 # One show for all audio. Apple guideline 1.11 wants AI use "prominently" disclosed in the audio AND the metadata of every
@@ -108,7 +112,8 @@ cslug = lambda s: re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', s.lower()))
 def show_notes(r):
     """Show notes for one Read, as (plain text, HTML). Layout (editor's call, 2026-12-09):
     place and TITLE, a brief description, the page with the full text and sources, then links to the projects,
-    county sheets and companies in the episode, the sources credited, a short guide to what you can do and track on the site, and the AI disclosure last."""
+    county sheets and companies in the episode, the sources credited, a short guide to what you can do and track on the site, then the
+    editor's MARL disclosure (every episode; it is not spoken in the audio) and the AI disclosure last."""
     page = f"{SITE}/reads/{r['id']}"
     lead = f"{place_of(r)}: {r['title'].upper()}"
     groups = [
@@ -130,11 +135,11 @@ def show_notes(r):
     groups = [(h, items) for h, items in groups if items]
     text = [f'{lead}. {brief(r)}', f'Full text and sources: {page}']
     text += [h + ':\n' + '\n'.join(f'- {n}: {u}' for n, u in items) for h, items in groups]
-    text.append(AI_NOTE)
+    text += [STAKE_NOTE, AI_NOTE]
     esc = lambda x: x.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
     html = [f'<p><strong>{esc(lead)}.</strong> {esc(brief(r))}</p>', f'<p><a href="{page}">Full text and sources</a></p>']
     html += [f'<p>{esc(h)}:</p><ul>' + ''.join(f'<li><a href="{esc(u)}">{esc(n)}</a></li>' for n, u in items) + '</ul>' for h, items in groups]
-    html.append(f'<p>{esc(AI_NOTE)}</p>')
+    html += [f'<p>{esc(STAKE_NOTE)}</p>', f'<p>{esc(AI_NOTE)}</p>']
     return '\n\n'.join(text), '\n'.join(html)
 
 
@@ -176,7 +181,7 @@ if TR and (ROOT / TR['audio']).is_file():
                      'bytes': (ROOT / TR['audio']).stat().st_size, 'duration': round(dur) if dur else None, 'episode_type': 'trailer'})
 show_desc = ("West Virginia's data center, AI and power buildout, read aloud with receipts. Every weekday, Rook's Read: "
              "a short take on the news, filings and money behind the projects. Sources for every episode at " + SITE + '/reads. '
-             + AI_NOTE)
+             + STAKE_NOTE + ' ' + AI_NOTE)
 (ROOT / 'podcast.xml').write_text(podcast_text(
     SITE + '/podcast.xml', title='WV AI Hubcast', author='WV AI Hub', link=SITE + '/podcast', desc=show_desc,
     # podcast:guid per the Podcasting 2.0 spec: UUIDv5 of the feed address without its scheme, in the podcast namespace.

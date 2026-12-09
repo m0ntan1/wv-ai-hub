@@ -7,6 +7,12 @@ import { esc, fmtDate, DAYS, DOW, MON, toDate, safeUrl, go } from '../lib.js';
 const DISCLAIM = 'Analysis and opinion, for education only. Not investment advice; MØNTAN1 and Rick Thomas are not registered investment advisors. Do your own research.';
 const CONFLICT = 'Rook and Mercer run on Claude, made by Anthropic, which is Monarch\'s anchor tenant.';
 
+// The editor's MARL stake: once per Read, in the page footer, not in Rook's text (editor's call, 2026-12-09).
+// Shown on a full Read that mentions MARL, unless its own text already carries the line (Dec 7 to 9, 2026).
+const stakeNote = r => { const t = (r.body || []).join(' ');
+  return /\bMARL\b/.test(t) && !/owns land on the proposed MARL/i.test(t)
+    ? ' Editor\'s disclosure: Rick Thomas, the editor, owns land on the proposed MARL route and has filed a protest in that case. <a href="/about#stake">His stake, in full →</a>' : ''; };
+
 const paraHTML = (r, p) => esc(p).replace(/\[(\d+)\]/g, (m, n) => `<sup><a href="/reads/${esc(r.id)}#rs-${esc(r.id)}-${n}" class="rr-ref" aria-label="Source ${n}">${n}</a></sup>`);
 const dayLine = d => { const t = toDate(d); return `${DAYS[t.getDay()]}, ${fmtDate(d)}`; };
 
@@ -28,7 +34,7 @@ export function readCard(r, { compact = false, h1 = false } = {}) {
     <div class="rr-body">${shown.map(p => `<p>${paraHTML(r, p)}</p>`).join('')}</div>
     ${compact && body.length > shown.length ? `<p><a class="btn" href="/reads/${esc(r.id)}">Keep reading →</a></p>` : ''}
     ${compact ? '' : `<ol class="rr-src">${(r.sources || []).map(s => `<li id="rs-${esc(r.id)}-${esc(s.n)}" value="${esc(s.n)}"><a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)} ↗</a></li>`).join('')}</ol>`}
-    <p class="rr-disc">${esc(DISCLAIM)} ${esc(CONFLICT)}</p>
+    <p class="rr-disc">${esc(DISCLAIM)} ${esc(CONFLICT)}${compact ? '' : stakeNote(r)}</p>
     ${compact ? '' : reviewHTML(r)}
   </article>`;
 }
