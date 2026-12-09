@@ -87,7 +87,7 @@ def rss_text(self_url, title, desc, link, entries):
 def podcast_text(self_url, *, title, author, link, desc, image, category, subcategory, owner_name, owner_email, entries, guid=None):
     """Podcast RSS (RSS 2.0 + itunes + podcast namespaces) for Apple Podcasts, Spotify, YouTube and the open apps.
     entries: dicts with title, link, guid, date (RFC 822), desc, url, bytes, duration (seconds or None), and optional
-    episode_type ('full' by default, or 'trailer' / 'bonus') and transcript (URL of a plain-text transcript). Newest first.
+    episode_type ('full' by default, or 'trailer' / 'bonus') transcript (URL of a plain-text transcript) and html (show notes as simple HTML: p, ul, ol, li, a). Newest first.
     guid: the show's podcast:guid (a UUID that stays the same if the feed ever moves)."""
     out = ['<?xml version="1.0" encoding="UTF-8"?>',
            '<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:podcast="https://podcastindex.org/namespace/1.0" '
@@ -108,6 +108,7 @@ def podcast_text(self_url, *, title, author, link, desc, image, category, subcat
         out += ['<item>', f'<title>{escape(e["title"])}</title>', f'<link>{escape(e["link"])}</link>',
                 f'<guid isPermaLink="false">{escape(e["guid"])}</guid>', f'<pubDate>{e["date"]}</pubDate>',
                 f'<description>{escape(e["desc"])}</description>',
+                *([f'<content:encoded><![CDATA[{e["html"].replace("]]>", "]]&gt;")}]]></content:encoded>'] if e.get('html') else []),
                 f'<enclosure url="{escape(e["url"])}" length="{int(e["bytes"])}" type="audio/mpeg"/>',
                 f'<itunes:episodeType>{e.get("episode_type", "full")}</itunes:episodeType>', '<itunes:explicit>false</itunes:explicit>']
         if e.get('duration'): out.append(f'<itunes:duration>{int(e["duration"])}</itunes:duration>')
