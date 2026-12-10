@@ -1,0 +1,38 @@
+{
+ "script": "audio/rsf/rsf-03.script.md",
+ "model": "eleven_v4",
+ "method": "v3 edit of the Dec 10 v2 recording: intro cut after 'synthetic voice.' (0-18.6 s, 0.35 s fade), disclosure section dropped, place through confirm kept (59.95-728.1 s, ends at 'final air permit.'), new outro voiced once and level-matched (+2.79 dB), outro music re-mixed with tools/voice_read.py music_plan/mix_music, loudnorm",
+ "duration_s": 741.5,
+ "sections": [
+  {
+   "section": "intro",
+   "source": "v2 recording 0-18.6 s (Dec 10 voice, trimmed)"
+  },
+  {
+   "section": "place, card, decides, who, fair, next, confirm",
+   "source": "v2 recording 59.95-728.1 s; confirm's last paragraph (Anthropic tie) cut"
+  },
+  {
+   "section": "outro",
+   "voice": "rook",
+   "chars": 655,
+   "takes": 1,
+   "match_local": 0.915,
+   "missed_quotes": [],
+   "source": "voiced Dec 10 2026, one take, no retakes"
+  }
+ ],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 4.15,
+  "intro_bass": 15.15,
+  "song_offset": 0.05,
+  "outro_music_in": 687.1,
+  "outro_bass": 736.3,
+  "outro_loops": 5,
+  "length": 741.5
+ },
+ "credits_used": 288,
+ "note": "Transcript check by a local speech-to-text model (free); differences were spellings only (Herald-Dispatch, Nscale, W-V-A-I hub)."
+}

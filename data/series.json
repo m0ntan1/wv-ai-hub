@@ -560,6 +560,226 @@
     "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 10, 2026, with a source re-read on Dec 7. Each check found fixes, and the fixes were made in the text above. Dec 6: every quote, vote, date and roll call was checked against saved copies of the sources; seven statements were contradicted by the sources and corrected. Dec 7: one line had put a TV station's framing in our own voice; it now credits WSAZ and adds the setting West Virginia Watch reported. Dec 10: the lines added after Dec 6 (the No. 01 recap, the Grant County items, the Monarch item and the company's and Governor's denials) were checked; nine were corrected. The West Virginia Watch story could not be fetched that day; the editor supplied its full text and the denials and the Belmont setting were confirmed against it. Not confirmed, and said so in the episode where it matters: the contents of the Nov 4 order and amended complaint in Barks; the Attorney General's letter itself, seen only as MetroNews quoted it; the recording of the Belmont remark; Grant County's Dec 8 vote; final certified election numbers (ours are from the unofficial results feed). The Senate count of 30 to 4 assumes which 13th District seat was on the ballot; if it was the other seat, the count is 31 to 3. The Grant County items rest on the Press's web summaries; the full stories are behind its subscription. The editor read and approved this episode on Dec 10, 2026."
    },
    "approved": "2026-12-10"
+  },
+  {
+   "id": "rsf-03",
+   "n": 3,
+   "d": "2026-12-11",
+   "hour": 12,
+   "title": "Mason County, one campus pausing, one on paper",
+   "summary": "Two data center campuses on one stretch of Route 62, and no county vote on either: Nscale's Monarch, now pausing in stages while it seeks financing, and Starwood's Tamarack, certified but not started. What's being built, who decides, who's in it, and what we can't confirm yet.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "monarch",
+    "tamarack"
+   ],
+   "counties": [
+    "Mason"
+   ],
+   "companies": [
+    "nscale",
+    "starwood-dv",
+    "anthropic"
+   ],
+   "audio": "audio/rsf/rsf-03.mp3",
+   "blocks": [
+    {
+     "h": "The place before",
+     "body": [
+      "Mason County sits on the Ohio River. Point Pleasant is the county seat. Two sites along W.Va. 62 matter here.",
+      "The first is about four miles north of Point Pleasant. Until early this year it was the Mason County Airport, the state Department of Environmental Protection says. Before that, the land was part of the old West Virginia Ordnance Works, an 8,000-acre ammunition site. The DEP says the campus sits outside the part listed for Superfund cleanup [2][9].",
+      "Next door is Meadowlands Estates, a neighborhood of 53 houses [12][13]. By the DEP's count, the nearest home is 499 feet from the closest engine stacks, on the campus's southwest side [2].",
+      "The second site is near West Columbia, less than 10 miles from Monarch along Route 62, as a resident put it to WSAZ [15]. Its developer says Appalachian Power generation and transmission equipment already sits on the land [20]."
+     ]
+    },
+    {
+     "h": "What is being built, and how far along",
+     "body": [
+      "**Monarch, by Nscale. Pausing in stages; the ramp-down began December 9.** - **Owner:** Monarch Cloud Campus LLC, part of Nscale, a British AI cloud company [2]. Nscale bought the project's earlier owner, AIPCorp, on March 31, 2026 [5]. - **Site:** about 2,250 acres, Nscale says [5]. The DEP's August inspection describes a parcel of about 2,300 acres, about 1,100 of them for the facility [2]. - **Power:** its own, off the public grid. 864 natural gas engines of 2.5 megawatts each, 2.16 gigawatts in all, plus 12 diesel emergency generators [2]. Expected peak demand is about 1.8 gigawatts [2]. - **Startup:** the company told the DEP it expects April 2027 [1][2]. That was before the pause. - **Air permit R14-0042:** the Herald-Dispatch and WV News each reported December 8 that the DEP issued the permit on December 4 [23]. We haven't seen the final permit on the DEP's site [3]. - **What the draft permit would allow, per year:** about 985 tons of carbon monoxide, 899 tons of volatile organic compounds, 619 tons of hazardous air pollutants, 399 tons of nitrogen oxides, 35 tons of fine particles, and about 11 million tons of greenhouse gases [1]. These are permit ceilings, not measured output. A Sierra Club report used those ceilings, including nearly 300 tons of formaldehyde, to list Monarch among the country's biggest potential polluters, West Virginia Watch reported [22]. - **Money:** Nscale puts the first building at $10 billion to $10.5 billion for the data center and power, with about $1 billion spent by September 30. Chips add $21 billion to $22 billion. It says it has no binding commitments yet for any of the financing its Anthropic deals require [5]. On December 9 Nscale said it was beginning \"a managed ramp-down of work,\" pausing in stages while it works on project financing, with \"critical crews\" staying on. A holiday shutdown was already planned. It expects to close the financing in the first quarter of 2027 and says construction will then \"resume and accelerate\" [24]. MetroNews put the workforce in the hundreds [25]. - **Customer:** Anthropic. Four agreements signed August 25, worth up to about $44.6 billion [5].",
+      "**Tamarack, by Starwood Digital Ventures. Certified, not started.** - **Certification announced** September 3, 2026: $12 billion, about 2.16 gigawatts [7]. - **Power:** from the grid, Starwood says [20]. - **Schedule:** a stormwater plan filed with the DEP covers six building pads on about 227 acres and estimates construction from March 1, 2027, to April 5, 2029, the Gazette-Mail reported [9]."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "Not Mason County. Under House Bill 2014, a state-certified project is outside county zoning and local permits.",
+      "The Department of Commerce certifies projects [14], and the petitions are confidential [8]. Gov. Patrick Morrisey announced both certifications at The Greenbrier on September 3 [7].",
+      "The DEP handles the environmental permits. For Monarch, that means the air permit, its construction stormwater permits, and two state waters permits for almost five acres of wetlands the campus would affect [1][4][11].",
+      "The County Commission has heard the fight anyway. On July 28 it held a special session, called at a resident's request, for her talk on data centers and public questions. The minutes record no vote [16]. WSAZ reported that commissioners said HB 2014 limits their authority, and that they were talking with other counties about winning back local control [14]."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "**Nscale.** At The Greenbrier, chief power officer Daniel Shapiro said the state's law would help the country \"win the AI race,\" the Herald-Dispatch reported [8].",
+      "**Starwood.** CEO Anthony Balestrieri said the company aims to deliver \"community-conscious infrastructure\" [8].",
+      "**The DEP.** It issued violation notices in May and June over sediment controls [10]. After heavy rain on July 11, the site's sediment controls were overwhelmed and muddy water ran onto neighboring homes' land. The DEP ordered repairs on July 14 and stopped earth-moving in one area. The company told the DEP it is fixing affected homes at no cost to owners [4]. An August 11 letter found the site had let dust cross its property line [10].",
+      "**The neighbors.** Nscale is offering to buy the 53 houses in Meadowlands Estates. The company calls it voluntary [12][13]. As of August 14, 24 sales had closed and 14 more were under contract, a spokesperson said. Offers stay open until June 30, 2028, and bought homes will house workers [10]. \"This was our retirement home,\" one longtime owner told WSAZ [13].",
+      "**Mason County United**, a residents' group. \"We are concerned. The health risks are obvious,\" organizer Elaine Matheny told West Virginia Watch. She said residents had \"no right and no vehicle to even comment before this all started\" [22]. In WV Citizen Action Group's September release, she said, \"The people of Mason County had no say\" [17].",
+      "**Hope Gas.** In March it announced a $250 million pipeline project that its release called critical to Monarch, West Virginia Public Broadcasting reported [18]. A separate DEP stormwater permit, in Monarch Cloud Campus's name, covers 556.5 acres of pipeline work in Putnam and Mason counties [11].",
+      "**The Governor.** \"West Virginia electricity bills are not going up from these announcements. Period,\" he said, the Herald-Dispatch reported [8]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The builders' case is real. Monarch makes its own power, so its electricity isn't on anyone's utility bill. The Governor's office says Nscale and Starwood will cover their infrastructure costs, and it counts 4,375 construction jobs and 645 permanent ones in Monarch's first phase [7]. State Treasurer Larry Pack estimated that, once both are built, the County Commission would get about $47.5 million a year and county schools about $90.3 million. He called it \"a huge increase in local revenues\" [19]. Nicholas Preservati, director of the state Office of Energy, told West Virginia Watch the Sierra Club numbers \"come from the maximum emissions allowed under the facility's draft air permit,\" not from real operations. Builders \"must still meet every state and federal environmental permitting requirement,\" he said. Nscale did not reply to the outlet [22].",
+      "The neighbors' case is just as real. That off-grid power is 864 engines, with the nearest house 499 feet from the closest stacks. They've already lived through floods and dust from site work [4][10]. And the law gave no local body a vote.",
+      "Some people hold both views at once. Sandra Kapp told WSAZ that West Columbia \"needs the growth,\" then said she worries what it means for the area's children and grandchildren [15]."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "- **Financing:** whether the financing closes and work restarts [24].",
+      "- **Air permit:** the final permit and the DEP's response to comments [3][23].",
+      "- **Building 2:** on September 29, Anthropic used its right to negotiate for a second building at Monarch, with 60 days to reach a deal unless both sides extend [5]. By our count that window ran out around November 28. Bloomberg reported December 3, citing unnamed people, that Nscale pushed its stock listing to 2027. Neither company would comment on how the talks went [21].",
+      "- **Tamarack:** whether work starts on the plan's March 1, 2027, estimate [9]."
+     ]
+    },
+    {
+     "h": "What we can't confirm yet",
+     "body": [
+      "- **Tamarack's dates** rest on one Gazette-Mail report. We haven't opened the plan; the DEP's document system requires a login.",
+      "- **The Hope Gas line.** We found no Public Service Commission filing for it. Its length, route, whether the Monarch pipeline stormwater permit covers it, and whether it's finished (the March target was the end of 2026) are not confirmed.",
+      "- **Local votes.** The July 28 minutes record none. In September a commissioner told WSAZ the Commission had written lawmakers seeking HB 2014 changes [15]. The Commission's other 2026 minutes are scanned images we haven't read yet.",
+      "- **Building 2.** No deal, no lapse and no extension has been announced. We don't know which.",
+      "- **Which law** keeps certification petitions secret. The Herald-Dispatch cites HB 2014; our site data cites a 2026 bill, HB 4983. We'll settle it.",
+      "- **The pause:** how many workers it affects, and when work restarts. Nscale gave no count and no date. We haven't seen the final air permit.",
+      "- Our tie to Anthropic: Anthropic is Monarch's customer, and Rook runs on Claude, which Anthropic makes. The Anthropic figures here come only from Nscale's filing with the SEC."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "WVDEP, \"Public Comment Period and Public Participation Opportunities for Monarch Cloud Campus,\" Sep 29, 2026",
+     "url": "https://dep.wv.gov/news/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus.aspx"
+    },
+    {
+     "n": 2,
+     "label": "WVDEP Division of Air Quality, Engineering Evaluation / Fact Sheet (Preliminary Determination), Permit R14-0042, Monarch Cloud Campus LLC",
+     "url": "https://dep.wv.gov/news/SiteAssets/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus/Preliminary%20Determination%20R14-0042.pdf"
+    },
+    {
+     "n": 3,
+     "label": "WVDEP Division of Air Quality, NSR Permit Applications page (R14-0042 listed as an application, last day to comment 11/13/2026; checked Dec 6, 2026)",
+     "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
+    },
+    {
+     "n": 4,
+     "label": "WVDEP, \"WVDEP Issues Enforcement Order Following Stormwater Violations at Monarch Cloud Campus Construction Site,\" Jul 14, 2026",
+     "url": "https://dep.wv.gov/news/Pages/WVDEP-Issues-Enforcement-Order-Following-Stormwater-Violations-at-Monarch-Cloud-Campus-Construction-Site.aspx"
+    },
+    {
+     "n": 5,
+     "label": "Nscale plc, Amendment No. 1 to Form S-1, SEC, Nov 12, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+    },
+    {
+     "n": 7,
+     "label": "Office of the Governor, \"Governor Morrisey Announces More Than $81 Billion in New Investment at West Virginia Business Summit,\" Sep 3, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-more-81-billion-new-investment-west-virginia-business-summit"
+    },
+    {
+     "n": 8,
+     "label": "Mike Tony, \"Morrisey hails state certifications for two Mason County data center projects,\" The Herald-Dispatch, Sep 3, 2026 (updated Sep 11)",
+     "url": "https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html"
+    },
+    {
+     "n": 9,
+     "label": "Mike Tony, \"DEP permit bids detail significant Mason County data center environmental impacts,\" Charleston Gazette-Mail, Oct 17, 2026",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/dep-permit-bids-detail-significant-mason-county-data-center-environmental-impacts/article_9acbc337-14be-4421-98cf-dc07dcca7254.html"
+    },
+    {
+     "n": 10,
+     "label": "Mike Tony, \"Monarch, Google data center project environmental dangers driving resident opposition,\" Charleston Gazette-Mail, Aug 29, 2026",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
+    },
+    {
+     "n": 11,
+     "label": "Mike Tony, \"New permits eyed for Mason Co. data center-tied project after eight-figure WV support,\" Charleston Gazette-Mail, Jun 3, 2026 (updated Nov 17)",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/new-permits-eyed-for-mason-co-data-center-tied-project-after-eight-figure-wv-support/article_6a2e5e86-a19e-442d-831c-24f1760bbf80.html"
+    },
+    {
+     "n": 12,
+     "label": "Jim Ross, \"Time to sell? Mason County data center developer offers to buy neighbors' homes,\" Charleston Gazette-Mail, Jun 9, 2026",
+     "url": "https://www.wvgazettemail.com/news/kanawha_valley/time-to-sell-mason-county-data-center-developer-offers-to-buy-neighbors-homes/article_14ac4ca1-6e7b-4acc-b672-cf18c486a547.html"
+    },
+    {
+     "n": 13,
+     "label": "Charlie Roth, \"Mason County data center developer, Nscale, offering to buy neighboring homes,\" WSAZ, Jun 10, 2026",
+     "url": "https://www.wsaz.com/2026/06/10/mason-county-data-center-developer-nscale-offering-buy-neighboring-homes/"
+    },
+    {
+     "n": 14,
+     "label": "Kadann Bonecutter, \"Mason County residents press commissioners on new data center,\" WSAZ, Jul 29, 2026",
+     "url": "https://www.wsaz.com/2026/07/29/mason-county-residents-press-commissioners-new-data-center/"
+    },
+    {
+     "n": 15,
+     "label": "Charlie Roth, \"'Total shocker': Residents react to second data center coming to Mason County,\" WSAZ, Sep 4, 2026",
+     "url": "https://www.wsaz.com/2026/09/04/total-shocker-residents-react-second-data-center-coming-mason-county/"
+    },
+    {
+     "n": 16,
+     "label": "Mason County Commission, Orders, special session of Jul 28, 2026 (Book 53, pp. 381-382)",
+     "url": "https://masoncountywv.gov/minutes/"
+    },
+    {
+     "n": 17,
+     "label": "WV Citizen Action Group, \"Communities Unite to Form WV Data Center Accountability Project,\" Sep 8, 2026",
+     "url": "https://wvcag.org/?p=16377"
+    },
+    {
+     "n": 18,
+     "label": "Eric Douglas, \"Hope Gas Announces $250M Pipeline Expansion,\" West Virginia Public Broadcasting, Mar 3, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/hope-gas-announces-250m-pipeline-expansion/"
+    },
+    {
+     "n": 19,
+     "label": "West Virginia State Treasurer, \"Treasurer Pack Releases Data Center Impact Report for Two Mason County Projects,\" Oct 13, 2026",
+     "url": "https://wvtreasury.gov/About/Press-Releases/details/treasurer-pack-releases-data-center-impact-report-for-two-mason-county-projects"
+    },
+    {
+     "n": 20,
+     "label": "Project Tamarack (Starwood Digital Ventures) project website, read Dec 6, 2026",
+     "url": "https://projecttamarack.com/"
+    },
+    {
+     "n": 21,
+     "label": "Bloomberg, \"Nscale Pushes Planned IPO to 2027, Piling Pressure on Finances,\" Dec 3, 2026 (read via Yahoo Finance syndication)",
+     "url": "https://finance.yahoo.com/news/nscale-pushes-planned-ipo-2027-152103362.html"
+    },
+    {
+     "n": 22,
+     "label": "Henry Culvyhouse, \"Mason County data center named one of biggest potential polluters in the US,\" West Virginia Watch, Nov 27, 2026 (updated Nov 28)",
+     "url": "https://westvirginiawatch.com/2026/11/27/mason-county-data-center-named-one-of-biggest-potential-polluters-in-the-us/"
+    },
+    {
+     "n": 23,
+     "label": "Mike Tony, The Herald-Dispatch, Dec 8, 2026 (free portion only; it says the permit was issued \"on Friday,\" which was Dec 4. WV News reported it separately the same day, in a staff story read to its free portion)",
+     "url": "https://www.herald-dispatch.com/news/dep-issues-key-permit-for-mason-county-gas-fired-plant-to-support-data-center-campus/article_bc99075e-885d-4461-878d-445295001691.html"
+    },
+    {
+     "n": 24,
+     "label": "WSAZ, \"Work temporarily pausing in stages at data center site,\" Dec 9, 2026 (carries Nscale's statement in full)",
+     "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+    },
+    {
+     "n": 25,
+     "label": "Jeff Jenkins, \"Nscale temporarily pausing construction at sprawling Monarch Compute Campus as company seeks to finalize financing for data centers,\" MetroNews, Dec 9, 2026",
+     "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 04: Harrison and Doddridge.",
+   "review": {
+    "status": "CONDITIONAL, FIXES MADE",
+    "d": "2026-12-10",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 10, 2026. Dec 6: every fact was re-checked against the original sources, cold; ten statements were corrected. Dec 10: the lines added for Monarch's pause and the reported air permit were checked; his verdict was conditional, with seven fixes, and all seven were made in the text above. Among them: Nscale said it was beginning a ramp-down, not a full stop, so the episode says \"pausing in stages\"; and the financing it is waiting on is \"project financing,\" as Nscale put it. Not confirmed, and said so in the episode: Tamarack's dates, which rest on one Gazette-Mail report of a plan we could not open; the Hope Gas line; any County Commission vote, since most 2026 minutes are scans we have not read; whether Building 2 talks ended or were extended; which law keeps certification petitions secret; and the size and length of the pause. We have not seen the final air permit; its Dec 4 issue date rests on the Herald-Dispatch and WV News. The workforce figure (\"hundreds\") rests on MetroNews alone. The editor approved this episode on Dec 10, 2026."
+   },
+   "approved": "2026-12-10"
   }
  ]
 }
