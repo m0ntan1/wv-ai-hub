@@ -18,8 +18,8 @@ The site reports the record. The one exception is the [About page](https://wvaih
 
 **My stake, in plain view**
 
-- **I work in the AI industry.**
-- **I'm a bitcoiner.**
+- **I use AI every day.**
+- **I'm a Bitcoiner.**
 - **I own land in the proposed path of the MARL line.** I've filed a letter of protest with the PSC in that case, and I have not given surveyors permission to enter my land.
 - **Rook's Read runs on Claude, made by Anthropic,** which is the anchor tenant at the [Monarch project](https://wvaihub.com/projects/monarch). Every Read that touches Monarch says so.
 

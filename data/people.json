@@ -364,9 +364,17 @@
   "id": "jefferson-hampshire-mineral-harrison-cou",
   "group": "Legislators, Counties & Courts",
   "name": "County commissions in the MARL case",
-  "role": "The Monongalia, Preston, Hampshire and Mineral County Commissions filed a joint reply brief through their lawyer on Dec 4, 2026. This entry earlier also listed the Jefferson and Harrison County Commissions as filing protests or testimony; we are re-checking those two against the docket.",
+  "role": "The Monongalia, Preston, Hampshire and Mineral County Commissions filed a joint reply brief through their lawyer on Dec 4, 2026. The PSC docket also lists a letter of protest from the Jefferson County Commission (Oct 5, 2026) and direct testimony filed by counsel for the Harrison County Commission (Sep 8, 2026).",
   "projects": [],
   "sources": [
+   {
+    "label": "PSC: Jefferson County Commission letter of protest (Oct 5, 2026)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=671649&NotType=WebDocket"
+   },
+   {
+    "label": "PSC: direct testimony filed for the Harrison County Commission (Sep 8, 2026)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=670135&NotType=WebDocket"
+   },
    {
     "label": "PSC docket",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
