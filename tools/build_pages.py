@@ -299,15 +299,15 @@ page('/about', 'About WV AI Hub: who runs it and where I stand',
 POD = meta.get('podcast', {})
 pod_eps = [r for r in reads if r.get('audio') and r['d'] >= POD.get('first_episode', '')]
 page('/podcast', 'WV AI Hubcast: the West Virginia data center podcast',
-     clip("Rook's Read every weekday as a podcast: West Virginia's data center, AI and power buildout in about six minutes, with sources. Hosted by an AI persona with a synthetic voice.", 155),
-     '<h1>WV AI Hubcast</h1>\n<p>West Virginia\'s data center, AI and power buildout, read aloud with receipts, every weekday. '
+     clip("Rook's Read every weekday as a podcast: West Virginia's data center, AI, and power buildout in about six minutes, with sources. Hosted by an AI persona with a synthetic voice.", 155),
+     '<h1>WV AI Hubcast</h1>\n<p>West Virginia\'s data center, AI, and power buildout, read aloud with receipts, every weekday. '
      'Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas and approved by a human editor before release.</p>\n'
      f'<p>Feed address for any podcast app: {a(SITE + "/podcast.xml", SITE + "/podcast.xml")}</p>\n<h2>Episodes</h2>\n'
      + ul([a(f'/reads/{r["id"]}', r['title']) + f' ({esc(r["d"])})' for r in pod_eps]),
      pod_eps[0]['d'] if pod_eps else UPDATED,
      {'@type': 'PodcastSeries', 'name': 'WV AI Hubcast', 'url': SITE + '/podcast', 'webFeed': SITE + '/podcast.xml',
-      'image': SITE + '/assets/podcast-cover-v2.jpg', 'inLanguage': 'en-US',
-      'description': "West Virginia's data center, AI and power buildout, read aloud with receipts. Hosted by Rook Calloway, an AI persona with a synthetic voice.",
+      'image': SITE + '/assets/podcast-cover-v3.jpg', 'inLanguage': 'en-US',
+      'description': "West Virginia's data center, AI, and power buildout, read aloud with receipts. Hosted by Rook Calloway, an AI persona with a synthetic voice.",
       'publisher': {'@type': 'Organization', 'name': 'WV AI Hub', 'url': SITE + '/'}},
      [('Home', '/'), ('Podcast', '/podcast')])
 

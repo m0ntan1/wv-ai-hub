@@ -179,14 +179,20 @@ if TR and (ROOT / TR['audio']).is_file():
                      'transcript': transcript(TR['audio'], TR['title'], SITE + '/podcast'),
                      'desc': TR['desc'] + '\n\n' + AI_NOTE, 'url': f"{SITE}/{TR['audio']}",
                      'bytes': (ROOT / TR['audio']).stat().st_size, 'duration': round(dur) if dur else None, 'episode_type': 'trailer'})
-show_desc = ("West Virginia's data center, AI and power buildout, read aloud with receipts. Every weekday, Rook's Read: "
-             "a short take on the news, filings and money behind the projects. Sources for every episode at " + SITE + '/reads. '
-             + STAKE_NOTE + ' ' + AI_NOTE)
+# The show description: a short blurb, the site, then the three disclosures in one short paragraph labeled "AI disclosure:"
+# (editor's call, 2026-12-10: the long version read as a wall of text). Episode show notes keep the full STAKE_NOTE and AI_NOTE.
+show_desc = '\n\n'.join([
+    "West Virginia's data center, AI, and power buildout is a complicated story with a lot of money and a lot of opinions. "
+    "Every weekday, Rook's Read lays out what happened, who is for it, who is against it, and what the filings say, in about six minutes.",
+    'Sources, projects and county sheets: ' + SITE,
+    'AI disclosure: the host, Rook Calloway, is an AI persona with a synthetic voice. A human editor approves every episode. '
+    'The editor owns land on the proposed MARL line and has filed a protest. Rook runs on Claude, made by Anthropic, '
+    "Monarch's anchor tenant. Details: " + SITE + '/about#stake'])
 (ROOT / 'podcast.xml').write_text(podcast_text(
     SITE + '/podcast.xml', title='WV AI Hubcast', author='WV AI Hub', link=SITE + '/podcast', desc=show_desc,
     # podcast:guid per the Podcasting 2.0 spec: UUIDv5 of the feed address without its scheme, in the podcast namespace.
     guid=str(uuid.uuid5(uuid.UUID('ead4c236-bf58-58c6-a2c6-a6b28d128cb6'), 'wvaihub.com/podcast.xml')),
-    image=SITE + '/assets/podcast-cover-v2.jpg', category=POD.get('category', 'News'), subcategory=POD.get('subcategory', 'Daily News'),
+    image=SITE + '/assets/podcast-cover-v3.jpg', category=POD.get('category', 'News'), subcategory=POD.get('subcategory', 'Daily News'),
     owner_name=POD.get('owner_name', 'WV AI Hub'), owner_email=POD.get('owner_email'), entries=episodes))
 print(f'podcast.xml: {len(episodes)} episodes')
 if not POD.get('owner_email'):
