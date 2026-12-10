@@ -38,7 +38,7 @@ def clip(s, n):
     cut = s[:n - 1].rsplit(' ', 1)[0].rstrip(',;:·-')
     return cut + '…'
 
-STATUS = {'construction': 'Under construction', 'certified': 'State-certified', 'contested': 'Permitted, contested',
+STATUS = {'construction': 'Under construction', 'paused': 'Construction paused', 'certified': 'State-certified', 'contested': 'Permitted, contested',
           'proposed': 'Proposed', 'rumored': 'Rumored', 'grid': 'Power plant', 'operating': 'Already operating'}
 
 meta = load('meta'); projects = load('projects'); lines = load('lines'); events = load('events'); standing = load('standing')
