@@ -8,8 +8,8 @@
 <language>en-us</language>
 <atom:link href="https://wvaihub.com/podcast.xml" rel="self" type="application/rss+xml"/>
 <itunes:author>WV AI Hub</itunes:author>
-<itunes:image href="https://wvaihub.com/assets/podcast-cover-v2.jpg"/>
-<image><url>https://wvaihub.com/assets/podcast-cover-v2.jpg</url><title>WV AI Hubcast</title><link>https://wvaihub.com/podcast</link></image>
+<itunes:image href="https://wvaihub.com/assets/podcast-cover-v3.jpg"/>
+<image><url>https://wvaihub.com/assets/podcast-cover-v3.jpg</url><title>WV AI Hubcast</title><link>https://wvaihub.com/podcast</link></image>
 <itunes:category text="News"><itunes:category text="Daily News"/></itunes:category>
 <itunes:explicit>false</itunes:explicit>
 <itunes:type>episodic</itunes:type>
@@ -17,7 +17,71 @@
 <podcast:medium>podcast</podcast:medium>
 <podcast:guid>26c5044d-a889-504a-9058-777864a3f126</podcast:guid>
 <itunes:owner><itunes:name>WV AI Hub</itunes:name><itunes:email>info@wvaihub.com</itunes:email></itunes:owner>
-<lastBuildDate>Wed, 09 Dec 2026 06:00:00 -0500</lastBuildDate>
+<lastBuildDate>Thu, 10 Dec 2026 06:00:00 -0500</lastBuildDate>
+<item>
+<title>Rook's Read: The money isn't in yet</title>
+<link>https://wvaihub.com/reads/2026-12-10</link>
+<guid isPermaLink="false">rook-2026-12-10</guid>
+<pubDate>Thu, 10 Dec 2026 06:00:00 -0500</pubDate>
+<description>In Mason County, WV: THE MONEY ISN'T IN YET. Nscale says construction at the Monarch campus will pause in stages while it works on financing it expects to close in early 2027. Plus Mason United on the air permit, Appalachian Power's Manilla Ridge open house and the MARL reply briefs.
+
+Full text and sources: https://wvaihub.com/reads/2026-12-10
+
+Projects in this episode:
+- Monarch Compute Campus: https://wvaihub.com/projects/monarch
+- Google Buffalo Campus: https://wvaihub.com/projects/google
+
+County sheets (one printable page each):
+- Mason County: https://wvaihub.com/counties/mason
+- Putnam County: https://wvaihub.com/counties/putnam
+
+Who is behind it (companies and filings):
+- Nscale: https://wvaihub.com/companies/nscale
+- Anthropic: https://wvaihub.com/companies/anthropic
+- Nvidia: https://wvaihub.com/companies/nvidia
+- American Electric Power (Appalachian Power): https://wvaihub.com/companies/aep
+- Alphabet (Google): https://wvaihub.com/companies/alphabet
+- NextEra Energy: https://wvaihub.com/companies/nextera
+
+Sources credited:
+- WSAZ, Dec 9, 2026 (Nscale's statement): https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/
+- WV MetroNews (Jeff Jenkins), Dec 9, 2026: https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/
+- Nscale plc S-1/A, SEC, filed Nov 12, 2026: https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm
+- WV MetroNews commentary (TJ Meadows), Dec 9, 2026: https://wvmetronews.com/2026/12/09/going-deeper-on-nscale-pause-announcement/
+- NVIDIA Corporation Form 10-Q for the quarter ended Oct 25, 2026, SEC, filed Dec 9, 2026: https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm
+- WV News (Chad Vaughn), Dec 9, 2026: https://www.wvnews.com/news/wvnews/mason-united-voices-disappointment-over-monarch-data-center-air-permit-approval/article_c359a2ce-8b2f-4378-921a-39a3b93c92ca.html
+- WV MetroNews (Jack Carlson), Dec 9, 2026: https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/
+- The Dominion Post (David Beard), Dec 9, 2026: https://www.dominionpost.com/2026/12/09/nextera-and-marl-opponents-make-final-pitches-to-psc-regarding-proposed-transmission-line/
+- WV AI Hub, Rook's Read, Dec 9, 2026: https://wvaihub.com/reads/2026-12-09
+
+What you can do at WV AI Hub (free, no account):
+- Track a project: timeline, permits, court cases and sources: https://wvaihub.com/projects
+- Print your county's one-page sheet: meetings, dates, what to watch: https://wvaihub.com/counties
+- See what is coming: hearings and meetings, and add them to your calendar: https://wvaihub.com/calendar
+- Follow the cases at the PSC, DEP and the courts: https://wvaihub.com/cases
+- Follow the money: the companies and their SEC filings: https://wvaihub.com/money
+- See how we check, and the corrections log: https://wvaihub.com/receipts
+- Send a tip or a correction: https://wvaihub.com/contact
+- Follow the show in your podcast app: https://wvaihub.com/podcast
+
+Editor's disclosure: Rick Thomas, the human editor of WV AI Hub, owns land on the proposed MARL power line route and has filed a protest in that case at the West Virginia Public Service Commission. More: https://wvaihub.com/about#stake
+
+AI disclosure: Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas (Rook drafts, Mercer Lang audits) and approved by a human editor before release. Analysis and opinion, for education only; not investment advice. Rook and Mercer run on Claude, made by Anthropic, which is Monarch's anchor tenant.</description>
+<content:encoded><![CDATA[<p><strong>In Mason County, WV: THE MONEY ISN'T IN YET.</strong> Nscale says construction at the Monarch campus will pause in stages while it works on financing it expects to close in early 2027. Plus Mason United on the air permit, Appalachian Power's Manilla Ridge open house and the MARL reply briefs.</p>
+<p><a href="https://wvaihub.com/reads/2026-12-10">Full text and sources</a></p>
+<p>Projects in this episode:</p><ul><li><a href="https://wvaihub.com/projects/monarch">Monarch Compute Campus</a></li><li><a href="https://wvaihub.com/projects/google">Google Buffalo Campus</a></li></ul>
+<p>County sheets (one printable page each):</p><ul><li><a href="https://wvaihub.com/counties/mason">Mason County</a></li><li><a href="https://wvaihub.com/counties/putnam">Putnam County</a></li></ul>
+<p>Who is behind it (companies and filings):</p><ul><li><a href="https://wvaihub.com/companies/nscale">Nscale</a></li><li><a href="https://wvaihub.com/companies/anthropic">Anthropic</a></li><li><a href="https://wvaihub.com/companies/nvidia">Nvidia</a></li><li><a href="https://wvaihub.com/companies/aep">American Electric Power (Appalachian Power)</a></li><li><a href="https://wvaihub.com/companies/alphabet">Alphabet (Google)</a></li><li><a href="https://wvaihub.com/companies/nextera">NextEra Energy</a></li></ul>
+<p>Sources credited:</p><ul><li><a href="https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/">WSAZ, Dec 9, 2026 (Nscale's statement)</a></li><li><a href="https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/">WV MetroNews (Jeff Jenkins), Dec 9, 2026</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm">Nscale plc S-1/A, SEC, filed Nov 12, 2026</a></li><li><a href="https://wvmetronews.com/2026/12/09/going-deeper-on-nscale-pause-announcement/">WV MetroNews commentary (TJ Meadows), Dec 9, 2026</a></li><li><a href="https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm">NVIDIA Corporation Form 10-Q for the quarter ended Oct 25, 2026, SEC, filed Dec 9, 2026</a></li><li><a href="https://www.wvnews.com/news/wvnews/mason-united-voices-disappointment-over-monarch-data-center-air-permit-approval/article_c359a2ce-8b2f-4378-921a-39a3b93c92ca.html">WV News (Chad Vaughn), Dec 9, 2026</a></li><li><a href="https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/">WV MetroNews (Jack Carlson), Dec 9, 2026</a></li><li><a href="https://www.dominionpost.com/2026/12/09/nextera-and-marl-opponents-make-final-pitches-to-psc-regarding-proposed-transmission-line/">The Dominion Post (David Beard), Dec 9, 2026</a></li><li><a href="https://wvaihub.com/reads/2026-12-09">WV AI Hub, Rook's Read, Dec 9, 2026</a></li></ul>
+<p>What you can do at WV AI Hub (free, no account):</p><ul><li><a href="https://wvaihub.com/projects">Track a project: timeline, permits, court cases and sources</a></li><li><a href="https://wvaihub.com/counties">Print your county's one-page sheet: meetings, dates, what to watch</a></li><li><a href="https://wvaihub.com/calendar">See what is coming: hearings and meetings, and add them to your calendar</a></li><li><a href="https://wvaihub.com/cases">Follow the cases at the PSC, DEP and the courts</a></li><li><a href="https://wvaihub.com/money">Follow the money: the companies and their SEC filings</a></li><li><a href="https://wvaihub.com/receipts">See how we check, and the corrections log</a></li><li><a href="https://wvaihub.com/contact">Send a tip or a correction</a></li><li><a href="https://wvaihub.com/podcast">Follow the show in your podcast app</a></li></ul>
+<p>Editor's disclosure: Rick Thomas, the human editor of WV AI Hub, owns land on the proposed MARL power line route and has filed a protest in that case at the West Virginia Public Service Commission. More: https://wvaihub.com/about#stake</p>
+<p>AI disclosure: Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas (Rook drafts, Mercer Lang audits) and approved by a human editor before release. Analysis and opinion, for education only; not investment advice. Rook and Mercer run on Claude, made by Anthropic, which is Monarch's anchor tenant.</p>]]></content:encoded>
+<enclosure url="https://wvaihub.com/audio/rook/2026-12-10.mp3" length="5287646" type="audio/mpeg"/>
+<itunes:episodeType>full</itunes:episodeType>
+<itunes:explicit>false</itunes:explicit>
+<itunes:duration>441</itunes:duration>
+<podcast:transcript url="https://wvaihub.com/audio/rook/2026-12-10.transcript.txt" type="text/plain" language="en"/>
+</item>
 <item>
 <title>Rook's Read: The permit I couldn't find</title>
 <link>https://wvaihub.com/reads/2026-12-09</link>
