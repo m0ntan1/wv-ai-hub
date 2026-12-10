@@ -33,6 +33,9 @@ assets/qr/*.svg            County-sheet QR codes, built by tools/build_feeds.py.
 tools/check.py             Validator: run before every publish.
 tools/build_feeds.py       Builds calendar.ics, feed.json, rook.xml, podcast.xml (WV AI Hubcast), QR codes. Runs at deploy too.
 podcast.xml, assets/podcast-cover-v3.jpg  The podcast feed and its 3000x3000 show art (when the art changes, save it under a new file name and update tools/build_feeds.py and tools/build_pages.py: directories cache art by address; the old podcast-cover.jpg stays for old links). The /podcast page (assets/js/views/podcast.js) shows a button per directory once its link is in data/meta.json podcast.links. Episodes are dated 6 a.m. Eastern; plain-text transcripts are written beside each MP3 at deploy. Owner email for Apple/Spotify: data/meta.json podcast.owner_email.
+data/series.json, audio/rsf/              Series episodes (The Road So Far): longer numbered pieces at /series/<id>, in the same podcast feed.
+                                         Add one from an approved draft with tools/series_add.py (see its header); the MP3, its .voice.json and
+                                         .script.md go in audio/rsf/ under the episode id. An episode shows only with "approved" set (the editor's call).
 tools/build_geo.py         Builds data/geo.json from Census-derived county GeoJSON (run once; rerun only to change the boundaries).
 tools/fetch_filings.py     Money Desk collector: SEC EDGAR filings and figures plus FRED indicators -> data/filings.json (needs SEC_USER_AGENT).
 tools/voice_read.py        Voices a cleared Rook's Read from its spoken script with ElevenLabs eleven_v4, checks each section by transcript, mixes the show music from assets/audio/music/ (needs ELEVENLABS_API_KEY, ROOK_VOICE_ID, ffmpeg). --episode voices a standalone Hubcast script such as The Road So Far (Rook reads every section by default; "## name [Declan]" can pick Declan, Mercer or Piper).

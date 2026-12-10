@@ -1,0 +1,251 @@
+{
+ "series": {
+  "id": "road-so-far",
+  "title": "The Road So Far",
+  "blurb": "A numbered series that starts at the beginning: the law, the counties and the projects, one episode at a time, each with its sources and what we could not confirm."
+ },
+ "episodes": [
+  {
+   "id": "rsf-01",
+   "n": 1,
+   "d": "2026-12-10",
+   "hour": 12,
+   "title": "HB 2014, the beginning",
+   "summary": "Where West Virginia's data center law came from, what it says and how it passed: the Governor's 2025 bill that put state-certified data centers and microgrids outside county and city zoning, and the fight over where the tax money goes.",
+   "part": "Part I, The Law (1 of 2)",
+   "projects": [
+    "monarch",
+    "marl"
+   ],
+   "audio": "audio/rsf/rsf-01.mp3",
+   "blocks": [
+    {
+     "h": "Before and after",
+     "body": [
+      "Before July 11, 2025, a West Virginia county or city with zoning, building permits, or noise and lighting rules could apply them to a data center. Since then, for a data center or microgrid the state certifies, it can't [1].",
+      "That change came from House Bill 2014. Here is where it came from, what it says, and how it passed."
+     ]
+    },
+    {
+     "h": "The ask",
+     "body": [
+      "HB 2014 was the Governor's bill. It was filed on March 18, 2025, \"By Request of the Executive\" [1][2]. Gov. Patrick Morrisey called it the Power Generation and Consumption Act. The day it was filed he said, \"West Virginia has an awful lot of power,\" West Virginia Public Broadcasting reported [15]. At the signing he said it would make the state \"the most attractive state in the country for data centers\" and help the country compete with China [3][28].",
+      "The law's own findings call West Virginia the best location in the country, citing its nearness to Washington, low taxes, abundant energy, and \"the least restrictive regulatory environment in the Nation\" [1].",
+      "The program it rebuilt was two and a half years old. In a September 2022 special session, lawmakers passed SB 4001, also a governor's bill, creating a microgrid program [20]. James Bailey, a former Commerce secretary, told Microgrid Knowledge it was meant to draw businesses that wanted renewable power [19]. The old law limited where districts could sit and required renewable power. HB 2014 dropped both limits [4]."
+     ]
+    },
+    {
+     "h": "The law on one card",
+     "body": [
+      "- **Who counts:** a \"high impact data center\" has a computing load of 90 megawatts or more and came online on or after July 1, 2025 [1].",
+      "- **Power districts:** up to 2,250 acres each. Commerce may certify only two, but the cap does not apply where more than 70% of the power goes to high-impact data centers. A district must serve new load, not lure utility customers away, and may sell no more than 10% of its power wholesale [1].",
+      "- **Local rules:** certified projects are exempt from county or city zoning, noise, viewshed, lighting, and land-use rules, and local building permits and licenses. They still pay local property tax at usual rates, city business taxes and service fees, and follow the State Building Code [1].",
+      "- **Who pays for the wires:** \"Regulated electric utility customers shall not bear any costs\" of the generation, transmission, or distribution that serves a microgrid district [1].",
+      "- **Where the tax goes:** the law splits the growth in a high-impact data center's regular property tax, the part above its starting value. 50% goes to a state income tax cut fund, 30% to the host county, 10% to all counties by population, 5% to a grant fund run by the Water Development Authority, and 5% to a grid fund. That tax article ends on December 31, 2055 [1].",
+      "- **Coal plants:** utilities must keep coal and other baseload plants able to run at 69% of capacity, though no utility has to actually run one that hard if it would raise rates [1]. The PSC's rule for this was filed Oct 15, 2026; a legislative committee approved it Nov 10, and the full Legislature takes it up in January [25][26][29].",
+      "- **Water and sewer:** certified projects pay local water, sewer, stormwater and trash rates \"based on the cost of providing such service,\" under contracts filed with the PSC. Customers \"outside of the microgrid district\" can't be charged for utility property built only to serve it. That line names microgrid districts only [1].",
+      "- **Older districts:** a district certified by January 1, 2024 is excused from several 2025 requirements, including the letter of intent and the ban on payments in lieu of taxes. The law names no such district [1].",
+      "- **State help:** Commerce must name a \"Data Economy Liaison\" as one point of contact to \"coordinate and expedite\" projects. Commerce, DEP and Transportation may build roads and sidewalks in support. The law doesn't say who pays [1].",
+      "- **Cities:** at a certified site, state or county action doesn't need the city's consent. The law names tax-increment districts as the example, though it bars that financing for these projects elsewhere. Commerce may write emergency rules [1].",
+      "- **Records:** a would-be microgrid's letter of intent is held in confidence. Information a data center gives Commerce to be certified is exempt from the Freedom of Information Act if the company marks it \"confidential business information\" [1].",
+      "The public can't read the filings that start these projects. We'll keep pressing that."
+     ]
+    },
+    {
+     "h": "How it passed",
+     "body": [
+      "It moved fast. Filed past the session's midpoint, it was amended dozens of times; West Virginia Watch called it \"one of the more complicated bills\" of the year [28]. A House committee rewrote it in late March and recommended it on March 27 [2]. On April 1, Del. Clay Riley, R-Harrison, told the House it was \"an opportunity to compete.\" Del. Marty Gearheart, R-Mercer, warned the state was \"not going to attract ratepayers that are able to spread the fixed costs,\" and saw no sign microgrids would bring bills down, WVPB reported [16]. The House passed it 88 to 12 [5].",
+      "In the Senate committee, the fight was over money. The House version sent 55% of the tax growth to the income tax fund and none directly to counties [11]. At an April 8 hearing, officials from Berkeley, Jefferson, Putnam, and Greenbrier counties objected, WVPB reported [6]. Berkeley County Commission President Eddie Gochenour called the shift \"overreaching,\" then added, \"We want to be a partner in the growth of West Virginia.\" Morganne Tenney, who leads Putnam County's development authority, asked what incentive a county has to court a data center \"if you don't see the tax benefits from that?\" The committee wrote in the 30% county share [6].",
+      "The Senate passed it 32 to 1 on April 11. The next day the House accepted the Senate's changes with some of its own, 82 to 16, and the Senate agreed that night, 32 to 1 [2][7][8][9]. The lone Senate no both times was Sen. Rupie Phillips, R-Logan, who, WVPB said, had argued all session that it wouldn't do much for most residents' power bills [7][9][17]. Those voting no worried about higher rates and lost local control, West Virginia Watch reported [28].",
+      "Del. Sean Hornbuckle, the House Democratic leader, is a listed sponsor of the final bill, and he voted no both times [1][5][8]. A governor's bills are filed by the presiding officer and the minority leader \"By Request of the Executive,\" as records show for 2015, 2021 and 2025 [13]. His name on it doesn't by itself mean he backed it. Last June he said HB 2014 was setting \"a very dangerous precedent,\" MetroNews reported [12].",
+      "No fiscal note is listed for HB 2014, though other 2025 Governor's bills have them [14].",
+      "Gov. Morrisey signed it on April 30 in Point Pleasant, just outside the planned Fidelis Monarch campus, with HB 2002, a one-stop permitting bill [3][18][28]. \"Come while the getting is good,\" he told developers, WVPB reported [18]. It took effect July 11 [2]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "Cutting red tape isn't a bad thing, and the builders' case is serious. One set of state rules is easier to plan around than dozens of local codes. Bailey said the law's Commerce program was meant to \"give certainty to developers\" [19]. Commerce's 2026 plan argues that before HB 2014, \"more than 50 West Virginia counties had no mechanism to approve, deny, or regulate\" hyperscale projects, and that none of the tax money goes to the general fund [21]. The law has a line builders can point to as well: a certified project pays cost-based rates for local water and sewer, and customers outside a microgrid district can't be billed for pipes built only to serve it [1].",
+      "The other side is just as real. The West Virginia Environmental Council opposed the bill, warning of data-center noise and light at all hours, and that \"there would be nothing you or your community could do to stop it,\" Microgrid Knowledge reported [19]. Emmett Pepper, policy director of Energy Efficient WV, said in August that protections the state now promises weren't in HB 2014 [22]. And in August the WV NAACP's state convention voted to call for a moratorium and repeal, Black by God reported. Its president, Loretta Young, said the state overriding local choices was \"an abuse of power\" [23].",
+      "On the 69% line, coal and labor groups wanted plants kept running; consumer advocates warned against running them at higher cost, WV News reported [24]. PSC member Bill Raney, a former Coal Association president, told lawmakers, \"It's not mandatory,\" MetroNews reported [26]. The committee kept 69% \"as a goal, rather than a mandate,\" West Virginia Watch reported [29]. Sen. Brian Helton, R-Fayette, called the rule \"ratepayer protection.\" PSC adviser Larry Ellis put the state's coal plants at about $35 a megawatt-hour, against about $70 on the market lately. Del. Kayla Young, D-Kanawha, called the fleet \"not very young\" and worried the cost could fall on residents. Citing Pepper's data, West Virginia Watch wrote, \"In 2025, no plant in the state ran at 69% of their capacity\" [29]."
+     ]
+    },
+    {
+     "h": "Where we stand",
+     "body": [
+      "Our editor, Rick Thomas, holds one firm view on this law: HB 2014 took away community voice. We say it once, so you can weigh the rest. MARL, the line he is protesting, is a separate fight under a different law; that's No. 10."
+     ]
+    },
+    {
+     "h": "What we can't confirm yet",
+     "body": [
+      "- Why no fiscal note was filed for HB 2014. We'd ask Commerce and the Tax Department.",
+      "- How much tax any county has received under the 30% share. No public figure found.",
+      "- Whether Del. Hornbuckle backed HB 2014 beyond the courtesy practice. We'd like to ask him.",
+      "- Whether the full Legislature adopts the PSC's 69% rule in January.",
+      "- Which microgrid districts, if any, were certified before 2024 and keep the older rules. We'd ask Commerce.",
+      "- Who pays for state road work near a certified site."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "WV Legislature, Enrolled Committee Substitute for HB 2014 (2025)",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20sub1%20enr.htm&billtype=B&houseorig=H&i=2014&sesstype=RS&yr=2025"
+    },
+    {
+     "n": 2,
+     "label": "WV Legislature, HB 2014 (2025) complete bill history",
+     "url": "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=2014&year=2025&sessiontype=RS&btype=bill"
+    },
+    {
+     "n": 3,
+     "label": "Office of the Governor, \"Governor Patrick Morrisey Signs Power Generation and Consumption and One-Stop Shop Permitting Bills Into Law…\", Apr 30, 2025",
+     "url": "https://governor.wv.gov/article/governor-patrick-morrisey-signs-power-generation-and-consumption-and-one-stop-shop"
+    },
+    {
+     "n": 4,
+     "label": "WV Legislature, HB 2014 introduced version (2025)",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20intr.htm&yr=2025&sesstype=RS&i=2014"
+    },
+    {
+     "n": 5,
+     "label": "House roll call 308, Apr 1, 2025",
+     "url": "https://www.wvlegislature.gov/legisdocs/2025/RS/votes/house/00308.pdf"
+    },
+    {
+     "n": 6,
+     "label": "Curtis Tate, \"Senate Committee Carves Out Microgrid Tax Revenue For Counties,\" West Virginia Public Broadcasting, Apr 9, 2025",
+     "url": "https://www.wvpublic.org/story/energy-environment/senate-committee-carves-out-microgrid-tax-revenue-for-counties"
+    },
+    {
+     "n": 7,
+     "label": "Senate roll call 516, Apr 11, 2025",
+     "url": "https://www.wvlegislature.gov/legisdocs/2025/rs/votes/senate/04-11-0516.pdf"
+    },
+    {
+     "n": 8,
+     "label": "House roll call 575, Apr 12, 2025",
+     "url": "https://www.wvlegislature.gov/legisdocs/2025/RS/votes/house/00575.pdf"
+    },
+    {
+     "n": 9,
+     "label": "Senate roll call 591, Apr 12, 2025",
+     "url": "https://www.wvlegislature.gov/legisdocs/2025/rs/votes/senate/04-12-0591.pdf"
+    },
+    {
+     "n": 10,
+     "label": "WV House of Delegates roster (current page, used for party)",
+     "url": "https://www.wvlegislature.gov/House/roster.cfm"
+    },
+    {
+     "n": 11,
+     "label": "WV Legislature, Engrossed Committee Substitute for HB 2014 (as passed by the House)",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20sub1%20eng.htm&billtype=B&houseorig=H&i=2014&sesstype=RS&yr=2025"
+    },
+    {
+     "n": 12,
+     "label": "Brad McElhinny, \"Democrats take aim at West Virginia's law on data centers,\" WV MetroNews, Jun 15, 2026",
+     "url": "https://wvmetronews.com/2026/06/15/democrats-take-aim-at-west-virginias-law-on-data-centers/"
+    },
+    {
+     "n": 13,
+     "label": "WV Legislature records of the practice: HB 2014 history (subject \"Governor -- Bills Requested By\"); 2025 bill histories for HB 2002, 2008, 2010, 2011, 2012; House Abstract, 2021",
+     "url": "https://www.wvlegislature.gov/bulletin_board/house_abstract.cfm?hab=hab02%2D17%2D08%2Ehtm&ses_year=2021&sesstype=rs&headtype=ab&houseorig=h",
+     "more": [
+      "https://www.wvlegislature.gov/bulletin_board/senate_abstract.cfm?sab=sabst%2003%2D12%2Ehtm&ses_year=2015&sesstype=rs&headtype=ab&houseorig=s"
+     ]
+    },
+    {
+     "n": 14,
+     "label": "WV Legislature, 2025 Regular Session fiscal notes list",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_fiscal.cfm?year=2025&sessiontype=RS&btype=bill&note=fiscal"
+    },
+    {
+     "n": 15,
+     "label": "Curtis Tate, \"Morrisey Backs Bill To Land Data Centers, Run Them With Fossil Fuels,\" West Virginia Public Broadcasting, Mar 18, 2025",
+     "url": "https://wvpublic.org/story/energy-environment/morrisey-backs-bill-to-land-data-centers-run-them-with-fossil-fuels/"
+    },
+    {
+     "n": 16,
+     "label": "Jack Walker, \"House Passes Bill To Let Data Centers Operate Microgrids,\" West Virginia Public Broadcasting, Apr 1, 2025",
+     "url": "https://wvpublic.org/story/energy-environment/house-passes-bill-to-let-data-centers-operate-microgrids/"
+    },
+    {
+     "n": 17,
+     "label": "Curtis Tate and Briana Heaney, \"Morrisey's Microgrids Legislation Clears The Finish Line On The Final Day,\" in \"The Legislature Today 2025 Final Hours Live Blog,\" West Virginia Public Broadcasting, Apr 12, 2025",
+     "url": "https://wvpublic.org/story/government/the-legislature-today-2025-final-hours-live-blog/"
+    },
+    {
+     "n": 18,
+     "label": "Maria Young, \"Power Generation Law Will Bring Economic Development, Say Proponents,\" West Virginia Public Broadcasting, Apr 30, 2025",
+     "url": "https://wvpublic.org/story/government/power-generation-law-will-bring-economic-development-say-proponents/"
+    },
+    {
+     "n": 19,
+     "label": "Lisa Cohn, \"Lighting the Way for West Virginia: Microgrid Law Aims to Attract Data Centers, Then Share the Wealth They Generate,\" Microgrid Knowledge, Jul 28, 2025",
+     "url": "https://www.microgridknowledge.com/policy/article/55305988/west-virginia-microgrid-law-aims-to-attract-and-power-data-centers-then-share-the-wealth-they-generate"
+    },
+    {
+     "n": 20,
+     "label": "WV Legislature, SB 4001 (2022, Fourth Extraordinary Session) bill history (\"Establishing Certified Industrial Business Expansion Development Program\"; Blair (Mr. President) and Baldwin; subject \"Governor -- Bills Requested By\"; effective Sept 12, 2022)",
+     "url": "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=4001&year=2022&sessiontype=4X&btype=bill"
+    },
+    {
+     "n": 21,
+     "label": "WV Department of Commerce, \"West Virginia Responsible Data Center Development Plan,\" Aug 11, 2026",
+     "url": "https://westvirginia.gov/wp-content/uploads/2026/08/Data-Center-Principles-August-2026-FINAL-8-26.pdf"
+    },
+    {
+     "n": 22,
+     "label": "Maria Young, \"State Leaders Unveil Data Center Development Plan; Some Skeptical,\" West Virginia Public Broadcasting, Aug 11, 2026",
+     "url": "https://wvpublic.org/story/government/state-leaders-unveil-data-center-development-plan-some-skeptical/"
+    },
+    {
+     "n": 23,
+     "label": "BBG, \"WV NAACP demands moratorium on data centers, microgrids; Opposes HB 2014,\" Black by God, Sep 4, 2026",
+     "url": "https://blackbygod.org/articles/news/wv-naacp-demands-moratorium-on-data-centers-microgrids-opposes-hb-2014"
+    },
+    {
+     "n": 24,
+     "label": "Charles Young, \"West Virginia PSC files revised power generation rules,\" WV News, Oct 19, 2026",
+     "url": "https://www.wvnews.com/news/wvnews/west-virginia-psc-files-revised-power-generation-rules/article_5a6ee246-f0a1-47ad-834a-f49c9fa82a29.html"
+    },
+    {
+     "n": 25,
+     "label": "WV Secretary of State, notice of agency approval and filing, PSC rule 150-41, \"Rules for Electric Generating Capacity Utilization,\" Oct 15, 2026",
+     "url": "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=59697&Format=PDF"
+    },
+    {
+     "n": 26,
+     "label": "Brad McElhinny, \"Committee approves utility rule, emphasizing ratepayer protections and generation reporting,\" WV MetroNews, Nov 10, 2026",
+     "url": "https://wvmetronews.com/2026/11/10/committee-approves-utility-rule-emphasizing-ratepayer-protections-and-generation-reporting/"
+    },
+    {
+     "n": 27,
+     "label": "WV Department of Commerce, Certified Microgrid Development Program page (read Dec 6, 2026)",
+     "url": "https://westvirginia.gov/datacenters/certified-microgrid-development-program/"
+    },
+    {
+     "n": 28,
+     "label": "Caity Coyne, \"Morrisey signs priority bill meant to incentivize data centers, microgrids locating in WV,\" West Virginia Watch, Apr 30, 2025",
+     "url": "https://westvirginiawatch.com/2025/04/30/morrisey-signs-priority-bill-meant-to-incentivize-data-centers-micro-grids-locating-in-wv/"
+    },
+    {
+     "n": 29,
+     "label": "Henry Culvyhouse, \"West Virginia lawmakers approve 69% capacity rule for coal-fired power plants,\" West Virginia Watch, Nov 11, 2026",
+     "url": "https://westvirginiawatch.com/2026/11/11/west-virginia-lawmakers-approve-69-capacity-rule-for-coal-fired-power-plants/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 02: A year under HB 2014.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-09",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 9, 2026. Each time the verdict was pass with fixes, and the fixes were made in the text above. Dec 6: every quote was checked word for word, and every date, vote and name against the bill history and the four roll-call records; each law-card line was checked against the enrolled bill, with the introduced and House-passed versions opened to see what changed. Five statements were contradicted by the sources and were corrected. Dec 9: the law-card lines added that day (water and sewer, older districts, state help, cities), the fair-shake sentence that goes with them and two \"can't confirm\" items were checked against the bill text; seven items were corrected. Not confirmed, and not stated as fact here: which step of the bill added the older-districts clause, and whether a city's consent was required before 2025. One limit: the Dec 9 corrections were applied by the drafting desk using the checker's wording and were not audited a second time. Two West Virginia Watch stories were added after the Dec 6 check and were compared against our reading notes, not by the independent checker. The editor read and approved this episode on Dec 10, 2026."
+   },
+   "approved": "2026-12-10"
+  }
+ ]
+}

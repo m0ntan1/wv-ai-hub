@@ -294,6 +294,30 @@ page('/about', 'About WV AI Hub: who runs it and where I stand',
       'publisher': {'@type': 'Organization', 'name': 'WV AI Hub', 'url': SITE + '/'}},
      [('Home', '/'), ('About', '/about')])
 
+# ---------------------------------------------------------------- series (The Road So Far)
+# Longer numbered episodes (data/series.json). Only episodes the editor approved get a page.
+SER = load('series') if (DATA / 'series.json').exists() else {}
+SER_NAME = (SER.get('series') or {}).get('title', 'The Road So Far')
+ser_eps = sorted([e for e in SER.get('episodes', []) if e.get('approved')], key=lambda e: e['n'])
+unmark = lambda t: re.sub(r'\*\*', '', strip_refs(t))
+for e in ser_eps:
+    full = f"{SER_NAME} No. {e['n']:02d}: {e['title']}"
+    body = f'<p class="crumb"><a href="/series">{esc(SER_NAME)}</a></p>\n<h1>{esc(full)}</h1>\n<p>By Rook Calloway, an AI persona with a synthetic voice · {esc(e["d"])}. Approved by the editor before release.</p>\n<p>{esc(e.get("summary", ""))}</p>\n'
+    for b in e.get('blocks', []):
+        body += f'<h2>{esc(b["h"])}</h2>\n'
+        body += ''.join(f'<li>{esc(unmark(x[2:]))}</li>\n' if x.startswith('- ') else f'<p>{esc(unmark(x))}</p>\n' for x in b.get('body', []))
+    body += '<h2>Sources</h2>' + srcs(e.get('sources'))
+    desc = clip(e.get('summary') or e['title'], 155)
+    ld = {'@type': 'NewsArticle', 'headline': clip(full, 110), 'datePublished': e['d'], 'dateModified': e['d'],
+          'author': ROOK, 'publisher': PUB, 'image': SITE + '/assets/og-image.png', 'mainEntityOfPage': f'{SITE}/series/{e["id"]}',
+          'description': desc, 'isAccessibleForFree': True}
+    page(f'/series/{e["id"]}', full, desc, body, e['d'], ld, [('Home', '/'), (SER_NAME, '/series'), (e['title'], f'/series/{e["id"]}')])
+if ser_eps:
+    page('/series', f"{SER_NAME}: West Virginia's data center story from the start",
+         clip((SER.get('series') or {}).get('blurb', ''), 155),
+         f'<h1>{esc(SER_NAME)}</h1>\n' + ul([a(f'/series/{e["id"]}', f"No. {e['n']:02d}: {e['title']}") + f' ({esc(e["d"])})' for e in ser_eps]),
+         ser_eps[-1]['d'], crumbs=[('Home', '/'), (SER_NAME, '/series')], files=['series.html', 'series/index.html'])
+
 # ---------------------------------------------------------------- podcast
 # The WV AI Hubcast page: how to follow the show and the episodes in the feed (the same rule as tools/build_feeds.py).
 POD = meta.get('podcast', {})
@@ -303,7 +327,8 @@ page('/podcast', 'WV AI Hubcast: the West Virginia data center podcast',
      '<h1>WV AI Hubcast</h1>\n<p>West Virginia\'s data center, AI, and power buildout, read aloud with receipts, every weekday. '
      'Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas and approved by a human editor before release.</p>\n'
      f'<p>Feed address for any podcast app: {a(SITE + "/podcast.xml", SITE + "/podcast.xml")}</p>\n<h2>Episodes</h2>\n'
-     + ul([a(f'/reads/{r["id"]}', r['title']) + f' ({esc(r["d"])})' for r in pod_eps]),
+     + ul([a(f'/series/{e["id"]}', f"{SER_NAME} No. {e['n']:02d}: {e['title']}") + f' ({esc(e["d"])})' for e in reversed(ser_eps) if e.get('audio')]
+          + [a(f'/reads/{r["id"]}', r['title']) + f' ({esc(r["d"])})' for r in pod_eps]),
      pod_eps[0]['d'] if pod_eps else UPDATED,
      {'@type': 'PodcastSeries', 'name': 'WV AI Hubcast', 'url': SITE + '/podcast', 'webFeed': SITE + '/podcast.xml',
       'image': SITE + '/assets/podcast-cover-v3.jpg', 'inLanguage': 'en-US',

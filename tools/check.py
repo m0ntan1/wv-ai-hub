@@ -383,6 +383,35 @@ if rp.exists():
     except Exception as ex:
         err(f'data/reads.json: cannot parse ({ex})')
 
+# ---------------------------------------------------------------- series (The Road So Far; tools/series_add.py writes it)
+sp_ = ROOT / 'data' / 'series.json'
+if sp_.exists():
+    try:
+        SERS = json.loads(sp_.read_text()).get('episodes', [])
+        ids_unique(SERS, 'series')
+        for x in SERS:
+            w = f"series/{x.get('id')}"
+            for k in ('id', 'n', 'd', 'title', 'summary', 'blocks', 'sources'):
+                if not x.get(k): err(f'{w}: missing {k}')
+            text = ' '.join(p for b in x.get('blocks', []) for p in b.get('body', []))
+            ns = {s.get('n') for s in x.get('sources', [])}
+            for n in {int(v) for v in re.findall(r'\[(\d+)\]', text)} - ns: err(f'{w}: cites [{n}] but has no source {n}')
+            for s in x.get('sources', []):
+                if not str(s.get('url', '')).startswith('https://') or not s.get('label'): err(f'{w}: bad source {s!r}')
+            if '\u2014' in text: err(f'{w}: em-dash in the text')
+            if not x.get('approved'): warn(f'{w}: not approved by the editor yet; it will not show on the site or in the feed')
+            if x.get('audio'):
+                if not (ROOT / x['audio']).exists(): err(f'{w}: audio file {x["audio"]} is missing')
+                sc = ROOT / x['audio'].replace('.mp3', '.script.md')
+                if not sc.exists(): warn(f'{w}: no spoken script beside the audio, so no transcript')
+                elif 'synthetic voice' not in sc.read_text().split('\n## ', 2)[1]: err(f'{w}: the first spoken section must say "synthetic voice" (Apple 1.11)')
+            for pid in x.get('projects', []):
+                if pid not in PIDS | EXTRA: err(f'{w}: unknown project {pid!r}')
+            for cn in x.get('counties', []):
+                if cn not in COUNTIES: err(f'{w}: unknown county {cn!r}')
+    except Exception as ex:
+        err(f'data/series.json: cannot parse ({ex})')
+
 # ---------------------------------------------------------------- articles (catch-up articles from content suggestions)
 ap_ = ROOT / 'data' / 'articles.json'
 if ap_.exists():

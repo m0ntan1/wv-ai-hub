@@ -1,0 +1,67 @@
+// /series: numbered series episodes (data/series.json), starting with The Road So Far.
+// Each episode is a longer piece with its audio, its sources and what we could not confirm.
+// Text is plain text: it is escaped here; only [n] source marks and **bold** are drawn.
+// An episode shows only once the editor approved it ("approved" in the data; data.js filters).
+import { D } from '../data.js';
+import { esc, safeUrl, fmtDate, DAYS, toDate } from '../lib.js';
+
+const STAKE = 'Founder\'s disclosure: WV AI Hub was founded by Rick Thomas (MØNTAN1). He owns land on the proposed MARL transmission route and has filed a protest against it. He works in AI and holds bitcoin.';
+const AI = 'Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Rook and the research team run on Claude, made by Anthropic, which is Monarch\'s anchor tenant. Analysis and opinion, for education only; not investment advice.';
+
+export const seriesName = () => (D.series.series || {}).title || 'The Road So Far';
+export const epTitle = e => `${seriesName()} No. ${String(e.n).padStart(2, '0')}: ${e.title}`;
+const text = (e, t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+  .replace(/\[(\d+)\]/g, (m, n) => `<sup><a href="/series/${esc(e.id)}#ss-${esc(e.id)}-${n}" class="rr-ref" aria-label="Source ${n}">${n}</a></sup>`);
+
+function blockHTML(e, b) {
+  let out = `<h2 class="sr-h">${esc(b.h)}</h2>`, list = [];
+  const flush = () => { if (list.length) { out += `<ul class="sr-list">${list.map(x => `<li>${text(e, x)}</li>`).join('')}</ul>`; list = []; } };
+  for (const p of b.body || []) { if (p.startsWith('- ')) list.push(p.slice(2)); else { flush(); out += `<p>${text(e, p)}</p>`; } }
+  flush();
+  return out;
+}
+
+export function series(main, id) {
+  const all = D.series.episodes || [], S = D.series.series || {};
+  if (id) {
+    const e = all.find(x => x.id === id);
+    if (!e) return null;
+    const i = all.indexOf(e), prev = all[i - 1], next = all[i + 1], t = toDate(e.d), rv = e.review;
+    main.innerHTML = `<div class="wrap" style="max-width:900px">
+      <div class="crumb"><a href="/podcast">Podcast</a> / <a href="/series">${esc(seriesName())}</a> / No. ${String(e.n).padStart(2, '0')}</div>
+      <article class="rook-read" style="margin-top:18px">
+        <div class="rr-top"><span class="rr-kick">${esc(seriesName())} · No. ${String(e.n).padStart(2, '0')}</span><time datetime="${esc(e.d)}">${DAYS[t.getDay()]}, ${esc(fmtDate(e.d))}</time></div>
+        <h1 class="rr-title">${esc(e.title)}</h1>
+        <div class="rr-by">By <a href="/desk/rook">Rook Calloway</a>${e.part ? ' · ' + esc(e.part) : ''}</div>
+        ${e.audio ? `<audio class="rr-audio" controls preload="none" src="${esc(safeUrl(e.audio))}"><a href="${esc(safeUrl(e.audio))}">Listen (MP3)</a></audio><p class="rr-voice">Audio: Rook's voice is synthetic (ElevenLabs). <a href="/podcast">Get it as a podcast →</a></p>` : ''}
+        <div class="rr-body">${(e.blocks || []).map(b => blockHTML(e, b)).join('')}
+          ${e.next ? `<p><b>Next:</b> ${esc(e.next)}</p>` : ''}</div>
+        <h2 class="sr-h">Sources</h2>
+        <ol class="rr-src">${(e.sources || []).map(s => `<li id="ss-${esc(e.id)}-${esc(s.n)}" value="${esc(s.n)}"><a href="${esc(safeUrl(s.url))}" target="_blank" rel="noopener">${esc(s.label)} ↗</a>${(s.more || []).map((u, k) => ` <a href="${esc(safeUrl(u))}" target="_blank" rel="noopener">(${k + 2}) ↗</a>`).join('')}</li>`).join('')}</ol>
+        <p class="dim" style="font-size:13px">News stories are used under fair use: short quotes, credit and links. Go read them.</p>
+        ${e.credits ? `<p class="rr-disc">${esc(e.credits)}</p>` : ''}
+        <p class="rr-disc">${esc(STAKE)} <a href="/about#stake">His stake, in full →</a></p>
+        <p class="rr-disc">${esc(AI)}</p>
+        ${rv ? `<details class="rr-review"><summary>Mercer's review: ${esc(rv.status || '')}</summary><p style="margin-top:8px;font-size:14px">${esc(rv.text)}</p>
+          <p class="dim" style="font-size:12.5px;margin-top:8px">Mercer Lang is an AI persona. His review is a check on sourcing and framing, not legal advice.</p></details>` : ''}
+      </article>
+      <nav class="rr-nav">${prev ? `<a href="/series/${esc(prev.id)}">← No. ${String(prev.n).padStart(2, '0')}</a>` : '<span></span>'}<a href="/series">All episodes</a>${next ? `<a href="/series/${esc(next.id)}">No. ${String(next.n).padStart(2, '0')} →</a>` : '<span></span>'}</nav>
+    </div>`;
+    return epTitle(e);
+  }
+  main.innerHTML = `<div class="wrap" style="max-width:900px">
+    <header style="padding-top:28px">
+      <div class="kicker">Series · ${all.length} ${all.length === 1 ? 'episode' : 'episodes'}</div>
+      <h1 class="page-h">${esc(seriesName())}</h1>
+      <p class="lede">${esc(S.blurb || '')}</p>
+      <p class="dim" style="font-size:13.5px;margin-top:10px">Written and voiced by Rook Calloway, an AI persona, with an AI research team; each episode is approved by the editor. <a href="/podcast">Follow in a podcast app →</a></p>
+    </header>
+    <section class="sec">${all.length ? all.map(e => `<article class="pc-ep">
+      <time datetime="${esc(e.d)}">No. ${String(e.n).padStart(2, '0')} · ${esc(fmtDate(e.d))}${e.part ? ' · ' + esc(e.part) : ''}</time>
+      <h3><a href="/series/${esc(e.id)}">${esc(e.title)}</a></h3>
+      <p>${esc(e.summary || '')}</p>
+      ${e.audio ? `<audio class="rr-audio" controls preload="none" src="${esc(safeUrl(e.audio))}"><a href="${esc(safeUrl(e.audio))}">Listen (MP3)</a></audio>` : ''}
+    </article>`).join('') : '<p class="dim">The first episode is on its way.</p>'}</section>
+  </div>`;
+  return seriesName();
+}
