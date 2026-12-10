@@ -42,9 +42,17 @@ export const ABOUT_HTML = `
       <li><b>I work in the AI industry.</b></li>
       <li><b>I'm a bitcoiner.</b></li>
       <li><b>I own land in the proposed path of the MARL line.</b> I've filed a letter of protest with the PSC in that case, and I have not given surveyors permission to enter my land. If you have a stake, learn your rights as a landowner and a ratepayer, and talk to a lawyer about them.</li>
-      <li><b>Rook's Read runs on Claude, made by Anthropic,</b> which is the anchor tenant at the <a href="/projects/monarch">Monarch project</a>. Every Read that touches Monarch says so.</li>
+      <li><b>Our AI runs on Claude, made by Anthropic,</b> which is the anchor tenant at the <a href="/projects/monarch">Monarch project</a>. Every Read and episode that touches Monarch says so.</li>
     </ul>
     <p class="ab-small">Knowing all that, judge the site by its sources. Every claim links to one, and anything we couldn't confirm is marked ⚠ Verify.</p>
+  </div>
+  <div class="side-box" id="ai">
+    <h4>AI disclosure</h4>
+    <ul class="ab-list">
+      <li><b>Rook Calloway is an AI persona with a synthetic voice.</b> So are Declan Cross, Mercer Lang and Piper Combs, our internal research team.</li>
+      <li><b>A human editor approves every Read and every podcast episode</b> before it goes out.</li>
+      <li>Each episode's show notes and page carry its full disclosures.</li>
+    </ul>
   </div>
   <div class="side-box" id="house-rules">
     <h4>House rules</h4>
