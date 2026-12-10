@@ -2382,6 +2382,10 @@
     "v": "1,200 MW combined-cycle gas plant planned next to the Longview coal plant, plus solar."
    },
    {
+    "k": "Air permit",
+    "v": "DEP air permit R14-0038A, issued July 30, 2024, replaced the original R14-0038 (issued Jan 2022). It covers two gas turbines (about 400 MW each) and one steam turbine (about 430 MW), 1,275 MW nominal gross in total. In a Dec 8, 2025 letter, DEP kept the permit's pollution-control limits and said that if construction has not begun within 18 months (by about June 2027) it may ask for a fresh review or proof the company is still working to start. An administrative update, R14-0038B, has been on DEP's open-applications list since Sept 8, 2026."
+   },
+   {
     "k": "Owner",
     "v": "American Electric Power has agreed to buy both the Longview plant and this development site, to be run by AEP's competitive generation business."
    },
@@ -2403,6 +2407,18 @@
   ],
   "timeline": [
    {
+    "d": "2024-07-30",
+    "t": "DEP issues air permit R14-0038A for the gas plant (1,275 MW nominal gross), replacing R14-0038.",
+    "kind": "permit",
+    "src": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024.07.30_Longview_Power_Plant_R14-0038A_Final_Permit_214422bb"
+   },
+   {
+    "d": "2025-12-08",
+    "t": "DEP confirms the permit's pollution-control limits after an updated review; says it may ask for a re-review or proof of progress if construction hasn't begun within 18 months.",
+    "kind": "permit",
+    "src": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025.12.08_Longview_Power_Plant_R14-0038A_Construction_Extension_-_Updated_BACT_Analysis_5f656e96"
+   },
+   {
     "d": "2026-08",
     "t": "AEP reaches agreements to buy the Longview plant and the Mountain State Clean Energy site.",
     "kind": "company",
@@ -2417,10 +2433,18 @@
    {
     "label": "Gazette-Mail",
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/aep-reaches-deal-to-acquire-longview-power-plant-gas-fired-project-site-in-mon-county/article_77ae184a-3180-4add-9789-7d947bc5c699.html"
+   },
+   {
+    "label": "DEP permit R14-0038A",
+    "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2024.07.30_Longview_Power_Plant_R14-0038A_Final_Permit_214422bb"
+   },
+   {
+    "label": "DEP letter, Dec 8 2025",
+    "url": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2025.12.08_Longview_Power_Plant_R14-0038A_Construction_Extension_-_Updated_BACT_Analysis_5f656e96"
    }
   ],
   "verify": "A secondary registry says the PSC extended the siting certificate to start by Apr 2029; we have not opened the PSC order.",
-  "checked": "2026-12-07"
+  "checked": "2026-12-10"
  },
  {
   "id": "shadyspring",
