@@ -41,7 +41,7 @@
   ],
   "latest": {
    "d": "Dec 9, 2026",
-   "t": "Nscale said Dec 9 it is beginning \"a managed ramp-down of work\" at Monarch, with construction pausing in stages while it works on project financing. It expects to close that financing in the first quarter of 2027 and says construction will then \"resume and accelerate.\" A holiday shutdown was already planned, and Nscale says critical crews stay on for safety and compliance. DEP's air permit decision was still pending when we last checked, Dec 5."
+   "t": "Nscale said Dec 9 it is beginning \"a managed ramp-down of work\" at Monarch, with construction pausing in stages while it works on project financing. It expects to close that financing in the first quarter of 2027 and says construction will then \"resume and accelerate.\" A holiday shutdown was already planned, and Nscale says critical crews stay on for safety and compliance. Separately, WV News and the Herald-Dispatch reported Dec 8 that DEP issued the air permit on Dec 4."
   },
   "history": [
    {
@@ -247,6 +247,10 @@
    {
     "label": "WCHS, Dec 9, 2026: construction pause",
     "url": "https://wchstv.com/news/local/development-of-mason-county-data-center-project-paused-to-address-project-financing"
+   },
+   {
+    "label": "The Herald-Dispatch (Mike Tony), Dec 8, 2026: DEP issues the air permit",
+    "url": "https://www.herald-dispatch.com/news/dep-issues-key-permit-for-mason-county-gas-fired-plant-to-support-data-center-campus/article_bc99075e-885d-4461-878d-445295001691.html"
    }
   ],
   "checked": "2026-11-30",
