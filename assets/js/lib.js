@@ -68,6 +68,7 @@ export function timeRange(e) {
 // ---------------------------------------------------------------- vocab
 export const STATUS = {
   construction: { label: 'Under construction', short: 'Construction', tone: 'signal' },
+  paused: { label: 'Construction paused', short: 'Paused', tone: 'signal' },
   certified: { label: 'State-certified', short: 'Certified', tone: 'cyan' },
   contested: { label: 'Permitted · contested', short: 'Contested', tone: 'legal' },
   proposed: { label: 'Proposed', short: 'Proposed', tone: 'dim' },
@@ -75,7 +76,7 @@ export const STATUS = {
   grid: { label: 'Power plant', short: 'Power', tone: 'dim' },
   operating: { label: 'Already operating', short: 'Operating', tone: 'quiet' },
 };
-export const STATUS_ORDER = ['construction', 'certified', 'contested', 'proposed', 'rumored', 'grid', 'operating'];
+export const STATUS_ORDER = ['construction', 'paused', 'certified', 'contested', 'proposed', 'rumored', 'grid', 'operating'];
 export const toneVar = t => ({ alarm: 'var(--alarm)', cyan: 'var(--cyan)', legal: 'var(--legal)', dim: 'var(--fg-2)', quiet: 'var(--fg-3)', gas: 'var(--gas)', grid: 'var(--grid)', signal: 'var(--signal)', ok: 'var(--ok)' }[t] || 'var(--fg-2)');
 export const statusColor = st => st === 'rumored' ? 'var(--fg-3)' : toneVar(STATUS[st]?.tone);
 /** Bitcoin mines keep their normal status; projects.json marks them with "kind": "bitcoin". */

@@ -38,7 +38,7 @@ if errors:
 
 DATE = re.compile(r'^\d{4}(-\d{2}(-\d{2})?)?$')
 TIME = re.compile(r'^\d{2}:\d{2}$')
-STATUSES = {'construction', 'certified', 'contested', 'proposed', 'rumored', 'grid', 'operating'}
+STATUSES = {'construction', 'paused', 'certified', 'contested', 'proposed', 'rumored', 'grid', 'operating'}
 STAGES = {'prefiling', 'open', 'briefing', 'awaiting', 'closed'}
 EVTYPES = {'hearing', 'psc', 'court', 'legislature', 'protest', 'community', 'government', 'developer'}
 COUNTIES = {c['name'] for c in GEO['counties']}

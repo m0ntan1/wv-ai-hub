@@ -165,7 +165,7 @@ export function mountMap(host, opts = {}) {
         const [x, y] = p([pr.lng, pr.lat]), c = statusColor(st), r = f * .55;
         const g = el('g', { class: 'pt', tabindex: mode === 'locator' ? null : 0, role: 'link', 'aria-label': `${pr.name}, ${STATUS[st].label}, ${pr.place}`, 'data-id': pr.id }, gPts);
         // A soft halo marks the projects that are moving (no animation).
-        if (['construction', 'certified', 'contested'].includes(st)) el('circle', { cx: x, cy: y, r: r * 2.1, fill: c, opacity: .18 }, g);
+        if (['construction', 'paused', 'certified', 'contested'].includes(st)) el('circle', { cx: x, cy: y, r: r * 2.1, fill: c, opacity: .18 }, g);
         if (isBitcoin(pr)) {
           // Bitcoin mines: a small ring with a ₿ inside, outlined in the status colour.
           const R = r * 1.15;
