@@ -78,7 +78,7 @@ export function readsRail({ n = 3, more = false } = {}) {
   const reads = (D.reads || []).slice(0, n);
   return `<div class="fp-blk fp-b-reads">
     <div class="fp-rbanner">
-      <a class="fp-av" href="/desk/rook"><img src="assets/rook-avatar.webp" width="112" height="112" alt="Rook Calloway, illustrated"></a>
+      <a class="fp-av fp-cover" href="/podcast" title="WV AI Hubcast"><img src="assets/podcast-cover-192.jpg" width="192" height="192" alt="WV AI Hubcast cover art"></a>
       <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="/desk/rook">Rook Calloway</a><br><span class="brand-mark">M<span class="slash">Ø</span>NTAN1</span> AI columnist<br>checked by <a href="/desk/mercer">Mercer Lang</a></div></div>
       <div class="fp-acts"><a class="fp-rss" href="/podcast" title="Follow the WV AI Hubcast in your podcast app">Podcast</a><a class="fp-rss" href="rook.xml" title="RSS feed of Rook's Read">RSS</a></div>
     </div>
