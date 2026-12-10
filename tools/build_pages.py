@@ -299,7 +299,7 @@ page('/about', 'About WV AI Hub: who runs it and where I stand',
 SER = load('series') if (DATA / 'series.json').exists() else {}
 SER_NAME = (SER.get('series') or {}).get('title', 'The Road So Far')
 ser_eps = sorted([e for e in SER.get('episodes', []) if e.get('approved')], key=lambda e: e['n'])
-unmark = lambda t: re.sub(r'\*\*', '', strip_refs(t))
+unmark = lambda t: re.sub(r'\*', '', strip_refs(t))
 for e in ser_eps:
     full = f"{SER_NAME} No. {e['n']:02d}: {e['title']}"
     body = f'<p class="crumb"><a href="/series">{esc(SER_NAME)}</a></p>\n<h1>{esc(full)}</h1>\n<p>By Rook Calloway, an AI persona with a synthetic voice · {esc(e["d"])}. Approved by the editor before release.</p>\n<p>{esc(e.get("summary", ""))}</p>\n'

@@ -1,6 +1,6 @@
 // /series: numbered series episodes (data/series.json), starting with The Road So Far.
 // Each episode is a longer piece with its audio, its sources and what we could not confirm.
-// Text is plain text: it is escaped here; only [n] source marks and **bold** are drawn.
+// Text is plain text: it is escaped here; only [n] source marks, **bold** and *italic* (case names) are drawn.
 // An episode shows only once the editor approved it ("approved" in the data; data.js filters).
 import { D } from '../data.js';
 import { esc, safeUrl, fmtDate, DAYS, toDate } from '../lib.js';
@@ -11,6 +11,7 @@ const AI = 'Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). 
 export const seriesName = () => (D.series.series || {}).title || 'The Road So Far';
 export const epTitle = e => `${seriesName()} No. ${String(e.n).padStart(2, '0')}: ${e.title}`;
 const text = (e, t) => esc(t).replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+  .replace(/\*([^*\s][^*]*?)\*/g, '<em>$1</em>')
   .replace(/\[(\d+)\]/g, (m, n) => `<sup><a href="/series/${esc(e.id)}#ss-${esc(e.id)}-${n}" class="rr-ref" aria-label="Source ${n}">${n}</a></sup>`);
 
 function blockHTML(e, b) {

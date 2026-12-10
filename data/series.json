@@ -246,6 +246,320 @@
     "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 9, 2026. Each time the verdict was pass with fixes, and the fixes were made in the text above. Dec 6: every quote was checked word for word, and every date, vote and name against the bill history and the four roll-call records; each law-card line was checked against the enrolled bill, with the introduced and House-passed versions opened to see what changed. Five statements were contradicted by the sources and were corrected. Dec 9: the law-card lines added that day (water and sewer, older districts, state help, cities), the fair-shake sentence that goes with them and two \"can't confirm\" items were checked against the bill text; seven items were corrected. Not confirmed, and not stated as fact here: which step of the bill added the older-districts clause, and whether a city's consent was required before 2025. One limit: the Dec 9 corrections were applied by the drafting desk using the checker's wording and were not audited a second time. Two West Virginia Watch stories were added after the Dec 6 check and were compared against our reading notes, not by the independent checker. The editor read and approved this episode on Dec 10, 2026."
    },
    "approved": "2026-12-10"
+  },
+  {
+   "id": "rsf-02",
+   "n": 2,
+   "d": "2026-12-10",
+   "hour": 13,
+   "title": "A year under HB 2014",
+   "summary": "What happened once the state started using its data center law: the first certified projects, a lawsuit testing whether the law is constitutional, rules that keep certification files secret, counties and Wheeling pushing back, and an election that changed the Legislature.",
+   "part": "Part I, The Law (2 of 2)",
+   "projects": [
+    "penzance",
+    "google",
+    "monarch",
+    "tamarack",
+    "country-roads",
+    "ridgeline",
+    "warwood",
+    "mtstorm",
+    "monroe"
+   ],
+   "audio": "audio/rsf/rsf-02.mp3",
+   "blocks": [
+    {
+     "h": "Where we left off",
+     "body": [
+      "First, a short recap of No. 01. HB 2014 was a governor's bill, signed April 30, 2025, and in effect since July 11. For data centers and microgrids the state certifies, county and city zoning and local permits no longer apply. No. 01 left one question open: who helped write it. A claim about that surfaced this summer, and we'll get to it below. This one is about what happened once the state started using the law."
+     ]
+    },
+    {
+     "h": "The year by date",
+     "body": [
+      "- **Feb 17 to Mar 27, 2026:** HB 4983 passes the House 78 to 16 and the Senate 28 to 6. The House accepts the Senate's change 82 to 15 on Mar 13. The Governor approves it Mar 27 [1][3].",
+      "- **Feb 26:** Gov. Patrick Morrisey announces the first certified project, Penzance's Bedington campus in Berkeley County: 548 acres, 600 megawatts [7].",
+      "- **Mar 27:** Google's Putnam County campus is announced, already approved as a High Impact Data Center Project [8].",
+      "- **Apr 1:** Commerce's certification rule takes effect. It makes every petition confidential [4].",
+      "- **Sep 3:** The Governor announces certifications for Nscale and for Starwood Digital Ventures, two Mason County projects [9][29].",
+      "- **Sep 30:** Commerce certifies Project Country Roads in Boone County, with no public comment. The public learned of it from a November news report [10][11].",
+      "- **Jan 13 to Mar 13, 2027:** The next regular session."
+     ]
+    },
+    {
+     "h": "Tucker, the flashpoint",
+     "body": [
+      "If one project became the face of the backlash, it's Ridgeline. Fundamental Data plans a gas plant and data center near Davis and Thomas in Tucker County, ski and river towns that live on tourism [12][13].",
+      "The fight has run through the air permit. Tucker United, the Sierra Club and the West Virginia Highlands Conservancy appealed the state's approval. On Aug 26 the Intermediate Court of Appeals dismissed both appeals. It ruled on jurisdiction, not on the merits, and said the groups would have \"good cause\" to file late at the Supreme Court [12].",
+      "Then came the sentence that traveled. In July, Ted McGavran of Fundamental Data said \"we're the guys that wrote the bill,\" WSAZ reported. He said it at a city council meeting in Belmont, N.C., his own town, West Virginia Watch reported [30]. Gov. Morrisey denied that claim, WSAZ reported. He also said the state is acting in good faith: \"Nothing's been approved\" [13]. Fundamental Data said it played no part in writing the law and that he doesn't speak for the company, West Virginia Watch reported [30]. House Speaker Roger Hanshaw, the bill's lead sponsor, is also Fundamental Data's lawyer, WSAZ noted. He did not respond to WSAZ [13]. No. 01 explains why the Speaker's name leads a governor's bill."
+     ]
+    },
+    {
+     "h": "The courtroom test",
+     "body": [
+      "*Barks v. Silicon Foundation* is where the law's constitutionality is on the line. In July, twelve Warwood residents sued Silicon Foundry Energy LLC, which does business as Silicon Foundation, over its plan for the old Centre Foundry site in Wheeling. They say HB 2014 is unconstitutional and that a data center doesn't fit the site's industrial zoning [14].",
+      "There's a twist. The company says this project stays under the law's 90-megawatt line, at no more than 50 megawatts [15].",
+      "Attorney General J.B. McCuskey stepped in to defend the law. The state says it won't take a side on the project. It argues any harm is \"purely speculative\" because nothing is built [15]. The company moved to dismiss, saying there is no ripe dispute. In October, Judge David Sims denied the residents' request for time to gather evidence first [16].",
+      "Since then, the court's docket shows an order on Nov 4 and an amended complaint on Nov 23 that adds the City of Wheeling as a defendant [17]. We have not read either. No ruling on dismissal has been reported."
+     ]
+    },
+    {
+     "h": "The secrecy layer",
+     "body": [
+      "This part is about public records, so we'll be plain about where we stand.",
+      "HB 2014 already let a data center mark its business information confidential and kept that out of the Freedom of Information Act. It told Commerce to keep a list of certified data centers that can go to the Governor and the Legislature. It says nothing about the public [5].",
+      "In 2026 the Legislature went further. HB 4983 approved Commerce's certification rule. That rule says every letter of intent and every petition \"shall be deemed confidential\" [2][4]. Not just the parts a company marks. All of it. Commerce's own page says the letter of intent is exempt from FOIA [6].",
+      "On the House floor, Democrats offered an amendment to require a water-use assessment reviewed by the DEP. It failed, 23 to 70 [3]. The 16 votes against the bill included all nine House Democrats [3][26]. The rule took effect April 1 and runs to August 2031 [4].",
+      "Here's the result. The paper that decides whether a project skips local zoning is closed to the people who live next to it. Boone County residents learned of a September certification from a newspaper, weeks later [10][11]. We think these filings should be public, and we'll keep asking for them."
+     ]
+    },
+    {
+     "h": "The counties push back",
+     "body": [
+      "Counties can't zone certified projects. So they've used what's left.",
+      "Berkeley County sent the Attorney General a 10-page letter on Sept 18. Among its questions: can the county still do the stormwater reviews federal law requires of it on a certified site? The AG declined on Oct 9, citing *Barks*. \"Your request involves both ongoing and anticipated litigation,\" the office wrote, according to MetroNews [18].",
+      "Putnam's commission adopted a resolution on Sept 29. It says developers should fund \"100 percent of water, sewer, and power upgrades.\" Commission President Andy Skidmore said developers should follow county rules \"as if House Bill 2014 didn't exist.\" He said Google is going through the county planning office [19]. A resolution states a position. It doesn't bind anyone.",
+      "Grant County said no in writing, though to a power plant, not a certified project. Spring Run isn't known to be tied to HB 2014; it shows the same county pushback. EmberClear had asked the county for a letter of support. On Nov 17 the commission signed a letter to EmberClear's chief executive opposing the company's planned Spring Run natural gas plant, the Grant County Press reported. The commission cited its long relationship with Dominion Energy, Dominion's own plans at Mt. Storm, and doubts that the site could meet the project's requirements [31][32]. Dominion has since confirmed its Mt. Storm plans. About Spring Run, spokesman Jeremy Slayton told the paper, \"We are not involved in this project\" [33]. Opponents say a letter doesn't stop the plant. They are preparing to raise money for possible legal fees and to seek countywide industrial setback rules, the Press reported [31]. EmberClear's response isn't in the reports we have [31][32][33]. A resolution opposing the project was on the Dec 8 agenda [20]. We have no result yet. Monroe County's commission put out a statement in February about rumors of a data center near Ballard [21].",
+      "Wheeling went furthest, because it still could. Its project is under the 90-megawatt line, so the city keeps its say. On Dec 1 the council passed Article 1365 unanimously, with two members absent [23][24]. A data center needs a special use permit, granted only after a Planning Commission hearing. Water-cooled sites must use closed-loop cooling or water reuse \"to the maximum extent practicable,\" the ordinance says [22]."
+     ]
+    },
+    {
+     "h": "The election and the session",
+     "body": [
+      "On Nov 3, Republicans kept supermajorities in both chambers. But the room changed. By our count of the Secretary of State's results, the House goes from 91 to 9 to 79 to 21, and the Senate from 32 to 2 to 30 to 4 [25][26]. So the session that opens Jan 13 has more members elected after the backlash than the one that passed HB 2014. We can't say data centers decided those races, and we don't.",
+      "Bills to restore local control came up in 2026, from Republican Del. Laura Kimble and Democratic Sen. Joey Garcia. Neither left committee [27]. The money is still disputed too. Former state Sen. Ron Stollings said HB 2014 sends too much of Boone's tax to the state. \"I was hoping for a tax base,\" he told MetroNews [11]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The case for the law is certainty. Commerce's Chris Morris told West Virginia Executive magazine that a \"single statewide standard\" replaces \"fragmented county-by-county ordinances\" and gives developers \"certainty and speed to market\" [28]. The Governor's office calls HB 2014 \"a clear and predictable framework\" that keeps existing environmental protections [8]. It says Google, Nscale and Starwood will pay for their own infrastructure so ratepayers don't, and that no state money went to Penzance [7][8][9].",
+      "The other side: residents in Davis and Danville say they learned late and can't see the files. Both can be true. One standard is easier to build under. It's also harder to question."
+     ]
+    },
+    {
+     "h": "What we can't confirm yet",
+     "body": [
+      "- **Grant County's Dec 8 resolution.** The meeting date has passed; the county posts no video, and no minutes or news report of the outcome were found as of Dec 10.",
+      "- **Where *Barks* stands.** We read the docket's titles, not the filings: not the Nov 4 order, not the amended complaint.",
+      "- **The AG's letter.** Quoted via MetroNews, which got it by records request. We haven't seen it.",
+      "- **The full certified list.** The law sends it to the Governor and Legislature and requires no public list. We count five from announcements and news: Penzance, Google, Monarch, Tamarack, Country Roads. Ridgeline's status is unclear.",
+      "- **Monarch's microgrid district.** Its data center was certified Sept 3; that's a different certificate. Nscale called Monarch the \"first state-certified AI microgrid\" in March. Its September stock filing says Nscale believes it \"will be one of the first.\" We found no date for a microgrid district, so we can't say whether rules for pre-2024 districts cover it [34][35].",
+      "- **Final election numbers.** From the results feed, not the certified canvass. Three House margins are under 75 votes: 34, 61 and 73.",
+      "- **Monroe.** Paywalled past the opening. That the commission referred residents to legislators is unconfirmed.",
+      "- **The Belmont quote.** WSAZ has it as \"we're the guys that wrote the bill.\" West Virginia Watch quotes him: \"We were the guys who basically wrote (HB 2014)\" [30]. We haven't heard the recording.",
+      "- **2027 bills.** None filed yet. Who backs a new tax split, and the Governor's Nov 24 remark on bills, we've seen only in search excerpts."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "WV Legislature, HB 4983 (2026) bill history",
+     "url": "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=4983&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+     "n": 2,
+     "label": "WV Legislature, HB 4983 introduced, engrossed and enrolled texts",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb4983%20intr.htm&yr=2026&sesstype=RS&i=4983",
+     "more": [
+      "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb4983%20eng.htm&yr=2026&sesstype=RS&i=4983",
+      "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb4983%20enr.htm&yr=2026&sesstype=RS&i=4983"
+     ]
+    },
+    {
+     "n": 3,
+     "label": "Roll calls: House 99 and 100 (Feb 16, amendments), 108 (Feb 17, passage), 500 (Mar 13, concurrence); Senate 464 (Mar 11)",
+     "url": "https://www.wvlegislature.gov/legisdocs/2026/RS/votes/house/00099.pdf",
+     "more": [
+      "https://www.wvlegislature.gov/legisdocs/2026/RS/votes/house/00100.pdf",
+      "https://www.wvlegislature.gov/legisdocs/2026/RS/votes/house/00108.pdf",
+      "https://www.wvlegislature.gov/legisdocs/2026/RS/votes/house/00500.pdf",
+      "https://www.wvlegislature.gov/legisdocs/2026/RS/votes/senate/03-11-0464.pdf",
+      "https://www.wvlegislature.gov/legisdocs/chamber/2026/RS/floor_amends/hb4983%20hfa%20hansen%20et%20al.%202-16%20rejected.htm"
+     ]
+    },
+    {
+     "n": 4,
+     "label": "WV Secretary of State, 145 CSR 20, final filing (effective Apr 1, 2026; §145-20-15 Confidentiality)",
+     "url": "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=58817&Format=PDF",
+     "more": [
+      "https://apps.sos.wv.gov/adlaw/csr/rule.aspx?rule=145-20)"
+     ]
+    },
+    {
+     "n": 5,
+     "label": "WV Legislature, Enrolled Com. Sub. HB 2014 (2025), §5B-2-21(h) and §5B-2-21a(e)",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20sub1%20enr.htm&billtype=B&houseorig=H&i=2014&sesstype=RS&yr=2025"
+    },
+    {
+     "n": 6,
+     "label": "WV Department of Commerce, \"West Virginia Certified Microgrid Development Program\"",
+     "url": "https://westvirginia.gov/datacenters/certified-microgrid-development-program/"
+    },
+    {
+     "n": 7,
+     "label": "Office of the Governor, Penzance announcement, Feb 26, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-4-billion-private-investment-west-virginias-first-high-impact"
+    },
+    {
+     "n": 8,
+     "label": "Office of the Governor, Google announcement, Mar 27, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-google-data-center-project-putnam-county"
+    },
+    {
+     "n": 9,
+     "label": "Office of the Governor, Business Summit release, Sep 3, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-more-81-billion-new-investment-west-virginia-business-summit"
+    },
+    {
+     "n": 10,
+     "label": "Jeff Jenkins, \"Boone County residents ask questions at Hobet data center at community meeting,\" WV MetroNews, Dec 4, 2026",
+     "url": "https://wvmetronews.com/2026/12/04/boone-county-residents-ask-questions-at-hobet-data-center-community-meeting/"
+    },
+    {
+     "n": 11,
+     "label": "Jack Carlson, \"Former state lawmaker hoping for economic development beyond data centers in Boone County,\" WV MetroNews, Nov 9, 2026",
+     "url": "https://wvmetronews.com/2026/11/09/former-state-lawmaker-hoping-for-economic-development-beyond-data-centers-in-boone-county/"
+    },
+    {
+     "n": 12,
+     "label": "WDTV News Staff, \"State appeals court dismisses environmental groups' lawsuits over Tucker County data center plant,\" WTAP, Aug 26, 2026",
+     "url": "https://www.wtap.com/2026/08/26/state-appeals-court-dismisses-environmental-groups-lawsuits-over-tucker-county-data-center-plant/"
+    },
+    {
+     "n": 13,
+     "label": "Molly Martinez, \"Davis V. Goliath: a small town fight against big data,\" WSAZ, Nov 13, 2026",
+     "url": "https://www.wsaz.com/2026/11/13/davis-v-goliath-small-town-fight-against-big-data/"
+    },
+    {
+     "n": 14,
+     "label": "\"Warwood residents file civil suit to stop data center development,\" The Times Leader, Jul 24, 2026",
+     "url": "https://www.timesleaderonline.com/news/local-news/2026/07/warwood-residents-file-civil-suit-to-stop-data-center-development/"
+    },
+    {
+     "n": 15,
+     "label": "\"Attorney General intervenes in suit against Warwood data center project,\" The Intelligencer, Aug 20, 2026",
+     "url": "https://www.theintelligencer.net/news/top-headlines/2026/08/attorney-general-intervenes-in-suit-against-warwood-data-center-project/"
+    },
+    {
+     "n": 16,
+     "label": "Eric Ayres, \"Silicon Foundation Moves to Dismiss Lawsuit Over Data Center Project,\" The Intelligencer, Oct 15, 2026",
+     "url": "https://www.theintelligencer.net/news/top-headlines/2026/10/silicon-foundation-moves-to-dismiss-lawsuit-over-data-center-project/"
+    },
+    {
+     "n": 17,
+     "label": "Ohio County Circuit Court docket (Judge David J. Sims; filed Jul 22, 2026; now captioned *Albert Hannah v. City of Wheeling, et al.*), via Trellis free case page",
+     "url": "https://trellis.law/case/54069/cc-35-2026-c-125/polly-barks-v-silicon-foundry-energy-llc"
+    },
+    {
+     "n": 18,
+     "label": "Brad McElhinny, \"County wants more specifics on local control of high-impact data centers, but AG declines,\" WV MetroNews, Oct 26, 2026",
+     "url": "https://wvmetronews.com/2026/10/26/county-wants-more-specifics-on-local-control-of-high-impact-data-centers-but-ag-declines/"
+    },
+    {
+     "n": 19,
+     "label": "Jack Carlson, \"Putnam County Commission approves data center resolution,\" WV MetroNews, Sep 29, 2026",
+     "url": "https://wvmetronews.com/2026/09/29/putnam-county-commission-approves-data-center-resolution-developers-must-comply-with-county-rules-going-forward/"
+    },
+    {
+     "n": 20,
+     "label": "Grant County Commission agendas, Dec 8 and Nov 17, 2026",
+     "url": "https://www.grantcountywv.org/agencies/agendas/26-12-8GCCMtgAgenda.pdf",
+     "more": [
+      "https://www.grantcountywv.org/agencies/agendas/26-11-17GCCMtgAgenda.pdf"
+     ]
+    },
+    {
+     "n": 21,
+     "label": "\"Monroe County Commission addresses rumors regarding potential data center in Ballard area,\" Mountain Messenger, Feb 6, 2026 (opening paragraphs only; rest paywalled)",
+     "url": "https://mountainmessenger.com/monroe-county-commission-addresses-rumors-regarding-potential-data-center-in-ballard-area/"
+    },
+    {
+     "n": 22,
+     "label": "City of Wheeling, Article 1365, Data Center and Facilities Regulatory Authority Ordinance (posted text, marked \"working draft\")",
+     "url": "https://www.wheelingwv.gov/meetingfiles/102004/ordinances/2fa76465db794aeb9cc1676e5a10af59.pdf"
+    },
+    {
+     "n": 23,
+     "label": "\"Wheeling passes regulations on development of data centers,\" News and Sentinel, Dec 4, 2026",
+     "url": "https://www.newsandsentinel.com/news/business/2026/12/wheeling-passes-regulations-on-development-of-data-centers/"
+    },
+    {
+     "n": 24,
+     "label": "Jack Carlson, \"Wheeling City Council approves ordinance on data center developments,\" WV MetroNews, Dec 1, 2026",
+     "url": "https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/"
+    },
+    {
+     "n": 25,
+     "label": "WV Secretary of State, 2026 General Election results (Clarity feed, election 127496, version 387101, read Dec 6)",
+     "url": "https://results.enr.clarityelections.com/WV/127496/web.345435/#/summary"
+    },
+    {
+     "n": 26,
+     "label": "WV Legislature, current House and Senate rosters (party counts before the new terms)",
+     "url": "https://www.wvlegislature.gov/House/roster.cfm",
+     "more": [
+      "https://www.wvlegislature.gov/Senate1/roster.cfm"
+     ]
+    },
+    {
+     "n": 27,
+     "label": "WV Legislature, 2026 bill histories, HB 5620 (Kimble) and SB 658 (Garcia)",
+     "url": "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=5620&year=2026&sessiontype=RS&btype=bill",
+     "more": [
+      "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=658&year=2026&sessiontype=RS&btype=bill"
+     ]
+    },
+    {
+     "n": 28,
+     "label": "Sierra Worden, \"A New Era of Construction,\" West Virginia Executive, Nov 18, 2026",
+     "url": "https://wvexecutive.com/a-new-era-of-construction/"
+    },
+    {
+     "n": 29,
+     "label": "WV State Treasurer, \"Treasurer Pack Releases Data Center Impact Report for Two Mason County Projects,\" Oct 13, 2026 (places Nscale's Monarch and Starwood's Tamarack in Mason County)",
+     "url": "https://wvtreasury.gov/About/Press-Releases/details/treasurer-pack-releases-data-center-impact-report-for-two-mason-county-projects"
+    },
+    {
+     "n": 30,
+     "label": "Caity Coyne, \"Fundamental Data worker says company wrote WV data center law, urges project guardrails in own town,\" West Virginia Watch, Jul 22, 2026 (updated Jul 23; read Dec 7, 2026)",
+     "url": "https://westvirginiawatch.com/2026/07/22/fundamental-data-rep-says-company-wrote-wv-data-center-law-urges-project-guardrails-in-his-own-town/"
+    },
+    {
+     "n": 31,
+     "label": "Tiffany Hess, \"Spring Run Power Plant: Commission Takes a Stand, but the Fight Is Far From Over,\" Grant County Press, Nov 20, 2026 (web summary)",
+     "url": "https://www.grantcountypress.com/"
+    },
+    {
+     "n": 32,
+     "label": "Madison Rose, \"Grant County Commission signs letter of non-support to EmberClear,\" Grant County Press, Nov 24, 2026 (web summary)",
+     "url": "https://www.grantcountypress.com/"
+    },
+    {
+     "n": 33,
+     "label": "Tiffany Hess, \"Dominion confirms Mt. Storm plans, says it is not involved in Spring Run proposal,\" Grant County Press, Dec 1, 2026",
+     "url": "https://www.grantcountypress.com/index.php?option=com_content&view=article&id=6978:dominion-confirms-mt-storm-plans-says-it-is-not-involved-in-spring-run-proposal&catid=8&Itemid=102"
+    },
+    {
+     "n": 34,
+     "label": "Nscale, \"Nscale Acquires American Intelligence & Power Corporation...,\" Mar 16, 2026",
+     "url": "https://www.nscale.com/press-releases/nscale-acquires-american-intelligence-power-corporation"
+    },
+    {
+     "n": 35,
+     "label": "Nscale, Form S-1, filed Sept 18, 2026 (SEC)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 03: Mason County.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-10",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 10, 2026, with a source re-read on Dec 7. Each check found fixes, and the fixes were made in the text above. Dec 6: every quote, vote, date and roll call was checked against saved copies of the sources; seven statements were contradicted by the sources and corrected. Dec 7: one line had put a TV station's framing in our own voice; it now credits WSAZ and adds the setting West Virginia Watch reported. Dec 10: the lines added after Dec 6 (the No. 01 recap, the Grant County items, the Monarch item and the company's and Governor's denials) were checked; nine were corrected. The West Virginia Watch story could not be fetched that day; the editor supplied its full text and the denials and the Belmont setting were confirmed against it. Not confirmed, and said so in the episode where it matters: the contents of the Nov 4 order and amended complaint in Barks; the Attorney General's letter itself, seen only as MetroNews quoted it; the recording of the Belmont remark; Grant County's Dec 8 vote; final certified election numbers (ours are from the unofficial results feed). The Senate count of 30 to 4 assumes which 13th District seat was on the ballot; if it was the other seat, the count is 31 to 3. The Grant County items rest on the Press's web summaries; the full stories are behind its subscription. The editor read and approved this episode on Dec 10, 2026."
+   },
+   "approved": "2026-12-10"
   }
  ]
 }

@@ -1,0 +1,135 @@
+{
+ "id": "rsf-02",
+ "script": "audio/rsf/rsf-02.script.md",
+ "model": "eleven_v4",
+ "voices": {
+  "rook": "u1vKrnJxYEQ6x1XJDwJt"
+ },
+ "characters": 11805,
+ "duration_s": 817.9,
+ "sections": [
+  {
+   "section": "intro",
+   "voice": "rook",
+   "chars": 259,
+   "takes": 1,
+   "match": 1.0,
+   "missed_quotes": []
+  },
+  {
+   "section": "recap",
+   "voice": "rook",
+   "chars": 438,
+   "takes": 1,
+   "match": 0.974,
+   "missed_quotes": []
+  },
+  {
+   "section": "dates",
+   "voice": "rook",
+   "chars": 1101,
+   "takes": 3,
+   "match": 0.839,
+   "missed_quotes": []
+  },
+  {
+   "section": "tucker",
+   "voice": "rook",
+   "chars": 1254,
+   "takes": 1,
+   "match": 0.988,
+   "missed_quotes": []
+  },
+  {
+   "section": "court",
+   "voice": "rook",
+   "chars": 1055,
+   "takes": 1,
+   "match": 0.963,
+   "missed_quotes": []
+  },
+  {
+   "section": "secrecy",
+   "voice": "rook",
+   "chars": 1212,
+   "takes": 1,
+   "match": 0.978,
+   "missed_quotes": []
+  },
+  {
+   "section": "counties",
+   "voice": "rook",
+   "chars": 2416,
+   "takes": 3,
+   "match": 0.963,
+   "missed_quotes": [
+    "one hundred percent of water, sewer, and power upgrades."
+   ]
+  },
+  {
+   "section": "election",
+   "voice": "rook",
+   "chars": 793,
+   "takes": 3,
+   "match": 0.893,
+   "missed_quotes": []
+  },
+  {
+   "section": "fair",
+   "voice": "rook",
+   "chars": 682,
+   "takes": 1,
+   "match": 1.0,
+   "missed_quotes": []
+  },
+  {
+   "section": "confirm",
+   "voice": "rook",
+   "chars": 1718,
+   "takes": 1,
+   "match": 0.946,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "voice": "rook",
+   "chars": 877,
+   "takes": 1,
+   "match": 0.953,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [
+  {
+   "section": "dates",
+   "match": 0.839,
+   "missed_quotes": []
+  },
+  {
+   "section": "counties",
+   "match": 0.963,
+   "missed_quotes": [
+    "one hundred percent of water, sewer, and power upgrades."
+   ]
+  },
+  {
+   "section": "election",
+   "match": 0.893,
+   "missed_quotes": []
+  }
+ ],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 6.17,
+  "intro_bass": 17.17,
+  "song_offset": 0.05,
+  "outro_music_in": 742.85,
+  "outro_bass": 812.65,
+  "outro_loops": 8,
+  "length": 817.85,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "credits_used": 9403,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}
