@@ -10,7 +10,7 @@ outro (see MUSIC below), and the episode is normalized to -16 LUFS (two-pass) wi
 Then every section is transcribed (ElevenLabs speech-to-text) and compared with the script:
   * every quotation in the script must be heard word for word;
   * the section's words must match the script closely (MIN_MATCH).
-A section that fails is re-voiced, up to MAX_RETAKES times, and the best take is kept. If a quotation
+A section that fails is re-voiced only if retakes are allowed (MAX_RETAKES, default 0), and the best take is kept. If a quotation
 still fails, the audio is written anyway but the receipt lists it under "needs_ear_check", the script
 exits with status 3, and the pull request must say so. Nothing publishes until the editor merges.
 
@@ -24,11 +24,11 @@ Environment (never commit these; in the cloud they live in the environment's set
                        optional: override the saved desk voices in VOICES below. Voice IDs are not secrets.
                        The Road So Far is voiced by Rook alone (editor, Dec 7 2026); the desk voices are
                        kept for a later episode that calls for them.
-  ELEVENLABS_MODEL     optional, default eleven_v4. On this account v4 bills about 0.22 credits per
-                       character (flash about 0.11): a 3,900-character script is roughly 860 credits.
+  ELEVENLABS_MODEL     optional, default eleven_v4. On this account v4 billed about 0.45 credits per
+                       character on Dec 10 2026 (CREDITS_PER_CHAR): a 3,900-character script is roughly 1,750 credits.
 
 Usage:
-  python3 -I tools/voice_read.py --dry-run [id]   # parse and check the script; no API calls
+  python3 -I tools/voice_read.py --dry-run [id]   # parse and check the script, print a credit estimate; no API calls
   python3 -I tools/voice_read.py [id]             # voice one Read (default: newest cleared Read with no audio)
   python3 -I tools/voice_read.py --test           # voice one short line to /tmp; touches nothing in the repo
   python3 -I tools/voice_read.py --episode SCRIPT.md OUT.mp3 [--dry-run]
@@ -42,6 +42,12 @@ which is the house format for The Road So Far: Rook reads every section and cred
 Every voice gets the same SAY list (MARL = "marl") and the same transcript check. The desk voices were
 designed Dec 7, 2026 in Rook's family (mostly neutral American, faint West Virginia lilt): see VOICES.
   --no-music (or ROOK_MUSIC=off)                   # voice without the intro/outro music
+  --retakes N (or ROOK_RETAKES=N)                  # allow N extra takes per failing section (default 0)
+
+ROAD SO FAR FRAME (editor, Dec 10 2026; template in the project's series/script-template.md). --episode checks it:
+  * the intro carries ONE AI line, "I'm Rook Calloway, an AI persona with a synthetic voice." (Apple 1.11), and no
+    other disclosure; no section is named "disclosure";
+  * the outro says the research team are AI personas and points to "the About page" for disclosures.
 
 MUSIC (assets/audio/music/rook-bed.flac, the first 20 s of "Vibe Review General", made on Suno Pro;
 license receipt in assets/audio/music/LICENSE.md). The bass drops at 11.05 s; bars are 2.75 s.
@@ -61,7 +67,9 @@ READS = ROOT / 'data' / 'reads.json'
 AUDIO = ROOT / 'audio' / 'rook'
 API = 'https://api.elevenlabs.io/v1'
 MIN_MATCH = 0.90          # word-level similarity a section's transcript must reach
-MAX_RETAKES = 2           # extra takes per failing section
+MAX_RETAKES = int(os.environ.get('ROOK_RETAKES', '0'))   # extra takes per failing section. Default 0 (editor, Dec 10 2026:
+                          # one take per section; mismatches go to the ear check). --retakes N or ROOK_RETAKES=N overrides.
+CREDITS_PER_CHAR = 0.45   # what eleven_v4 actually billed on this account, Dec 10 2026 (first takes); for the estimate only
 PAUSE_AFTER_INTRO, PAUSE = 0.9, 0.8
 MUSIC = ROOT / 'assets' / 'audio' / 'music' / 'rook-bed.flac'
 DROP, BAR = 11.05, 2.75   # where the bass drops in the bed, and one bar, in seconds
@@ -317,6 +325,15 @@ def check_episode(secs):
         probs.append(f'the intro must name the other AI voices in this episode ({", ".join(o.title() for o in others)}) so the AI disclosure covers them')
     if secs and 'synthetic voice' not in ' '.join(b for _, b, _ in secs).lower():
         probs.append('the script must say the voices are synthetic')
+    if any(n.lower().startswith('disclos') for n in names):
+        probs.append('no "disclosure" section: disclosures go to the About page pointer in the outro (editor, Dec 10 2026)')
+    if 'disclos' in intro or 'anthropic' in intro or 'marl' in intro.replace('marlinton', ''):
+        probs.append('the intro must not carry disclosures beyond the one AI line; move them to the outro (editor, Dec 10 2026)')
+    outro = secs[-1][1].lower() if secs else ''
+    if 'about page' not in outro:
+        probs.append('the outro must point listeners to the About page for our disclosures (editor, Dec 10 2026)')
+    if 'ai persona' not in outro:
+        probs.append('the outro must say the research team are AI personas')
     return probs
 
 def episode(path, out, model, dry, music):
@@ -331,6 +348,8 @@ def episode(path, out, model, dry, music):
         sys.exit('Fix the script before voicing it. No credits spent.')
     if dry:
         for n, b, who in secs: log(f'  {n:10} {who:7} {len(b):5} chars  {len(quotes(b))} quote(s)')
+        log(f'  Estimate: about {round(chars * CREDITS_PER_CHAR):,} credits for one take of every section ({CREDITS_PER_CHAR}/char); '
+            f'retakes allowed: {MAX_RETAKES}. Post this to the editor and wait for the go.')
         return
     before = credits_used()
     work = Path(tempfile.mkdtemp(prefix='hubcast-voice-'))
@@ -367,6 +386,9 @@ def episode(path, out, model, dry, music):
         sys.exit(3)
 
 def main():
+    global MAX_RETAKES
+    if '--retakes' in sys.argv:
+        i = sys.argv.index('--retakes'); MAX_RETAKES = int(sys.argv[i + 1]); del sys.argv[i:i + 2]
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry-run' in sys.argv
     model = os.environ.get('ELEVENLABS_MODEL', 'eleven_v4')
@@ -400,6 +422,7 @@ def main():
         sys.exit('Fix the spoken script before voicing it. No credits spent.')
     if dry:
         for n, b in secs: log(f'  {n:8} {len(b):5} chars  {len(quotes(b))} quote(s)')
+        log(f'  Estimate: about {round(chars * CREDITS_PER_CHAR):,} credits ({CREDITS_PER_CHAR}/char); retakes allowed: {MAX_RETAKES}.')
         return
 
     before = credits_used()
