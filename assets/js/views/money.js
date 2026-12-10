@@ -188,7 +188,6 @@ export function money(main, q) {
   const by = id => C.filter(c => c.tranche === id || (c.also || []).includes(id));
   const recent = Object.entries(D.filings?.sec || {}).flatMap(([id, r]) => (r.filings || []).map(f => ({ ...f, id, cik: r.cik })))
     .sort((a, b) => a.d < b.d ? 1 : -1).slice(0, 12);
-  const reads = (D.reads || []).filter(r => (r.companies || []).length).slice(0, 3);
   main.innerHTML = `<div class="wrap">
     <header style="padding-top:28px">
       <div class="kicker">Money · ${C.length} companies and backers · 4 tranches${D.filings?.updated ? ' · filings checked ' + esc(fmtDate(D.filings.updated.slice(0, 10))) : ''}</div>
@@ -196,11 +195,9 @@ export function money(main, q) {
       <p class="lede">Will these projects get built, and who carries the cost if they don't? Here is every company and investor tied to West Virginia's data center projects, what their own filings say about their health, and the industry signals that move first.</p>
     </header>
     ${disclaimer(false)}
-    <nav class="pills" style="margin:18px 0 4px" aria-label="On this page">${reads.length ? '<a class="pill" href="/money#reads">Reads</a>' : ''}<a class="pill" href="/money#signals">Signals</a><a class="pill" href="/money#latest-filings">Latest filings</a><a class="pill" href="/money#catalysts">Catalysts</a><a class="pill" href="/money#power">Power prices</a><a class="pill" href="/money#companies">Companies</a><a class="pill" href="/money#how">How this works</a></nav>
+    <nav class="pills" style="margin:18px 0 4px" aria-label="On this page"><a class="pill" href="/money#signals">Signals</a><a class="pill" href="/money#latest-filings">Latest filings</a><a class="pill" href="/money#catalysts">Catalysts</a><a class="pill" href="/money#power">Power prices</a><a class="pill" href="/money#companies">Companies</a><a class="pill" href="/money#how">How this works</a></nav>
     <div class="money-grid">
       <div class="money-main">
-        ${reads.length ? `<section class="sec" id="reads"><div class="sec-h">Rook's money Reads <a class="src act" href="/reads">All Reads →</a></div>${readCard(reads[0], { compact: true })}${reads.length > 1 ? `<ul class="read-more">${reads.slice(1).map(r => `<li><time>${esc(fmtDate(r.d, { year: false }))}</time><a href="/reads/${esc(r.id)}">${esc(r.title)}</a></li>`).join('')}</ul>` : ''}</section>` : ''}
-
         <section class="sec" id="signals">
           <div class="sec-h">Industry signals</div>
           <p class="tr-blurb">${esc(T[0].blurb)}</p>
