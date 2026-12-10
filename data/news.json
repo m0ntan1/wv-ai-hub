@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T21:17:08Z",
+ "updated": "2026-12-10T09:49:13Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -28,6 +28,223 @@
  ],
  "items": [
   {
+   "id": "r-holds-final-open-house-before-filing-manilla-ridge-project",
+   "d": "2026-12-10T03:39:40Z",
+   "title": "Appalachian Power holds final open house before filing for Manilla Ridge Project",
+   "url": "https://www.wsaz.com/2026/12/10/appalachian-power-holds-final-open-house-before-filing-manilla-ridge-project/",
+   "source": "WSAZ",
+   "by": "Connor Durkin",
+   "summary": "Appalachian Power is seeking feedback on a proposed transmission project that would help bring electricity to Google’s planned data center campus in Buffalo, West Virginia.",
+   "projects": [
+    "google"
+   ],
+   "energy": true,
+   "via": "wsaz",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "house-in-putnam-county-on-manilla-ridge-transmission-project"
+  },
+  {
+   "id": "uspends-us-data-center-for-anthropic-due-to-financing-issues",
+   "d": "2026-12-10T01:49:00Z",
+   "title": "[Nscale suspends US data center for Anthropic due to financing issues]",
+   "url": "https://news.metal.com/newscontent/R2LAHMUIXQZEFIAU5SDLW7CQTIXRETL5C7NFIWY-nscale-suspends-us-data-center-for-anthropic-due-to-financing-issues",
+   "source": "Shanghai Metals Market",
+   "summary": "According to a Bloomberg report on December 9, Nscale, a London-based AI infrastructure enterprise, announced that it has begun a phased suspension of the US West Virginia Monarch computing ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "house-in-putnam-county-on-manilla-ridge-transmission-project",
+   "d": "2026-12-10T01:31:59Z",
+   "title": "Appalachian Power holds open house in Putnam County on Manilla Ridge Transmission Project",
+   "url": "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/",
+   "source": "WV MetroNews",
+   "by": "Jack Carlson",
+   "summary": "Appalachian Power met with residents on Wednesday night in Buffalo. The post Appalachian Power holds open house in Putnam County on Manilla Ridge Transmission Project appeared first on WV MetroNews .",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "house-in-putnam-county-on-manilla-ridge-transmission-project"
+  },
+  {
+   "id": "y-ai-articles-aker-shares-slide-nscale-pauses-090553077-html",
+   "d": "2026-12-10T01:05:00Z",
+   "title": "Aker shares slide after Nscale pauses $45bn Anthropic data centre project",
+   "url": "https://finance.yahoo.com/technology/ai/articles/aker-shares-slide-nscale-pauses-090553077.html",
+   "source": "Yahoo Finance",
+   "summary": "Aker ASA shares fell on Thursday after its portfolio company Nscale said it would temporarily pause construction at its flagship data centre project in West Virginia, as the UK-based AI infrastructure ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "-ai-campus-construction-and-cancels-1-65-billion-acquisition",
+   "d": "2026-12-10T00:40:00Z",
+   "title": "Nscale Halts AI Campus Construction and Cancels $1.65 Billion Acquisition",
+   "url": "https://forklog.com/en/nscale-halts-ai-campus-construction-and-cancels-1-65-billion-acquisition/",
+   "source": "ForkLog",
+   "summary": "British AI infrastructure operator Nscale has begun scaling back construction at the Monarch Compute Campus in West Virginia. The company has also withdrawn ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "2026-12-09-going-deeper-on-nscale-pause-announcement",
+   "d": "2026-12-10T00:30:09Z",
+   "title": "Going Deeper on Nscale Pause Announcement",
+   "url": "https://wvmetronews.com/2026/12/09/going-deeper-on-nscale-pause-announcement/",
+   "source": "WV MetroNews",
+   "by": "TJ Meadows",
+   "summary": "Listen to “Going Deeper on Nscale Pause Announcement” on Spreaker. When Jensen Huang’s troubles became public, it was easy to see that NVIDIA and its shareholders would take a hit. The stock nosedived, then rebounded when Huang returned as CEO after President Trump pushed the boa",
+   "projects": [
+    "monarch"
+   ],
+   "via": "metronews",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "2026-12-09-going-deeper-on-nscale-pause-announcement"
+  },
+  {
+   "id": "nscale-pauses-anthropic-data-center-financing",
+   "d": "2026-12-10T00:08:00Z",
+   "title": "Nscale Pauses $45B Anthropic Data Center as Financing Stalls",
+   "url": "https://www.altcoinbuzz.io/nscale-pauses-anthropic-data-center-financing",
+   "source": "Altcoin Buzz",
+   "summary": "Nscale has paused work at its West Virginia data center, the site behind a $45 billion Anthropic contract, because its financing is not yet closed.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "q1qwzncgzuanhvv2lruzj0ul9prmwzotjod3zrbfz3rfvwss00yvbvwlnumg",
+   "d": "2026-12-10T00:00:00Z",
+   "title": "Nscale to pause Mason County data center campus construction until financing secured",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOQkRYa25FTzBISjhUV1ZWRmt2bE0tcTJoN1NrbVlPUmtWNkhRVmlNbm1rREdXeE1xS0pLN2NGR0s1RnFLN0tOdENBaXpqRDk4LVBjN0Yyb05OYVU0cDV1b3hFdTdkallTSTBZSTc3TnVUY1E1NHRjeElzWXJ0N1dEYTNKQms3Qy14X3ZqUjc5WkV1VUxLSHpPY0ZqcGdrUno3a29CcUNhZXJoazhXb2JKdEQtVXZxc19KR0h1YVMzU3VtcjRCWURKUFRHOGRDN2J0YzVEVWVJN3dxNEhEX0xzN3JfdlBGMGozdWtBa21BcHQ1QWZNcGZUanhVV2lRUzJ0Ul9PRmwzOTJOd3ZRbFZ3RFVWSS00YVBvWlNuMg?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-gazette",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "ing-monarch-campus-construction-to-address-project-financing",
+   "d": "2026-12-09T23:40:04Z",
+   "title": "Nscale temporarily pausing Monarch campus construction to address project financing",
+   "url": "https://www.wowktv.com/news/west-virginia/mason-county-wv/nscale-temporarily-pausing-monarch-campus-construction-to-address-project-financing/",
+   "source": "WOWK 13",
+   "by": "Jessica Patterson",
+   "summary": "MASON COUNTY, W.Va. (WOWK) - Nscale has announced a \"temporary pause\" at the Monarch Compute Campus in Mason County. The company released a statement from an Nscale spokesperson on social media Wednesday evening, announcing that they have begun a \"managed ramp-down\" of work on th",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wowk",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "s-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates",
+   "d": "2026-12-09T23:16:00Z",
+   "title": "UK AI firm Nscale halts construction of $45bn Anthropic datacentre amid funding squeeze – business live",
+   "url": "https://www.theguardian.com/business/live/2026/dec/10/uk-house-price-falls-demand-falters-recovery-stock-markets-ftse-fed-nvidia-latest-news-updates",
+   "source": "The Guardian",
+   "summary": "Rolling coverage of the latest economic and financial news ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "2026-12-09-work-temporarily-pausing-stages-data-center-site",
+   "d": "2026-12-09T22:45:23Z",
+   "title": "Work temporarily pausing in stages at data center site",
+   "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+   "source": "WSAZ",
+   "summary": "The development is underway on State Route 62, north of Point Pleasant, West Virginia.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wsaz",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "icates-proposed-data-center-will-hurt-not-help-local-economy",
+   "d": "2026-12-09T22:20:37Z",
+   "title": "New Study Indicates Proposed Data Center Will Hurt, Not Help, Local Economy",
+   "url": "https://wvpublic.org/story/energy-environment/new-study-indicates-proposed-data-center-will-hurt-not-help-local-economy/",
+   "source": "WV Public Broadcasting",
+   "by": "Chris Schulz",
+   "summary": "The proposed Ridgeline Facility in Tucker County plans to pair an off-grid data center complex with an on-site methane and diesel power plant. A new study takes an anemic position on the project's benefits to surrounding communities. The post New Study Indicates Proposed Data Cen",
+   "projects": [
+    "ridgeline"
+   ],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "icates-proposed-data-center-will-hurt-not-help-local-economy"
+  },
+  {
+   "id": "anthropic-data-center-work-amid-financing-holdup-ar-aa2jffaq",
+   "d": "2026-12-09T22:20:00Z",
+   "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Amid Financing Holdup",
+   "url": "https://www.msn.com/en-us/news/other/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup/ar-AA2jfFAq",
+   "source": "The Wall Street Journal on MSN",
+   "summary": "The U.K. company paused work on a massive West Virginia project and earlier called off a planned software startup acquisition.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "inia-data-center-construction-for-anthropic-amid-cash-crunch",
+   "d": "2026-12-09T22:12:00Z",
+   "title": "Nscale halts key West Virginia data center construction for Anthropic amid cash crunch",
+   "url": "https://seekingalpha.com/news/4681051-nscale-halts-key-west-virginia-data-center-construction-for-anthropic-amid-cash-crunch",
+   "source": "Seeking Alpha",
+   "summary": "Nscale ramps down West Virginia data center work for Anthropic amid a cash crunch; work may resume after financing closes in Q1 2027.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "mpus-as-company-seeks-to-finalize-financing-for-data-centers",
+   "d": "2026-12-09T22:00:09Z",
+   "title": "Nscale temporarily pausing construction at sprawling Monarch Compute Campus as company seeks to finalize financing for data centers",
+   "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/",
+   "source": "WV MetroNews",
+   "by": "Jeff Jenkins",
+   "summary": "Company says current market conditions are causing financing to take more time. The post Nscale temporarily pausing construction at sprawling Monarch Compute Campus as company seeks to finalize financing for data centers appeared first on WV MetroNews .",
+   "projects": [
+    "monarch"
+   ],
+   "via": "metronews",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
    "id": "for-audit-of-justice-energy-over-unpaid-coal-worker-benefits",
    "d": "2026-12-09T21:07:33Z",
    "title": "UMWA asks court for audit of Justice Energy over unpaid coal worker benefits",
@@ -42,6 +259,20 @@
    "story": "for-audit-of-justice-energy-over-unpaid-coal-worker-benefits"
   },
   {
+   "id": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0",
+   "d": "2026-12-09T20:22:00Z",
+   "title": "Nscale Pauses Anthropic Data Center Project Amid Cash Crunch",
+   "url": "https://www.marketwatch.com/story/nscale-pauses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0",
+   "source": "MarketWatch",
+   "summary": "In August, Nscale inked a blockbuster $45 billion deal with Anthropic to rent capacity at the West Virginia data center. Anthropic reserves the right to walk away from the deal should the company fail ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
    "id": "rhvpvm9plwz2sm5vmzvyevdlndrfdwvsotztwc0wshhta1b1dwlvnxhqcmhv",
    "d": "2026-12-09T19:00:00Z",
    "title": "Mason United voices disappointment over Monarch data center air permit approval",
@@ -54,6 +285,34 @@
    "via": "gnews-wvnews",
    "seen": "2026-12-09T21:17:08Z",
    "story": "rhvpvm9plwz2sm5vmzvyevdlndrfdwvsotztwc0wshhta1b1dwlvnxhqcmhv"
+  },
+  {
+   "id": "halts-68b-data-centre-build-as-cash-runs-out-20261210-p61lg5",
+   "d": "2026-12-09T17:59:00Z",
+   "title": "Australian-run Nscale halts $68b data centre build after cash crunch",
+   "url": "https://www.afr.com/world/north-america/australian-run-nscale-halts-68b-data-centre-build-as-cash-runs-out-20261210-p61lg5",
+   "source": "Australian Financial Review",
+   "summary": "The Nvidia-backed start-up paused work on its major project in West Virginia that will support Anthropic, deepening fears about the AI infrastructure boom.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "halts-68b-data-centre-build-as-cash-runs-out-20261210-p61lg5"
+  },
+  {
+   "id": "at-west-virginia-ai-campus-over-financing-delays-ar-aa2jefmb",
+   "d": "2026-12-09T17:23:11Z",
+   "title": "Nscale to temporarily pause work at West Virginia AI campus over financing delays",
+   "url": "https://www.msn.com/en-us/money/technology/nscale-to-temporarily-pause-work-at-west-virginia-ai-campus-over-financing-delays/ar-AA2jeFmb",
+   "source": "Reuters on MSN",
+   "summary": "Dec 9 (Reuters) - Nvidia-backed Nscale said on Wednesday it was beginning to \"ramp down\" construction work at its Monarch Compute Campus in West Virginia, with work expected to pause temporarily as ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
   },
   {
    "id": "ke-final-pitches-to-psc-regarding-proposed-transmission-line",
@@ -99,6 +358,60 @@
    "via": "wboy",
    "seen": "2026-12-09T21:17:08Z",
    "story": "-result-in-no-jobs-plummeting-home-values-according-to-study"
+  },
+  {
+   "id": "e-pauses-anthropic-data-center-buildout-amid-funding-squeeze",
+   "d": "2026-12-09T16:00:00Z",
+   "title": "Nscale Pauses Anthropic Data Center Buildout amid Funding Squeeze",
+   "url": "https://www.tipranks.com/news/nscale-pauses-anthropic-data-center-buildout-amid-funding-squeeze",
+   "source": "TipRanks",
+   "summary": "Nvidia ($NVDA)-backed Nscale is scaling back construction work at its Monarch Compute Campus in West Virginia, a major data center project set to supply computing ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "es-west-virginia-campus-construction-over-financing-3b613ddc",
+   "d": "2026-12-09T16:00:00Z",
+   "title": "Nscale pauses West Virginia campus construction over financing",
+   "url": "https://ijr.com/discover/nscale-pauses-west-virginia-campus-construction-over-financing-3b613ddc",
+   "source": "Independent Journal Review",
+   "summary": "Nscale is gradually pausing construction at its Monarch data center campus in West Virginia while it seeks financing, with work expected to resume after financing closes—currently forecast for the ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "cale-temporarily-pause-construction-anthropic-030017825-html",
+   "d": "2026-12-09T15:31:00Z",
+   "title": "Nscale to temporarily pause construction of Anthropic data centre",
+   "url": "https://finance.yahoo.com/technology/ai/articles/nscale-temporarily-pause-construction-anthropic-030017825.html",
+   "source": "Yahoo Finance",
+   "summary": "Nscale said on Thursday it would temporarily pause construction of its flagship data centre in West Virginia, which is set to supply computing capacity to Anthropic, as the UK-based AI infrastructure ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
+  },
+  {
+   "id": "nter-plan-helped-son-decide-to-move-6-hours-away-ar-aa2jefde",
+   "d": "2026-12-09T13:50:00Z",
+   "title": "West Virginia resident says data center plan helped son decide to move 6 hours away",
+   "url": "https://www.msn.com/en-us/news/other/west-virginia-resident-says-data-center-plan-helped-son-decide-to-move-6-hours-away/ar-AA2jefdE",
+   "source": "The Cool Down on MSN",
+   "summary": "\"The problem is people are not leveling with you.\" ...",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "nter-plan-helped-son-decide-to-move-6-hours-away-ar-aa2jefde"
   },
   {
    "id": "tnvmwmryohrttzhxrffgnnyywf9izeppatq4c3bhum1kzellem0tuwfweuzv",
@@ -194,6 +507,20 @@
    "via": "wvwatch",
    "seen": "2026-12-09T05:54:12Z",
    "story": "-result-in-no-jobs-plummeting-home-values-according-to-study"
+  },
+  {
+   "id": "nscale-pauses-anthropic-west-virginia-data-center",
+   "d": "2026-12-08T20:04:00Z",
+   "title": "Nscale pauses West Virginia data center for Anthropic while it seeks financing",
+   "url": "https://cryptobriefing.com/nscale-pauses-anthropic-west-virginia-data-center/",
+   "source": "Crypto Briefing",
+   "summary": "Nscale has paused construction on its Monarch Compute Campus for Anthropic in West Virginia while it seeks financing expected in Q1 2027.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-10T09:49:13Z",
+   "story": "uses-anthropic-data-center-project-amid-cash-crunch-b8bd88e0"
   },
   {
    "id": "jeklhzmhkcllcoguwbhbezgu4bgrxzktjt1zot1n0u3nhrld3sewzvunkmnm",
