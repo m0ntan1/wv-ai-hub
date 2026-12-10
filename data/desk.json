@@ -1,5 +1,17 @@
 [
  {
+  "d": "2026-12-09",
+  "t": "Nscale says it is beginning \"a managed ramp-down of work\" at Monarch, pausing construction in stages while it seeks project financing. It expects to close the financing in the first quarter of 2027 and says work will then \"resume and accelerate.\" MetroNews reports hundreds of people work at the site.",
+  "project": "monarch",
+  "src": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
+ },
+ {
+  "d": "2026-12-09",
+  "t": "Nscale has called off its $1.65 billion deal to buy Anyscale, a software company, and the two plan a joint service instead, Quartz reports, citing Bloomberg.",
+  "project": "monarch",
+  "src": "https://qz.com/nscale-anyscale-acquisition-dropped-cash-crunch-120926"
+ },
+ {
   "d": "2026-12-05",
   "t": "Pennsylvania's Public Utility Commission adds two virtual public input hearings on the MARL line for Dec 16, at 1 p.m. and 6 p.m., the Dominion Post reports. A Pennsylvania state representative asked for them, citing residents' complaints about notice at earlier hearings.",
   "project": "marl",

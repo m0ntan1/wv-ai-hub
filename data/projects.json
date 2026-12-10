@@ -34,12 +34,14 @@
    },
    {
     "k": "Money",
-    "v": "Building 1: $10B to $10.5B for the data center and power, about $1B of it spent by Sep 30, 2026, plus $21B to $22B for GPUs and other compute. No binding commitments yet for any of the financing the Anthropic agreements need (Nscale S-1/A, Nov 12)."
+    "v": "Building 1: $10B to $10.5B for the data center and power, about $1B of it spent by Sep 30, 2026, plus $21B to $22B for GPUs and other compute. No binding commitments yet for any of the financing the Anthropic agreements need (Nscale S-1/A, Nov 12). On Dec 9, 2026 Nscale began pausing construction in stages while it seeks that financing, which it expects to close in the first quarter of 2027 (company statement).",
+    "reviewBy": "2027-04-01",
+    "reviewWhy": "Nscale expected to close Monarch's financing in the first quarter of 2027; check whether it did and whether construction resumed."
    }
   ],
   "latest": {
-   "d": "Nov 13, 2026",
-   "t": "DEP's written comment period on the air permit closed Nov 13, with no date set for a final decision. Nscale's Nov 12 amended S-1 discloses that Anthropic exercised a right on Sep 29 to negotiate for Building 2, with 60 days to reach a deal."
+   "d": "Dec 9, 2026",
+   "t": "Nscale said Dec 9 it is beginning \"a managed ramp-down of work\" at Monarch, with construction pausing in stages while it works on project financing. It expects to close that financing in the first quarter of 2027 and says construction will then \"resume and accelerate.\" A holiday shutdown was already planned, and Nscale says critical crews stay on for safety and compliance. Separately, WV News and the Herald-Dispatch reported Dec 8 that DEP issued the air permit on Dec 4."
   },
   "history": [
    {
@@ -51,6 +53,11 @@
     "d": "2026-05-05",
     "status": "construction",
     "t": "Site work under way: DEP dust warning"
+   },
+   {
+    "d": "2026-12-09",
+    "status": "construction",
+    "t": "Nscale begins a staged pause in work while it seeks financing"
    }
   ],
   "timeline": [
@@ -158,6 +165,12 @@
     "src": "https://westvirginiawatch.com/2026/11/27/mason-county-data-center-named-one-of-biggest-potential-polluters-in-the-us/"
    },
    {
+    "d": "2026-12-09",
+    "t": "Nscale announces a staged pause in construction while it seeks project financing. Its statement says \"full financing for Monarch is not yet secured\" and that market conditions are slowing it, that there will be no immediate sitewide stop, and that \"critical crews remain active.\" MetroNews reports hundreds of people work at the site and that a holiday shutdown was already set for Dec 23 to Jan 3.",
+    "kind": "company",
+    "src": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
+   },
+   {
     "t": "DEP final decision on air permit R14-0042.",
     "kind": "permit",
     "next": true
@@ -168,6 +181,14 @@
     "next": true,
     "src": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm",
     "verify": "The end date is our count of 60 days from Sep 29. The S-1/A does not say whether these are calendar days, and the window can be extended by mutual agreement. As of Dec 2, the site's SEC check shows no Nscale filing after Nov 12, and we found no announcement, so no outcome is reported."
+   },
+   {
+    "t": "Financing and restart: Nscale expects to close Monarch's project financing in the first quarter of 2027 and says construction will \"resume and accelerate\" after that.",
+    "kind": "money",
+    "next": true,
+    "src": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
+    "reviewBy": "2027-04-01",
+    "reviewWhy": "The first quarter of 2027 has ended; check whether the financing closed and work resumed."
    }
   ],
   "sources": [
@@ -214,6 +235,22 @@
    {
     "label": "DEP: NSR permit applications (R14-0042 still listed, Dec 5, 2026)",
     "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
+   },
+   {
+    "label": "MetroNews (Jeff Jenkins), Dec 9, 2026: construction pause",
+    "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
+   },
+   {
+    "label": "WSAZ, Dec 9, 2026: Nscale's statement on the pause",
+    "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+   },
+   {
+    "label": "WCHS, Dec 9, 2026: construction pause",
+    "url": "https://wchstv.com/news/local/development-of-mason-county-data-center-project-paused-to-address-project-financing"
+   },
+   {
+    "label": "The Herald-Dispatch (Mike Tony), Dec 8, 2026: DEP issues the air permit",
+    "url": "https://www.herald-dispatch.com/news/dep-issues-key-permit-for-mason-county-gas-fired-plant-to-support-data-center-campus/article_bc99075e-885d-4461-878d-445295001691.html"
    }
   ],
   "checked": "2026-11-30",
