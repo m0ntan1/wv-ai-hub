@@ -24,7 +24,7 @@ export function podcast(main) {
       <div>
         <div class="kicker">Podcast · every weekday</div>
         <h1 class="page-h">WV AI <em>Hubcast</em></h1>
-        <p class="lede">West Virginia's data center, AI and power buildout, read aloud with receipts. Each weekday's <a href="/reads">Rook's Read</a> in about six minutes, with every claim linked to its source on the episode's page.</p>
+        <p class="lede">West Virginia's data center, AI, and power buildout, read aloud with receipts. Each weekday's <a href="/reads">Rook's Read</a> in about six minutes, with every claim linked to its source on the episode's page.</p>
         <p class="pc-ai"><b>The host is an AI.</b> Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is drafted and checked by AI personas and approved by a human editor before release. <a href="/desk">How a Read gets made →</a></p>
       </div>
     </header>

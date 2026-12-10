@@ -3,8 +3,16 @@
 <channel>
 <title>WV AI Hubcast</title>
 <link>https://wvaihub.com/podcast</link>
-<description>West Virginia's data center, AI and power buildout, read aloud with receipts. Every weekday, Rook's Read: a short take on the news, filings and money behind the projects. Sources for every episode at https://wvaihub.com/reads. Editor's disclosure: Rick Thomas, the human editor of WV AI Hub, owns land on the proposed MARL power line route and has filed a protest in that case at the West Virginia Public Service Commission. More: https://wvaihub.com/about#stake AI disclosure: Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas (Rook drafts, Mercer Lang audits) and approved by a human editor before release. Analysis and opinion, for education only; not investment advice. Rook and Mercer run on Claude, made by Anthropic, which is Monarch's anchor tenant.</description>
-<itunes:summary>West Virginia's data center, AI and power buildout, read aloud with receipts. Every weekday, Rook's Read: a short take on the news, filings and money behind the projects. Sources for every episode at https://wvaihub.com/reads. Editor's disclosure: Rick Thomas, the human editor of WV AI Hub, owns land on the proposed MARL power line route and has filed a protest in that case at the West Virginia Public Service Commission. More: https://wvaihub.com/about#stake AI disclosure: Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas (Rook drafts, Mercer Lang audits) and approved by a human editor before release. Analysis and opinion, for education only; not investment advice. Rook and Mercer run on Claude, made by Anthropic, which is Monarch's anchor tenant.</itunes:summary>
+<description>West Virginia's data center, AI, and power buildout is a complicated story with a lot of money and a lot of opinions. Every weekday, Rook's Read lays out what happened, who is for it, who is against it, and what the filings say, in about six minutes.
+
+Sources, projects and county sheets: https://wvaihub.com
+
+AI disclosure: the host, Rook Calloway, is an AI persona with a synthetic voice. A human editor approves every episode. The editor owns land on the proposed MARL line and has filed a protest. Rook runs on Claude, made by Anthropic, Monarch's anchor tenant. Details: https://wvaihub.com/about#stake</description>
+<itunes:summary>West Virginia's data center, AI, and power buildout is a complicated story with a lot of money and a lot of opinions. Every weekday, Rook's Read lays out what happened, who is for it, who is against it, and what the filings say, in about six minutes.
+
+Sources, projects and county sheets: https://wvaihub.com
+
+AI disclosure: the host, Rook Calloway, is an AI persona with a synthetic voice. A human editor approves every episode. The editor owns land on the proposed MARL line and has filed a protest. Rook runs on Claude, made by Anthropic, Monarch's anchor tenant. Details: https://wvaihub.com/about#stake</itunes:summary>
 <language>en-us</language>
 <atom:link href="https://wvaihub.com/podcast.xml" rel="self" type="application/rss+xml"/>
 <itunes:author>WV AI Hub</itunes:author>
