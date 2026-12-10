@@ -16,6 +16,7 @@ import { rook } from './views/reads.js';
 import { desk } from './views/desk.js';
 import { about } from './views/about.js';
 import { podcast } from './views/podcast.js';
+import { series } from './views/series.js';
 import { session, SESSION_YEAR } from './views/session.js';
 
 // Five main sections, the rest under "More". Keys are page paths (see PATHS below).
@@ -24,7 +25,7 @@ const MORE = [['session', 'Legislature 2027'], ['map', 'Map'], ['money', 'The mo
 // Real page paths (PR 3). The first segment maps to the view that draws it;
 // tools/build_pages.py writes a static HTML file for each so search engines see real pages.
 const PATHS = { projects: 'projects', counties: 'counties', cases: 'docket', calendar: 'calendar', people: 'people', map: 'map',
-  hubs: 'hubs', receipts: 'receipts', contact: 'contact', news: 'news', money: 'money', companies: 'company', reads: 'rook', desk: 'desk', about: 'about', session: 'session', podcast: 'podcast' };
+  hubs: 'hubs', receipts: 'receipts', contact: 'contact', news: 'news', money: 'money', companies: 'company', reads: 'rook', desk: 'desk', about: 'about', session: 'session', podcast: 'podcast', series: 'series' };
 const DETAIL = { projects: 'project', counties: 'county' };  // /projects/monarch draws one project
 // Old addresses: the single-page anchors (#watch) and the hash routes (#/project/monarch) forward to the real paths.
 const LEGACY = { projects: '/projects', docket: '/cases', calendar: '/calendar', people: '/people', hero: '/', watch: '/map' };
@@ -95,6 +96,7 @@ function render() {
     case 'desk': title = desk(main, b); break;
     case 'about': title = about(main); break;
     case 'podcast': title = podcast(main); break;
+    case 'series': title = series(main, b); break;
     case 'session': title = session(main, b, r.q); break;
   }
   if (!title) title = notFound(main);
@@ -102,7 +104,7 @@ function render() {
   if (firstRender && PRERENDERED) firstRender = false;
   else document.title = title === 'West Virginia AI Hub' ? 'West Virginia AI Hub: data centers and hearings, mapped' : `${title} · WV AI Hub`;
   firstRender = false;
-  const cur = seg === 'companies' ? 'money' : seg === 'reads' || seg === 'desk' ? 'news' : seg;
+  const cur = seg === 'companies' ? 'money' : seg === 'reads' || seg === 'desk' ? 'news' : seg === 'series' ? 'podcast' : seg;
   $$('[data-nav]').forEach(x => x.toggleAttribute('aria-current', false));
   $$(`[data-nav="${cur}"]`).forEach(x => x.setAttribute('aria-current', 'page'));
   $$('details.more').forEach(d => { d.open = false; d.classList.toggle('on', MORE.some(([k]) => k === cur)); });

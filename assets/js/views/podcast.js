@@ -3,6 +3,7 @@
 // live in data/meta.json under podcast.links; a button shows only once its link is filled in.
 import { D } from '../data.js';
 import { esc, safeUrl, DAYS, fmtDate, toDate } from '../lib.js';
+import { epTitle } from './series.js';
 
 const FEED = 'https://wvaihub.com/podcast.xml';
 const DIRS = [['apple', 'Apple Podcasts'], ['spotify', 'Spotify'], ['youtube', 'YouTube'], ['amazon', 'Amazon Music'],
@@ -15,7 +16,10 @@ const dirBtn = (k, label, url) => BADGES[k]
 
 export function podcast(main) {
   const P = D.meta.podcast || {}, links = P.links || {};
-  const eps = (D.reads || []).filter(r => r.audio && r.d >= (P.first_episode || ''));
+  // Episodes in the feed: weekday Reads plus series episodes (The Road So Far), newest first; on one day the series episode leads.
+  const eps = [...(D.reads || []).filter(r => r.audio && r.d >= (P.first_episode || '')).map(r => ({ d: r.d, title: r.title, audio: r.audio, href: '/reads/' + r.id })),
+    ...(D.series.episodes || []).filter(e => e.audio).map(e => ({ d: e.d, title: epTitle(e), audio: e.audio, href: '/series/' + e.id, ser: 1 }))]
+    .sort((x, y) => x.d < y.d ? 1 : x.d > y.d ? -1 : (y.ser || 0) - (x.ser || 0));
   const dirs = DIRS.filter(([k]) => links[k]);
   const T = P.trailer;
   main.innerHTML = `<div class="wrap">
@@ -34,11 +38,11 @@ export function podcast(main) {
         <div class="sec-h">Episodes</div>
         ${eps.length ? eps.map(r => { const t = toDate(r.d); return `<article class="pc-ep">
           <time datetime="${esc(r.d)}">${DAYS[t.getDay()]}, ${esc(fmtDate(r.d))}</time>
-          <h3><a href="/reads/${esc(r.id)}">${esc(r.title)}</a></h3>
+          <h3><a href="${esc(r.href)}">${esc(r.title)}</a></h3>
           <audio class="rr-audio" controls preload="none" src="${esc(safeUrl(r.audio))}"><a href="${esc(safeUrl(r.audio))}">Listen (MP3)</a></audio>
-          <p class="pc-links"><a href="/reads/${esc(r.id)}">Text and sources</a></p>
+          <p class="pc-links"><a href="${esc(r.href)}">Text and sources</a></p>
         </article>`; }).join('') : '<p class="dim">No episodes yet.</p>'}
-        <p class="dim pc-older">Reads from before ${esc(fmtDate(P.first_episode || ''))} have audio on their own pages. <a href="/reads">All Reads →</a></p>
+        <p class="dim pc-older">Reads from before ${esc(fmtDate(P.first_episode || ''))} have audio on their own pages. <a href="/reads">All Reads →</a> · <a href="/series">The Road So Far →</a></p>
       </section>
       <aside>
         <div class="side-box">

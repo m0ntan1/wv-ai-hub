@@ -1,0 +1,115 @@
+{
+ "id": "rsf-01",
+ "script": "audio/rsf/rsf-01.script.md",
+ "model": "eleven_v4",
+ "voices": {
+  "rook": "u1vKrnJxYEQ6x1XJDwJt"
+ },
+ "characters": 11165,
+ "duration_s": 782.7,
+ "sections": [
+  {
+   "section": "intro",
+   "voice": "rook",
+   "chars": 295,
+   "takes": 1,
+   "match": 0.981,
+   "missed_quotes": []
+  },
+  {
+   "section": "before",
+   "voice": "rook",
+   "chars": 242,
+   "takes": 1,
+   "match": 1.0,
+   "missed_quotes": []
+  },
+  {
+   "section": "ask",
+   "voice": "rook",
+   "chars": 1089,
+   "takes": 1,
+   "match": 0.994,
+   "missed_quotes": []
+  },
+  {
+   "section": "card",
+   "voice": "rook",
+   "chars": 3178,
+   "takes": 1,
+   "match": 0.958,
+   "missed_quotes": []
+  },
+  {
+   "section": "passed",
+   "voice": "rook",
+   "chars": 1314,
+   "takes": 1,
+   "match": 0.941,
+   "missed_quotes": []
+  },
+  {
+   "section": "senate",
+   "voice": "rook",
+   "chars": 1277,
+   "takes": 1,
+   "match": 0.94,
+   "missed_quotes": []
+  },
+  {
+   "section": "fair",
+   "voice": "rook",
+   "chars": 1281,
+   "takes": 1,
+   "match": 0.991,
+   "missed_quotes": []
+  },
+  {
+   "section": "coal",
+   "voice": "rook",
+   "chars": 863,
+   "takes": 1,
+   "match": 0.904,
+   "missed_quotes": []
+  },
+  {
+   "section": "stand",
+   "voice": "rook",
+   "chars": 237,
+   "takes": 1,
+   "match": 0.955,
+   "missed_quotes": []
+  },
+  {
+   "section": "confirm",
+   "voice": "rook",
+   "chars": 564,
+   "takes": 1,
+   "match": 0.942,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "voice": "rook",
+   "chars": 825,
+   "takes": 1,
+   "match": 0.951,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 9.17,
+  "intro_bass": 20.17,
+  "song_offset": 0.05,
+  "outro_music_in": 714.56,
+  "outro_bass": 777.48,
+  "outro_loops": 7,
+  "length": 782.68,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "credits_used": 5147,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}

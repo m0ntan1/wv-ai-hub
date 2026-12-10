@@ -679,6 +679,8 @@ a.tag:hover { color: var(--fg); }
 .rr-body p { font-size: 16.5px; line-height: 1.65; margin: 0 0 12px; }
 .rook-read.compact .rr-body p { font-size: 15.5px; }
 .rr-ref { color: var(--link); text-decoration: none; font-family: var(--mono); font-size: 10.5px; padding: 0 1px; }
+.sr-h { font-family: var(--serif); font-weight: 400; font-size: 23px; margin: 22px 0 8px; }
+.sr-list { padding-left: 20px; margin: 0 0 12px; display: grid; gap: 8px; font-size: 16px; line-height: 1.6; max-width: 760px; }
 .rr-src { font-size: 13px; padding-left: 22px; display: grid; gap: 3px; margin: 4px 0 10px; color: var(--fg-2); }
 .rr-src a { color: var(--link); overflow-wrap: anywhere; }
 .rr-disc { font-size: 12px; color: var(--fg-3); border-top: 1px dashed var(--rule); padding-top: 8px; margin-top: 6px; }

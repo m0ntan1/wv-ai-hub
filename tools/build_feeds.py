@@ -109,13 +109,13 @@ CO_NAMES = {c['id']: c['name'] for c in (load('companies').get('companies', []) 
 cslug = lambda s: re.sub(r'^-|-$', '', re.sub(r'[^a-z0-9]+', '-', s.lower()))
 
 
-def show_notes(r):
+def show_notes(r, page=None, lead=None, ai_note=None):
     """Show notes for one Read, as (plain text, HTML). Layout (editor's call, 2026-12-09):
     place and TITLE, a brief description, the page with the full text and sources, then links to the projects,
     county sheets and companies in the episode, the sources credited, a short guide to what you can do and track on the site, then the
     editor's MARL disclosure (every episode; it is not spoken in the audio) and the AI disclosure last."""
-    page = f"{SITE}/reads/{r['id']}"
-    lead = f"{place_of(r)}: {r['title'].upper()}"
+    page = page or f"{SITE}/reads/{r['id']}"
+    lead = lead or f"{place_of(r)}: {r['title'].upper()}"
     groups = [
         ('Projects in this episode', [(PROJ[x].get('name') or x, f'{SITE}/projects/{x}') for x in r.get('projects', []) if x in PROJ]),
         ('County sheets (one printable page each)', [(f'{c} County', f'{SITE}/counties/{cslug(c)}') for c in r.get('counties', [])]),
@@ -135,11 +135,11 @@ def show_notes(r):
     groups = [(h, items) for h, items in groups if items]
     text = [f'{lead}. {brief(r)}', f'Full text and sources: {page}']
     text += [h + ':\n' + '\n'.join(f'- {n}: {u}' for n, u in items) for h, items in groups]
-    text += [STAKE_NOTE, AI_NOTE]
+    text += [STAKE_NOTE, ai_note or AI_NOTE]
     esc = lambda x: x.replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
     html = [f'<p><strong>{esc(lead)}.</strong> {esc(brief(r))}</p>', f'<p><a href="{page}">Full text and sources</a></p>']
     html += [f'<p>{esc(h)}:</p><ul>' + ''.join(f'<li><a href="{esc(u)}">{esc(n)}</a></li>' for n, u in items) + '</ul>' for h, items in groups]
-    html += [f'<p>{esc(STAKE_NOTE)}</p>', f'<p>{esc(AI_NOTE)}</p>']
+    html += [f'<p>{esc(STAKE_NOTE)}</p>', f'<p>{esc(ai_note or AI_NOTE)}</p>']
     return '\n\n'.join(text), '\n'.join(html)
 
 
@@ -170,6 +170,28 @@ for r in reads:
                      'transcript': transcript(r['audio'], f"Rook's Read: {r['title']}", f"{SITE}/reads/{r['id']}"),
                      'desc': notes, 'html': notes_html,
                      'url': f"{SITE}/{r['audio']}", 'bytes': mp3.stat().st_size, 'duration': round(dur) if dur else None})
+# Series episodes (data/series.json): The Road So Far. Longer pieces, in the same show. An episode enters the feed when the
+# editor has approved it ("approved") and its MP3 is in the repo. Its release time is "d" at "hour" (Eastern, default noon),
+# so it sorts after that morning's Read; never set a time that is still in the future when the PR merges.
+SER = load('series') if (DATA / 'series.json').exists() else {}
+SER_NAME = (SER.get('series') or {}).get('title', 'The Road So Far')
+SER_AI_NOTE = ('AI disclosure: Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each episode is researched, written and '
+               'checked by AI personas and approved by a human editor before release. Analysis and opinion, for education only; '
+               "not investment advice. Rook and the research team run on Claude, made by Anthropic, which is Monarch's anchor tenant.")
+for e in SER.get('episodes', []):
+    mp3 = ROOT / (e.get('audio') or '')
+    if not e.get('approved') or not e.get('audio') or not mp3.is_file(): continue
+    full = f"{SER_NAME} No. {e['n']:02d}: {e['title']}"
+    page = f"{SITE}/series/{e['id']}"
+    rec = ROOT / e['audio'].replace('.mp3', '.voice.json')
+    dur = json.loads(rec.read_text()).get('duration_s') if rec.is_file() else None
+    notes, notes_html = show_notes(e, page=page, lead=f"{SER_NAME} No. {e['n']:02d}: {e['title'].upper()}", ai_note=SER_AI_NOTE)
+    episodes.append({'title': full, 'link': page, 'guid': e['id'], 'date': pod_date(e['d'], e.get('hour', 12)),
+                     'transcript': transcript(e['audio'], full, page), 'desc': notes, 'html': notes_html,
+                     'url': f"{SITE}/{e['audio']}", 'bytes': mp3.stat().st_size, 'duration': round(dur) if dur else None})
+# Newest first, whatever kind of episode it is.
+from email.utils import parsedate_to_datetime
+episodes.sort(key=lambda x: parsedate_to_datetime(x['date']), reverse=True)
 # The show trailer (Apple shows it on the show page). Set in data/meta.json podcast.trailer; listed after the episodes.
 TR = POD.get('trailer')
 if TR and (ROOT / TR['audio']).is_file():
