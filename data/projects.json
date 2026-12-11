@@ -30,7 +30,7 @@
    },
    {
     "k": "Permits",
-    "v": "Air permit R14-0042: the written comment period closed at 5 p.m. Nov 13, 2026 (DEP notice). DEP's permit applications page still listed R14-0042 as an application, with no final permit, as of Dec 5, 2026. DEP violations for sediment and dust May through Aug. About 6 homes flooded May 23–24."
+    "v": "Air permit R14-0042: DEP issued the final permit on Dec 4, 2026, after a written comment period that closed Nov 13. The signed permit, DEP's final determination and its response to comments are posted in DEP's file for the facility (053-00136). Separately, Monarch applied for construction-stormwater coverage (WVR312808) for a 30-inch gas pipeline and fiber line in Putnam County; DEP's virtual hearing is Dec 22 and written comments are due Jan 4, 2027. DEP violations for sediment and dust May through Aug. About 6 homes flooded May 23–24."
    },
    {
     "k": "Money",
@@ -41,7 +41,7 @@
   ],
   "latest": {
    "d": "Dec 9, 2026",
-   "t": "Nscale said Dec 9 it is beginning \"a managed ramp-down of work\" at Monarch, with construction pausing in stages while it works on project financing. It expects to close that financing in the first quarter of 2027 and says construction will then \"resume and accelerate.\" A holiday shutdown was already planned, and Nscale says critical crews stay on for safety and compliance. Separately, WV News and the Herald-Dispatch reported Dec 8 that DEP issued the air permit on Dec 4."
+   "t": "Nscale said Dec 9 it is beginning \"a managed ramp-down of work\" at Monarch, with construction pausing in stages while it works on project financing. It expects to close that financing in the first quarter of 2027 and says construction will then \"resume and accelerate.\" A holiday shutdown was already planned, and Nscale says critical crews stay on for safety and compliance. Separately, DEP issued Monarch's air permit (R14-0042) on Dec 4."
   },
   "history": [
    {
@@ -233,8 +233,8 @@
     "url": "https://wvcag.org/?p=16377"
    },
    {
-    "label": "DEP: NSR permit applications (R14-0042 still listed, Dec 5, 2026)",
-    "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
+    "label": "DEP DAQ: signed air permit R14-0042, issued Dec 4, 2026",
+    "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/053-00136_PERM_14-0042_Signed.pdf"
    },
    {
     "label": "MetroNews (Jeff Jenkins), Dec 9, 2026: construction pause",
@@ -251,6 +251,14 @@
    {
     "label": "The Herald-Dispatch (Mike Tony), Dec 8, 2026: DEP issues the air permit",
     "url": "https://www.herald-dispatch.com/news/dep-issues-key-permit-for-mason-county-gas-fired-plant-to-support-data-center-campus/article_bc99075e-885d-4461-878d-445295001691.html"
+   },
+   {
+    "label": "DEP DAQ: final determination, R14-0042",
+    "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/053-00136_Final_Determination_R14-0042.pdf"
+   },
+   {
+    "label": "DEP public notice LMD-182-2026 (Nov 19, 2026): pipeline stormwater WVR312808, DEP notice archive",
+    "url": "https://apps.dep.wv.gov/listserv/"
    }
   ],
   "checked": "2026-12-11",
@@ -429,7 +437,7 @@
    },
    {
     "k": "Impacts",
-    "v": "34+ acres of wetlands and 45,000+ ft of streams affected. Projected 249 t/yr NOx."
+    "v": "34+ acres of wetlands and 45,000+ ft of streams affected. Projected 249.06 t/yr NOx, against a proposed limit of \"less than 250\" tons a year. That keeps it a synthetic minor source under DEP's new-source rules (no federal PSD review), though it is still a Title V major source."
    },
    {
     "k": "People",
@@ -531,9 +539,13 @@
    {
     "label": "WVPB, Sep 3, 2026",
     "url": "https://wvpublic.org/story/energy-environment/google-to-source-solar-power-for-planned-putnam-data-center/"
+   },
+   {
+    "label": "DEP DAQ: Cumulus Group LLC air permit application R13-3782 (079-00208)",
+    "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/079-00208/Draft/079-00208APP.pdf"
    }
   ],
-  "checked": "2026-12-07",
+  "checked": "2026-12-11",
   "scale": {
    "n": 288,
    "unit": "diesel emergency generators",
@@ -544,7 +556,7 @@
     "color": "grid"
    },
    "caption": "Diesel emergency generators (2,750 kW each) in the DEP air application, plus 128 cooling towers.",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
+   "src": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/079-00208/Draft/079-00208APP.pdf"
   },
   "redactions": [
    {
@@ -1271,7 +1283,7 @@
    },
    {
     "k": "Legal",
-    "v": "Barks v. Silicon Foundation (Ohio Co. Circuit Court, Judge David Sims, filed Jul 2026): 12 residents challenge HB 2014's constitutionality and the site's zoning. The AG intervened to defend HB 2014. Silicon Foundation moved to dismiss (Sep 2026); no ruling reported."
+    "v": "Barks v. Silicon Foundation (Ohio Co. Circuit Court, case CC-35-2026-C-125, Judge David Sims, e-filed Jul 22, 2026): 12 residents challenge HB 2014's constitutionality and the site's zoning. The AG intervened to defend HB 2014. Silicon Foundation moved to dismiss (Sep 2026); no ruling reported."
    },
    {
     "k": "People",
@@ -1399,9 +1411,13 @@
    {
     "label": "WTOV9: property records (Deed Book 1108, p. 107)",
     "url": "https://wtov9.com/news/local/warwood-town-hall-set-as-proposed-data-center-site-draws-scrutiny-warwood-data-center-silicon-foundry-energy-town-hall-ohio-county-property-records-laura-wakim-chapman-house-bill-2014"
+   },
+   {
+    "label": "Barks complaint, Ohio County Circuit Court CC-35-2026-C-125 (clerk's e-file stamp, Jul 22, 2026; DocumentCloud copy)",
+    "url": "https://s3.documentcloud.org/documents/28833121/ohio-county-law-suit.pdf"
    }
   ],
-  "checked": "2026-12-02"
+  "checked": "2026-12-11"
  },
  {
   "id": "monroe",
