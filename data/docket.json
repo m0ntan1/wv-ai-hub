@@ -4,7 +4,7 @@
   "body": "courts",
   "title": "Barks v. Silicon Foundation",
   "where": "Ohio Co. Circuit Court",
-  "case": "",
+  "case": "CC-35-2026-C-125",
   "status": "Pending",
   "stage": "open",
   "stamp": "Pending",
@@ -31,9 +31,13 @@
    {
     "label": "Intelligencer, Aug 20, 2026 (AG intervenes)",
     "url": "https://www.theintelligencer.net/news/top-headlines/2026/08/attorney-general-intervenes-in-suit-against-warwood-data-center-project/"
+   },
+   {
+    "label": "Barks complaint (clerk's e-file stamp CC-35-2026-C-125, Jul 22, 2026; DocumentCloud copy)",
+    "url": "https://s3.documentcloud.org/documents/28833121/ohio-county-law-suit.pdf"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-11",
   "verify": "Only The Intelligencer has reported the motion to dismiss and the briefing schedule."
  },
  {
@@ -634,18 +638,15 @@
   "title": "Monarch Cloud Campus LLC: 2.16 GW, 864 gas engines",
   "where": "Air permit R14-0042",
   "case": "Air permit R14-0042",
-  "status": "Awaiting final determination",
-  "stage": "open",
-  "stamp": "Comment period closed",
-  "tone": "signal",
-  "summary": "DEP's preliminary finding is that the plant meets requirements, and it is classed as a \"major stationary source.\" The Oct 20 workshop was at Point Pleasant HS and the virtual hearing was Oct 29. Written comments were due before 5 p.m. Nov 13, 2026, and DEP's notice says only comments received by then, or given orally at the meetings, are considered before final action. DEP's notice lists no date for the final determination. Engineers: Joe Kessler and Edward Andrews.",
+  "status": "Issued Dec 4, 2026",
+  "stage": "closed",
+  "stamp": "Issued Dec 4",
+  "tone": "dim",
+  "summary": "DEP's preliminary finding is that the plant meets requirements, and it is classed as a \"major stationary source.\" The Oct 20 workshop was at Point Pleasant HS and the virtual hearing was Oct 29. Written comments were due before 5 p.m. Nov 13, 2026, and DEP's notice says only comments received by then, or given orally at the meetings, are considered before final action. DEP issued the final permit on Dec 4, 2026, and posted its final determination and response to comments. Engineers: Joe Kessler and Edward Andrews.",
   "projects": [
    "monarch"
   ],
   "counties": [],
-  "next": {
-   "t": "DEP final determination (no date listed)"
-  },
   "sources": [
    {
     "label": "DEP: public comment and meetings, Monarch (notice dated 9/29/2026)",
@@ -664,11 +665,15 @@
     "url": "https://nearbydatacenters.org/wv/"
    },
    {
-    "label": "DEP DAQ: NSR permit applications (R14-0042)",
-    "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
+    "label": "DEP DAQ: signed air permit R14-0042, issued Dec 4, 2026",
+    "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/053-00136_PERM_14-0042_Signed.pdf"
+   },
+   {
+    "label": "DEP DAQ: final determination, R14-0042",
+    "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/053-00136_Final_Determination_R14-0042.pdf"
    }
   ],
-  "checked": "2026-12-07",
+  "checked": "2026-12-11",
   "noReview": true
  },
  {
@@ -709,7 +714,7 @@
   "stage": "open",
   "stamp": "Application filed Jul 22",
   "tone": "signal",
-  "summary": "Application received Jul 22, 2026 (DEP permit R13-3782, facility 079-00208). Projected 249 tons/yr of NOx. The Army Corps application shows 34+ acres of wetlands and 45,000+ feet of streams affected. As of Dec 7 the DEP lists no preliminary determination or comment deadline.",
+  "summary": "Application received Jul 22, 2026 (DEP permit R13-3782, facility 079-00208). The application lists 8 buildings, 288 diesel emergency generators of 2,750 kW each, 4 auxiliary generators, 2 fire pumps and 128 cooling towers. Projected NOx is 249.06 tons/yr against a proposed limit of \"less than 250,\" which keeps it a synthetic minor source (no federal PSD review) but a Title V major source. The filing does not name Google. The Army Corps application shows 34+ acres of wetlands and 45,000+ feet of streams affected. As of Dec 11 the DEP lists no preliminary determination or comment deadline.",
   "projects": [
    "google"
   ],
@@ -720,6 +725,10 @@
   },
   "sources": [
    {
+    "label": "DEP DAQ: air permit application R13-3782 (079-00208)",
+    "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/079-00208/Draft/079-00208APP.pdf"
+   },
+   {
     "label": "Charleston Gazette-Mail",
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
    },
@@ -728,7 +737,7 @@
     "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
    }
   ],
-  "checked": "2026-12-07"
+  "checked": "2026-12-11"
  },
  {
   "id": "adams-air",
