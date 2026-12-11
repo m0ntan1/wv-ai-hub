@@ -125,9 +125,8 @@ function header() {
   $('#drawerLinks').innerHTML = '<a href="/" data-nav="">Home</a>' + NAV.concat(MORE).map(link).join('') + rxBtn;
   setReceipts(store.get('receipts') === '1');
   syncTheme();
-  // Follow the system setting until the visitor picks a theme themselves.
-  matchMedia('(prefers-color-scheme: dark)').addEventListener?.('change', () => { if (!store.get('theme')) { document.documentElement.dataset.theme = systemTheme(); syncTheme(); } });
-  $('#thmBtn').addEventListener('click', () => { const t = document.documentElement.dataset.theme === 'news' ? 'ink' : 'news'; store.set('theme', t); document.documentElement.dataset.theme = t; syncTheme(); });
+  // Dark ("ink") is the default; the header button switches themes and the choice is remembered per browser.
+  $('#thmBtn').addEventListener('click', () => { const t = THEMES[(THEMES.indexOf(document.documentElement.dataset.theme) + 1) % THEMES.length]; store.set('theme', t); document.documentElement.dataset.theme = t; syncTheme(); });
   document.addEventListener('click', ev => {
     const x = ev.target.closest('[data-rx-set]'); if (x) setReceipts(x.dataset.rxSet === '1');
     if (ev.target.closest('[data-rx-toggle]')) setReceipts(!document.body.classList.contains('receipts'));
@@ -139,11 +138,15 @@ function header() {
   $('#tabMore')?.addEventListener('click', toggleDrawer);
   $('#updated').textContent = updatedLine();
 }
-const systemTheme = () => matchMedia('(prefers-color-scheme: dark)').matches ? 'ink' : 'news';
+// Themes the header button cycles through, in order. Each needs a matching [data-theme] block in watch.css
+// and a label (the name of the theme the button switches TO). The first one is the default.
+const THEMES = ['ink', 'news'];
+const THEME_LABEL = { ink: 'Dark', news: 'Light' };
 function syncTheme() {
-  const t = document.documentElement.dataset.theme === 'news' ? 'news' : 'ink';
-  $('#thmBtn').textContent = t === 'news' ? 'Dark' : 'Light';
-  document.querySelector('meta[name=theme-color]').setAttribute('content', t === 'news' ? '#E6E0D3' : '#0E1013');
+  const t = THEMES.includes(document.documentElement.dataset.theme) ? document.documentElement.dataset.theme : THEMES[0];
+  $('#thmBtn').textContent = THEME_LABEL[THEMES[(THEMES.indexOf(t) + 1) % THEMES.length]];
+  const color = getComputedStyle(document.documentElement).getPropertyValue('--theme-color').trim();
+  if (color) document.querySelector('meta[name=theme-color]').setAttribute('content', color);
   document.dispatchEvent(new CustomEvent('themechange'));
 }
 function setReceipts(on) {
