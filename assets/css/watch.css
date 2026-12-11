@@ -1147,7 +1147,7 @@ a.staff:hover { border-color: var(--fg-3); border-top-color: var(--who); }
 .mono, .btn, .toggle, .ticker, .hchip, .vfy, .rx-banner, .logo { font-variant-numeric: tabular-nums; }
 /* Reading text in the serif */
 .fp-mast p, .fp-read p, .rr-body p, .rr-body li { font-family: var(--text); }
-.fp-mast p { font-size: 18px; max-width: 62ch; }
+.fp-mast p { font-size: 18px; max-width: 46em; }
 .fp-read p { font-size: 16px; line-height: 1.5; }
 .rr-body p { font-size: 17.5px; line-height: 1.6; }
 /* Buttons: solid ink "Read", outlined "Listen", square */
@@ -1157,3 +1157,35 @@ a.staff:hover { border-color: var(--fg-3); border-top-color: var(--who); }
 .fp-play:hover { background: var(--bg-2); }
 /* The map sits on the page, not in a card */
 .fp .mapcard { background: transparent; border: 0; }
+
+/* =====================================================================
+   v4 broadsheet: masthead and section nav (Dec 2026). Overrides the rules above.
+   Top line: small logo (or the date, on the front page), site links, theme button.
+   Front page only: centered masthead. Every page: centered section nav between a heavy and a thin rule.
+   ===================================================================== */
+.hdr { position: static; border-bottom: 0; background: var(--bg); }
+.hdr-util { display: flex; align-items: center; gap: 18px; min-height: 44px; font-size: 13.5px; border-bottom: 1px solid var(--rule); }
+.hdr-date { display: none; color: var(--fg-3); }
+body.is-front .hdr-util .logo { display: none; }
+body.is-front .hdr-date { display: block; }
+.util { display: flex; align-items: center; gap: 18px; }
+.util a, .util .rx-tg { color: var(--fg); text-decoration: none; font-size: 13.5px; white-space: nowrap; }
+.util a:hover, .util .rx-tg:hover { text-decoration: underline; text-underline-offset: 3px; }
+.util a[aria-current="page"] { text-decoration: underline; text-underline-offset: 3px; }
+.thm { border-color: var(--fg); color: var(--fg); font-weight: 700; padding: 3px 12px; }
+.thm:hover { background: var(--bg-2); }
+.hdr-mast:empty { display: none; }
+.hdr-mast .fp-mast { border-bottom: 0; padding: 36px 0 26px; }
+.nav { justify-content: center; flex-wrap: wrap; gap: 2px 22px; padding: 10px 0; border-top: 2px solid var(--fg); border-bottom: 1px solid var(--rule); }
+body:not(.is-front) .nav { border-top: 0; }
+.nav a { font-size: 14px; font-weight: 700; color: var(--fg); padding: 2px 0; background: none; }
+.nav a:hover { background: none; text-decoration: underline; text-underline-offset: 4px; }
+.nav a[aria-current="page"] { background: none; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 6px; }
+@media (max-width: 1180px) { .nav { gap: 2px 16px; } .nav a { font-size: 13.5px; padding: 2px 0; } }
+@media (max-width: 980px) {
+  .nav, .util { display: none; }
+  .drawer { inset: 0 0 0 0; top: 45px; }
+  .hdr-mast .fp-mast { padding: 26px 0 18px; }
+  .hdr-mast .fp-mast { border-bottom: 2px solid var(--fg); }
+}
+@media (max-width: 600px) { body.is-front .hdr-date { font-size: 12px; } }

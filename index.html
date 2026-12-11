@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="ink" data-v="20261211d">
+<html lang="en" data-theme="ink" data-v="20261211e">
 <head>
 <meta charset="UTF-8">
 <base href="/">
@@ -42,7 +42,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300..700;1,9..40,400&family=Instrument+Serif:ital@0;1&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/css/watch.css?v=20261211d">
+<link rel="stylesheet" href="assets/css/watch.css?v=20261211e">
 <script>
   // Theme before first paint (no flash): the visitor's saved choice, else dark ("ink"). Keep the list in step with THEMES in main.js.
   (function () { var t = null; try { t = localStorage.getItem('wvaiwatch.theme'); } catch (e) {}
@@ -77,13 +77,16 @@
 <a class="skip" href="#app">Skip to content</a>
 
 <header class="hdr">
-  <div class="wrap hdr-in">
+  <div class="wrap hdr-util">
     <a class="logo" href="/">WV <b>AI</b> HUB</a>
-    <nav class="nav" id="nav" aria-label="Main"></nav>
+    <span class="hdr-date" id="hdrDate"></span>
     <span class="sp"></span>
+    <nav class="util" id="util" aria-label="Site"></nav>
     <button type="button" class="thm" id="thmBtn" aria-label="Switch between light and dark">Light</button>
     <button type="button" class="menu-btn" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="drawer"><span></span></button>
   </div>
+  <div class="wrap hdr-mast" id="hdrMast"></div>
+  <div class="wrap"><nav class="nav" id="nav" aria-label="Main"></nav></div>
   <div class="rx-banner"><div class="wrap">Sources are shown inline. <a href="/receipts">How we check →</a> <button type="button" data-rx-set="0">Hide sources</button></div></div>
 </header>
 
@@ -151,6 +154,6 @@
   <button type="button" id="tabMore" aria-controls="drawer"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/></svg>More</button>
 </nav>
 
-<script type="module" src="assets/js/main.js?v=20261211d"></script>
+<script type="module" src="assets/js/main.js?v=20261211e"></script>
 </body>
 </html>
