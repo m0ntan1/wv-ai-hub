@@ -1288,3 +1288,31 @@ body:not(.is-front) .nav { border-top: 0; }
 .cx-desc { font-size: 15px; }
 .news-sum { font-size: 15px; }
 .fp-rb-by { font-size: 13.5px; }
+
+/* ==========================================================================
+   v4 broadsheet: inside pages sweep (Dec 2026). Overrides the rules above.
+   Panels lose their grey fill and box and become hairline-ruled sections,
+   like the front page. Status colors (case stamps, card edges) are kept
+   because they carry meaning. Map untouched.
+   ========================================================================== */
+.page-h em, .mast h1 em { color: inherit; }
+
+/* Side boxes and notes: open sections under a hairline rule, no fill */
+.side-box, .side-box.act { background: transparent; border: 0; border-top: 1px solid var(--rule-2); padding: 14px 0 6px; margin-bottom: 18px; }
+.side-box.act { border-top: 2px solid var(--fg); }
+.side-box.act h4 { color: var(--fg); }
+.card { background: transparent; border: 0; border-top: 1px solid var(--rule-2); padding: 16px 0; }
+.np-note, .money-note, .pc-ai, .latest, .lagnote { background: transparent; border: 0; border-left: 2px solid var(--rule-2); padding: 4px 0 4px 14px; }
+.money-note.conflict-strong, .latest, .lagnote { border-left-color: var(--signal); }
+.web-side { background: transparent; }
+.co-mini { background: transparent; border: 0; border-top: 1px solid var(--rule); padding: 8px 0; }
+.co-mini:hover { border-color: var(--fg-3); }
+
+/* Case board columns: no grey wells, just a rule between columns */
+.col { background: transparent; border: 0; border-top: 2px solid var(--fg); padding: 10px 0 0; }
+
+/* Case-file tabs: underlined section links, like the main nav */
+.tabs { gap: 22px; }
+.tab { background: transparent; border: 0; top: 0; padding: 10px 0 9px; color: var(--fg-3); }
+.tab:hover { color: var(--fg); }
+.tab.on { background: transparent; color: var(--fg); border: 0; box-shadow: inset 0 -2px 0 var(--fg); }
