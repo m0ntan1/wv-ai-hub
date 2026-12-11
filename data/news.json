@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T05:57:21Z",
+ "updated": "2026-12-11T23:41:50Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -28,6 +28,258 @@
  ],
  "items": [
   {
+   "id": "ecommend-application-for-transmission-line-project-be-denied",
+   "d": "2026-12-11T22:09:09Z",
+   "title": "Staff For State Regulator Recommend Application For Transmission Line Project Be Denied",
+   "url": "https://wvpublic.org/story/government/staff-for-state-regulator-recommend-application-for-transmission-line-project-be-denied/",
+   "source": "WV Public Broadcasting",
+   "by": "Chris Schulz",
+   "summary": "PSC staff first submitted a report requesting the application's delay or dismissal in August. The post Staff For State Regulator Recommend Application For Transmission Line Project Be Denied appeared first on West Virginia Public Broadcasting .",
+   "projects": [],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "ke-final-pitches-to-psc-regarding-proposed-transmission-line"
+  },
+  {
+   "id": "ironment-community-group-reacts-to-data-center-work-stoppage",
+   "d": "2026-12-11T21:50:15Z",
+   "title": "Community Group Reacts To Data Center Work Stoppage",
+   "url": "https://wvpublic.org/story/energy-environment/community-group-reacts-to-data-center-work-stoppage/",
+   "source": "WV Public Broadcasting",
+   "by": "Chris Schulz",
+   "summary": "Community organizers in Mason County are hoping the work pause at a data center development can inspire discussion and reevaluation of the project. The post Community Group Reacts To Data Center Work Stoppage appeared first on West Virginia Public Broadcasting .",
+   "projects": [],
+   "via": "wvpb",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "ironment-community-group-reacts-to-data-center-work-stoppage"
+  },
+  {
+   "id": "utvv5mkztn2niyurwmunuwvfbzgs5elb0cmv3mfjjcfnkvehvsk03qvzpwgo",
+   "d": "2026-12-11T18:16:00Z",
+   "title": "Appalachian natural gas prices fall 54%, raising concerns for West Virginia producers",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQdUNMUGFVZWxyY21NQklIS2lFLXVvbEZueEphMTNpbTdsdVF6dUxBQVFMcEpmNnByaFgtN3h5eHJMZ3ZwOEtlZ3JSX0dSRFViVjZIMDE2YjNoaVowUGUxdmtYeWU5cFB3Wmc0bzktTTF6d2RETjFzVXJtaHYzMW1ZNVk2LUZ4LVBweFg2NVZUazN6VjQ5YzRKbjZkY2Jzc0xoMzZpcDBWUllJeFFYbXdDeVl0QVl0R3B3NUpLRWtheUI0cVRkM0tpcERzeEZ4T05uTVV5MkZTN2NIYURwMUNuWVFBZGs5elB0cmV3MFJJcFNkVEhvSk03QVZpWGo?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "utvv5mkztn2niyurwmunuwvfbzgs5elb0cmv3mfjjcfnkvehvsk03qvzpwgo"
+  },
+  {
+   "id": "cal-west-virginia-psc-staff-recommends-against-building-marl",
+   "d": "2026-12-11T18:07:31Z",
+   "title": "West Virginia PSC staff recommends against building MARL",
+   "url": "https://www.wboy.com/news/local/west-virginia-psc-staff-recommends-against-building-marl/",
+   "source": "WBOY 12",
+   "by": "Eric Minor",
+   "summary": "CLARKSBURG, W.Va. (WBOY) — The staff of the Public Service Commission (PSC) of West Virginia has recommended that the PSC deny the application to build the controversial Mid-Atlantic Resiliency Link (MARL) project through northern West Virginia. In a brief submitted to the PSC la",
+   "projects": [
+    "marl"
+   ],
+   "energy": true,
+   "via": "wboy",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "ke-final-pitches-to-psc-regarding-proposed-transmission-line"
+  },
+  {
+   "id": "-paused-on-mason-county-data-center-capito-morrisey-weigh-in",
+   "d": "2026-12-11T17:24:07Z",
+   "title": "Work paused on Mason County data center; Capito, Morrisey weigh in",
+   "url": "https://www.wboy.com/news/west-virginia/work-paused-on-mason-county-data-center-capito-morrisey-weigh-in/",
+   "source": "WBOY 12",
+   "by": "Maddy Sperling",
+   "summary": "CHARLESTON, W.Va. (WOWK) - West Virginia Governor Patrick Morrisey and U.S. Senator Shelley Moore Capito (R-W.Va.) are responding to reports on the recent \"pause\" on Nscale's multi-billion-dollar Monarch Compute Campus in Mason County. \"There's hundreds of construction workers th",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wboy",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "roups-ask-to-stop-energy-surcharge-on-first-energy-customers",
+   "d": "2026-12-11T17:14:44Z",
+   "title": "Groups Ask To Stop Energy Surcharge On First Energy Customers",
+   "url": "https://wvpublic.org/story/energy-environment/groups-ask-to-stop-energy-surcharge-on-first-energy-customers/",
+   "source": "WV Public Broadcasting",
+   "by": "Eric Douglas",
+   "summary": "Three West Virginia nonprofits are asking the Public Service Commission of West Virginia (PSC) to stop, or delay, an energy surcharge, so the state Supreme Court of Appeals has a chance to rule before people begin paying higher bills. The post Groups Ask To Stop Energy Surcharge ",
+   "projects": [],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "ers-and-three-groups-planning-lawsuit-over-planned-surcharge"
+  },
+  {
+   "id": "hbau84whz4ws1sdi01s2etzc1gz0hcm18tbhpquej4zhjkuljemetlag5qqq",
+   "d": "2026-12-11T17:14:00Z",
+   "title": "PSC staff recommends denying NextEra’s $1.17 billion MARL power line project",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNUUZLa0lSczVJcEpNa0Y0dXdHTFlTMGUyVU9tLUdsM084dWdWUVJDbTFtMG45THNMSnBIcmwyTi12MmVIMmxhd3lLZUZoREdVSm1FclBlTVVLeENJWFlzeEtEMnZxWlpLNmRLSDMxLWh6Tmd1ak9xUGVwNEI1ZGJja2VsNUtsUFNKeDB3LWtlWUVYSnVQeFAyYnZJeGRES2plZjFHdlFDdlJiQmxJR2FtbVJfWjVXMUNwYmJhN3lKb2RxS1NDMjhBaU84WHZ4WS1Sdi01S2EtZC1GZ0hCM18tbHpQUEJ4ZHJkUlJEMEtlaG5qQQ?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [
+    "marl"
+   ],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "ke-final-pitches-to-psc-regarding-proposed-transmission-line"
+  },
+  {
+   "id": "56vjv0a283ugzwefppx2dcqndnv2p1yudpwui4nv9xafrzbzznc3vqmhrruq",
+   "d": "2026-12-11T16:30:00Z",
+   "title": "Mason County United raises concerns over Monarch Compute Campus construction pause",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQaXJhaW1IamNxWm94bkQ0anNTd2JlTGlyb2FYZWZWTEpTYUNtaHY1WEx1R2VUY3h2dzRIdG9lNExoQkVnbFNuSVB4b01CNl9PSVh4dHZLbm5la0NRT1JqV0hVdkhxd1dUNHZqVFJ1UlZTcEFKTHFXR0gxQTRjdnV1a013TEl0NUdONVhZRmNNZzcwLW1Eek1JS29rLTJHQm5FYjUxMUpIaDBMVVMzTWhTZVVsMndzR081aTQzbk9XVHR5Z0NtV0xELXZIVmxMU256VjV0a283UGZWeFpPX2dCQndNV2p1YUdPWUI4NV9XaFRZbzZnc3VQMHRRUQ?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "2026-12-11-whats-going-on-with-nscale",
+   "d": "2026-12-11T15:24:28Z",
+   "title": "What’s going on with Nscale?",
+   "url": "https://westvirginiawatch.com/2026/12/11/whats-going-on-with-nscale/",
+   "source": "West Virginia Watch",
+   "by": "Henry Culvyhouse",
+   "summary": "Questions abound — and few are answering them — after data center developer Nscale announced it would pause its $31 billion project in Mason County.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wvwatch",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "2026-12-11-whats-going-on-with-nscale"
+  },
+  {
+   "id": "dell-shares-fall-nscale-pauses-data-center",
+   "d": "2026-12-11T13:39:00Z",
+   "title": "Dell shares drop 7% over Nscale exposure as AI data center build pauses",
+   "url": "https://cryptobriefing.com/dell-shares-fall-nscale-pauses-data-center/",
+   "source": "Crypto Briefing",
+   "summary": "Dell shares fell 7% over its exposure to Nvidia-backed Nscale, which paused its West Virginia AI data center build while it seeks financing.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "z0prlupnogjeuevin25kuxdhz2fvmentywtxuunkwemzoxnjrhfveujqbmc1",
+   "d": "2026-12-11T12:30:00Z",
+   "title": "WV News Friday News Roundup: Data centers, rural health care, education and more",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTjVEaVdVMFQ0cTlBUURpdTV4UnZWWFFyNGRERVlHdDFIWnZnZkRtV2RDTndHVlo4YkVQLVhFVE5LSEM1XzBoblBETnczQnZDakxkMHRkMzRXU3JCdkZJT2lEanZJLWI3QmZnMUdiblNveDgxZHVmbGRUTWZZS1JoM0w1LU1FY19RUVc5b1d3eDlKSWZObnBIelRVZnE2TlBDcW1IbEdsZnVNRER0NzVvbjJUX2JDVFJFVGRVTlQtYjdqT1p6Q0JNZ0prLUpnOGJEUEVIN25kUXdhZ2FvMENtYWtXUUNkWEMzOXNJRHFveUJQbmc1?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "z0prlupnogjeuevin25kuxdhz2fvmentywtxuunkwemzoxnjrhfveujqbmc1"
+  },
+  {
+   "id": "zlnhvzlurkfnrk9lwfdjtmhqm2dnns1hwuzoqznndldin3jqmfromedecwte",
+   "d": "2026-12-11T11:54:42Z",
+   "title": "Nscale Monarch data center -- rendering",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZW5iQnByTUpYX3M4c2RSV0ZWTGRQcHhxRGRtem1BVklLeDNidWEzY0kyOEM2MDZ0OUg3WWQxSURvZm9OU1ZjRGY3ZHp5NDgtYVBxajFpRTl6b05TWEJKRFBNd3BWUXMtN3F1WDhwMEg4c2h4RWtwWkpkd1hYY0JDVkFnMlozaUtvRWxkZlNHVzlURkFnRk9lWFdjTmhqM2dNNS1HWUZoQzNndldiN3JQMFROMEdEcWtE?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-gazette",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "zlnhvzlurkfnrk9lwfdjtmhqm2dnns1hwuzoqznndldin3jqmfromedecwte"
+  },
+  {
+   "id": "2026-12-11-metronews-this-morning-12-11-26",
+   "d": "2026-12-11T11:42:59Z",
+   "title": "MetroNews This Morning 12-11-26",
+   "url": "https://wvmetronews.com/2026/12/11/metronews-this-morning-12-11-26/",
+   "source": "WV MetroNews",
+   "summary": "Today on MetroNews This Morning: –Huntington leaders are planning how to spend opioid settlement money –NScale denies reports they are considering a sale of the Monarch Compute Campus in Mason County –Governor Morrisey allocates money for the state’s two largest food banks –In Sp",
+   "projects": [
+    "monarch"
+   ],
+   "via": "metronews",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "2026-12-11-metronews-this-morning-12-11-26"
+  },
+  {
+   "id": "-commission-staff-recommends-denying-marl-power-line-project",
+   "d": "2026-12-11T11:00:39Z",
+   "title": "West Virginia Public Service Commission staff recommends denying MARL power line project",
+   "url": "https://westvirginiawatch.com/2026/12/11/west-virginia-public-service-commission-staff-recommends-denying-marl-power-line-project/",
+   "source": "West Virginia Watch",
+   "by": "Henry Culvyhouse",
+   "summary": "The Public Service Commission staff has recommended commissioners deny a controversial power line project that would cut across north eastern West Virginia. The MidAtlantic Resiliency Link is a transmission line being built by NextEra Energy MidAtlantic that would run from a subs",
+   "projects": [
+    "marl"
+   ],
+   "energy": true,
+   "via": "wvwatch",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "-commission-staff-recommends-denying-marl-power-line-project"
+  },
+  {
+   "id": "cale-pauses-construction-due-to-financing-issues-ar-aa2jmqde",
+   "d": "2026-12-11T08:53:47Z",
+   "title": "Nvidia-Backed Data Center Player Nscale Pauses Construction Due To Financing Issues",
+   "url": "https://www.msn.com/en-us/news/other/nvidia-backed-data-center-player-nscale-pauses-construction-due-to-financing-issues/ar-AA2jmQDE",
+   "source": "The Motley Fool on MSN",
+   "summary": "Demand for AI computing isn't the question. Paying for it is.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "-caterpillar-stock-plunges-8-as-an-ai-data-center-hits-pause",
+   "d": "2026-12-11T07:08:00Z",
+   "title": "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause",
+   "url": "https://247wallst.com/investing/2026/12/11/caterpillar-stock-plunges-8-as-an-ai-data-center-hits-pause/",
+   "source": "24/7 Wall St.",
+   "summary": "A paused West Virginia data center campus just wiped billions off a company best known for bulldozers. How much of Caterpillar's future now hinges on AI power demand it cannot control, and what could ...",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "nscale-pause-stocks-fall-ai-funding-worries",
+   "d": "2026-12-11T06:26:00Z",
+   "title": "Stocks slide and investors seek bonds and the dollar as Nscale pause stokes AI funding worries",
+   "url": "https://cryptobriefing.com/nscale-pause-stocks-fall-ai-funding-worries/",
+   "source": "Crypto Briefing",
+   "summary": "Stocks fell as investors moved into bonds and the dollar after Nvidia-backed Nscale paused a West Virginia data center pending financing.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "rtedly-weighed-selling-west-virginia-data-center-site-xcxwbn",
+   "d": "2026-12-11T06:14:00Z",
+   "title": "Nscale Board Weighed Selling West Virginia Data Center Site Amid Cash Crunch",
+   "url": "https://winbuzzer.com/2026/12/11/nscale-board-reportedly-weighed-selling-west-virginia-data-center-site-xcxwbn/",
+   "source": "WinBuzzer",
+   "summary": "Neocloud Nscale’s board reportedly weighed selling its West Virginia data center site amidst a liquidity crisis . Work there is slowing while the company seeks construction funding.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
    "id": "data-centers-though-numbers-shift-when-new-info-is-presented",
    "d": "2026-12-11T05:00:42Z",
    "title": "Poll: Majority opposes data centers, though numbers shift when new info is presented",
@@ -39,6 +291,34 @@
    "via": "intermountain",
    "seen": "2026-12-11T05:57:21Z",
    "story": "data-centers-though-numbers-shift-when-new-info-is-presented"
+  },
+  {
+   "id": "g-concerns-article-d11cee91-e7d9-4ea4-b4aa-7d2a27279d4d-html",
+   "d": "2026-12-11T04:37:00Z",
+   "title": "Nscale denies plans to sell West Virginia AI campus amid financing concerns",
+   "url": "https://www.wvnews.com/news/wvnews/nscale-denies-plans-to-sell-west-virginia-ai-campus-amid-financing-concerns/article_d11cee91-e7d9-4ea4-b4aa-7d2a27279d4d.html",
+   "source": "WV News",
+   "summary": "Nscale is denying reports that it is considering selling its planned Monarch Compute Campus in Mason County, as the company works to secure financing and resume ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "on-in-ai-deals-now-it-s-scrambling-for-financing-ar-aa2jlv8q",
+   "d": "2026-12-11T03:56:01Z",
+   "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
+   "url": "https://www.msn.com/en-us/money/markets/nvidia-backed-nscale-signed-100-billion-in-ai-deals-now-it-s-scrambling-for-financing/ar-AA2jlV8Q",
+   "source": "CNBC on MSN",
+   "summary": "Nscale paused construction at its flagship West Virginia AI campus as it seeks financing.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
   },
   {
    "id": "mason-county-wv-sen-capito-morrisey-weigh-in-on-nscale-pause",
@@ -341,6 +621,20 @@
    "via": "bing-valleylink",
    "seen": "2026-12-11T05:57:21Z",
    "story": "d-let-counties-veto-valley-link-s-1-billion-power-line-route"
+  },
+  {
+   "id": "t-compute-from-is-this-the-first-major-crack-in-the-ai-trade",
+   "d": "2026-12-10T09:30:00Z",
+   "title": "Nscale Is Pausing Construction of a Data Center That Anthropic Had Committed $45 Billion to Rent Compute From. Is This the First Major Crack in the AI Trade?",
+   "url": "https://www.fool.com/investing/2026/12/10/nscale-is-pausing-construction-of-a-data-center-that-anthropic-had-committed-usd45-billion-to-rent-compute-from-is-this-the-first-major-crack-in-the-ai-trade/",
+   "source": "The Motley Fool",
+   "summary": "The funding environment for data centers powering the artificial intelligence revolution has gotten much tougher.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
   },
   {
    "id": "pic-data-centre-work-over-funding-crunch-126121001551-1-html",
@@ -5169,116 +5463,6 @@
    "via": "countryroads",
    "seen": "2026-11-03T13:03:33Z",
    "story": "p-we-were-the-guys-that-basically-wrote"
-  },
-  {
-   "id": "rding-fundamental-datas-control-of-proposed-power-plant-site",
-   "d": "2026-07-17T12:56:56Z",
-   "title": "Community groups urge WVDEP to investigate questions regarding Fundamental Data’s control of proposed power plant site",
-   "url": "https://www.wvhighlands.org/2026/07/17/community-groups-urge-wvdep-to-investigate-questions-regarding-fundamental-datas-control-of-proposed-power-plant-site/",
-   "source": "WV Highlands Conservancy",
-   "summary": "CHARLESTON, W.Va. — Tucker United, the West Virginia Highlands Conservancy and the Sierra Club sent a letter on July 16 asking the West Virginia Department of Environmental Protection to investigate […] The post Community groups urge WVDEP to investigate questions regarding Funda",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "wvhc",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "rding-fundamental-datas-control-of-proposed-power-plant-site",
-   "by": "Olivia Miller"
-  },
-  {
-   "id": "ticles-barbour-county-citizens-voice-concerns-152713000-html",
-   "d": "2026-07-16T08:27:00Z",
-   "title": "Barbour County citizens voice concerns at Valley Link’s Open House",
-   "url": "https://www.aol.com/articles/barbour-county-citizens-voice-concerns-152713000.html",
-   "source": "AOL",
-   "summary": "PHILIPPI, W.Va. (WBOY) — With tensions rising around Valley Link’s Valley North Transmission Line Project, the company decided to host multiple open houses to answer questions regarding the ...",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "bing-valleylink",
-   "seen": "2026-11-03T16:16:37Z",
-   "story": "ticles-barbour-county-citizens-voice-concerns-152713000-html"
-  },
-  {
-   "id": "ans-speak-out-against-proposed-monongalia-county-power-plant",
-   "d": "2026-07-15T17:55:00Z",
-   "title": "Concerned West Virginians speak out against proposed Monongalia County power plant",
-   "url": "https://wvmetronews.com/2026/07/15/concerned-west-virginians-speak-out-against-proposed-monongalia-county-power-plant/",
-   "source": "WV MetroNews",
-   "summary": "CHARLESTON, W.Va. — Concerned citizens, coal miners, and political candidates made a unified stand against a proposed gas-fired power plant in Monongalia County. 32 people spoke during the state ...",
-   "projects": [],
-   "energy": true,
-   "via": "bing-fortmartin",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "ans-speak-out-against-proposed-monongalia-county-power-plant"
-  },
-  {
-   "id": "ticles-concerned-barbour-county-citizens-meet-222727000-html",
-   "d": "2026-07-08T15:27:00Z",
-   "title": "Concerned Barbour County citizens meet to discuss Valley North Transmission Line Project",
-   "url": "https://www.aol.com/articles/concerned-barbour-county-citizens-meet-222727000.html",
-   "source": "AOL",
-   "summary": "BELINGTON, W.Va. (WBOY) — With Valley Link proposing to build transmission lines in Barbour County, community members gathered together in Belington on Tuesday night to discuss proposed routes for ...",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "bing-valleylink",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ticles-concerned-barbour-county-citizens-meet-222727000-html"
-  },
-  {
-   "id": "2026-07-02-power-bills-budget-energy-costs",
-   "d": "2026-07-02T10:00:00Z",
-   "title": "As West Virginians struggle with rising electric bills, here are four ways lawmakers could help bring relief",
-   "url": "https://mountainstatespotlight.org/2026/07/02/power-bills-budget-energy-costs/",
-   "source": "Mountain State Spotlight",
-   "by": "Tre Spencer",
-   "summary": "Rates have risen by 50% in the last decade due to the state’s reliance on coal and new, power-hungry projects. Experts say lawmakers could make electricity more affordable by expanding bill relief, investing in efficiency and curbing utility profits. As West Virginians struggle w",
-   "projects": [],
-   "energy": true,
-   "via": "spotlight-dc",
-   "seen": "2026-12-06T00:12:33Z",
-   "story": "2026-07-02-power-bills-budget-energy-costs"
-  },
-  {
-   "id": "2026-06-28-data-centers-landfills-garbage-wars",
-   "d": "2026-06-28T10:00:00Z",
-   "title": "In the garbage wars, West Virginia gave counties a say. Data center opponents say they deserve one, too.",
-   "url": "https://mountainstatespotlight.org/2026/06/28/data-centers-landfills-garbage-wars/",
-   "source": "Mountain State Spotlight",
-   "by": "Henry Culvyhouse",
-   "summary": "40 years ago, communities fought against out-of-state garbage being dumped in West Virginia. Now, they’re fighting against data centers. In the garbage wars, West Virginia gave counties a say. Data center opponents say they deserve one, too. appeared first on Mountain State Spotl",
-   "projects": [],
-   "via": "spotlight-dc",
-   "seen": "2026-12-06T00:12:33Z",
-   "story": "2026-06-28-data-centers-landfills-garbage-wars"
-  },
-  {
-   "id": "y-disagree-on-tucker-county-data-center-deadline-ar-aa265kns",
-   "d": "2026-06-19T12:03:00Z",
-   "title": "State, company disagree on Tucker County data center deadline",
-   "url": "https://www.msn.com/en-us/money/other/state-company-disagree-on-tucker-county-data-center-deadline/ar-AA265kNs",
-   "source": "MSN",
-   "summary": "Related video: Data center official discusses Tucker County project. CHARLESTON, W.Va. (WBOY) — The West Virginia Department of Commerce says the company planning to build the Ridgeline power plant ...",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "bing-ridgeline",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "y-disagree-on-tucker-county-data-center-deadline-ar-aa265kns"
-  },
-  {
-   "id": "2026-06-16-tucker-county-panel-discussion",
-   "d": "2026-06-16T20:42:44Z",
-   "title": "West Virginia data center head shares plans for advisory council as opposition grows over lack of transparency and oversight",
-   "url": "https://mountainstatespotlight.org/2026/06/16/tucker-county-panel-discussion/",
-   "source": "Mountain State Spotlight",
-   "by": "Henry Culvyhouse",
-   "summary": "Two House delegates, West Virginia’s data economy chief and a community organizer discussed local control, increased public participation and economic impact in a panel discussion on data centers in Tucker County. West Virginia data center head shares plans for advisory council a",
-   "projects": [],
-   "via": "spotlight-dc",
-   "seen": "2026-12-06T00:12:33Z",
-   "story": "2026-06-16-tucker-county-panel-discussion"
   }
  ]
 }
