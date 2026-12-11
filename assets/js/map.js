@@ -19,13 +19,115 @@ function projection() {
 }
 const ringPath = ring => { const { p } = projection(); return 'M' + ring.map(pt => p(pt).join(',')).join('L') + 'Z'; };
 
-// Label placement (direction and offset in label-size units), tuned to keep the clusters readable.
-const LBL = {
-  monarch: [1.1, .5, 'start'], tamarack: [1.1, -.55, 'start'], google: [1.1, .45, 'start'], 'adams-h': [1.1, -.2, 'start'], 'adams-tg': [1.1, .55, 'start'],
-  penzance: [-1.1, .1, 'end'], qts: [-1.1, .45, 'end'], summit: [-1.1, .75, 'end'], hoglick: [-1.1, .4, 'end'], ridgeline: [.9, -1, 'start'],
-  warwood: [1.1, .4, 'start'], monroe: [1.1, .4, 'start'], fortmartin: [-1, -.8, 'end'],
-};
+// Labels are placed by placeLabels() below. Each label gets about a hundred candidate spots around its
+// marker, near ones first. A short annealing search then picks one spot per label so that labels never
+// sit on each other and, as far as possible, don't cover markers or lines, don't sit closer to a
+// neighbour's marker than to their own, and keep their leader lines from crossing. A label that sits
+// away from its marker gets a faint blue leader line back to it.
 const SHORT = { 'adams-tg': 'Adams Fork · Twisted Gun', 'adams-h': 'Adams Fork · Harless', monroe: 'Monroe Co. (rumored)' };
+// Which labels may be left off when there is truly no room (very small screens). Lower = kept first.
+const LBL_RANK = { contested: 0, paused: 0, construction: 0, certified: 1, line: 1, proposed: 2, grid: 3, rumored: 3, operating: 4 };
+
+/** Small seeded random generator, so the same map always gets the same layout. */
+function rng(seed) { return () => { seed |= 0; seed = seed + 0x6D2B79F5 | 0; let t = Math.imul(seed ^ seed >>> 15, 1 | seed); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+
+/**
+ * Place labels. items: [{ x, y, r, w, h, rank, line? }] in SVG units (x, y = anchor, r = marker radius,
+ * w/h = label box). obstacles: [x0, y0, x1, y1, weight] boxes labels should not cover (markers).
+ * segs: line segments [x1, y1, x2, y2] labels should not sit on. marks: marker centres [x, y].
+ * Sets item.box and item.far (draw a leader), or item.drop.
+ */
+function placeLabels(items, obstacles, segs, f, bounds, marks, tight) {
+  const area = (a, b) => Math.max(0, Math.min(a[2], b[2]) - Math.max(a[0], b[0])) * Math.max(0, Math.min(a[3], b[3]) - Math.max(a[1], b[1]));
+  const boxDist = (b, x, y) => Math.hypot(Math.max(b[0] - x, 0, x - b[2]), Math.max(b[1] - y, 0, y - b[3]));
+  const ccw = (a, b, c) => (c[1] - a[1]) * (b[0] - a[0]) > (b[1] - a[1]) * (c[0] - a[0]);
+  const cross = (a, b, c, d) => ccw(a, c, d) !== ccw(b, c, d) && ccw(a, b, c) !== ccw(a, b, d);
+  const crossBox = (a, z, p) => cross(a, z, [p[0], p[1]], [p[2], p[3]]) || cross(a, z, [p[2], p[1]], [p[0], p[3]]);
+  // Line samples on a grid, so "how much line is under this box" is cheap.
+  const cell = f, grid = new Map();
+  for (const [x1, y1, x2, y2] of segs) {
+    const k = Math.max(1, Math.ceil(Math.hypot(x2 - x1, y2 - y1) / (f * .5)));
+    for (let i = 0; i <= k; i++) {
+      const x = x1 + (x2 - x1) * i / k, y = y1 + (y2 - y1) * i / k, key = Math.floor(x / cell) + ',' + Math.floor(y / cell);
+      (grid.get(key) || grid.set(key, []).get(key)).push(x, y);
+    }
+  }
+  const lineUnder = b => {
+    let n = 0;
+    for (let gx = Math.floor(b[0] / cell); gx <= Math.floor(b[2] / cell); gx++) for (let gy = Math.floor(b[1] / cell); gy <= Math.floor(b[3] / cell); gy++) {
+      const a = grid.get(gx + ',' + gy); if (!a) continue;
+      for (let i = 0; i < a.length; i += 2) if (a[i] > b[0] && a[i] < b[2] && a[i + 1] > b[1] && a[i + 1] < b[3]) n++;
+    }
+    return Math.min(n, 20);
+  };
+  const DIRS = [];
+  for (let i = 0; i < 16; i++) { const a = i * Math.PI / 8; DIRS.push([Math.cos(a), Math.sin(a)]); }
+  // On a small map, keep leaders short: a label that would need a long one is left off instead.
+  const DIST = tight ? [.5, 1.5, 2.8, 4.3] : [.5, 1.5, 2.8, 4.3, 6, 8.5, 11.5, 15];
+  const F2 = f * f;
+
+  // 1. Candidates per label, each with its own (static) cost.
+  items.forEach(it => {
+    it.cands = [];
+    for (const dm of DIST) for (const [cx, cy] of DIRS) {
+      const d = it.r + dm * f, ax = it.x + cx * d, ay = it.y + cy * d;
+      const x0 = cx > .38 ? ax : cx < -.38 ? ax - it.w : ax - it.w / 2;
+      const y0 = cy > .38 ? ay : cy < -.38 ? ay - it.h : ay - it.h / 2;
+      const b = [x0, y0, x0 + it.w, y0 + it.h];
+      if (b[0] < bounds[0] || b[1] < bounds[1] || b[2] > bounds[2] || b[3] > bounds[3]) continue;
+      const snug = dm < 1 && Math.abs(cy) < .38; // right beside its marker, on the same line: reads as attached
+      let c = dm * 7 + (snug ? 0 : 4) + (cx < -.38 ? 1.5 : 0);
+      let cover = 0;
+      for (const o of obstacles) cover += area(b, o) * (o[4] || 1);
+      c += cover / F2 * 60 + lineUnder(b) * 3;
+      const lz = [Math.max(b[0], Math.min(it.x, b[2])), Math.max(b[1], Math.min(it.y, b[3]))];
+      // Would this label read as a neighbour's? For a label right beside its marker, check the whole box;
+      // for one with a leader, check the end of the leader: no other marker may sit closer to it.
+      const own = Math.hypot(lz[0] - it.x, lz[1] - it.y);
+      const nb = !it.line && marks.find(m => (m[0] !== it.x || m[1] !== it.y) &&
+        (snug ? boxDist(b, m[0], m[1]) < own - f * .2 : Math.hypot(m[0] - lz[0], m[1] - lz[1]) < Math.min(own, f * 1.5)));
+      if (nb) c += 300;
+      // A leader that runs across another marker is hard to follow.
+      if (!snug) for (const o of obstacles) if ((o[4] || 1) >= 1 && (o[0] + o[2]) / 2 !== it.x && crossBox([it.x, it.y], lz, o)) c += 60;
+      it.cands.push({ b, c, lead: [[it.x, it.y], lz], far: !snug || it.line });
+    }
+    // Dropping a label is a last resort, priced so it only wins when every spot is a pile-up.
+    // On a phone-sized map the power-plant and rumored labels are left off (their markers stay, and open
+    // the project page); proposed sites give way only when there is no room.
+    it.cands.push({ drop: true, c: it.rank <= 1 ? 1e9 : it.rank === 2 ? (tight ? 450 : 900) : (tight ? 0 : 700) });
+  });
+  // 2. Cost between two chosen spots.
+  const pair = (A, B) => {
+    if (A.drop || B.drop) return 0;
+    let c = area(A.b, B.b) / F2 * 2000;
+    if (A.far && B.far && cross(A.lead[0], A.lead[1], B.lead[0], B.lead[1])) c += 80;
+    if (A.far && crossBox(A.lead[0], A.lead[1], B.b)) c += 40;
+    if (B.far && crossBox(B.lead[0], B.lead[1], A.b)) c += 40;
+    return c;
+  };
+  // 3. Start from each label's best spot, then anneal.
+  const n = items.length, pick = items.map(it => it.cands.reduce((m, c, i) => c.c < it.cands[m].c ? i : m, 0));
+  const local = (i, k) => { let c = items[i].cands[k].c; for (let j = 0; j < n; j++) if (j !== i) c += pair(items[i].cands[k], items[j].cands[pick[j]]); return c; };
+  const rand = rng(n * 7919 + Math.round(f * 10));
+  const STEPS = 160 * n;
+  let T = 60;
+  for (let s = 0; s < STEPS; s++) {
+    const i = Math.floor(rand() * n), it = items[i];
+    // Mostly try nearby spots; sometimes any spot.
+    const k = rand() < .7 ? Math.min(it.cands.length - 1, Math.floor(rand() * 48)) : Math.floor(rand() * it.cands.length);
+    if (k === pick[i]) continue;
+    const d = local(i, k) - local(i, pick[i]);
+    if (d < 0 || rand() < Math.exp(-d / T)) pick[i] = k;
+    T = Math.max(.3, T * Math.pow(.3 / 60, 1 / STEPS));
+  }
+  // 4. Final clean-up: each label in turn takes its best spot given the others (a few rounds).
+  for (let r = 0; r < 3; r++) for (let i = 0; i < n; i++) {
+    let bk = pick[i], bc = local(i, bk);
+    for (let k = 0; k < items[i].cands.length; k++) { const c = local(i, k); if (c < bc) { bc = c; bk = k; } }
+    pick[i] = bk;
+  }
+  items.forEach((it, i) => { const c = it.cands[pick[i]]; if (c.drop) it.drop = true; else { it.box = c.b; it.far = c.far; } delete it.cands; });
+}
 
 /** First date a project is on the record, and its status on a given date. */
 const firstDate = p => p.history[0].d;
@@ -111,6 +213,11 @@ export function mountMap(host, opts = {}) {
   const gLines = el('g', { class: 'g-lines' }, svg);
   const gDates = el('g', { class: 'g-dates' }, svg);
   const gPts = el('g', { class: 'g-pts' }, svg);
+  const gLbl = el('g', { class: 'g-lbl' }, svg);
+  let lblCache = {};
+  // Shown only when a small screen leaves some names off.
+  const noteEl = mode === 'locator' ? null : Object.assign(document.createElement('p'), { className: 'map-note map-lblnote', hidden: true, textContent: 'Some names are hidden at this size. Tap a marker to open it, or turn the phone sideways.' });
+  if (noteEl) svg.after(noteEl);
 
   function fs() { const w = svg.getBoundingClientRect().width || W; return Math.max(10, Math.min(30, 13.5 * W / w)); }
 
@@ -126,17 +233,23 @@ export function mountMap(host, opts = {}) {
         if (focusCounties.has(c.name)) t.setAttribute('style', 'fill:var(--fg);font-weight:700');
       });
     }
-    // lines
+    // lines (labels are placed with the project labels further down)
     gLines.innerHTML = '';
+    const lineLbls = [], segs = [];
     if (state.layers.has('lines') && mode !== 'locator') {
       D.lines.forEach(l => {
         if (ymd(toDate(l.appears)) > day) return;
-        const pts = l.pts.map(pt => p(pt).join(',')).join(' ');
-        el('polyline', { points: pts, fill: 'none', stroke: 'var(--grid)', 'stroke-width': Math.max(2.5, f * .22), 'stroke-opacity': .9, 'stroke-dasharray': l.id === 'valleylink' ? `${f * .55} ${f * .45}` : null, 'stroke-linecap': 'round', 'stroke-linejoin': 'round' }, gLines);
-        const mid = l.pts[Math.floor(l.pts.length / 2) - (l.id === 'marl' ? 1 : 2)];
-        const [x, y] = p(mid);
-        const t = el('text', { x: x + (l.id === 'marl' ? f * .2 : -f * 6), y: y + (l.id === 'marl' ? -f * .9 : f * 2.6), class: 'lbl', 'font-size': (f * .78).toFixed(1), 'stroke-width': f * .3, style: 'fill:var(--grid);font-family:var(--sans)' }, gLines);
-        t.textContent = l.short + (l.id === 'valleylink' ? ' (pre-filing)' : '');
+        const w = Math.max(2.5, f * .22);
+        // Valley Link has no chosen route yet: draw every potential route it has published, thin and faint.
+        // Shared stretches stack up and read brighter, which is where the routes agree.
+        const paths = l.routes || [l.pts];
+        paths.forEach(r => {
+          const xy = r.map(p);
+          el('polyline', { points: xy.map(q => q.join(',')).join(' '), fill: 'none', class: l.routes ? 'ln ln-alt' : 'ln', 'stroke-width': l.routes ? Math.max(1.4, f * .1) : w }, gLines);
+          xy.forEach((q, i) => { if (i) segs.push([...xy[i - 1], ...q]); });
+        });
+        const a = l.label_at ? p(l.label_at) : p(l.pts[Math.floor(l.pts.length / 2)]);
+        lineLbls.push({ line: l, x: a[0], y: a[1], r: w, text: l.short, sub: l.map_sub || '', rank: LBL_RANK.line });
       });
     }
     // upcoming dates by county
@@ -157,6 +270,7 @@ export function mountMap(host, opts = {}) {
     }
     // projects
     gPts.innerHTML = '';
+    const ptLbls = [], obstacles = [], marks = [];
     if (state.layers.has('projects')) {
       D.projects.forEach(pr => {
         const st = statusOn(pr, day);
@@ -178,13 +292,68 @@ export function mountMap(host, opts = {}) {
         else el('circle', { cx: x, cy: y, r, fill: c, class: 'mk', stroke: 'var(--map-land)', 'stroke-width': 2.5 }, g);
         el('circle', { cx: x, cy: y, r: r * 2.2, fill: 'transparent' }, g); // bigger hit area
         // Sites already operating stay quiet: no label, the name shows on hover.
+        obstacles.push([x - r * 1.1, y - r * 1.1, x + r * 1.1, y + r * 1.1, 1.5]); marks.push([x, y]);
         if (mode === 'locator' || (st === 'operating' && opts.focus !== pr.id)) return;
-        const [dx, dy, an] = LBL[pr.id] || [1.1, .4, 'start'];
-        const t = el('text', { x: x + dx * f, y: y + dy * f + f * .1, 'text-anchor': an, class: 'lbl', 'font-size': f.toFixed(1), 'stroke-width': f * .32 }, g);
-        t.textContent = SHORT[pr.id] || pr.short;
-        if (pr.verify) { const v = el('text', { x: x + dx * f, y: y + dy * f + f * 1.05, 'text-anchor': an, class: 'lbl', 'font-size': (f * .66).toFixed(1), 'stroke-width': f * .25, style: 'fill:var(--signal);font-family:var(--mono)' }, g); v.textContent = '⚠ VERIFY'; }
+        ptLbls.push({ pr, g, x, y, r: r * 1.05, text: SHORT[pr.id] || pr.short, sub: pr.verify ? '⚠ VERIFY' : '', rank: LBL_RANK[st] ?? 2 });
       });
     }
+    // county names (when shown) are light obstacles: better not to cover them
+    if (state.layers.has('names')) D.geo.counties.forEach(c => { const [x, y] = p(c.label), w = c.name.length * f * .72 * .56; obstacles.push([x - w / 2, y - f * .35, x + w / 2, y + f * .4, .35]); });
+    // date dots are obstacles too
+    gDates.querySelectorAll('circle').forEach(c => { const g = c.parentNode, m = /translate\(([-\d.]+),([-\d.]+)\)/.exec(g.getAttribute('transform')); if (m) { const R = f * .5; obstacles.push([+m[1] - R, +m[2] - R, +m[1] + R, +m[2] + R, 1]); } });
+    layoutLabels([...ptLbls, ...lineLbls], obstacles, segs, f, marks);
+  }
+
+  // Measure each label, place them all together, then draw text and leader lines.
+  function layoutLabels(items, obstacles, segs, f, marks) {
+    gLbl.innerHTML = '';
+    if (!items.length) return;
+    const fsMain = f, fsSub = f * .68, pad = f * .18;
+    items.forEach(it => {
+      const host = it.g ? el('g', { class: 'pt', 'data-id': it.pr.id, 'aria-hidden': 'true' }, gLbl) : el('g', { class: 'lnlbl', 'aria-hidden': 'true' }, gLbl);
+      const t = el('text', { class: 'lbl' + (it.line ? ' lbl-line' : ''), 'font-size': fsMain.toFixed(1), 'stroke-width': (f * .3).toFixed(1) }, host);
+      t.textContent = it.text;
+      let w = 0;
+      try { w = t.getComputedTextLength(); } catch (e) { /* not rendered yet */ }
+      if (!w) w = it.text.length * fsMain * .56;
+      let s = null, sw = 0;
+      if (it.sub) {
+        s = el('text', { class: 'lbl lbl-sub' + (it.sub.startsWith('⚠') ? ' lbl-vfy' : ''), 'font-size': fsSub.toFixed(1), 'stroke-width': (f * .24).toFixed(1) }, host);
+        s.textContent = it.sub;
+        try { sw = s.getComputedTextLength(); } catch (e) { /* ignore */ }
+        if (!sw) sw = it.sub.length * fsSub * .56;
+      }
+      Object.assign(it, { host, t, s, w: Math.max(w, sw) + pad * 2, h: fsMain * 1.15 + (s ? fsSub * 1.2 : 0) + pad });
+    });
+    // Same labels at the same size as last time (the time slider redraws every frame): reuse the layout.
+    const tight = svg.getBoundingClientRect().width < 520;
+    const key = f.toFixed(2) + tight + items.map(it => it.text + Math.round(it.x) + ',' + Math.round(it.y) + ',' + Math.round(it.w)).join('|');
+    if (lblCache.key === key) items.forEach((it, i) => Object.assign(it, lblCache.out[i]));
+    else {
+      placeLabels(items, obstacles, segs, f, [2, 2, W - 2, projection().H - 2], marks, tight);
+      lblCache = { key, out: items.map(it => ({ box: it.box, far: it.far, drop: it.drop })) };
+    }
+    const dropped = items.filter(it => it.drop).length;
+    if (noteEl) noteEl.hidden = !dropped;
+    items.forEach(it => {
+      if (it.drop) { it.host.remove(); return; }
+      const [x0, y0, x1] = it.box;
+      // Align the text to the side the label sits on, so it reads as attached to its marker.
+      const cxBox = (x0 + x1) / 2, side = cxBox > it.x + 1 ? 'start' : cxBox < it.x - 1 ? 'end' : 'middle';
+      const tx = side === 'start' ? x0 + pad : side === 'end' ? x1 - pad : cxBox;
+      it.t.setAttribute('x', tx.toFixed(1)); it.t.setAttribute('y', (y0 + pad / 2 + fsMain * .9).toFixed(1)); it.t.setAttribute('text-anchor', side);
+      if (it.s) { it.s.setAttribute('x', tx.toFixed(1)); it.s.setAttribute('y', (y0 + pad / 2 + fsMain * 1.15 + fsSub * .95).toFixed(1)); it.s.setAttribute('text-anchor', side); }
+      if (it.far) {  // labels right beside their marker stay plain; the rest get a leader
+        // Leader: from the marker's edge to the nearest point of the label box.
+        const nx = Math.max(x0, Math.min(it.x, x1)), ny = Math.max(y0, Math.min(it.y, it.box[3]));
+        const dx = nx - it.x, dy = ny - it.y, L = Math.hypot(dx, dy) || 1;
+        if (L > it.r + f * .3) {
+          const ld = el('line', { class: 'leader', x1: (it.x + dx / L * (it.r + 2)).toFixed(1), y1: (it.y + dy / L * (it.r + 2)).toFixed(1), x2: (nx - dx / L * 2).toFixed(1), y2: (ny - dy / L * 2).toFixed(1) });
+          it.host.insertBefore(ld, it.host.firstChild);
+          if (it.line) el('circle', { class: 'leader-dot', cx: it.x.toFixed(1), cy: it.y.toFixed(1), r: Math.max(2, f * .14).toFixed(1) }, it.host);
+        }
+      }
+    });
   }
 
   // ---- slider
