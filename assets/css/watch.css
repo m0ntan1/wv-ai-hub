@@ -1199,3 +1199,91 @@ body:not(.is-front) .nav { border-top: 0; }
   .hdr-mast .fp-mast { border-bottom: 2px solid var(--fg); }
 }
 @media (max-width: 600px) { body.is-front .hdr-date { font-size: 12px; } }
+
+/* =====================================================================
+   v4 broadsheet: front-page layout (Dec 2026). Overrides the rules above. Map itself untouched.
+   Desktop: two rows on one grid. Row 1 = map | Rook's Read. Row 2 (under a heavy rule) = In the news | Coming up.
+   A hairline runs down between the columns. Then a tinted tallies band, notifications, and a black footer.
+   ===================================================================== */
+@media (min-width: 861px) {
+  .fp-lead { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); grid-template-areas: "map reads" "news coming"; column-gap: 0; padding-top: 24px; }
+  .fp-colL, .fp-rail { display: contents; }
+  .fp-b-map { grid-area: map; } .fp-b-reads { grid-area: reads; } .fp-b-news { grid-area: news; } .fp-b-coming { grid-area: coming; }
+  .fp-b-map, .fp-b-news { padding-right: 40px; }
+  .fp-b-reads, .fp-b-coming { padding-left: 40px; border-left: 1px solid var(--rule); }
+  .fp-b-news, .fp-b-coming { margin-top: 32px; padding-top: 24px; border-top: 2px solid var(--fg); }
+  .fp-b-coming { padding-left: 40px; }
+}
+.fp-sh h2 { font-size: 30px; }
+.fp h2.quiet { color: var(--fg); }
+
+/* In the news: source and date in a narrow left column, headline bold */
+.fp-story { display: grid; grid-template-columns: 180px minmax(0, 1fr); column-gap: 24px; align-items: baseline; padding: 12px 0; border-top: 1px solid var(--rule); }
+.fp-story:first-child { border-top: 1px solid var(--rule); padding-top: 12px; }
+.fp-story a { font-weight: 700; line-height: 1.4; }
+.fp-story .m { order: -1; margin-top: 0; }
+.fp-story[hidden] { display: none; }
+
+/* Coming up: big serif date, type as a bold lead-in instead of a boxed tag */
+.fp-ev { padding: 12px 0; gap: 16px; }
+.fp-ev .d { font-size: 34px; text-align: left; }
+.fp-ev .t { font-weight: 400; line-height: 1.4; }
+.fp-tag { border: 0; padding: 0; margin-right: 6px; font-size: inherit; font-weight: 700; color: var(--fg); }
+.fp-ev.soon .d { color: var(--fg); }
+
+/* Tallies band: full-width tint, big numbers on top rules, stage list with hairlines */
+.fp-band { padding: 44px 0; margin-top: 44px; }
+.fp-glance { grid-template-columns: minmax(0, 7fr) minmax(0, 5fr); gap: 48px; }
+.fp-counts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 22px 20px; margin-top: 18px; }
+.fp-counts a { flex-direction: column; align-items: flex-start; gap: 6px; padding-top: 12px; border-top: 1px solid var(--fg); }
+.fp-counts b { font-size: 46px; }
+.fp-counts span { color: var(--fg); }
+.fp-stack { height: 12px; margin: 18px 0 8px; gap: 2px; }
+.fp-keys { display: block; font-size: 15px; color: var(--fg); }
+.fp-keys a { display: flex; gap: 14px; align-items: baseline; padding: 11px 0; border-bottom: 1px solid var(--rule); }
+.fp-keys a b { min-width: 1.6em; color: var(--fg) !important; font-variant-numeric: tabular-nums; }
+.fp-keys a:hover { text-decoration: underline; }
+
+/* Notifications: square form, feeds as a plain list of links */
+.fp-nl { padding-top: 44px; }
+.nt-grid { gap: 20px 48px; }
+.nt-grid h3 { font: 700 14px var(--sans); letter-spacing: 0; text-transform: none; color: var(--fg); }
+.nt-form input[type=email], .nt-form input[type=text] { background: var(--bg); border-color: var(--fg); padding: 12px 14px; }
+.nt-pill { border: 0; padding: 4px 0; margin-right: 14px; }
+.nt-pill:has(input:checked) { background: none; }
+.nt-feeds { display: block; }
+.nt-feeds li { border-bottom: 1px solid var(--rule); }
+.nt-feeds .btn { border: 0; padding: 11px 0; background: none; color: var(--link); font-weight: 700; font-size: 15px; }
+
+/* Footer: black band in both themes */
+.ftr { background: #000; color: #E0E0E0; border-top: 0; margin-top: 56px; padding: 48px 0 110px; }
+.ftr .big { color: #fff; font-size: 48px; }
+.ftr a { color: #fff; font-weight: 700; text-decoration: none; }
+.ftr a:hover { text-decoration: underline; }
+.ftr .row { margin-top: 22px; padding-top: 18px; border-top: 1px solid #474747; gap: 8px 24px; }
+
+@media (max-width: 860px) {
+  .fp-story { grid-template-columns: minmax(0, 1fr); row-gap: 2px; }
+  .fp-glance { grid-template-columns: minmax(0, 1fr); }
+  .fp-counts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fp-b-news { border-top: 2px solid var(--fg); padding-top: 18px; }
+  .ftr .big { font-size: 34px; }
+}
+
+/* =====================================================================
+   v4 broadsheet: serif for reading text on every page (Dec 2026).
+   Narrative paragraphs (page intros, descriptions, bios, summaries, plain paragraphs) use Source Serif 4;
+   labels, dates, notes, forms and buttons stay in the sans.
+   ===================================================================== */
+#app p:not([class]), #app li > p, .lede, .news-sum, .cx-desc, .bio-p, .tr-blurb, .mt-lede, .ab-grid p:not(.ab-small):not(.ab-note),
+.rr-voice, .co-tie, .conflict, .fp-rb-by, .sig-why, .rail-what,
+.facts dd, .latest, .dk .sum, .feed-desk, .ab-list li, .ab-rules li, .ab-note, .sig-ch { font-family: var(--text); }
+.facts dd, .latest { font-size: 16px; line-height: 1.55; }
+.dk .sum { font-size: 14px; line-height: 1.5; }
+.feed-desk { font-size: 16px; line-height: 1.55; }
+.ab-list li, .ab-rules li { font-size: 16px; line-height: 1.6; }
+.lede { font-size: 19px; line-height: 1.55; color: var(--fg-2); }
+#app p:not([class]) { line-height: 1.6; }
+.cx-desc { font-size: 15px; }
+.news-sum { font-size: 15px; }
+.fp-rb-by { font-size: 13.5px; }
