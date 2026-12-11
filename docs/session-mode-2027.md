@@ -110,7 +110,7 @@ One append-only file, `data/session-2027.json`, written by the task and reviewed
 | Setting | Proposal | Why |
 |---|---|---|
 | Days | **Monday to Saturday** | Monday is the Week ahead preview; Tuesday to Saturday each report the previous day's action. |
-| Time | 7:07 a.m. Eastern | After Rook's Read (6:17) so the two rarely touch the same files at once, and before most committees meet. |
+| Time | 7:07 a.m. Eastern | Before Rook's Read (9:03 since Dec 11, 2026) so the two rarely touch the same files at once, and before most committees meet. |
 | First run | **Mon Jan 11, 2027** (preview) | The Monday before the session opens (Wed Jan 13). First daily report Thu Jan 14. |
 | Last run | Sun Mar 14, 2027, 7:07 a.m. (one extra morning run) | The session ends at midnight Saturday Mar 13; this catches the final night's votes. |
 | Wind-down | Tuesdays only, Mar 16 to Apr 6, 2027 | Bills waiting on the governor. The governor's deadline after adjournment is assumed to be 15 days (WV Constitution Art. VII, §14) ⚠ confirm before relying on it. |
