@@ -39,7 +39,7 @@ export function front(main) {
           <div class="fp-legend">${used.map(k => `<span><i class="lg lg-${k}" style="--c:${statusColor(k)}"></i>${esc(STATUS[k].label)} · ${D.projects.filter(p => p.status === k && !isBitcoin(p)).length}</span>`).join('')}
             <span><i class="lg lg-line"></i>Proposed power line</span>
             ${D.projects.some(isBitcoin) ? '<span><b class="btc">₿</b> Bitcoin mine</span>' : ''}</div>
-          <p class="fp-note">Markers are approximate (town or road level). Lines are illustrative corridors. Click a county to see its dates.</p>
+          <p class="fp-note">Markers are approximate (town or road level). MARL is drawn as a simplified corridor; the faint Valley Link lines are every potential route its developer has published (none chosen yet). Click a county to see its dates.</p>
         </div>
         <div class="fp-blk fp-b-news">
           <div class="fp-sh"><h2>In the news</h2><a href="/news">All ${allStories.length} stories →</a></div>

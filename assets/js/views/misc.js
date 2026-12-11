@@ -31,7 +31,7 @@ export function mapPage(main) {
     </section>
   </div>`;
   mountMap(main.querySelector('#bigMap'), { mode: 'full', scrubber: true, layerPills: true, layers: ['projects', 'lines', 'dates', 'names'],
-    note: 'Markers are approximate (town or road level), not parcel boundaries. Lines are illustrative corridors; Valley Link has no approved route. County lines: U.S. Census Bureau.' });
+    note: 'Markers are approximate (town or road level), not parcel boundaries. MARL is drawn as a simplified corridor. Valley Link shows every potential route its developer has published; none has been chosen or filed. County lines: U.S. Census Bureau.' });
   return 'Map';
 }
 
