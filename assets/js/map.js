@@ -23,7 +23,7 @@ const ringPath = ring => { const { p } = projection(); return 'M' + ring.map(pt 
 // marker, near ones first. A short annealing search then picks one spot per label so that labels never
 // sit on each other and, as far as possible, don't cover markers or lines, don't sit closer to a
 // neighbour's marker than to their own, and keep their leader lines from crossing. A label that sits
-// away from its marker gets a faint blue leader line back to it.
+// away from its marker gets a thin grey leader line back to it.
 const SHORT = { 'adams-tg': 'Adams Fork · Twisted Gun', 'adams-h': 'Adams Fork · Harless', monroe: 'Monroe Co. (rumored)' };
 // Which labels may be left off when there is truly no room (very small screens). Lower = kept first.
 const LBL_RANK = { contested: 0, paused: 0, construction: 0, certified: 1, line: 1, proposed: 2, grid: 3, rumored: 3, operating: 4 };
@@ -75,8 +75,10 @@ function placeLabels(items, obstacles, segs, f, bounds, marks, tight) {
       const y0 = cy > .38 ? ay : cy < -.38 ? ay - it.h : ay - it.h / 2;
       const b = [x0, y0, x0 + it.w, y0 + it.h];
       if (b[0] < bounds[0] || b[1] < bounds[1] || b[2] > bounds[2] || b[3] > bounds[3]) continue;
-      const snug = dm < 1 && Math.abs(cy) < .38; // right beside its marker, on the same line: reads as attached
-      let c = dm * 7 + (snug ? 0 : 4) + (cx < -.38 ? 1.5 : 0);
+      // Attached: right beside its marker (or just above / below it), close enough to read as its own with
+      // no line. Anything further out is a callout and gets a leader, so callouts cost more.
+      const snug = dm < 1 || (dm < 2 && Math.abs(cy) < .38);
+      let c = dm * 7 + (snug ? (Math.abs(cy) < .38 ? 0 : 3) : 14) + (cx < -.38 ? 1.5 : 0);
       let cover = 0;
       for (const o of obstacles) cover += area(b, o) * (o[4] || 1);
       c += cover / F2 * 60 + lineUnder(b) * 3;
@@ -89,7 +91,7 @@ function placeLabels(items, obstacles, segs, f, bounds, marks, tight) {
       if (nb) c += 300;
       // A leader that runs across another marker is hard to follow.
       if (!snug) for (const o of obstacles) if ((o[4] || 1) >= 1 && (o[0] + o[2]) / 2 !== it.x && crossBox([it.x, it.y], lz, o)) c += 60;
-      it.cands.push({ b, c, lead: [[it.x, it.y], lz], far: !snug || it.line });
+      it.cands.push({ b, c, lead: [[it.x, it.y], lz], far: !snug });
     }
     // Dropping a label is a last resort, priced so it only wins when every spot is a pile-up.
     // On a phone-sized map the power-plant and rumored labels are left off (their markers stay, and open
@@ -240,12 +242,14 @@ export function mountMap(host, opts = {}) {
       D.lines.forEach(l => {
         if (ymd(toDate(l.appears)) > day) return;
         const w = Math.max(2.5, f * .22);
-        // Valley Link has no chosen route yet: draw every potential route it has published, thin and faint.
-        // Shared stretches stack up and read brighter, which is where the routes agree.
+        // Valley Link has no chosen route yet: show every potential route it has published.
         const paths = l.routes || [l.pts];
+        // The routes are drawn as one soft band (the group carries the opacity, so overlaps don't stack):
+        // it reads as "somewhere in here" rather than as 25 separate lines.
+        const host = l.routes ? el('g', { class: 'ln-band' }, gLines) : gLines;
         paths.forEach(r => {
           const xy = r.map(p);
-          el('polyline', { points: xy.map(q => q.join(',')).join(' '), fill: 'none', class: l.routes ? 'ln ln-alt' : 'ln', 'stroke-width': l.routes ? Math.max(1.4, f * .1) : w }, gLines);
+          el('polyline', { points: xy.map(q => q.join(',')).join(' '), fill: 'none', class: 'ln', 'stroke-width': l.routes ? Math.max(5, f * .5) : w }, host);
           xy.forEach((q, i) => { if (i) segs.push([...xy[i - 1], ...q]); });
         });
         const a = l.label_at ? p(l.label_at) : p(l.pts[Math.floor(l.pts.length / 2)]);
@@ -343,14 +347,19 @@ export function mountMap(host, opts = {}) {
       const tx = side === 'start' ? x0 + pad : side === 'end' ? x1 - pad : cxBox;
       it.t.setAttribute('x', tx.toFixed(1)); it.t.setAttribute('y', (y0 + pad / 2 + fsMain * .9).toFixed(1)); it.t.setAttribute('text-anchor', side);
       if (it.s) { it.s.setAttribute('x', tx.toFixed(1)); it.s.setAttribute('y', (y0 + pad / 2 + fsMain * 1.15 + fsSub * .95).toFixed(1)); it.s.setAttribute('text-anchor', side); }
-      if (it.far) {  // labels right beside their marker stay plain; the rest get a leader
-        // Leader: from the marker's edge to the nearest point of the label box.
-        const nx = Math.max(x0, Math.min(it.x, x1)), ny = Math.max(y0, Math.min(it.y, it.box[3]));
-        const dx = nx - it.x, dy = ny - it.y, L = Math.hypot(dx, dy) || 1;
-        if (L > it.r + f * .3) {
-          const ld = el('line', { class: 'leader', x1: (it.x + dx / L * (it.r + 2)).toFixed(1), y1: (it.y + dy / L * (it.r + 2)).toFixed(1), x2: (nx - dx / L * 2).toFixed(1), y2: (ny - dy / L * 2).toFixed(1) });
+      if (it.far) {  // labels right beside their marker stay plain; callouts get a thin leader
+        // Leader: from the marker's edge to the label's text (its side, at the height of the name),
+        // or to the top / bottom of a label centred above or below.
+        const midY = y0 + pad / 2 + fsMain * .55;
+        let nx, ny;
+        if (side === 'start') { nx = x0 + pad - 3; ny = midY; }
+        else if (side === 'end') { nx = x1 - pad + 3; ny = midY; }
+        else { nx = cxBox; ny = it.y < y0 ? y0 + pad / 2 - 1 : it.box[3] - pad / 2 + 1; }
+        const dx = nx - it.x, dy = ny - it.y, L = Math.hypot(dx, dy) || 1, r0 = it.line ? 0 : it.r + 2;
+        if (L - r0 > f * .9) {
+          const ld = el('line', { class: 'leader', x1: (it.x + dx / L * r0).toFixed(1), y1: (it.y + dy / L * r0).toFixed(1), x2: nx.toFixed(1), y2: ny.toFixed(1) });
           it.host.insertBefore(ld, it.host.firstChild);
-          if (it.line) el('circle', { class: 'leader-dot', cx: it.x.toFixed(1), cy: it.y.toFixed(1), r: Math.max(2, f * .14).toFixed(1) }, it.host);
+          if (it.line) el('circle', { class: 'leader-dot', cx: it.x.toFixed(1), cy: it.y.toFixed(1), r: Math.max(1.8, f * .12).toFixed(1) }, it.host);
         }
       }
     });

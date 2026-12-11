@@ -8,8 +8,8 @@
   "counties": [
    "Mason"
   ],
-  "lat": 38.88,
-  "lng": -82.12,
+  "lat": 38.914,
+  "lng": -82.101,
   "developer": "Nscale (UK) via Monarch Cloud Campus LLC. Acquired AIPCorp from Fidelis New Energy / 8090 Industries, Mar 2026.",
   "facts": [
    {
@@ -302,7 +302,11 @@
     "why": "Confidential under HB 4983 (2026).",
     "src": "https://www.wvgazettemail.com/news/legislative_session/wv-house-passes-data-center-enticement-bill-that-would-keep-project-details-hidden/article_d93196ac-1291-4a25-8f34-629ca46f2604.html"
    }
-  ]
+  ],
+  "loc": {
+   "label": "DEP air permit R14-0042 (site latitude/longitude)",
+   "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/"
+  }
  },
  {
   "id": "tamarack",
@@ -313,8 +317,8 @@
   "counties": [
    "Mason"
   ],
-  "lat": 38.97,
-  "lng": -81.99,
+  "lat": 38.975,
+  "lng": -82.073,
   "developer": "Starwood Digital Ventures (Starwood Capital Group, Miami Beach). CEO Anthony Balestrieri.",
   "facts": [
    {
@@ -420,7 +424,11 @@
     "why": "Confidential under HB 4983 (2026).",
     "src": "https://www.wvgazettemail.com/news/legislative_session/wv-house-passes-data-center-enticement-bill-that-would-keep-project-details-hidden/article_d93196ac-1291-4a25-8f34-629ca46f2604.html"
    }
-  ]
+  ],
+  "loc": {
+   "label": "DEP stormwater notice LMD-187-2026, WVR113632 (site latitude/longitude)",
+   "url": "https://apps.dep.wv.gov/listserv/"
+  }
  },
  {
   "id": "google",
@@ -431,8 +439,8 @@
   "counties": [
    "Putnam"
   ],
-  "lat": 38.62,
-  "lng": -81.98,
+  "lat": 38.643,
+  "lng": -81.958,
   "developer": "Google, via affiliate Cumulus Group LLC.",
   "facts": [
    {
@@ -572,7 +580,11 @@
     "why": "Confidential under HB 4983 (2026).",
     "src": "https://www.wvgazettemail.com/news/legislative_session/wv-house-passes-data-center-enticement-bill-that-would-keep-project-details-hidden/article_d93196ac-1291-4a25-8f34-629ca46f2604.html"
    }
-  ]
+  ],
+  "loc": {
+   "label": "DEP air permit application R13-3782, Cumulus Group \"Buffalo\" (UTM coordinates)",
+   "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/079-00208/Draft/079-00208APP.pdf"
+  }
  },
  {
   "id": "ridgeline",
@@ -584,8 +596,8 @@
    "Tucker",
    "Grant"
   ],
-  "lat": 39.14,
-  "lng": -79.48,
+  "lat": 39.154,
+  "lng": -79.466,
   "developer": "Fundamental Data LLC (Purcellville, VA). Responsible individual Casey Chapman. Counsel: Speaker Roger Hanshaw (Bowles Rice).",
   "facts": [
    {
@@ -779,7 +791,11 @@
     "why": "Accepted by the DEP in redacted form on Aug 17, 2026.",
     "src": "https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/"
    }
-  ]
+  ],
+  "loc": {
+   "label": "DEP air permit notice, Fundamental Data Ridgeline Facility, Jun 18 2025 (latitude/longitude)",
+   "url": "https://apps.dep.wv.gov/listserv/"
+  }
  },
  {
   "id": "adams-tg",
@@ -790,8 +806,8 @@
   "counties": [
    "Mingo"
   ],
-  "lat": 37.63,
-  "lng": -81.96,
+  "lat": 37.594,
+  "lng": -81.955,
   "developer": "TransGas Development Systems LLC (New York City). CEO Adam Victor.",
   "facts": [
    {
@@ -883,6 +899,10 @@
    "color": "gas",
    "caption": "Gas engines in the Twisted Gun plant. The Harless plant has another 117.",
    "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+  },
+  "loc": {
+   "label": "DEP air notice, TransGas Adams Fork, Aug 28 2025 (2002 Twisted Gun Rd; latitude/longitude)",
+   "url": "https://apps.dep.wv.gov/listserv/"
   }
  },
  {
@@ -895,8 +915,8 @@
    "Mingo",
    "Logan"
   ],
-  "lat": 37.83,
-  "lng": -82.06,
+  "lat": 37.753,
+  "lng": -82.119,
   "developer": "TransGas Development Systems LLC (New York City). CEO Adam Victor.",
   "facts": [
    {
@@ -969,6 +989,10 @@
    "color": "gas",
    "caption": "Gas engines in the Harless plant. The Twisted Gun plant has another 117.",
    "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+  },
+  "loc": {
+   "label": "DEP air notice, TransGas Adams Fork Harless, Aug 28 2025 (off 22 Mine Rd; latitude/longitude)",
+   "url": "https://apps.dep.wv.gov/listserv/"
   }
  },
  {
@@ -1158,8 +1182,8 @@
   "counties": [
    "Jefferson"
   ],
-  "lat": 39.235,
-  "lng": -77.957,
+  "lat": 39.257,
+  "lng": -77.97,
   "developer": "Ryan Stuart Development.",
   "facts": [
    {
@@ -1227,7 +1251,11 @@
     "url": "https://observerwv.com/state-proposes-rule-for-fast-tracking-data-center-projects/"
    }
   ],
-  "checked": "2026-11-18"
+  "checked": "2026-11-18",
+  "loc": {
+   "label": "Approximate: reports put the 235 acres northwest of Summit Point village",
+   "url": "https://observerwv.news/posts/data-center-in-summit-point-politics-not-as-usual"
+  }
  },
  {
   "id": "hoglick",
@@ -1460,8 +1488,8 @@
   "counties": [
    "Monroe"
   ],
-  "lat": 37.505,
-  "lng": -80.75,
+  "lat": 37.475,
+  "lng": -80.779,
   "developer": "Unnamed. Company representatives have toured sites around the state.",
   "facts": [
    {
@@ -1508,7 +1536,11 @@
     "url": "https://mountainmessenger.com/?p=100074"
    }
   ],
-  "checked": "2026-11-18"
+  "checked": "2026-11-18",
+  "loc": {
+   "label": "Village of Ballard (OpenStreetMap); no site has been filed",
+   "url": "https://www.openstreetmap.org/search?query=Ballard%2C%20West%20Virginia"
+  }
  },
  {
   "id": "fortmartin",
@@ -1519,8 +1551,8 @@
   "counties": [
    "Monongalia"
   ],
-  "lat": 39.71,
-  "lng": -79.93,
+  "lat": 39.714,
+  "lng": -79.924,
   "developer": "Mon Power & Potomac Edison (FirstEnergy).",
   "facts": [
    {
@@ -1641,7 +1673,11 @@
     "url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
    }
   ],
-  "checked": "2026-12-07"
+  "checked": "2026-12-07",
+  "loc": {
+   "label": "OpenStreetMap: Fort Martin Power Station",
+   "url": "https://www.openstreetmap.org/search?query=Fort%20Martin%20Power%20Station"
+  }
  },
  {
   "id": "country-roads",
@@ -1868,8 +1904,8 @@
   "counties": [
    "Grant"
   ],
-  "lat": 39.19,
-  "lng": -79.27,
+  "lat": 39.186,
+  "lng": -79.267,
   "developer": "Dominion Energy (Virginia Electric and Power Company, d/b/a Dominion Energy Virginia).",
   "facts": [
    {
@@ -1974,7 +2010,11 @@
     "url": "https://www.wvnews.com/bridgeportnews/news/west-virginia-natural-gas-industry-rep-outlines-11-gigawatts-in-proposed-power-projects/article_16795502-7fdb-44e3-9880-f0d79dd795e4.html"
    }
   ],
-  "checked": "2026-11-18"
+  "checked": "2026-11-18",
+  "loc": {
+   "label": "DEP air permit application R14-0043 (UTM coordinates)",
+   "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/023-00003/Draft/023-00003_APPL_R14-0043.pdf"
+  }
  },
  {
   "id": "noaa-fairmont",
@@ -2040,8 +2080,8 @@
   "counties": [
    "Harrison"
   ],
-  "lat": 39.3,
-  "lng": -80.41,
+  "lat": 39.326,
+  "lng": -80.268,
   "developer": "FBI (federal).",
   "facts": [
    {
@@ -2082,7 +2122,11 @@
     "url": "https://www.justice.gov/jmd/media/1435001/dl?inline"
    }
   ],
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "loc": {
+   "label": "OpenStreetMap: CJIS Division, Jerry Dove Dr, Clarksburg",
+   "url": "https://www.openstreetmap.org/search?query=Criminal%20Justice%20Information%20Services%20Clarksburg"
+  }
  },
  {
   "id": "irs-ecc",
@@ -2093,8 +2137,8 @@
   "counties": [
    "Jefferson"
   ],
-  "lat": 39.388,
-  "lng": -77.865,
+  "lat": 39.399,
+  "lng": -77.916,
   "developer": "IRS (federal), in a GSA-managed building.",
   "facts": [
    {
@@ -2139,7 +2183,11 @@
     "url": "https://www.gsa.gov/system/files/GSA_FY_2024_Congressional_Justification_Final-1.pdf"
    }
   ],
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "loc": {
+   "label": "OpenStreetMap: IRS, 250 Murall Dr, Kearneysville",
+   "url": "https://www.openstreetmap.org/search?query=Internal%20Revenue%20Service%20Kearneysville"
+  }
  },
  {
   "id": "uscg-osc",
@@ -2150,8 +2198,8 @@
   "counties": [
    "Jefferson"
   ],
-  "lat": 39.405,
-  "lng": -77.895,
+  "lat": 39.395,
+  "lng": -77.914,
   "developer": "U.S. Coast Guard (federal).",
   "facts": [
    {
@@ -2185,7 +2233,11 @@
    }
   ],
   "verify": "Opening date not found; 2015 is the earliest record we cite, not the start date.",
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "loc": {
+   "label": "OpenStreetMap: Coast Guard Operations Systems Center, 408 Coast Guard Dr",
+   "url": "https://www.openstreetmap.org/search?query=Coast%20Guard%20Operations%20Systems%20Center"
+  }
  },
  {
   "id": "blockchain-power",
@@ -2295,12 +2347,12 @@
   "short": "Wolf Summit",
   "name": "Wolf Summit Energy",
   "status": "grid",
-  "place": "Harrison Co. · Wolf Summit",
+  "place": "Harrison Co. · Clarksburg (Salvage St.)",
   "counties": [
    "Harrison"
   ],
-  "lat": 39.283,
-  "lng": -80.459,
+  "lat": 39.288,
+  "lng": -80.323,
   "developer": "Kindle Energy, backed by Blackstone Energy Transition Partners.",
   "facts": [
    {
@@ -2350,7 +2402,11 @@
     "url": "https://apps.dep.wv.gov/listserv/"
    }
   ],
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "loc": {
+   "label": "DEP air permit notice R14-0036B, Wolf Summit Energy (Salvage St, Clarksburg; latitude/longitude)",
+   "url": "https://apps.dep.wv.gov/listserv/"
+  }
  },
  {
   "id": "cpvshay",
@@ -2361,8 +2417,8 @@
   "counties": [
    "Doddridge"
   ],
-  "lat": 39.27,
-  "lng": -80.74,
+  "lat": 39.265,
+  "lng": -80.714,
   "developer": "Competitive Power Ventures (CPV).",
   "facts": [
    {
@@ -2428,7 +2484,11 @@
     "url": "https://www.newsandsentinel.com/news/business/2024/04/west-virginia-officials-approve-construction-of-gas-turbine-power-plant/"
    }
   ],
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "loc": {
+   "label": "DEP air permit application R14-0041 (site latitude/longitude)",
+   "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/017-00190/Final/017-00190_APPL_R14-0041.pdf"
+  }
  },
  {
   "id": "mtnstate-clean",
@@ -2439,8 +2499,8 @@
   "counties": [
    "Monongalia"
   ],
-  "lat": 39.7,
-  "lng": -79.96,
+  "lat": 39.713,
+  "lng": -79.961,
   "developer": "Mountain State Clean Energy LLC (Longview Power). AEP has agreed to buy the site.",
   "facts": [
    {
@@ -2510,7 +2570,11 @@
    }
   ],
   "verify": "A secondary registry says the PSC extended the siting certificate to start by Apr 2029; we have not opened the PSC order.",
-  "checked": "2026-12-10"
+  "checked": "2026-12-10",
+  "loc": {
+   "label": "DEP air permit notice, Mountain State Clean Energy, 1375 Fort Martin Rd (latitude/longitude)",
+   "url": "https://apps.dep.wv.gov/listserv/"
+  }
  },
  {
   "id": "shadyspring",
@@ -2582,8 +2646,8 @@
   "counties": [
    "Pleasants"
   ],
-  "lat": 39.37,
-  "lng": -81.29,
+  "lat": 39.366,
+  "lng": -81.298,
   "developer": "Bitari Inc. (Texas), a bitcoin mining host.",
   "facts": [
    {
@@ -2625,6 +2689,10 @@
    }
   ],
   "verify": "The 100 MW and 4.8¢ figures are from the Gazette-Mail; we could not open the SEC filing from here to confirm them. Filing month not confirmed.",
-  "checked": "2026-12-02"
+  "checked": "2026-12-02",
+  "loc": {
+   "label": "OpenStreetMap: Pleasants Power Station, Willow Island",
+   "url": "https://www.openstreetmap.org/search?query=Pleasants%20Power%20Station"
+  }
  }
 ]
