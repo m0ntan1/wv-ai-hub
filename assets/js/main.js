@@ -20,8 +20,11 @@ import { series } from './views/series.js';
 import { session, SESSION_YEAR } from './views/session.js';
 
 // Five main sections, the rest under "More". Keys are page paths (see PATHS below).
+// Broadsheet header: section nav (NAV + SECTIONS) in one centered row; site pages (UTIL) in the small top line.
 const NAV = [['projects', 'Projects'], ['counties', 'Counties'], ['calendar', 'Calendar'], ['cases', 'Cases'], ['news', 'News & Reads']];
-const MORE = [['session', 'Legislature 2027'], ['map', 'Map'], ['money', 'The money'], ['people', 'People'], ['podcast', 'Podcast'], ['receipts', 'How we check'], ['about', 'About'], ['contact', 'Contact']];
+const SECTIONS = [['session', 'Legislature 2027'], ['map', 'Map'], ['money', 'The money'], ['people', 'People'], ['podcast', 'Podcast']];
+const UTIL = [['receipts', 'How we check'], ['about', 'About'], ['contact', 'Contact']];
+const MORE = SECTIONS.concat(UTIL);
 // Real page paths (PR 3). The first segment maps to the view that draws it;
 // tools/build_pages.py writes a static HTML file for each so search engines see real pages.
 const PATHS = { projects: 'projects', counties: 'counties', cases: 'docket', calendar: 'calendar', people: 'people', map: 'map',
@@ -59,6 +62,9 @@ function render() {
   const a = seg === '' ? '' : b && DETAIL[seg] ? DETAIL[seg] : PATHS[seg];
   dispatchEvent(new Event('routechange'));
   const main = $('#app');
+  // The front page puts its date line and masthead in the header; every other page leaves them empty.
+  document.body.classList.toggle('is-front', seg === '');
+  $('#hdrMast').innerHTML = ''; $('#hdrDate').textContent = '';
   // The filings file loads on first visit to the Money pages.
   if ((a === 'money' || a === 'company') && !D.filings) {
     main.innerHTML = '<div class="wrap loading">Loading the filings…</div>';
@@ -121,7 +127,8 @@ function openDetails(el) { for (let d = el.closest('details'); d; d = d.parentEl
 function header() {
   const link = ([k, l]) => `<a href="/${k}" data-nav="${k}">${esc(l)}</a>`;
   const rxBtn = '<button type="button" class="rx-tg" data-rx-toggle>Show sources inline</button>';
-  $('#nav').innerHTML = NAV.map(link).join('') + `<details class="more"><summary>More</summary><div class="more-menu">${MORE.map(link).join('')}${rxBtn}</div></details>`;
+  $('#nav').innerHTML = NAV.concat(SECTIONS).map(link).join('');
+  $('#util').innerHTML = UTIL.map(link).join('') + rxBtn;
   $('#drawerLinks').innerHTML = '<a href="/" data-nav="">Home</a>' + NAV.concat(MORE).map(link).join('') + rxBtn;
   setReceipts(store.get('receipts') === '1');
   syncTheme();

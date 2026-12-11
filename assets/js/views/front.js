@@ -23,14 +23,16 @@ export function front(main) {
   const stageN = id => D.docket.filter(k => k.stage === id).length;
   const stageTot = STAGES.reduce((a, s) => a + stageN(s.id), 0) || 1;
 
-  main.innerHTML = `
-  <div class="wrap fp">
-    <div class="fp-date">${DAYS[td.getDay()]}, ${MONTHS[td.getMonth()]} ${td.getDate()}, ${td.getFullYear()} · Data updated ${esc(updatedLine())}</div>
-    <header class="fp-mast">
+  // Date line and masthead live in the site header on the front page (broadsheet layout).
+  document.getElementById('hdrDate').textContent = `${DAYS[td.getDay()]}, ${MONTHS[td.getMonth()]} ${td.getDate()}, ${td.getFullYear()} · Data updated ${updatedLine()}`;
+  document.getElementById('hdrMast').innerHTML = `
+    <div class="fp-mast">
       <h1>West Virginia's <span class="ai">AI</span> Hub</h1>
       <p>The public record on West Virginia's data centers, power plants and power lines. A source on every line; ⚠ marks what we couldn't confirm.</p>
-    </header>
+    </div>`;
 
+  main.innerHTML = `
+  <div class="wrap fp">
     <section class="fp-lead">
       <div class="fp-colL">
         <div class="fp-blk fp-b-map">
