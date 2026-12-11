@@ -202,11 +202,12 @@ body.receipts .rx { display: block; }
 .map-svg .lbl-line { fill: var(--grid); }
 .map-svg .lbl-sub { font-weight: 500; fill: var(--fg-2); }
 .map-svg .lbl-vfy { font-weight: 700; fill: var(--signal); letter-spacing: .06em; }
-/* Power lines: one solid line per case; Valley Link's potential routes thin and faint (no route chosen yet). */
+/* Power lines: one solid line per case; Valley Link's potential routes as one soft band (no route chosen yet). */
 .map-svg .ln { stroke: var(--grid); stroke-opacity: .9; stroke-linecap: round; stroke-linejoin: round; }
-.map-svg .ln-alt { stroke-opacity: .3; }
-/* Leader lines from a marker (or a power line) to a label that had to move away from it. */
-.map-svg .leader { stroke: var(--grid); stroke-opacity: .7; stroke-width: 1.25; vector-effect: non-scaling-stroke; stroke-linecap: round; pointer-events: none; }
+.map-svg .ln-band { opacity: .26; }
+.map-svg .ln-band .ln { stroke-opacity: 1; }
+/* Leader lines from a marker (or a power line) to a label that had to move away from it: thin, grey. */
+.map-svg .leader { stroke: var(--fg-2); stroke-opacity: .55; stroke-width: .9; vector-effect: non-scaling-stroke; stroke-linecap: round; pointer-events: none; }
 .map-svg .leader-dot { fill: var(--grid); pointer-events: none; }
 .map-svg .lnlbl { pointer-events: none; }
 .map-svg .clbl { font-family: var(--mono); fill: var(--fg-3); pointer-events: none; text-anchor: middle; }
