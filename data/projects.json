@@ -332,6 +332,10 @@
    {
     "k": "People",
     "v": "Gov. Patrick Morrisey: \"West Virginia electricity bills are not going up from these announcements. Period.\" Resident Kimberly Mattox lives a quarter mile away."
+   },
+   {
+    "k": "Permits",
+    "v": "DEP construction-stormwater coverage WVR113632 for 227.03 acres of building pads near Mason: virtual hearing Jan 4, 2027, written comments due Jan 14. It covers construction runoff only, not the data center or air emissions. No DEP air permit application found."
    }
   ],
   "latest": {
@@ -403,6 +407,10 @@
    {
     "label": "Gazette-Mail, Oct 17, 2026 (DEP permit bids)",
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/dep-permit-bids-detail-significant-mason-county-data-center-environmental-impacts/article_9acbc337-14be-4421-98cf-dc07dcca7254.html"
+   },
+   {
+    "label": "DEP public notice LMD-187-2026 (Dec 1, 2026), DEP notice archive",
+    "url": "https://apps.dep.wv.gov/listserv/"
    }
   ],
   "checked": "2026-11-18",
@@ -590,7 +598,7 @@
    },
    {
     "k": "Legal",
-    "v": "Air Quality Board upheld the permit Feb 5. ICA dismissed appeals on jurisdiction Aug 26, and the groups say they will refile. The Commerce violation notice (Jun 18) was rescinded Jul 1."
+    "v": "DEP air permit R13-3713 (Fundamental Data LLC; comment period opened Jun 18, 2025). The Air Quality Board dismissed one appeal Sep 4, 2025 (25-01-AQB) and upheld the permit Feb 5, 2026 (25-02-AQB). The Intermediate Court of Appeals dismissed both follow-on appeals on jurisdiction Aug 26, 2026 (26-ICA-92 and 25-ICA-391), and the groups say they will refile. The Commerce violation notice (Jun 18) was rescinded Jul 1."
    },
    {
     "k": "People",
@@ -729,6 +737,26 @@
    {
     "label": "WSAZ: Davis V. Goliath, Nov 13, 2026",
     "url": "https://www.wsaz.com/2026/11/13/davis-v-goliath-small-town-fight-against-big-data/"
+   },
+   {
+    "label": "DEP public notice 38487 (Jun 18, 2025): air permit R13-3713 comment period, DEP notice archive",
+    "url": "https://apps.dep.wv.gov/listserv/"
+   },
+   {
+    "label": "WV Air Quality Board: appeal 25-02-AQB (closed Feb 5, 2026; appealed as 26-ICA-92)",
+    "url": "https://aqb.wv.gov/Pages/Appeal-Details.aspx?title=25-02-AQB"
+   },
+   {
+    "label": "WV Air Quality Board: appeal 25-01-AQB (dismissed Sep 4, 2025)",
+    "url": "https://aqb.wv.gov/Pages/Appeal-Details.aspx?title=25-01-AQB"
+   },
+   {
+    "label": "Intermediate Court of Appeals order, No. 26-ICA-92, Aug 26, 2026 (copy hosted by WVPB)",
+    "url": "https://wvpublic.org/wp-content/uploads/2026/08/082626-Tucker-United-Sierra-Club-and-West-Virginia-Highlands-Conservancy-v.-DEP-and-Fundamental-Data-Dismissal-Order.pdf"
+   },
+   {
+    "label": "WV News, Aug 2026: ICA dismisses 25-ICA-391 and 26-ICA-92",
+    "url": "https://www.wvnews.com/news/wvnews/west-virginia-intermediate-court-dismisses-two-appeals-tied-to-tucker-county-data-center-permits/article_e1084ab9-5dba-4239-90ef-dfadd5e46531.html"
    }
   ],
   "checked": "2026-11-18",
@@ -776,7 +804,7 @@
    },
    {
     "k": "Legal",
-    "v": "Federal suit by 10 residents (S.D. W.Va.) dismissed without prejudice by Judge Robert Chambers, Jun 22, 2026. Attorney Stephen New plans EPCRA suits."
+    "v": "Federal suit by 10 residents (S.D. W.Va., case 3:25-cv-00714) dismissed without prejudice by Judge Robert Chambers, Jun 22, 2026. Attorney Stephen New plans EPCRA suits."
    }
   ],
   "latest": {
@@ -842,6 +870,10 @@
    {
     "label": "Tracker: permit numbers",
     "url": "https://nearbydatacenters.org/wv/"
+   },
+   {
+    "label": "S.D. W.Va. case 3:25-cv-00714, court filing (Justia copy)",
+    "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/8/"
    }
   ],
   "checked": "2026-11-18",
@@ -2278,6 +2310,11 @@
    {
     "k": "Buyer",
     "v": "Output is fully contracted to Old Dominion Electric Cooperative, which serves about 1.5 million people in Virginia, Maryland and Delaware."
+   },
+   {
+    "k": "Permits",
+    "v": "DEP air permit application R14-0036B (applied Sep 1, 2023). DEP opened the public comment period Dec 21, 2023. We have not found a final permit in DEP's notice archive (searched Dec 11, 2026).",
+    "verify": "Final action on R14-0036B not confirmed. Check DEP's permit files for the facility."
    }
   ],
   "latest": {
@@ -2307,6 +2344,10 @@
    {
     "label": "Blackstone",
     "url": "https://www.blackstone.com/news/press/kindle-energy-breaks-ground-on-blackstone-backed-1-2-billion-natural-gas-power-generation-facility-in-west-virginia/"
+   },
+   {
+    "label": "DEP public notice 36228 (Dec 21, 2023): air permit R14-0036B comment period, DEP notice archive",
+    "url": "https://apps.dep.wv.gov/listserv/"
    }
   ],
   "checked": "2026-12-02"
@@ -2330,7 +2371,8 @@
    },
    {
     "k": "Permits",
-    "v": "PSC siting certificate Apr 29, 2024. DEP air permit application R14-0041 received Jan 9, 2026."
+    "v": "PSC siting certificate Apr 29, 2024 (case 23-0910-E-CS-CN). DEP air permit application R14-0041 received Jan 9, 2026.",
+    "verify": "Case number from WDTV and the News and Sentinel; the PSC's own site refuses our reads, so we have not opened the order."
    },
    {
     "k": "Fuel",
@@ -2376,6 +2418,14 @@
    {
     "label": "CPV",
     "url": "https://cpv.com/2026/08/12/cpv-secures-10-year-gas-netback-with-eqt-to-supply-2-gw-cpv-shay-energy-center/"
+   },
+   {
+    "label": "WDTV, Apr 29, 2024 (PSC approval, 23-0910-E-CS-CN)",
+    "url": "https://www.wdtv.com/2024/04/29/wvpsc-approves-gas-powered-electric-plant-doddridge-county/"
+   },
+   {
+    "label": "News and Sentinel, Apr 2024",
+    "url": "https://www.newsandsentinel.com/news/business/2024/04/west-virginia-officials-approve-construction-of-gas-turbine-power-plant/"
    }
   ],
   "checked": "2026-12-02"
