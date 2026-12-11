@@ -45,7 +45,7 @@
   "body": "courts",
   "title": "Tucker United, WVHC & Sierra Club v. DEP (Ridgeline air permit)",
   "where": "ICA → SCAWV",
-  "case": "",
+  "case": "26-ICA-92; 25-ICA-391",
   "status": "Refiling",
   "stage": "closed",
   "stamp": "Dismissed · refiling",
@@ -61,6 +61,14 @@
   },
   "sources": [
    {
+    "label": "Intermediate Court of Appeals order, No. 26-ICA-92, Aug 26, 2026 (copy hosted by WVPB)",
+    "url": "https://wvpublic.org/wp-content/uploads/2026/08/082626-Tucker-United-Sierra-Club-and-West-Virginia-Highlands-Conservancy-v.-DEP-and-Fundamental-Data-Dismissal-Order.pdf"
+   },
+   {
+    "label": "WV Air Quality Board: appeal 25-02-AQB",
+    "url": "https://aqb.wv.gov/Pages/Appeal-Details.aspx?title=25-02-AQB"
+   },
+   {
     "label": "WTAP, Aug 26, 2026",
     "url": "https://www.wtap.com/2026/08/26/state-appeals-court-dismisses-environmental-groups-lawsuits-over-tucker-county-data-center-plant/"
    },
@@ -75,16 +83,20 @@
    {
     "label": "News and Sentinel, Sep 1, 2026",
     "url": "https://www.newsandsentinel.com/news/business/2026/09/tucker-county-data-center-opponents-seek-hearing/"
+   },
+   {
+    "label": "WV News, Aug 2026 (both case numbers)",
+    "url": "https://www.wvnews.com/news/wvnews/west-virginia-intermediate-court-dismisses-two-appeals-tied-to-tucker-county-data-center-permits/article_e1084ab9-5dba-4239-90ef-dfadd5e46531.html"
    }
   ],
-  "checked": "2026-11-18"
+  "checked": "2026-12-11"
  },
  {
   "id": "mingo-suit",
   "body": "courts",
   "title": "Mingo County residents v. TransGas, Army Corps, USFWS & FERC",
   "where": "U.S. District Ct., S.D. W.Va.",
-  "case": "",
+  "case": "3:25-cv-00714",
   "status": "Dismissed w/o prejudice",
   "stage": "closed",
   "stamp": "Dismissed w/o prejudice",
@@ -100,9 +112,13 @@
    {
     "label": "Charleston Gazette-Mail, Jun 30, 2026",
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   },
+   {
+    "label": "S.D. W.Va. case 3:25-cv-00714, court filing (Justia copy)",
+    "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/8/"
    }
   ],
-  "checked": "2026-11-18"
+  "checked": "2026-12-11"
  },
  {
   "id": "county-challenge",
