@@ -28,7 +28,7 @@ export function front(main) {
   document.getElementById('hdrMast').innerHTML = `
     <div class="fp-mast">
       <h1>West Virginia's <span class="ai">AI</span> Hub</h1>
-      <p>The public record on West Virginia's data centers, power plants and power lines. A source on every line; ⚠ marks what we couldn't confirm.</p>
+      <p>The tech and power buildout in the Mountain State - with receipts.</p>
     </div>`;
 
   main.innerHTML = `
@@ -56,6 +56,7 @@ export function front(main) {
           <div class="fp-sh"><h2>Coming up</h2><a href="/calendar">Full calendar →</a></div>
           <div class="fp-ctl"><label for="fpCounty">Show</label><select id="fpCounty"><option value="All">Everything</option>${counties.map(c => `<option${c === county ? ' selected' : ''}>${esc(c)}</option>`).join('')}</select></div>
           <div id="fpComing"></div>
+          <p class="fp-note">⚠ marks what we couldn't confirm. <a href="/receipts">How we check →</a></p>
         </div>
       </aside>
     </section>

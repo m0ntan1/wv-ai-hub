@@ -141,7 +141,7 @@ PUB = {'@type': 'Organization', '@id': SITE + '/#publisher', 'name': 'MØNTAN1'}
 # ---------------------------------------------------------------- home + 404
 home_desc = "West Virginia citizen journalism: the tech and power buildout, with receipts. Data centers, power plants and lines, PSC and court dockets, public meetings."
 page('/', 'West Virginia AI Hub: data centers and hearings, mapped', clip(home_desc, 155),
-     '<h1>West Virginia\'s AI Hub</h1>\n<p>The public record on West Virginia\'s data centers, power plants and power lines.</p>\n'
+     '<h1>West Virginia\'s AI Hub</h1>\n<p>The tech and power buildout in the Mountain State - with receipts.</p>\n'
      + ul([a(f'/projects/{p["id"]}', p['name']) + f' ({esc(p["place"])}): {esc(STATUS.get(p["status"], p["status"]))}' for p in projects]),
      files=[])  # index.html itself stays hand-written; listed here for the sitemap only
 page('/404', 'Page not found', 'That address isn\'t on WV AI Hub. Start from the map, the projects or the calendar.',
