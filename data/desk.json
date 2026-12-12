@@ -7,6 +7,12 @@
  },
  {
   "d": "2026-12-10",
+  "t": "At the West Virginia Manufacturers Association's winter convention at Stonewall Resort, an industry panel urged workers and the public to answer what panelists called misinformation about data centers and transmission lines, WV News reports. Chris Morris, who chairs the governor's data center advisory council, said worries about water, noise and light fit centers built 10 to 15 years ago more than newer ones. FirstEnergy's Abby Reale pointed to the open houses held on the Valley North line (Valley Link's page counts 35 across West Virginia, Maryland and Virginia) and asked front-line employees to explain the projects to their neighbors. Contractors Association CEO Jason Pizatella said developers can go \"from an idea to permitted in 10 months\" in West Virginia.",
+  "project": "valleylink",
+  "src": "https://www.wvnews.com/news/wvnews/industry-leaders-urge-public-to-counter-misinformation-surrounding-data-center-transmission-line-projects/article_8c7803d0-9dc7-4a07-b965-fcc5d6b384ba.html"
+ },
+ {
+  "d": "2026-12-10",
   "t": "The Financial Times reports Nscale's board is weighing a sale of Monarch as a last resort; Nscale calls the reports false. Gov. Morrisey says he hopes the pause is \"a short-term blip,\" and Sen. Capito speaks of \"jarring facts\" the company faces, MetroNews reports.",
   "project": "monarch",
   "src": "https://wvmetronews.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/"
