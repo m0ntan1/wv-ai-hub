@@ -76,13 +76,14 @@
   "owner_email": "info@wvaihub.com",
   "first_episode": "2026-12-04",
   "links": {
-   "apple": "",
+   "apple": "https://podcasts.apple.com/us/podcast/wv-ai-hubcast/id6845096280",
    "spotify": "https://open.spotify.com/show/04QqJeKy84xv7mpgTklWb1",
    "youtube": "",
    "amazon": "https://music.amazon.com/podcasts/fd84b9a9-f75b-4496-a322-cbdc9483b65c/wv-ai-hubcast",
    "pocketcasts": "https://pca.st/5hmbw3sd",
-   "fountain": "",
-   "podcastindex": ""
+   "fountain": "https://fountain.fm/show/4lJr3mEvXh2N7XjLm9jL",
+   "overcast": "",
+   "podcastindex": "https://podcastindex.org/podcast/8149174"
   },
   "trailer": {
    "title": "Welcome to the WV AI Hubcast",

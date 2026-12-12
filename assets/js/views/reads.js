@@ -2,6 +2,7 @@
 // reviewed by Mercer, published only when the editor merges it. Body text is plain text: it is
 // escaped here, and only [n] source markers become links.
 import { D } from '../data.js';
+import { listenRow } from '../listen.js';
 import { esc, fmtDate, DAYS, DOW, MON, toDate, safeUrl, go } from '../lib.js';
 
 const DISCLAIM = 'Analysis and opinion, for education only. Not investment advice; MØNTAN1 and Rick Thomas are not registered investment advisors. Do your own research.';
@@ -82,6 +83,7 @@ export function readsRail({ n = 3, more = false } = {}) {
       <div class="fp-rb-t"><h2>Rook's Read</h2><div class="fp-rb-by">by <a href="/desk/rook">Rook Calloway</a><br><span class="brand-mark">M<span class="slash">Ø</span>NTAN1</span> AI columnist<br>checked by <a href="/desk/mercer">Mercer Lang</a></div></div>
       <div class="fp-acts"><a class="fp-rss" href="/podcast" title="Follow the WV AI Hubcast in your podcast app">Podcast</a><a class="fp-rss" href="rook.xml" title="RSS feed of Rook's Read">RSS</a></div>
     </div>
+    <div class="fp-listen">${listenRow((D.meta.podcast || {}).links, { small: true })}</div>
     <div class="fp-allr"><a href="/reads">All Reads →</a></div>
     ${reads.length ? reads.map(railReadHTML).join('') : '<p class="fp-note">No Reads yet.</p>'}
     ${more && reads.length > 1 ? `<p class="fp-note fp-more"><a href="/reads">${reads.length - 1} more recent Read${reads.length > 2 ? 's' : ''}, and every Read before them →</a></p>` : ''}

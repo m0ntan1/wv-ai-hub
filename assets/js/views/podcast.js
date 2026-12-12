@@ -1,18 +1,10 @@
 // /podcast: the WV AI Hubcast. How to follow the show, the trailer and the episodes in the feed.
-// The feed itself is podcast.xml (tools/build_feeds.py). Directory links (Apple, Spotify, YouTube and so on)
-// live in data/meta.json under podcast.links; a button shows only once its link is filled in.
+// The feed itself is podcast.xml (tools/build_feeds.py). The "Listen on" row (assets/js/listen.js) reads directory
+// links from data/meta.json under podcast.links; a button shows only once its link is filled in.
 import { D } from '../data.js';
 import { esc, safeUrl, DAYS, fmtDate, toDate } from '../lib.js';
 import { epTitle } from './series.js';
-
-const FEED = 'https://wvaihub.com/podcast.xml';
-const DIRS = [['apple', 'Apple Podcasts'], ['spotify', 'Spotify'], ['youtube', 'YouTube'], ['amazon', 'Amazon Music'],
-  ['pocketcasts', 'Pocket Casts'], ['overcast', 'Overcast'], ['fountain', 'Fountain'], ['podcastindex', 'Podcast Index']];
-// Official "Listen on" badges, used as supplied by each directory. A directory without one here gets a plain button.
-const BADGES = { amazon: 'assets/badges/amazon-music.png', pocketcasts: 'assets/badges/pocket-casts.svg' };
-const dirBtn = (k, label, url) => BADGES[k]
-  ? `<a class="pc-badge" href="${esc(safeUrl(url))}" target="_blank" rel="noopener"><img src="${BADGES[k]}" height="44" alt="Listen on ${esc(label)}"></a>`
-  : `<a class="btn pri" href="${esc(safeUrl(url))}" target="_blank" rel="noopener">${esc(label)} ↗</a>`;
+import { FEED, DIRS, listenRow } from '../listen.js';
 
 export function podcast(main) {
   const P = D.meta.podcast || {}, links = P.links || {};
@@ -47,10 +39,10 @@ export function podcast(main) {
       <aside>
         <div class="side-box">
           <h4>Follow the show</h4>
-          ${dirs.length ? `<div class="pc-btns">${dirs.map(([k, label]) => dirBtn(k, label, links[k])).join('')}</div>` : ''}
+          ${listenRow(links)}
           <p>${dirs.length ? 'Or add' : 'Add'} the show to any podcast app with its feed address. Look for "Add by URL" or "Follow a show by URL" in your app.</p>
           <p class="pc-feed"><code>${FEED}</code></p>
-          <div class="pc-btns"><button type="button" class="btn${dirs.length ? '' : ' pri'}" id="pcCopy">Copy feed address</button><a class="btn" href="/podcast.xml">Open the feed</a></div>
+          <div class="pc-btns"><button type="button" class="btn" id="pcCopy">Copy feed address</button></div>
           <p class="pc-app">On a phone with the app installed: <a href="podcast://wvaihub.com/podcast.xml">Apple Podcasts</a> · <a href="overcast://x-callback-url/add?url=${encodeURIComponent(FEED)}">Overcast</a> · <a href="pktc://subscribe/wvaihub.com/podcast.xml">Pocket Casts</a></p>
         </div>
         <div class="side-box">
