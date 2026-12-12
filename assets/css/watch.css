@@ -1141,9 +1141,18 @@ a.staff:hover { border-color: var(--fg-3); border-top-color: var(--who); }
 .pc-ep .rr-audio, .pc-grid .side-box .rr-audio { width: 100%; }
 .pc-links, .pc-older { font-size: 13.5px; margin-top: 6px; }
 .pc-btns { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
-.pc-badge { display: inline-flex; line-height: 0; border-radius: 0; }
-.pc-badge img { height: 44px; width: auto; display: block; }
-.pc-badge:hover { opacity: .85; }
+/* "Listen on" row (assets/js/listen.js): official badges unaltered, plain buttons drawn to the same height. */
+.ls-row { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 10px 0; }
+.ls-badge { display: inline-flex; line-height: 0; padding: 0; }
+.ls-badge img { height: 40px; width: auto; display: block; }
+.ls-btn { display: inline-flex; flex-direction: column; justify-content: center; height: 40px; box-sizing: border-box; padding: 0 12px; background: #000; color: #fff; border: 1px solid #A6A6A6; border-radius: 0; font-family: var(--sans); font-size: 15px; font-weight: 700; line-height: 1.1; text-decoration: none; white-space: nowrap; }
+.ls-btn small { font-size: 10px; font-weight: 400; letter-spacing: .02em; }
+.ls-badge:hover, .ls-btn:hover { opacity: .85; }
+.ls-row.sm { gap: 6px; margin: 0; }
+.ls-row.sm .ls-badge img, .ls-row.sm .ls-btn { height: 34px; }
+.ls-row.sm .ls-btn { font-size: 13px; padding: 0 10px; }
+.ls-row.sm .ls-btn small { font-size: 9px; }
+.fp-listen { margin: 10px 0 0; }
 .pc-feed code { display: block; font-family: var(--mono); font-size: 12.5px; padding: 8px 10px; border: 1px solid var(--rule); border-radius: 0; background: var(--bg); color: var(--fg); overflow-wrap: anywhere; user-select: all; margin-top: 8px; }
 .pc-app { font-size: 13px; }
 .pc-grid .side-box p + p { margin-top: 8px; }
