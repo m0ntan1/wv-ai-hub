@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:41:50Z",
+ "updated": "2026-12-12T14:54:02Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,35 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "nstruction-mason-county-data-center-while-it-seeks-financing",
+   "d": "2026-12-12T04:29:18Z",
+   "title": "Nscale slows construction at Mason County data center while it seeks financing",
+   "url": "https://www.wsaz.com/2026/12/12/nscale-slows-construction-mason-county-data-center-while-it-seeks-financing/",
+   "source": "WSAZ",
+   "by": "Kadann Bonecutter",
+   "summary": "The company expects to secure financing in the first quarter of 2027.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wsaz",
+   "seen": "2026-12-12T14:54:02Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "-future-mason-county-data-center-big-win-herd-soccer-program",
+   "d": "2026-12-12T01:56:30Z",
+   "title": "WSAZ+ | Latest on future of Mason County data center + big win for Herd soccer program",
+   "url": "https://www.wsaz.com/2026/12/12/wsaz-latest-future-mason-county-data-center-big-win-herd-soccer-program/",
+   "source": "WSAZ",
+   "summary": "Taylor Eaton has more from the WSAZ+ studio.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wsaz",
+   "seen": "2026-12-12T14:54:02Z",
+   "story": "-future-mason-county-data-center-big-win-herd-soccer-program"
+  },
   {
    "id": "ecommend-application-for-transmission-line-project-be-denied",
    "d": "2026-12-11T22:09:09Z",
@@ -479,6 +508,19 @@
    "story": "cles-updated-county-council-discuss-potential-001700205-html"
   },
   {
+   "id": "-to-psc-to-reconsider-ok-of-maidsville-energy-center-project",
+   "d": "2026-12-10T16:00:00Z",
+   "title": "Mon Power/Potomac Edison respond to request to PSC to reconsider OK of Maidsville Energy Center project",
+   "url": "https://www.dominionpost.com/2026/12/11/mon-power-potomac-edison-respond-to-request-to-psc-to-reconsider-ok-of-maidsville-energy-center-project/",
+   "source": "The Dominion Post",
+   "summary": "Mon Power and Potomac Edison have filed their responses to the Public Service Commission regarding petitions from the West Virginia Coal Association, the United Mine Workers of America and the West ...",
+   "projects": [],
+   "energy": true,
+   "via": "bing-fortmartin",
+   "seen": "2026-12-12T14:54:02Z",
+   "story": "-to-psc-to-reconsider-ok-of-maidsville-energy-center-project"
+  },
+  {
    "id": "appalachian-power-transmission-line-project-in-west-virginia",
    "d": "2026-12-10T15:15:41Z",
    "title": "Open house held for Appalachian Power transmission line project in West Virginia",
@@ -906,6 +948,20 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-12-10T09:49:13Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "es-anthropic-data-center-work-amid-financing-holdup-a34e049c",
+   "d": "2026-12-09T22:19:00Z",
+   "title": "Nvidia-Backed Nscale Pauses Anthropic Data-Center Work Over Financing Holdup",
+   "url": "https://www.wsj.com/tech/ai/nvidia-backed-nscale-pauses-anthropic-data-center-work-amid-financing-holdup-a34e049c",
+   "source": "The Wall Street Journal",
+   "summary": "The U.K. company paused work on a massive West Virginia project and earlier called off a planned software startup acquisition.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-12T14:54:02Z",
    "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
   },
   {
@@ -5406,63 +5462,6 @@
    "via": "countryroads",
    "seen": "2026-11-03T13:03:33Z",
    "story": "p-shame-on-them-governor-morrisey-says"
-  },
-  {
-   "id": "p-fundamental-data-distances-itself",
-   "d": "2026-07-23T12:49:59Z",
-   "title": "Fundamental Data Distances Itself From Engineer’s Comments About Legislation",
-   "url": "https://countryroads.substack.com/p/fundamental-data-distances-itself",
-   "source": "Country Roads News",
-   "summary": "Plus, data center opponents share comments from people whose families have lived in Tucker County for multiple generations.",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "countryroads",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "p-fundamental-data-distances-itself"
-  },
-  {
-   "id": "2026-07-23-data-center-sidestep-oversight",
-   "d": "2026-07-23T10:00:00Z",
-   "title": "Tucker County residents want to know what Fundamental Data is planning. The state’s data center laws let companies avoid scrutiny.",
-   "url": "https://mountainstatespotlight.org/2026/07/23/data-center-sidestep-oversight/",
-   "source": "Mountain State Spotlight",
-   "by": "Henry Culvyhouse",
-   "summary": "The DEP issued Fundamental Data an air pollution permit for its data center project. Then the company told another state agency its project was “conceptual.” The conflicting statements reveal how companies can exploit gaps in state oversight. Tucker County residents want to know ",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "spotlight-dc",
-   "seen": "2026-12-06T00:12:33Z",
-   "story": "2026-07-23-data-center-sidestep-oversight"
-  },
-  {
-   "id": "rdrails-in-article-fa600f50-2937-4791-8b26-7b3af8f17016-html",
-   "d": "2026-07-23T05:27:00Z",
-   "title": "Fundamental Data rep says company wrote W.Va. data center law, urges project guardrails in his own town",
-   "url": "https://www.register-herald.com/news/local_news/fundamental-data-rep-says-company-wrote-w-va-data-center-law-urges-project-guardrails-in/article_fa600f50-2937-4791-8b26-7b3af8f17016.html",
-   "source": "The Register-Herald",
-   "summary": "CHARLESTON — While Tucker County residents spent the last year and a half struggling to get answers from Fundamental Data about its proposed data center and power plant complex, a company ...",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "bing-ridgeline",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "rdrails-in-article-fa600f50-2937-4791-8b26-7b3af8f17016-html"
-  },
-  {
-   "id": "p-we-were-the-guys-that-basically-wrote",
-   "d": "2026-07-21T22:47:58Z",
-   "title": "“We Were the Guys That Basically Wrote the Bill,” Data Center Consultant Says",
-   "url": "https://countryroads.substack.com/p/we-were-the-guys-that-basically-wrote",
-   "source": "Country Roads News",
-   "summary": "The Fundamental Data representative also said the company's proposed facility near Davis and Thomas is \"in the middle of nowhere\"",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "countryroads",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "p-we-were-the-guys-that-basically-wrote"
   }
  ]
 }
