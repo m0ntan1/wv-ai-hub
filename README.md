@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/readme-banner.png" alt="WV AI Hub: West Virginia citizen journalism. The tech and power buildout, with receipts." width="100%">
+  <img src="assets/readme-banner.png" alt="West Virginia's AI Hub. West Virginia citizen journalism. The tech and power buildout in the Mountain State - with receipts." width="100%">
 </p>
 
 # WV AI Hub
