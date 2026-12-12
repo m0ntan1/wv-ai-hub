@@ -165,15 +165,28 @@
     "src": "https://westvirginiawatch.com/2026/11/27/mason-county-data-center-named-one-of-biggest-potential-polluters-in-the-us/"
    },
    {
+    "d": "2026-12-04",
+    "t": "DEP issues air permit R14-0042 for Monarch's gas-fired power plant. The signed permit, final determination and response to comments were posted to DEP's file for the facility on Dec 9.",
+    "kind": "permit",
+    "src": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/053-00136_PERM_14-0042_Signed.pdf"
+   },
+   {
     "d": "2026-12-09",
     "t": "Nscale announces a staged pause in construction while it seeks project financing. Its statement says \"full financing for Monarch is not yet secured\" and that market conditions are slowing it, that there will be no immediate sitewide stop, and that \"critical crews remain active.\" MetroNews reports hundreds of people work at the site and that a holiday shutdown was already set for Dec 23 to Jan 3.",
     "kind": "company",
     "src": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
    },
    {
-    "t": "DEP final decision on air permit R14-0042.",
-    "kind": "permit",
-    "next": true
+    "d": "2026-12-10",
+    "t": "The Financial Times reports Nscale's board is weighing a sale of Monarch as a last resort. Nscale says the reports are false and it is not selling the site. Gov. Morrisey says he is disappointed by the pause and hopes it is \"a short-term blip\"; Del. Jim Butler says the company is sure it will get its financing.",
+    "kind": "company",
+    "src": "https://wvmetronews.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/"
+   },
+   {
+    "d": "2026-12-11",
+    "t": "Nscale repeats that it is not selling Monarch. It says it has invested more than $2.5 billion in Monarch and Mason County, that demand for the campus has grown, and that financing is targeted for the first quarter of 2027.",
+    "kind": "company",
+    "src": "https://x.com/nscale/status/2131408540271050883"
    },
    {
     "t": "Building 2: whether Nscale and Anthropic announce an agreement. By our count the 60-day negotiating window ran out around Nov 28 unless both sides extended it; if it lapsed, Nscale is free to contract Building 2 with someone else.",
@@ -259,6 +272,14 @@
    {
     "label": "DEP public notice LMD-182-2026 (Nov 19, 2026): pipeline stormwater WVR312808, DEP notice archive",
     "url": "https://apps.dep.wv.gov/listserv/"
+   },
+   {
+    "label": "MetroNews (Jeff Jenkins), Dec 10, 2026: Nscale says it is not selling Monarch",
+    "url": "https://wvmetronews.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/"
+   },
+   {
+    "label": "Nscale on X, Dec 11, 2026: \"We are not selling Monarch\"",
+    "url": "https://x.com/nscale/status/2131408540271050883"
    }
   ],
   "checked": "2026-12-11",
