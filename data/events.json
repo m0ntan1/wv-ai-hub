@@ -491,6 +491,23 @@
   ]
  },
  {
+  "id": "vl-feedback-close",
+  "date": "2026-12-18",
+  "type": "developer",
+  "title": "Valley Link: last day for Valley North route feedback",
+  "desc": "Valley Link says it takes public feedback on the potential routes for the 765 kV Valley North line through Dec 18, then picks preferred and alternate routes for state filings it expects in mid-2027. Its page counts 35 open houses held in West Virginia, Maryland and Virginia.",
+  "county": "Statewide",
+  "host": "Valley Link Transmission Co.",
+  "how": "Comment on Valley Link's online route map, by email to vlnorth@vltransmission.com, or by voicemail at (304) 207-0120. This is the developer's feedback window, not the PSC's. To put comments on the official record, file with the PSC under FP Valley Link 26A.",
+  "project": "valleylink",
+  "sources": [
+   {
+    "label": "Valley Link: Valley North project page (read Dec 12, 2026)",
+    "url": "https://vltransmission.com/valley-north/"
+   }
+  ]
+ },
+ {
   "id": "frr-staff",
   "date": "2026-12-29",
   "label": "~Dec 29",
