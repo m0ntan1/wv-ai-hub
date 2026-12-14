@@ -12,7 +12,8 @@ assets/sitemap.xml, which is deterministic (dates come from the data, not the cl
 
   projects.html, projects/index.html, projects/<id>.html
   counties.html, counties/index.html, counties/<slug>.html
-  companies/<id>.html, reads.html, reads/index.html, reads/<id>.html
+  companies/<id>.html, reads.html, reads/index.html, reads/<id>.html,
+  stories.html, stories/index.html, stories/<id>.html (long reads)
   desk.html, desk/index.html, desk/rook.html, desk/mercer.html
   cases.html, calendar.html, map.html, people.html, news.html, money.html, hubs.html, receipts.html, contact.html, about.html, podcast.html
   404.html                the app shell, marked noindex; Netlify serves it for unknown paths
@@ -228,6 +229,27 @@ page('/reads', "Rook's Read: a daily take on WV's data center money",
      "A daily read on the news and the money behind West Virginia's data centers, by Rook Calloway, an AI columnist, checked by Mercer Lang.",
      "<h1>Rook's Read</h1>\n" + ul([a(f'/reads/{r["id"]}', r['title']) + f' ({esc(r["d"])})' for r in reads]),
      reads[0]['d'] if reads else UPDATED, crumbs=[('Home', '/'), ("Rook's Read", '/reads')], files=['reads.html', 'reads/index.html'])
+
+# ---------------------------------------------------------------- long reads (articles.json, kind "longform")
+longreads = sorted([x for x in (json.loads((DATA / 'articles.json').read_text()) if (DATA / 'articles.json').exists() else [])
+                    if x.get('kind') == 'longform' and x.get('checked')], key=lambda x: x['d'], reverse=True)
+for x in longreads:
+    paras = [strip_refs(t) for t in x.get('body', [])]
+    desc = clip(x.get('dek') or next((t for t in paras if not t.startswith('## ')), x['title']), 155)
+    body = (f'<p class="crumb"><a href="/news">News</a></p>\n<h1>{esc(x["title"])}</h1>\n'
+            + (f'<p><b>{esc(x["dek"])}</b></p>\n' if x.get('dek') else '')
+            + f'<p>WV AI Hub · {esc(x["d"])}. Drafted with AI tools, checked against the sources below and approved by the editor.</p>\n'
+            + ''.join(f'<h2>{esc(t[3:])}</h2>\n' if t.startswith('## ') else f'<p>{esc(t)}</p>\n' for t in paras)
+            + '<h2>Sources</h2>' + srcs(x.get('sources')))
+    ld = {'@type': 'NewsArticle', 'headline': clip(x['title'], 110), 'datePublished': x['d'], 'dateModified': x.get('checked') or x['d'],
+          'author': {'@type': 'Organization', 'name': 'WV AI Hub', 'url': SITE}, 'publisher': PUB, 'image': SITE + '/assets/og-image.png',
+          'mainEntityOfPage': f'{SITE}/stories/{x["id"]}', 'description': desc, 'isAccessibleForFree': True}
+    page(f'/stories/{x["id"]}', x['title'], desc, body, x.get('checked') or x['d'], ld,
+         [('Home', '/'), ('News', '/news'), (x['title'], f'/stories/{x["id"]}')])
+if longreads:
+    page('/stories', 'Long reads: claims set next to the record', 'Longer WV AI Hub pieces: a claim or a fight set next to the public record, with every source linked.',
+         '<h1>Long reads</h1>\n' + ul([a(f'/stories/{x["id"]}', x['title']) + f' ({esc(x["d"])})' for x in longreads]),
+         longreads[0]['d'], crumbs=[('Home', '/'), ('Long reads', '/stories')], files=['stories.html', 'stories/index.html'])
 
 # ---------------------------------------------------------------- the desk
 page('/desk', 'Who makes WV AI Hub', 'The people and AI personas behind WV AI Hub: the editor, Rook Calloway (AI columnist) and Mercer Lang (AI auditor), and how a Read is checked.',

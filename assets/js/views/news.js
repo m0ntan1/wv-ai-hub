@@ -86,9 +86,10 @@ export function feedItemHTML(it) {
       <div class="news-foot">${r.anthropic ? '<span class="tag">Anthropic: conflict disclosed</span>' : ''}${projTags(it.projects)}</div>`;
   } else if (it.type === 'ours' && it.a) {
     const a = it.a, src = (a.sources || [])[0];
-    body = `<div class="news-meta"><time datetime="${esc(a.d)}">${esc(when(a.d + 'T12:00:00'))}</time>${typeTag('ours')}<span>Catch-up</span></div>
-      <h3>${esc(a.title)}</h3>
-      <p class="news-sum">${esc(clip((a.body || [''])[0].replace(/\s*\[\d+\]/g, '')))}</p>
+    const lf = a.kind === 'longform';
+    body = `<div class="news-meta"><time datetime="${esc(a.d)}">${esc(when(a.d + 'T12:00:00'))}</time>${typeTag('ours')}<span>${lf ? 'Long read' : 'Catch-up'}</span></div>
+      <h3>${lf ? `<a class="own" href="/stories/${esc(a.id)}">${esc(a.title)}</a>` : esc(a.title)}</h3>
+      <p class="news-sum">${esc(clip(lf && a.dek ? a.dek : (a.body || [''])[0].replace(/\s*\[\d+\]/g, '')))}</p>
       <div class="news-foot">${(a.counties || []).map(c => `<a class="tag" href="${countyHref(c)}">${esc(c)} Co.</a>`).join('')}${projTags(it.projects)}${src ? `<a class="tag" href="${esc(safeUrl(src.url))}" target="_blank" rel="noopener">${esc(src.label)} ↗</a>` : ''}</div>`;
   } else if (it.type === 'ours') {
     const e = it.e;

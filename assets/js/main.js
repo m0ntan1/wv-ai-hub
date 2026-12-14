@@ -13,6 +13,7 @@ import { contact } from './views/contact.js';
 import { news } from './views/news.js';
 import { money, company } from './views/money.js';
 import { rook } from './views/reads.js';
+import { stories } from './views/stories.js';
 import { desk } from './views/desk.js';
 import { about } from './views/about.js';
 import { podcast } from './views/podcast.js';
@@ -28,7 +29,7 @@ const MORE = SECTIONS.concat(UTIL);
 // Real page paths (PR 3). The first segment maps to the view that draws it;
 // tools/build_pages.py writes a static HTML file for each so search engines see real pages.
 const PATHS = { projects: 'projects', counties: 'counties', cases: 'docket', calendar: 'calendar', people: 'people', map: 'map',
-  hubs: 'hubs', receipts: 'receipts', contact: 'contact', news: 'news', money: 'money', companies: 'company', reads: 'rook', desk: 'desk', about: 'about', session: 'session', podcast: 'podcast', series: 'series' };
+  hubs: 'hubs', receipts: 'receipts', contact: 'contact', news: 'news', money: 'money', companies: 'company', reads: 'rook', stories: 'stories', desk: 'desk', about: 'about', session: 'session', podcast: 'podcast', series: 'series' };
 const DETAIL = { projects: 'project', counties: 'county' };  // /projects/monarch draws one project
 // Old addresses: the single-page anchors (#watch) and the hash routes (#/project/monarch) forward to the real paths.
 const LEGACY = { projects: '/projects', docket: '/cases', calendar: '/calendar', people: '/people', hero: '/', watch: '/map' };
@@ -99,6 +100,7 @@ function render() {
     case 'money': title = money(main, r.q); break;
     case 'company': title = company(main, b); break;
     case 'rook': title = rook(main, b); break;
+    case 'stories': title = stories(main, b); break;
     case 'desk': title = desk(main, b); break;
     case 'about': title = about(main); break;
     case 'podcast': title = podcast(main); break;
@@ -110,7 +112,7 @@ function render() {
   if (firstRender && PRERENDERED) firstRender = false;
   else document.title = title === 'West Virginia AI Hub' ? 'West Virginia AI Hub: data centers and hearings, mapped' : `${title} · WV AI Hub`;
   firstRender = false;
-  const cur = seg === 'companies' ? 'money' : seg === 'reads' || seg === 'desk' ? 'news' : seg === 'series' ? 'podcast' : seg;
+  const cur = seg === 'companies' ? 'money' : seg === 'reads' || seg === 'stories' || seg === 'desk' ? 'news' : seg === 'series' ? 'podcast' : seg;
   $$('[data-nav]').forEach(x => x.toggleAttribute('aria-current', false));
   $$(`[data-nav="${cur}"]`).forEach(x => x.setAttribute('aria-current', 'page'));
   $$('details.more').forEach(d => { d.open = false; d.classList.toggle('on', MORE.some(([k]) => k === cur)); });
