@@ -514,7 +514,7 @@
   "approx": true,
   "type": "psc",
   "title": "PSC Staff recommendation on AEP's FRR status",
-  "desc": "Staff's recommendation on whether Appalachian Power and Wheeling Power keep supplying their own capacity (Fixed Resource Requirement) instead of buying in PJM's data-center-driven capacity auction. Due 60 days after the Oct 30 utility responses.",
+  "desc": "Staff's recommendation on whether Appalachian Power and Wheeling Power keep supplying their own capacity (Fixed Resource Requirement) instead of buying in PJM's data-center-driven capacity auction. Due 60 days after the Oct 30 utility responses; Dec 29 is our count of those 60 days.",
   "county": "Statewide",
   "host": "PSC, Case 25-0450-E-GI",
   "project": "hb2014",
@@ -591,7 +591,7 @@
   "date": "2027-03-06",
   "type": "psc",
   "title": "MARL decision due",
-  "desc": "The decision date for NextEra's 500 kV line (Case 26-0075-E-CN), set Mar 18 and reaffirmed when the PSC refused to pause the case on Sep 4.",
+  "desc": "The decision date for NextEra's 500 kV line (Case 26-0075-E-CN), set Mar 18, 2026 and reaffirmed when the PSC refused to pause the case on Sep 4, 2026.",
   "county": "Statewide",
   "host": "PSC, Case 26-0075-E-CN",
   "project": "marl",
@@ -647,13 +647,17 @@
   "date": "2027-06-01",
   "type": "psc",
   "title": "Mon Power rate increase, step 2",
-  "desc": "The second step of Mon Power and Potomac Edison's $75.6M base-rate increase (Case 26-0508-E-42T), about $4.11/month for an average residential customer.",
+  "desc": "The second step of the two-step, inflation-based rate increase the PSC approved on Jul 31, 2026 for Mon Power and Potomac Edison (Case 26-0508-E-42T): $37.6 million more, about $4.01 a month on the average residential bill. The PSC approved it in place of the companies' $188.4 million rate request.",
   "county": "Statewide",
   "host": "PSC, Case 26-0508-E-42T",
   "project": "fortmartin",
   "sources": [
    {
-    "label": "Legal notice",
+    "label": "WDTV: PSC approval, Jul 31, 2026",
+    "url": "https://www.wdtv.com/2026/07/31/wv-regulators-approve-scaled-back-rate-increase-mon-power-potomac-edison/"
+   },
+   {
+    "label": "Legal notice of the proposed rates (Jun 2, 2026)",
     "url": "https://wvlegals.com/public-service-commission-of-west-virginia-charleston-case-no-26-0508-e-42t-monongahela-power-company-and-the-potomac-edison-company/"
    }
   ]

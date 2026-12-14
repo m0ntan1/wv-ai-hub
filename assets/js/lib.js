@@ -25,12 +25,17 @@ export const DOW = ['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'];
 export const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 const pad = n => String(n).padStart(2, '0');
 export const ymd = d => d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
-/** Today in the viewer's time zone. `?today=YYYY-MM-DD` overrides it (for testing and archiving). */
+/** Today in West Virginia (Eastern time), whatever the viewer's own time zone, so a deadline stays listed
+ *  until it has passed in WV. `?today=YYYY-MM-DD` overrides it (for testing and archiving). */
 export function today() {
   try {
     const q = new URLSearchParams(location.search).get('today');
     if (q && /^\d{4}-\d{2}-\d{2}$/.test(q)) return q;
   } catch (e) { /* ignore */ }
+  try {
+    const p = Object.fromEntries(new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', year: 'numeric', month: '2-digit', day: '2-digit' }).formatToParts(new Date()).map(x => [x.type, x.value]));
+    if (p.year && p.month && p.day) return p.year + '-' + p.month + '-' + p.day;
+  } catch (e) { /* old browser without time zone data: fall back to the device's date */ }
   return ymd(new Date());
 }
 /** Parse 'YYYY', 'YYYY-MM' or 'YYYY-MM-DD' to a noon-local Date (the first of the period). */
@@ -57,12 +62,13 @@ export function fmt12(t) {
   const [h, m] = t.split(':').map(Number);
   return { t: ((h % 12) || 12) + ':' + pad(m), ap: h < 12 ? 'a.m.' : 'p.m.' };
 }
+/** Event times are West Virginia clock times (Eastern), so they say ET. */
 export function timeRange(e) {
   if (!e.start) return '';
   const a = fmt12(e.start);
-  if (!e.endt) return a.t + ' ' + a.ap;
+  if (!e.endt) return a.t + ' ' + a.ap + ' ET';
   const b = fmt12(e.endt);
-  return a.ap === b.ap ? a.t + '–' + b.t + ' ' + b.ap : a.t + ' ' + a.ap + '–' + b.t + ' ' + b.ap;
+  return (a.ap === b.ap ? a.t + '–' + b.t + ' ' + b.ap : a.t + ' ' + a.ap + '–' + b.t + ' ' + b.ap) + ' ET';
 }
 
 // ---------------------------------------------------------------- vocab
@@ -90,7 +96,7 @@ export const EV_TYPES = {
   protest: { label: 'Protest / rally', color: 'var(--fg-2)' },
   community: { label: 'Town hall / community', color: 'var(--cyan)' },
   government: { label: 'Government', color: 'var(--fg-2)' },
-  developer: { label: 'Developer open house', color: 'var(--fg-3)' },
+  developer: { label: 'Developer', color: 'var(--fg-3)' },
   money: { label: 'Money desk catalyst', color: 'var(--copper)' },
 };
 export const STAGES = [
