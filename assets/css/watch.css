@@ -1217,10 +1217,11 @@ body:not(.is-front) .nav { border-top: 0; }
    ===================================================================== */
 @media (min-width: 861px) {
   .fp-lead { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); grid-template-areas: "map reads" "news coming"; column-gap: 0; padding-top: 24px; }
-  .fp-colL, .fp-rail { display: contents; }
-  .fp-b-map { grid-area: map; } .fp-b-reads { grid-area: reads; } .fp-b-news { grid-area: news; } .fp-b-coming { grid-area: coming; }
+  /* Scoped to .fp-lead: the News page reuses .fp-rail and the Reads block, and must keep its own two-column grid. */
+  .fp-lead .fp-colL, .fp-lead .fp-rail { display: contents; }
+  .fp-b-map { grid-area: map; } .fp-lead .fp-b-reads { grid-area: reads; } .fp-b-news { grid-area: news; } .fp-b-coming { grid-area: coming; }
   .fp-b-map, .fp-b-news { padding-right: 40px; }
-  .fp-b-reads, .fp-b-coming { padding-left: 40px; border-left: 1px solid var(--rule); }
+  .fp-lead .fp-b-reads, .fp-b-coming { padding-left: 40px; border-left: 1px solid var(--rule); }
   .fp-b-news, .fp-b-coming { margin-top: 32px; padding-top: 24px; border-top: 2px solid var(--fg); }
   .fp-b-coming { padding-left: 40px; }
 }
