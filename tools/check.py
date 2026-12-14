@@ -412,7 +412,7 @@ if sp_.exists():
     except Exception as ex:
         err(f'data/series.json: cannot parse ({ex})')
 
-# ---------------------------------------------------------------- articles (catch-up articles from content suggestions)
+# ---------------------------------------------------------------- articles (catch-up articles from content suggestions; longform pieces at /stories/<id>)
 ap_ = ROOT / 'data' / 'articles.json'
 if ap_.exists():
     try:
@@ -423,15 +423,19 @@ if ap_.exists():
             for f in ['id', 'd', 'kind', 'title', 'counties', 'projects', 'body', 'sources', 'checked']:
                 if f not in x: err(f'{w}: missing {f}')
             is_date(x.get('d'), w)
-            if x.get('kind') != 'catchup': err(f"{w}: kind must be 'catchup' (got {x.get('kind')!r})")
+            kind = x.get('kind')
+            if kind not in ('catchup', 'longform'): err(f"{w}: kind must be 'catchup' or 'longform' (got {kind!r})")
+            if kind == 'longform' and not x.get('dek'): err(f'{w}: a longform article needs a dek (one-line summary)')
             if x.get('event') and x['event'] not in {e.get('id') for e in EV}: err(f"{w}: unknown event {x['event']!r}")
             for cn in x.get('counties', []):
                 if cn != 'Statewide' and cn not in COUNTIES: err(f'{w}: unknown county {cn!r}')
             for pid in x.get('projects', []):
                 if pid not in PIDS | EXTRA: err(f'{w}: unknown project {pid!r}')
-            text = ' '.join(x.get('body', []))
+            text = ' '.join(p for p in x.get('body', []) if not p.startswith('## '))
             words = len(re.findall(r"[\w'’.$%-]+", text))
-            if not 150 <= words <= 400: warn(f'{w}: {words} words; catch-up articles run 150 to 400')
+            lo, hi = (500, 1500) if kind == 'longform' else (150, 400)
+            if not lo <= words <= hi: warn(f'{w}: {words} words; {kind} articles run {lo} to {hi}')
+            if kind != 'longform' and any(p.startswith('## ') for p in x.get('body', [])): err(f'{w}: only longform articles have ## subheads')
             if '—' in text or '—' in x.get('title', ''): err(f'{w}: em dash (site style: none)')
             ns = {s.get('n') for s in x.get('sources', [])}
             used = {int(m) for m in re.findall(r'\[(\d+)\]', text)}

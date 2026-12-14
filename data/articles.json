@@ -1,5 +1,105 @@
 [
   {
+    "id": "2026-12-14-wvma-panel-claims",
+    "d": "2026-12-14",
+    "kind": "longform",
+    "title": "An industry panel says answer the \"misinformation.\" Here is each claim next to the record.",
+    "dek": "Four industry leaders asked West Virginians to push back on what they called misinformation about data centers and power lines. We checked what they said.",
+    "counties": [
+      "Statewide"
+    ],
+    "projects": [
+      "valleylink",
+      "monarch"
+    ],
+    "body": [
+      "On Thursday, Dec. 10, four industry leaders sat on a panel at the West Virginia Manufacturers Association's winter convention at Stonewall Resort and asked workers and the public to push back on what they called misinformation about data centers and transmission lines, WV News reported [1].",
+      "Their case: people judge new projects by old ones, and the benefits are real but hard to see. Rebecca McPhail, president of the Gas and Oil Association of West Virginia, moderated. She said asking hard questions is the responsible thing to do, but that she is sometimes \"infuriated\" when opponents don't publish recent or accurate information [1]. FirstEnergy's Abby Reale asked front-line employees to explain the projects to their neighbors, at church and at dinner [1].",
+      "That is a fair ask, and it runs both ways. So we took each specific claim the panel made, as WV News reported it, and set it next to the public record we could find.",
+      "## \"From an idea to permitted in 10 months\"",
+      "Jason Pizatella, CEO of the Contractors Association of West Virginia, said developers are excited about the state because of that speed, and that \"no other state can do that\" [1].",
+      "The one large West Virginia campus with a full permit trail backs up the speed. Monarch's air permit, R14-0042, was applied for on April 17, 2026 [2] and issued on Dec. 4, 2026 [3]: about seven and a half months for that permit. Our records don't cover every other permit and local step, so we can't confirm the whole span from idea to permit. We have no data to test \"no other state.\" That is his view.",
+      "Speed cuts both ways. The same calendar is a short window for neighbors to learn about a project and comment on it. Both things can be true.",
+      "## Virginia and Texas are weighing a pause",
+      "Pizatella said West Virginia stands to benefit as those two states slow down [1]. That holds up. The National Conference of State Legislatures lists a Texas bill, HB 1273, that would put a two-year moratorium on new data centers over 50 megawatts; it has been introduced [4]. The same tracker lists a 2026 Virginia bill, HB 1515, that would hold off final approval of new data centers until interconnection requests are met or until July 2028; its status is \"continued\" [4]. And in Loudoun County, Va., the Board of Supervisors voted Nov. 17 to pause its votes on data center and substation applications for up to 12 months, the most Virginia law allows. The county's own attorney had said an outright moratorium would not be legal there [5].",
+      "## The water, noise and light problems belong to older data centers",
+      "Chris Morris, who chairs the governor's data center advisory council, said those worries fit centers built 10 to 15 years ago more than newer ones [1]. We can't test that as a general claim, and we won't pretend to.",
+      "What we can report is what West Virginians have actually raised so far. At Monarch, the problems on the public record came during construction: a DEP dust warning in May 2026 and a silt-fence failure that sent water into about six homes [6]. The other big topic has been the campus's gas-fired power plant: residents raised health concerns at DEP's air-permit meetings in October [7]. Neither is about the age of a data center's design, and the panel's remarks, as reported, didn't take them up.",
+      "A note on the name: WV News called Morris's group the Advisory Council on Data Centers. The governor's office calls it the Advisory Council on Responsible Digital Manufacturing Development [8].",
+      "## More than 35 open houses",
+      "Reale said more than 35 open houses have been held on the Valley North line, as WV News summarized her remarks [1]. Valley Link's own page counts 35, held \"across West Virginia, Maryland and Virginia\" [9]. Valley Link is a joint venture of Dominion, FirstEnergy and Transource, so the open houses were not FirstEnergy's alone, and not all of them were in West Virginia.",
+      "Valley Link says it takes route feedback through Friday, Dec. 18, then picks preferred and alternate routes for state filings it expects in mid-2027 [9]. That feedback goes to the developer. Comments meant for the Public Service Commission's record go to its file, FP Valley Link 26A [10].",
+      "## No large line \"through the middle of the state\"",
+      "Reale said that is part of why industry is scarce in central West Virginia [1]. That is her reading, and \"the middle of the state\" is hard to pin down. For context, Valley North would start at the existing Amos 765-kilovolt substation in Putnam County, on the state's western side [9], and an Appalachian Power 765-kilovolt line already runs by the proposed Google site in Buffalo [11]. Neither is central. Several county commissions along Valley North's possible routes, including Barbour, Upshur, Lewis, Preston and Jefferson, have gone on record against it [12].",
+      "## What it adds up to",
+      "On the points we could check, the panel's numbers mostly hold, with some context missing: whose open houses they were, and which permit took how long. The tax-base argument and the claims about newer, quieter, drier data centers are fair to make, but they stay claims until someone shows the data, and we haven't tested them here.",
+      "The panel asked people to get the facts. That is our job too. If a developer, an opponent or a reader has a record that changes any line above, send it and we'll update this page."
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "label": "WV News (Damian Phillips), Dec 10, 2026",
+        "url": "https://www.wvnews.com/news/wvnews/industry-leaders-urge-public-to-counter-misinformation-surrounding-data-center-transmission-line-projects/article_8c7803d0-9dc7-4a07-b965-fcc5d6b384ba.html"
+      },
+      {
+        "n": 2,
+        "label": "WV DEP: public comment period for the Monarch air permit",
+        "url": "https://dep.wv.gov/news/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus.aspx"
+      },
+      {
+        "n": 3,
+        "label": "WV DEP: signed air permit R14-0042 (PDF)",
+        "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/053-00136_PERM_14-0042_Signed.pdf"
+      },
+      {
+        "n": 4,
+        "label": "NCSL: Which States Are Banning Data Centers? (read Dec 14, 2026)",
+        "url": "https://www.ncsl.org/fiscal/which-states-are-banning-data-centers"
+      },
+      {
+        "n": 5,
+        "label": "Loudoun County, Nov 18, 2026: Board pauses legislative data center and substation applications",
+        "url": "https://www.loudoun.gov/m/newsflash/Home/Detail/10993"
+      },
+      {
+        "n": 6,
+        "label": "WV Gazette-Mail: environmental dangers driving resident opposition",
+        "url": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
+      },
+      {
+        "n": 7,
+        "label": "WV Gazette-Mail: health concerns aired at the Mason data center permit meeting",
+        "url": "https://www.wvgazettemail.com/news/energy_and_environment/health-concerns-aired-during-meeting-on-mason-data-center-permit-request/article_58c63958-762f-4a29-a524-87d3b91ed179.html"
+      },
+      {
+        "n": 8,
+        "label": "Governor's office, Nov 10, 2026: Morris named to lead the advisory council",
+        "url": "https://governor.wv.gov/article/governor-morrisey-names-chris-morris-lead-advisory-council-responsible-digital"
+      },
+      {
+        "n": 9,
+        "label": "Valley Link: Valley North project page (read Dec 12, 2026)",
+        "url": "https://vltransmission.com/valley-north/"
+      },
+      {
+        "n": 10,
+        "label": "Dominion Post, Sep 16, 2026: PSC opens a file for Valley Link protests",
+        "url": "https://www.dominionpost.com/2026/09/16/psc-opens-case-file-for-valley-link-transmission-line-protests/"
+      },
+      {
+        "n": 11,
+        "label": "MetroNews, Mar 29, 2026: Google's proposed Buffalo data center",
+        "url": "https://wvmetronews.com/2026/03/29/googles-proposed-data-center-in-buffalo-draws-both-support-and-concern/"
+      },
+      {
+        "n": 12,
+        "label": "WMRA, Aug 25, 2026: county government opposition to Valley Link",
+        "url": "https://www.wmra.org/2026-08-25/the-growing-county-government-opposition-to-valley-link"
+      }
+    ],
+    "checked": "2026-12-14"
+  },
+  {
     "id": "2026-12-07-monongalia-catchup",
     "d": "2026-12-07",
     "kind": "catchup",
