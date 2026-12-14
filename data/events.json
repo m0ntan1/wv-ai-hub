@@ -1276,6 +1276,9 @@
   "title": "Manilla Ridge: last day for landowner feedback to Appalachian Power",
   "desc": "Appalachian Power asks landowners to send feedback on its Manilla Ridge project, two four-mile 765 kV lines and a substation in Putnam and Mason counties to serve Google's planned Buffalo campus, by Friday, Dec 18. It then picks a final route and plans to file with the PSC in the first quarter of 2027.",
   "county": "Putnam",
+  "alsoCounties": [
+   "Mason"
+  ],
   "host": "Appalachian Power Company",
   "project": "google",
   "how": "Use the comment form on Appalachian Power's Manilla Ridge project page. This is the developer's feedback round, not a PSC proceeding.",

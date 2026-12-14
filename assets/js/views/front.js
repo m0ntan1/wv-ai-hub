@@ -88,14 +88,14 @@ export function front(main) {
   sel.addEventListener('change', () => setCounty(sel.value));
 
   function drawComing() {
-    const all = D.upcoming.filter(e => county === 'All' || e.county === county || e.county === 'Statewide');
+    const all = D.upcoming.filter(e => county === 'All' || D.inCounty(e, county) || e.county === 'Statewide');
     const list = county === 'All' ? all.slice(0, 6) : all;
     let html = '', mo = -1, lastDay = '';
     list.forEach(e => {
       const d = toDate(e.date), m = d.getFullYear() * 12 + d.getMonth(), n = D.daysTo(e.date);
       if (m !== mo) { html += `<div class="fp-mo">${MONTHS[d.getMonth()]} ${d.getFullYear()}</div>`; mo = m; }
       const same = e.date === lastDay; lastDay = e.date;
-      const where = [timeRange(e), e.venue, e.county && e.county !== 'Statewide' ? e.county + ' County' : 'Statewide'].filter(Boolean).join(' · ');
+      const where = [timeRange(e), e.venue, e.county && e.county !== 'Statewide' ? D.countyLabel(e, (e.alsoCounties || []).length ? ' counties' : ' County') : 'Statewide'].filter(Boolean).join(' · ');
       // An estimated date shows only what its source gives: "~29" when the label names a day, the month alone ("Jan") when it doesn't.
       const big = e.approx ? (/^~?[A-Z][a-z]{2} \d{1,2}$/.test(e.label || '') ? '~' + d.getDate() : MON[d.getMonth()]) : d.getDate();
       const small = e.approx ? 'approx.' : n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n < 14 ? 'in ' + n + ' days' : DOW[d.getDay()];

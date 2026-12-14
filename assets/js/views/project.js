@@ -15,7 +15,7 @@ export function project(main, id) {
   const people = D.people.filter(x => x.projects.includes(id));
   const nodeIds = D.network.nodes.filter(n => n.project === id).map(n => n.id);
   const edges = D.network.edges.filter(e => nodeIds.includes(e.a) || nodeIds.includes(e.b));
-  const evs = D.events.filter(e => e.project === id || (p.counties.includes(e.county) && !D.isPast(e)));
+  const evs = D.events.filter(e => e.project === id || (D.evCounties(e).some(c => p.counties.includes(c)) && !D.isPast(e)));
   const upcoming = evs.filter(e => !D.isPast(e) && e.date && !e.tbd);
   const tbd = evs.filter(e => e.tbd && e.project === id);
   const standing = D.standing.filter(s => s.projects.includes(id) || p.counties.includes(s.county));

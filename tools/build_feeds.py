@@ -228,6 +228,7 @@ for l in lines: counties.update(l.get('counties', []))
 for s in standing: counties.add(s['county'])
 for e in events:
     if e.get('county') and e['county'] != 'Statewide': counties.add(e['county'])
+    for c in e.get('alsoCounties') or []: counties.add(c)
 try:
     import segno
     qd = ROOT / 'assets' / 'qr'; qd.mkdir(parents=True, exist_ok=True)

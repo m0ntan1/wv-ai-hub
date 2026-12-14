@@ -261,7 +261,7 @@ export function mountMap(host, opts = {}) {
     if (state.layers.has('dates') && mode !== 'locator') {
       const win = [day, (() => { const d = toDate(day); d.setDate(d.getDate() + (day === D.today ? 30 : 7)); return ymd(d); })()];
       const counts = {};
-      D.events.forEach(e => { if (e.date && !e.tbd && e.county && e.county !== 'Statewide' && e.date >= win[0] && e.date <= win[1]) counts[e.county] = (counts[e.county] || 0) + 1; });
+      D.events.forEach(e => { if (e.date && !e.tbd && e.county && e.county !== 'Statewide' && e.date >= win[0] && e.date <= win[1]) D.evCounties(e).forEach(c => { counts[c] = (counts[c] || 0) + 1; }); });
       D.geo.counties.forEach(c => {
         const n = counts[c.name]; if (!n) return;
         const [x, y] = p(c.label);

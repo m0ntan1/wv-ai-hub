@@ -19,7 +19,7 @@ export function countdownItems(limit = 5) {
       continue;
     }
     if (items.some(it => it.title === e.title)) continue;
-    items.push({ d: e.date, title: e.title, what: e.title, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: e.date.slice(0, 4) !== D.today.slice(0, 4) })}${e.county && e.county !== 'Statewide' ? ' · ' + e.county + ' Co.' : ''}`, href: '/calendar?e=' + e.id, tone: EV_TONE[e.type] || 'cyan', verify: e.flag });
+    items.push({ d: e.date, title: e.title, what: e.title, when: `${DOW[toDate(e.date).getDay()]} ${fmtDate(e.date, { year: e.date.slice(0, 4) !== D.today.slice(0, 4) })}${e.county && e.county !== 'Statewide' ? ' · ' + D.countyLabel(e, ' Co.') : ''}`, href: '/calendar?e=' + e.id, tone: EV_TONE[e.type] || 'cyan', verify: e.flag });
   }
   // The anchor chip: the next big decision on the docket.
   const big = D.docketNext.find(k => (k.stage === 'briefing' || k.stage === 'awaiting') && k.next.d.length === 10);
@@ -55,7 +55,7 @@ export function eventCard(e) {
   return `<article class="cx-ev${past ? ' past' : ''}" id="ev-${esc(e.id)}" style="--ev:${t.color}">
     <div class="cx-date">${dateBlock(e)}</div>
     <div>
-      <div class="cx-meta"><span class="cx-type">${t.label}</span>${tr ? '<span>' + tr + '</span>' : ''}${e.county ? `<span>${e.county === 'Statewide' ? 'Statewide' : `<a href="${countyHref(e.county)}" style="color:inherit">${esc(e.county)} Co.</a>`}</span>` : ''}${vfy(e.flag)}</div>
+      <div class="cx-meta"><span class="cx-type">${t.label}</span>${tr ? '<span>' + tr + '</span>' : ''}${e.county ? `<span>${e.county === 'Statewide' ? 'Statewide' : D.evCounties(e).map(c => `<a href="${countyHref(c)}" style="color:inherit">${esc(c)} Co.</a>`).join(' · ')}</span>` : ''}${vfy(e.flag)}</div>
       <h3 class="cx-title">${esc(e.title)}</h3>
       ${e.desc ? `<p class="cx-desc">${esc(e.desc)}</p>` : ''}
       ${where ? `<p class="cx-line"><b>Where</b>${esc(where)}</p>` : ''}
@@ -76,7 +76,7 @@ export function eventRow(e) {
   const d = toDate(e.date);
   return `<a class="ev-row" href="/calendar?e=${esc(e.id)}">
     <div class="d">${e.tbd || !e.date ? '<span>TBD</span><b>·</b>' : `<span>${DOW[d.getDay()].toUpperCase()}</span><b>${d.getDate()}</b><span style="color:var(--fg-3)">${MON[d.getMonth()].toUpperCase()}</span>`}</div>
-    <div><div class="t">${esc(e.title)} ${vfy(e.flag)}</div><div class="w">${esc([timeRange(e), e.venue, e.county && e.county !== 'Statewide' ? e.county + ' Co.' : e.county].filter(Boolean).join(' · '))}</div></div></a>`;
+    <div><div class="t">${esc(e.title)} ${vfy(e.flag)}</div><div class="w">${esc([timeRange(e), e.venue, e.county && e.county !== 'Statewide' ? D.countyLabel(e, ' Co.') : e.county].filter(Boolean).join(' · '))}</div></div></a>`;
 }
 export function standingCard(s) {
   return `<div class="card cx-st">
