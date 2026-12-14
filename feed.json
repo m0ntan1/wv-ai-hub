@@ -7,6 +7,15 @@
  "language": "en-US",
  "items": [
   {
+   "id": "2026-12-11-a-poll-released-by-jackson-county-radio-station-",
+   "url": "https://wvaihub.com/",
+   "external_url": "https://www.theintermountain.com/news/local-news/2026/12/poll-majority-opposes-data-centers-though-numbers-shift-when-new-info-is-presented/",
+   "title": "A poll released by Jackson County radio station WMOV and American Pulse Research and Polling finds 62% of 708 registered voters oppose data centers and 29.9% support them. After respondents heard more information, support rose to 43.1% and opposition fell to 50.1%, The Inter-Mountain reports. The survey ran Nov 12 to 18.",
+   "content_text": "A poll released by Jackson County radio station WMOV and American Pulse Research and Polling finds 62% of 708 registered voters oppose data centers and 29.9% support them. After respondents heard more information, support rose to 43.1% and opposition fell to 50.1%, The Inter-Mountain reports. The survey ran Nov 12 to 18. Source: https://www.theintermountain.com/news/local-news/2026/12/poll-majority-opposes-data-centers-though-numbers-shift-when-new-info-is-presented/",
+   "date_published": "2026-12-11T12:00:00-05:00",
+   "tags": []
+  },
+  {
    "id": "2026-12-11-nscale-says-again-it-is-not-selling-monarch-and-",
    "url": "https://wvaihub.com/projects/monarch",
    "external_url": "https://x.com/nscale/status/2131408540271050883",
@@ -18,6 +27,39 @@
    ]
   },
   {
+   "id": "2026-12-10-mon-power-and-potomac-edison-answer-both-petitio",
+   "url": "https://wvaihub.com/projects/fortmartin",
+   "external_url": "https://www.dominionpost.com/2026/12/11/mon-power-potomac-edison-respond-to-request-to-psc-to-reconsider-ok-of-maidsville-energy-center-project/",
+   "title": "Mon Power and Potomac Edison answer both petitions to reconsider the Fort Martin approval, saying the Commission already weighed the issues and asking it to deny the coal groups' petition. They point to a planned special contract with the first large-load customer that would reduce the surcharge, the Dominion Post reports.",
+   "content_text": "Mon Power and Potomac Edison answer both petitions to reconsider the Fort Martin approval, saying the Commission already weighed the issues and asking it to deny the coal groups' petition. They point to a planned special contract with the first large-load customer that would reduce the surcharge, the Dominion Post reports. Source: https://www.dominionpost.com/2026/12/11/mon-power-potomac-edison-respond-to-request-to-psc-to-reconsider-ok-of-maidsville-energy-center-project/",
+   "date_published": "2026-12-10T12:00:00-05:00",
+   "tags": [
+    "fortmartin"
+   ]
+  },
+  {
+   "id": "2026-12-10-west-virginia-citizen-action-group-solar-united-",
+   "url": "https://wvaihub.com/projects/fortmartin",
+   "external_url": "https://www.dominionpost.com/2026/12/10/psc-hears-from-maidsville-energy-center-supporters-and-three-groups-planning-lawsuit-over-planned-surcharge/",
+   "title": "West Virginia Citizen Action Group, Solar United Neighbors and Energy Efficient West Virginia ask the PSC to cancel the Fort Martin surcharge, set to start Mar 1, 2027, or delay it until the state Supreme Court of Appeals rules on an appeal they plan to file, the Dominion Post reports.",
+   "content_text": "West Virginia Citizen Action Group, Solar United Neighbors and Energy Efficient West Virginia ask the PSC to cancel the Fort Martin surcharge, set to start Mar 1, 2027, or delay it until the state Supreme Court of Appeals rules on an appeal they plan to file, the Dominion Post reports. Source: https://www.dominionpost.com/2026/12/10/psc-hears-from-maidsville-energy-center-supporters-and-three-groups-planning-lawsuit-over-planned-surcharge/",
+   "date_published": "2026-12-10T12:00:00-05:00",
+   "tags": [
+    "fortmartin"
+   ]
+  },
+  {
+   "id": "2026-12-10-at-the-west-virginia-manufacturers-association-s",
+   "url": "https://wvaihub.com/",
+   "external_url": "https://www.wvnews.com/news/wvnews/industry-leaders-urge-public-to-counter-misinformation-surrounding-data-center-transmission-line-projects/article_8c7803d0-9dc7-4a07-b965-fcc5d6b384ba.html",
+   "title": "At the West Virginia Manufacturers Association's winter convention at Stonewall Resort, an industry panel urged workers and the public to answer what panelists called misinformation about data centers and transmission lines, WV News reports. Chris Morris, who chairs the governor's data center advisory council, said worries about water, noise and light fit centers built 10 to 15 years ago more than newer ones. FirstEnergy's Abby Reale pointed to the open houses held on the Valley North line (Valley Link's page counts 35 across West Virginia, Maryland and Virginia) and asked front-line employees to explain the projects to their neighbors. Contractors Association CEO Jason Pizatella said developers can go \"from an idea to permitted in 10 months\" in West Virginia.",
+   "content_text": "At the West Virginia Manufacturers Association's winter convention at Stonewall Resort, an industry panel urged workers and the public to answer what panelists called misinformation about data centers and transmission lines, WV News reports. Chris Morris, who chairs the governor's data center advisory council, said worries about water, noise and light fit centers built 10 to 15 years ago more than newer ones. FirstEnergy's Abby Reale pointed to the open houses held on the Valley North line (Valley Link's page counts 35 across West Virginia, Maryland and Virginia) and asked front-line employees to explain the projects to their neighbors. Contractors Association CEO Jason Pizatella said developers can go \"from an idea to permitted in 10 months\" in West Virginia. Source: https://www.wvnews.com/news/wvnews/industry-leaders-urge-public-to-counter-misinformation-surrounding-data-center-transmission-line-projects/article_8c7803d0-9dc7-4a07-b965-fcc5d6b384ba.html",
+   "date_published": "2026-12-10T12:00:00-05:00",
+   "tags": [
+    "valleylink"
+   ]
+  },
+  {
    "id": "2026-12-10-the-financial-times-reports-nscale-s-board-is-we",
    "url": "https://wvaihub.com/projects/monarch",
    "external_url": "https://wvmetronews.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/",
@@ -26,6 +68,28 @@
    "date_published": "2026-12-10T12:00:00-05:00",
    "tags": [
     "monarch"
+   ]
+  },
+  {
+   "id": "2026-12-09-appalachian-power-holds-an-open-house-in-putnam-",
+   "url": "https://wvaihub.com/projects/google",
+   "external_url": "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/",
+   "title": "Appalachian Power holds an open house in Putnam County on its Manilla Ridge 765 kV lines for Google's planned Buffalo campus. A spokesperson tells WV MetroNews that Google is \"paying for all of it\"; the company aims to close this round of comments Dec 18 and file with the PSC in the first quarter of 2027.",
+   "content_text": "Appalachian Power holds an open house in Putnam County on its Manilla Ridge 765 kV lines for Google's planned Buffalo campus. A spokesperson tells WV MetroNews that Google is \"paying for all of it\"; the company aims to close this round of comments Dec 18 and file with the PSC in the first quarter of 2027. Source: https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/",
+   "date_published": "2026-12-09T12:00:00-05:00",
+   "tags": [
+    "google"
+   ]
+  },
+  {
+   "id": "2026-12-09-a-study-by-shenandoah-university-economist-micha",
+   "url": "https://wvaihub.com/projects/ridgeline",
+   "external_url": "https://wvpublic.org/story/energy-environment/new-study-indicates-proposed-data-center-will-hurt-not-help-local-economy/",
+   "title": "A study by Shenandoah University economist Michael Hicks, commissioned by Tucker United, finds no significant long-term job gain from the Ridgeline project and estimates Tucker County home values could fall $32.1 million to $64.2 million from the data center and power plant together, WVPB reports.",
+   "content_text": "A study by Shenandoah University economist Michael Hicks, commissioned by Tucker United, finds no significant long-term job gain from the Ridgeline project and estimates Tucker County home values could fall $32.1 million to $64.2 million from the data center and power plant together, WVPB reports. Source: https://wvpublic.org/story/energy-environment/new-study-indicates-proposed-data-center-will-hurt-not-help-local-economy/",
+   "date_published": "2026-12-09T12:00:00-05:00",
+   "tags": [
+    "ridgeline"
    ]
   },
   {
