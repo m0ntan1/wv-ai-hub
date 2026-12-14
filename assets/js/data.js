@@ -59,6 +59,10 @@ function derive() {
 
   // Events: past/upcoming relative to the viewer's date.
   D.isPast = e => !e.tbd && (e.end || e.date) < T;
+  // An event's counties: its main `county` plus any optional `alsoCounties` (a line or project that spans counties).
+  D.evCounties = e => [e.county, ...(e.alsoCounties || [])].filter(Boolean);
+  D.inCounty = (e, name) => D.evCounties(e).includes(name);
+  D.countyLabel = (e, suffix) => { const cs = D.evCounties(e); return cs.length > 1 ? cs.slice(0, -1).join(', ') + ' and ' + cs[cs.length - 1] + suffix : cs[0] + suffix; };
   const key = e => (e.date || '9999') + (e.start || '00:00');
   D.events.sort((a, b) => key(a) < key(b) ? -1 : 1);
   D.upcoming = D.events.filter(e => e.date && !e.tbd && !D.isPast(e));
@@ -69,7 +73,7 @@ function derive() {
   D.projects.forEach(p => p.counties.forEach(c => add(c, x => x.projects.add(p.id))));
   D.lines.forEach(l => (l.counties || []).forEach(c => add(c, x => x.lines.add(l.id))));
   D.standing.forEach(s => add(s.county, x => x.standing.push(s)));
-  D.events.forEach(e => add(e.county, x => x.events.push(e)));
+  D.events.forEach(e => D.evCounties(e).forEach(c => add(c, x => x.events.push(e))));
   D.counties = [...cset.values()].map(c => ({ ...c, projects: [...c.projects], lines: [...c.lines] })).sort((a, b) => a.name.localeCompare(b.name));
   D.countyBySlug = Object.fromEntries(D.counties.map(c => [c.slug, c]));
 

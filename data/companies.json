@@ -229,6 +229,9 @@
     {"label": "WVPB: Fort Martin", "url": "https://wvpublic.org/story/energy-environment/application-to-convert-coal-fired-fort-martin-to-gas-submitted-to-psc/"},
     {"label": "Dominion Post: Valley Link", "url": "https://www.dominionpost.com/2026/09/16/psc-opens-case-file-for-valley-link-transmission-line-protests/"}
    ],
+   "catalysts": [
+    {"t": "PSC ruling on the Fort Martin reconsideration petitions (Case 26-0108-E-CN): three groups asked the PSC to rule by Dec 31, 2026. That is their request, not a PSC deadline", "d": "2026-12-31", "approx": true, "src": {"label": "Citizen Action Group, Solar United Neighbors and Energy Efficient WV, PSC filing dated Dec 10, 2026 (copy posted by WVPB)", "url": "https://wvpublic.org/wp-content/uploads/2026/12/CAG-SUN-EEWV-Response-to-Recon-and-Appl.-to-Modify-Effective-Date-clean.pdf"}}
+   ],
    "health": {"status": "stable", "why": "Revenue of $4.2 billion in the quarter ended Mar 31, 2026, up 12% from a year earlier. Profitable in three of the last four quarters, with a loss of about $50 million in the quarter ended Dec 31, 2025. Like most regulated utilities, it carries large long-term debt ($26.3 billion). Figures run through Mar 31, 2026, the latest in the SEC's structured data; a newer report was filed Oct 28, 2026.", "approved": "2026-11-03"}, "checked": "2026-12-10"
   },
   {
@@ -236,7 +239,6 @@
    "sec": {"cik": "0000004904"}, "docket": ["frr"], "projects": ["tamarack", "google", "valleylink"],
    "tie": "Its Appalachian Power subsidiary would serve Tamarack over existing lines, and Google's Buffalo site sits next to an Appalachian Power 765 kV line. AEP co-owns Transource, a Valley Link partner.",
    "sources": [
-    {"label": "WOWK: Tamarack", "url": "https://www.wowktv.com/news/west-virginia/mason-county-wv/second-mason-co-data-center-will-land-in-west-columbia/"},
     {"label": "MetroNews: 765 kV line", "url": "https://wvmetronews.com/2026/03/29/googles-proposed-data-center-in-buffalo-draws-both-support-and-concern/"},
     {"label": "West Virginia Watch (Henry Culvyhouse): Appalachian Power $24B announcement", "url": "https://westvirginiawatch.com/2026/11/12/gov-morrisey-announces-multi-billion-dollar-investment-in-west-virginia-power-plants/"},
     {"label": "Transource Energy", "url": "https://www.transourceenergy.com/"}
@@ -393,7 +395,7 @@
   {"id": "cummins", "name": "Cummins", "tranche": "shovels", "group": "Power generation", "listing": "public", "ticker": "CMI", "sec": {"cik": "0000026172"},
    "tie": "Engines and backup generators for data centers.", "sources": [], "health": {"status": "stable", "why": "Revenue of $9.5 billion in the quarter ended Jun 30, 2026, up 9% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-10"},
   {"id": "wartsila", "name": "Wärtsilä", "tranche": "shovels", "group": "Power generation", "listing": "foreign", "ticker": "WRT1V", "exchange": "Nasdaq Helsinki",
-   "tie": "Large gas engines for power plants.", "sources": [], "unknown": "Listed in Finland, so it does not file with the SEC. Its reports are on its own investor site.", "irUrl": "https://www.wartsila.com/investors", "health": {"status": "pending"}, "checked": "2026-11-03"},
+   "tie": "Large gas engines for power plants.", "sources": [], "unknown": "Listed in Finland, so it does not file with the SEC. Its reports are on its own investor site.", "irUrl": "https://www.wartsila.com/investors", "health": {"status": "pending"}, "checked": "2026-12-14"},
   {"id": "siemens-energy", "name": "Siemens Energy", "tranche": "shovels", "group": "Power generation", "listing": "foreign", "ticker": "ENR", "exchange": "Frankfurt",
    "tie": "Gas turbines and grid equipment.", "sources": [], "unknown": "Listed in Germany, so it does not file with the SEC.", "irUrl": "https://www.siemens-energy.com/global/en/home/investor-relations.html", "health": {"status": "pending"}, "checked": "2026-11-03"},
   {"id": "eaton", "name": "Eaton", "tranche": "shovels", "group": "Electrical gear", "listing": "public", "ticker": "ETN", "sec": {"cik": "0001551182"},
@@ -411,7 +413,9 @@
   {"id": "quanta", "name": "Quanta Services", "tranche": "shovels", "group": "Construction and transmission", "listing": "public", "ticker": "PWR", "sec": {"cik": "0001050915"},
    "tie": "Builds transmission lines and substations.", "sources": [], "health": {"status": "stable", "why": "Revenue of $12.0 billion in the quarter ended Sep 30, 2026, up 57% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-10"},
   {"id": "mastec", "name": "MasTec", "tranche": "shovels", "group": "Construction and transmission", "listing": "public", "ticker": "MTZ", "sec": {"cik": "0000015615"},
-   "tie": "Builds power, pipeline, and communications infrastructure.", "sources": [], "health": {"status": "stable", "why": "Revenue of $5.2 billion in the quarter ended Sep 30, 2026, up 30% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-14"},
+   "tie": "Builds power, pipeline, and communications infrastructure.", "sources": [{"label": "SEC: MasTec 8-K (items 1.01, 2.03), Dec 7, 2026", "url": "https://www.sec.gov/Archives/edgar/data/15615/000119312526489854/d193180d8k.htm"}],
+   "facts": [{"k": "Debt", "v": "On Dec 7, 2026, MasTec sold $1.5 billion of senior notes: $750 million at 5.875% due 2030 and $750 million at 6.250% due 2034, both unsecured."}],
+   "factsAsOf": "From the 8-K filed Dec 7, 2026 (notes issued that day).", "health": {"status": "stable", "why": "Revenue of $5.2 billion in the quarter ended Sep 30, 2026, up 30% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-14"},
   {"id": "eqt", "name": "EQT", "tranche": "shovels", "group": "Appalachian gas", "listing": "public", "ticker": "EQT", "sec": {"cik": "0000033213"},
    "tie": "A major natural gas producer in the Appalachian Basin.", "sources": [],
    "catalysts": [

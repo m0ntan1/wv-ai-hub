@@ -33,8 +33,8 @@ export function county(main, slugName) {
   const lines = c.lines.map(id => D.lineById[id]);
   const certified = projs.filter(p => D.certified.includes(p));
   const end = toDate(D.today); end.setDate(end.getDate() + 75);
-  const upcoming = D.upcoming.filter(e => e.county === c.name && e.date <= ymd(end));
-  const tbd = D.events.filter(e => e.tbd && e.county === c.name);
+  const upcoming = D.upcoming.filter(e => D.inCounty(e, c.name) && e.date <= ymd(end));
+  const tbd = D.events.filter(e => e.tbd && D.inCounty(e, c.name));
   // One line per pending item: a project's own "next" step wins over the docket card and the TBD calendar entry for the same thing.
   const hasNext = new Set(projs.filter(p => p.timeline.some(t => t.next)).map(p => p.id));
   const watch = [

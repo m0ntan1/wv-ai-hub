@@ -8,7 +8,7 @@ export function calendar(main, q) {
   const EV = [...D.events, ...(D.catEvents || [])].sort((a, b) => ((a.date || '9999') + (a.start || '')) < ((b.date || '9999') + (b.start || '')) ? -1 : 1);
   const t = toDate(D.today); cx.month = new Date(t.getFullYear(), t.getMonth(), 1, 12);
   const counts = {}; EV.forEach(e => { counts[e.type] = (counts[e.type] || 0) + 1; });
-  const counties = [...new Set([...D.events.map(e => e.county), ...D.standing.map(s => s.county)].filter(Boolean))].sort((a, b) => a === 'Statewide' ? -1 : b === 'Statewide' ? 1 : a.localeCompare(b));
+  const counties = [...new Set([...D.events.flatMap(e => D.evCounties(e)), ...D.standing.map(s => s.county)].filter(Boolean))].sort((a, b) => a === 'Statewide' ? -1 : b === 'Statewide' ? 1 : a.localeCompare(b));
   const pids = [...new Set([...D.events.map(e => e.project), ...D.standing.flatMap(s => s.projects)].filter(Boolean))].sort((a, b) => D.projName(a).localeCompare(D.projName(b)));
 
   main.innerHTML = `<div class="wrap">
@@ -43,7 +43,7 @@ export function calendar(main, q) {
     </section>
   </div>`;
 
-  const match = e => (cx.type === 'all' || e.type === cx.type) && (cx.county === 'all' || e.county === cx.county) && (cx.project === 'all' || e.project === cx.project);
+  const match = e => (cx.type === 'all' || e.type === cx.type) && (cx.county === 'all' || D.inCounty(e, cx.county)) && (cx.project === 'all' || e.project === cx.project);
   const monthLabel = k => MONTHS[+k.slice(5, 7) - 1] + ' ' + k.slice(0, 4);
   const group = evs => { const g = new Map(); evs.forEach(e => { const k = e.date.slice(0, 7); if (!g.has(k)) g.set(k, []); g.get(k).push(e); }); return g; };
   function agenda() {
