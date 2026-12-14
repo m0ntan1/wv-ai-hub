@@ -659,26 +659,6 @@
   ]
  },
  {
-  "id": "tbd-monarch",
-  "tbd": true,
-  "type": "hearing",
-  "title": "Monarch air permit R14-0042: DEP final decision",
-  "desc": "DEP will publish a response-to-comments document and a final determination on the 2.16 GW, 864-engine gas microgrid.",
-  "county": "Mason",
-  "host": "WV DEP Division of Air Quality",
-  "project": "monarch",
-  "sources": [
-   {
-    "label": "WSAZ",
-    "url": "https://www.wsaz.com/2026/10/21/data-center-air-pollution-permit-under-public-review/"
-   },
-   {
-    "label": "Tracker: permit R14-0042",
-    "url": "https://nearbydatacenters.org/wv/"
-   }
-  ]
- },
- {
   "id": "tbd-ridgeline",
   "tbd": true,
   "type": "court",
@@ -1257,6 +1237,48 @@
    {
     "label": "DEP public notice LMD-187-2026 (Dec 1, 2026), DEP notice archive",
     "url": "https://apps.dep.wv.gov/listserv/"
+   }
+  ]
+ },
+ {
+  "id": "fm-surcharge-start",
+  "date": "2027-03-01",
+  "type": "psc",
+  "title": "Fort Martin: construction-period surcharge set to start",
+  "desc": "The Generation Projects Surcharge the PSC approved on Nov 17, 2026 for Mon Power and Potomac Edison's Fort Martin gas plant and solar projects, charged while they are built, takes effect Mar 1, 2027, according to three groups' PSC filing as the Dominion Post reports it. The groups have asked the PSC to cancel or delay it while they appeal to the state Supreme Court of Appeals, and reconsideration petitions are pending (Case 26-0108-E-CN).",
+  "county": "Statewide",
+  "host": "PSC, Case 26-0108-E-CN",
+  "project": "fortmartin",
+  "sources": [
+   {
+    "label": "Dominion Post, Dec 10, 2026",
+    "url": "https://www.dominionpost.com/2026/12/10/psc-hears-from-maidsville-energy-center-supporters-and-three-groups-planning-lawsuit-over-planned-surcharge/"
+   },
+   {
+    "label": "WVPB (Eric Douglas), Dec 11, 2026",
+    "url": "https://wvpublic.org/story/energy-environment/groups-ask-to-stop-energy-surcharge-on-first-energy-customers/"
+   }
+  ],
+  "flag": "The Mar 1 date is from the opponents' filing as reported; WVPB says only \"as soon as March.\" We have not opened the order."
+ },
+ {
+  "id": "manilla-ridge-comments",
+  "date": "2026-12-18",
+  "type": "developer",
+  "title": "Manilla Ridge: last day for landowner feedback to Appalachian Power",
+  "desc": "Appalachian Power asks landowners to send feedback on its Manilla Ridge project, two four-mile 765 kV lines and a substation in Putnam and Mason counties to serve Google's planned Buffalo campus, by Friday, Dec 18. It then picks a final route and plans to file with the PSC in the first quarter of 2027.",
+  "county": "Putnam",
+  "host": "Appalachian Power Company",
+  "project": "google",
+  "how": "Use the comment form on Appalachian Power's Manilla Ridge project page. This is the developer's feedback round, not a PSC proceeding.",
+  "sources": [
+   {
+    "label": "AEP Transmission: Manilla Ridge project (read Dec 14, 2026)",
+    "url": "https://www.aeptransmission.com/westvirginia/ManillaRidge/"
+   },
+   {
+    "label": "WV MetroNews (Jack Carlson), Dec 9, 2026",
+    "url": "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/"
    }
   ]
  }

@@ -438,7 +438,7 @@
     "url": "https://apps.dep.wv.gov/listserv/"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-14",
   "redactions": [
    {
     "label": "Certification petition",
@@ -482,8 +482,8 @@
    }
   ],
   "latest": {
-   "d": "Dec 3, 2026",
-   "t": "Coalfield Development says it will lead Reenergize Buffalo, a Google-funded effort to weatherize the 100 low-income homes closest to the planned campus. The DEP air permit application (R13-3782) is still pending, with no comment period posted."
+   "d": "Dec 9, 2026",
+   "t": "Appalachian Power holds its Manilla Ridge open house; it says Google pays for the lines and substation, aims to close this round of comments Dec 18, and plans to file with the PSC in the first quarter of 2027 (WV MetroNews). The DEP air permit application (R13-3782) is still pending, with no comment period posted."
   },
   "history": [
    {
@@ -540,6 +540,12 @@
     "t": "Coalfield Development says it will lead Reenergize Buffalo, a Google-funded effort to weatherize the 100 low-income homes closest to the planned campus. The average upgrade is $20,000 a home; a public kickoff could come as early as January.",
     "kind": "community",
     "src": "https://wvpublic.org/story/energy-environment/weatherization-near-planned-data-center-to-begin-in-putnam-county/"
+   },
+   {
+    "d": "2026-12-09",
+    "t": "Appalachian Power's Manilla Ridge open house in Putnam County: two four-mile 765 kV lines and a substation for the campus, no final route chosen. A spokesperson says Google is \"paying for all of it.\"",
+    "kind": "company",
+    "src": "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/"
    },
    {
     "t": "DEP preliminary determination and public comment period on air permit application R13-3782 (none posted yet).",
@@ -639,8 +645,8 @@
    }
   ],
   "latest": {
-   "d": "Nov 13, 2026",
-   "t": "WSAZ's \"Davis V. Goliath\" feature on Davis residents and tourism. The groups have not yet refiled their air-permit appeal at the Supreme Court of Appeals."
+   "d": "Dec 9, 2026",
+   "t": "A study commissioned by Tucker United (economist Michael Hicks) finds no significant long-term job gain and estimates home values could fall $32.1 million to $64.2 million from the data center and power plant together (WVPB). The groups have not yet refiled their air-permit appeal at the Supreme Court of Appeals."
   },
   "history": [
    {
@@ -728,6 +734,12 @@
     "src": "https://www.wsaz.com/2026/11/13/davis-v-goliath-small-town-fight-against-big-data/"
    },
    {
+    "d": "2026-12-09",
+    "t": "Study by Shenandoah University economist Michael Hicks, commissioned by Tucker United: no significant long-term job increase, home values down an estimated $32.1M to $64.2M for the data center and power plant combined ($25.6M to $54.4M of it from the data center), up to $35M a year in health damages from added fine-particle pollution.",
+    "kind": "community",
+    "src": "https://wvpublic.org/story/energy-environment/new-study-indicates-proposed-data-center-will-hurt-not-help-local-economy/"
+   },
+   {
     "t": "Appeals refiled at the Supreme Court of Appeals, which the ICA said has jurisdiction over the final-permit appeal. None found as of Nov 18, 2026.",
     "kind": "court",
     "next": true,
@@ -792,7 +804,7 @@
     "url": "https://www.wvnews.com/news/wvnews/west-virginia-intermediate-court-dismisses-two-appeals-tied-to-tucker-county-data-center-permits/article_e1084ab9-5dba-4239-90ef-dfadd5e46531.html"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-14",
   "scale": {
    "n": 30,
    "unit": "million gallons of diesel storage",
@@ -1003,7 +1015,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-14",
   "scale": {
    "n": 117,
    "unit": "gas engines at this plant",
@@ -1118,7 +1130,7 @@
     "url": "https://wvmetronews.com/2026/10/27/as-county-officials-navigate-loss-of-local-control-at-data-center-sites-a-responsibility-stands-stormwater/"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-14",
   "redactions": [
    {
     "label": "Certification petition",
@@ -1272,7 +1284,7 @@
     "url": "https://observerwv.com/state-proposes-rule-for-fast-tracking-data-center-projects/"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-14",
   "loc": {
    "label": "Approximate: reports put the 235 acres northwest of Summit Point village",
    "url": "https://observerwv.news/posts/data-center-in-summit-point-politics-not-as-usual"
@@ -1557,7 +1569,7 @@
     "url": "https://mountainmessenger.com/?p=100074"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-14",
   "loc": {
    "label": "Village of Ballard (OpenStreetMap); no site has been filed",
    "url": "https://www.openstreetmap.org/search?query=Ballard%2C%20West%20Virginia"
@@ -1591,8 +1603,8 @@
    }
   ],
   "latest": {
-   "d": "Nov 30, 2026",
-   "t": "Two petitions ask the PSC to reconsider its Nov 17 approval: the WV Coal Association and UMWA question the need for the plant, and the WV Energy Users Group challenges the construction-period surcharge. The PSC case page lists the case as active, last reopened Nov 30, 2026."
+   "d": "Dec 10, 2026",
+   "t": "Mon Power and Potomac Edison answer the reconsideration petitions, and three groups ask the PSC to cancel or delay the surcharge, set to start Mar 1, 2027, while they appeal to the state Supreme Court of Appeals (Dominion Post)."
   },
   "history": [
    {
@@ -1657,6 +1669,12 @@
     "src": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
    },
    {
+    "d": "2026-12-10",
+    "t": "Mon Power and Potomac Edison answer both reconsideration petitions, saying the PSC already weighed the issues. Three groups (CAG, Solar United Neighbors, Energy Efficient WV) ask it to cancel or delay the surcharge pending a Supreme Court of Appeals appeal.",
+    "kind": "psc",
+    "src": "https://www.dominionpost.com/2026/12/11/mon-power-potomac-edison-respond-to-request-to-psc-to-reconsider-ok-of-maidsville-energy-center-project/"
+   },
+   {
     "d": "2027-01",
     "t": "First construction and cost update to the PSC due.",
     "kind": "psc",
@@ -1694,7 +1712,7 @@
     "url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
    }
   ],
-  "checked": "2026-12-07",
+  "checked": "2026-12-14",
   "loc": {
    "label": "OpenStreetMap: Fort Martin Power Station",
    "url": "https://www.openstreetmap.org/search?query=Fort%20Martin%20Power%20Station"
@@ -1913,7 +1931,7 @@
     "url": "https://www.coalzoom.com/article.cfm?articleid=45188"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-14",
   "verify": "Every project fact traces to documents the Gazette-Mail obtained. The state has not announced or released the certification, and other coverage repeats that report."
  },
  {
@@ -2031,7 +2049,7 @@
     "url": "https://www.wvnews.com/bridgeportnews/news/west-virginia-natural-gas-industry-rep-outlines-11-gigawatts-in-proposed-power-projects/article_16795502-7fdb-44e3-9880-f0d79dd795e4.html"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-14",
   "loc": {
    "label": "DEP air permit application R14-0043 (UTM coordinates)",
    "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/023-00003/Draft/023-00003_APPL_R14-0043.pdf"
@@ -2505,7 +2523,7 @@
     "url": "https://www.newsandsentinel.com/news/business/2024/04/west-virginia-officials-approve-construction-of-gas-turbine-power-plant/"
    }
   ],
-  "checked": "2026-12-02",
+  "checked": "2026-12-14",
   "loc": {
    "label": "DEP air permit application R14-0041 (site latitude/longitude)",
    "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/017-00190/Final/017-00190_APPL_R14-0041.pdf"
@@ -2655,7 +2673,7 @@
    }
   ],
   "verify": "No action found since Jan 2024. Under HB 2014, a certified microgrid district may not need county rezoning, so a revived project could take another route.",
-  "checked": "2026-12-02"
+  "checked": "2026-12-14"
  },
  {
   "id": "bitari",
@@ -2673,7 +2691,7 @@
   "facts": [
    {
     "k": "Plan",
-    "v": "Bitari's SEC registration says it plans to operate in Pleasants County under a lease still to be signed. It agreed to buy up to 100 MW at 4.8¢/kWh for 10 years."
+    "v": "Bitari's SEC registration said it planned a bitcoin mining operation in Pleasants County on a site it would lease from its power supplier, EHD, once EHD approved its project plan, and that the lease and site depend on a workable power supply after the upstream plant owner's bankruptcy filing. Under a July 3, 2025 agreement it committed to buy up to 100 MW at $0.048 per kWh for 10 years. On Nov 9, 2026 Bitari asked the SEC to withdraw the registration, saying it no longer plans to complete the offering."
    },
    {
     "k": "Power",
@@ -2681,8 +2699,8 @@
    }
   ],
   "latest": {
-   "d": "2026",
-   "t": "Plan disclosed in an amended IPO filing; outcome uncertain."
+   "d": "Nov 9, 2026",
+   "t": "Bitari asks the SEC to withdraw its IPO registration, saying it no longer plans to complete the offering. The filing does not say what happens to the Pleasants County plan."
   },
   "history": [
    {
@@ -2697,23 +2715,33 @@
     "t": "Bitari files an amended S-1 describing the Pleasants County plan.",
     "kind": "company",
     "src": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526004746/bitaris1a3101326.htm"
+   },
+   {
+    "d": "2026-11-09",
+    "t": "Bitari files to withdraw its S-1 registration, saying it no longer plans to complete the offering.",
+    "kind": "company",
+    "src": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526005260/bitarirw110526.htm"
    }
   ],
   "sources": [
    {
-    "label": "SEC: Bitari S-1/A",
+    "label": "SEC: Bitari S-1/A (Amendment No. 3), Oct 14, 2026",
     "url": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526004746/bitaris1a3101326.htm"
+   },
+   {
+    "label": "SEC: Bitari Form RW (withdrawal of the S-1), Nov 9, 2026",
+    "url": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526005260/bitarirw110526.htm"
    },
    {
     "label": "Gazette-Mail",
     "url": "https://www.wvgazettemail.com/news/legal_affairs/pleasants-power-plant-operation-obstacles-linger-after-bankruptcy-court-oks-422m-sale/article_ecf27448-6fbc-47fb-9513-b98cf50a0c21.html"
    }
   ],
-  "verify": "The 100 MW and 4.8¢ figures are from the Gazette-Mail; we could not open the SEC filing from here to confirm them. Filing month not confirmed.",
-  "checked": "2026-12-02",
+  "checked": "2026-12-14",
   "loc": {
    "label": "OpenStreetMap: Pleasants Power Station, Willow Island",
    "url": "https://www.openstreetmap.org/search?query=Pleasants%20Power%20Station"
-  }
+  },
+  "verify": "The IPO registration that described the Pleasants County plan was withdrawn Nov 9, 2026; we have found nothing since on whether the plan is still alive."
  }
 ]

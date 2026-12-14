@@ -353,9 +353,9 @@
   "pscCaseId": 85785,
   "status": "Approved Nov 17, 2026; reopened Nov 30 after two reconsideration petitions; case deadline Mar 20, 2027",
   "stage": "awaiting",
-  "stamp": "Reconsideration asked",
+  "stamp": "Reconsideration pending",
   "tone": "signal",
-  "summary": "Mon Power / Potomac Edison (FirstEnergy). Ten parties filed initial briefs on Aug 28: PSC Staff, the Consumer Advocate, WVEUG, the Sierra Club, Citizen Action Group / Solar United Neighbors / Energy Efficient WV, the WV Coal Association, Gas & Oil Association, WV Manufacturers Association, and the Building & Construction Trades Council. Reply briefs closed Sep 14. On Nov 17 the PSC approved the gas plant and three solar projects ($182M), with a customer surcharge the companies estimate starts at about $1.18 a month for residential customers. The companies must update the PSC on construction and costs starting January 2027. The PSC's Nov 17 notice describes a final order granting the certificate for the 1,200 MW combined cycle plant and 70 MW of solar, authorizing a surcharge, and closing the case. On Nov 19 WV News reported that the United Mine Workers of America and West Virginians for Energy Freedom criticized the approval, and that the final rate structure will be set in a later proceeding. On Nov 30 two petitions for reconsideration of the final order were filed. The WV Coal Association and the United Mine Workers of America, in a joint filing, question whether the plant is needed and ask the PSC to vacate the order or add conditions, reopen the record, and tie the certificate and surcharge to an executed contract with the data center customer, according to the Dominion Post. The WV Energy Users Group supports the plant but asks the PSC to eliminate the construction-period surcharge or change it, including taking out the solar costs; it estimates the surcharge will cost manufacturing and industrial customers at least $165 million before the plants run. The PSC's docket entry said the case remained closed pending a further Commission order. The PSC case page now shows the case as active, last reopened Nov 30, 2026, with a deadline of Mar 20, 2027. On Dec 1 the docket added one protest letter.",
+  "summary": "Mon Power / Potomac Edison (FirstEnergy). Ten parties filed initial briefs on Aug 28: PSC Staff, the Consumer Advocate, WVEUG, the Sierra Club, Citizen Action Group / Solar United Neighbors / Energy Efficient WV, the WV Coal Association, Gas & Oil Association, WV Manufacturers Association, and the Building & Construction Trades Council. Reply briefs closed Sep 14. On Nov 17 the PSC approved the gas plant and three solar projects ($182M), with a customer surcharge the companies estimate starts at about $1.18 a month for residential customers. The companies must update the PSC on construction and costs starting January 2027. The PSC's Nov 17 notice describes a final order granting the certificate for the 1,200 MW combined cycle plant and 70 MW of solar, authorizing a surcharge, and closing the case. On Nov 19 WV News reported that the United Mine Workers of America and West Virginians for Energy Freedom criticized the approval, and that the final rate structure will be set in a later proceeding. On Nov 30 two petitions for reconsideration of the final order were filed. The WV Coal Association and the United Mine Workers of America, in a joint filing, question whether the plant is needed and ask the PSC to vacate the order or add conditions, reopen the record, and tie the certificate and surcharge to an executed contract with the data center customer, according to the Dominion Post. The WV Energy Users Group supports the plant but asks the PSC to eliminate the construction-period surcharge or change it, including taking out the solar costs; it estimates the surcharge will cost manufacturing and industrial customers at least $165 million before the plants run. The PSC's docket entry said the case remained closed pending a further Commission order. The PSC case page now shows the case as active, last reopened Nov 30, 2026, with a deadline of Mar 20, 2027. On Dec 1 the docket added one protest letter. On Dec 7 the docket added one more protest letter. On Dec 9 counsel for the Gas and Oil Association of West Virginia filed a response opposing the petitions; the Dominion Post reports it was a joint filing with the State Building and Construction Trades Council, arguing the PSC found the plant in the public interest even without new data center load. On Dec 10 Mon Power and Potomac Edison filed responses to both petitions. The Dominion Post reports the companies say the Commission already considered these issues, and point to a planned special contract with the first new large-load customer that would cover a share of the costs and reduce the surcharge. Also on Dec 10, West Virginia Citizen Action Group, Solar United Neighbors and Energy Efficient West Virginia entered an appearance and asked the PSC to cancel the surcharge or delay its effective date while they seek review by the state Supreme Court of Appeals. The Dominion Post reports the surcharge is set to start Mar 1, 2027 and that the groups plan to file their appeal the following week.",
   "projects": [
    "fortmartin"
   ],
@@ -428,10 +428,42 @@
    {
     "label": "PSC case page, viewed by the editor Dec 2, 2026 (active; last reopened Nov 30, 2026; deadline Mar 20, 2027)",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85785"
+   },
+   {
+    "label": "PSC docket activity, Dec 7 (protest letter)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675653&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 9 (Gas and Oil Association response opposing reconsideration)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675826&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 10 (companies' response to the WVEUG petition)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675939&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 10 (companies' response to the Coal Association petition)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675940&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 10 (CAG/SUN/EEWV response and application to change the surcharge's effective date)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675946&NotType=WebDocket"
+   },
+   {
+    "label": "Dominion Post, Dec 10, 2026 (supporters' response; groups plan appeal)",
+    "url": "https://www.dominionpost.com/2026/12/10/psc-hears-from-maidsville-energy-center-supporters-and-three-groups-planning-lawsuit-over-planned-surcharge/"
+   },
+   {
+    "label": "Dominion Post (David Beard), Dec 11, 2026 (companies' responses)",
+    "url": "https://www.dominionpost.com/2026/12/11/mon-power-potomac-edison-respond-to-request-to-psc-to-reconsider-ok-of-maidsville-energy-center-project/"
+   },
+   {
+    "label": "WVPB (Eric Douglas), Dec 11, 2026 (groups ask to stop the surcharge)",
+    "url": "https://wvpublic.org/story/energy-environment/groups-ask-to-stop-energy-surcharge-on-first-energy-customers/"
    }
   ],
   "verify": "The reopening date and the Mar 20, 2027 deadline come from the PSC case page as the editor viewed it in a browser on Dec 2, 2026; the page does not say what the deadline is for. The PSC's Mar 17, 2026 order already stated that date, eight months before the approval (the order's words: \"The statuary deadline is March 20, 2027\"), so it is the case's original deadline, not a new one for the reopened case. We have found no posted deadline for ruling on the petitions. The PSC's Nov 17 notice confirms the certificate, the 1,200 MW plant, 70 MW of solar, and the surcharge. The $182M solar figure, the $1.18 a month estimate, and the January 2027 update come from news reports; we have not opened the order itself. The Coal Association / UMWA petition's contents come from the Dominion Post; the PSC docket lists it as filed by counsel for the WV Coal Association, and we have not opened the filing.",
-  "checked": "2026-12-09"
+  "checked": "2026-12-14"
  },
  {
   "id": "apco-tariff",
@@ -505,11 +537,11 @@
   "where": "Case 25-0857-E-IRP",
   "case": "Case 25-0857-E-IRP",
   "pscCaseId": 85369,
-  "status": "Supplemental data logged Dec 2",
+  "status": "Supplemental information logged Dec 7",
   "stage": "open",
-  "stamp": "Data logged Dec 2",
+  "stamp": "Supplements logged",
   "tone": "signal",
-  "summary": "On Aug 28 the Commission ordered the detailed data behind the IRP's summary tables and charts filed by Dec 1, 2026, with an updated plan due Dec 1, 2028. The PSC docket logged Mon Power and Potomac Edison's supplemental information to the IRP, filed under the Aug 28 order, on Dec 2.",
+  "summary": "On Aug 28 the Commission ordered the detailed data behind the IRP's summary tables and charts filed by Dec 1, 2026, with an updated plan due Dec 1, 2028. The PSC docket logged Mon Power and Potomac Edison's supplemental information to the IRP, filed under the Aug 28 order, on Dec 2. On Dec 7 the docket logged the companies' supplemental information filing, a 26-page document dated Dec 1, with a confidential version the same day. Our Dec 9 Read reported that its narrative puts the expected life of the Fort Martin and Harrison coal plants at 2035 and 2040 and plans a life-extension study in 2027.",
   "projects": [
    "fortmartin"
   ],
@@ -526,9 +558,17 @@
    {
     "label": "PSC docket activity, Dec 2 (supplemental information to the IRP)",
     "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675364&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 7 (supplemental information to the IRP)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675722&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 7 (confidential version)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675723&NotType=WebDocket"
    }
   ],
-  "checked": "2026-12-05",
+  "checked": "2026-12-14",
   "verify": "We have not opened the Dec 2 filing to confirm it is the full data set the Aug 28 order required; the docket calls it supplemental information to the IRP."
  },
  {
@@ -569,7 +609,7 @@
     "url": "https://westvirginiawatch.com/2026/11/11/west-virginia-lawmakers-approve-69-capacity-rule-for-coal-fired-power-plants/"
    }
   ],
-  "checked": "2026-11-16"
+  "checked": "2026-12-14"
  },
  {
   "id": "valleylink",
@@ -582,7 +622,7 @@
   "stage": "prefiling",
   "stamp": "Pre-filing",
   "tone": "grid",
-  "summary": "On Sep 14, 2026 the PSC opened this file so residents can comment before Valley Link (Dominion / FirstEnergy / Transource) files for a certificate. It is not the official case. The real application will get its own number, expected late 2026 or early 2027, with a preferred route due early 2027. The Barbour, Upshur, Lewis, and Preston County Commissions oppose the line. PJM's latest update puts Valley Link at $5.1 billion, up from $2.9 billion in 2024, and moves in-service past 2029. The PSC file added two more protest letters on Dec 3 and Dec 4.",
+  "summary": "On Sep 14, 2026 the PSC opened this file so residents can comment before Valley Link (Dominion / FirstEnergy / Transource) files for a certificate. It is not the official case. The real application will get its own number, expected late 2026 or early 2027, with a preferred route due early 2027. The Barbour, Upshur, Lewis, and Preston County Commissions oppose the line. PJM's latest update puts Valley Link at $5.1 billion, up from $2.9 billion in 2024, and moves in-service past 2029. The PSC file added two more protest letters on Dec 3 and Dec 4. Between Dec 8 and Dec 11 the file added six more protest letters (three in one Dec 8 entry, one on Dec 10, two on Dec 11).",
   "projects": [
    "valleylink"
   ],
@@ -616,9 +656,25 @@
    {
     "label": "PSC docket activity, Dec 4 (protest letter)",
     "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675576&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 8 (three protest letters)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675792&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 10 (protest letter)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675944&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 11 (protest letter)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675978&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 11 (protest letter)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675984&NotType=WebDocket"
    }
   ],
-  "checked": "2026-12-05"
+  "checked": "2026-12-14"
  },
  {
   "id": "darrah-barnett",
@@ -647,6 +703,78 @@
    }
   ],
   "checked": "2026-12-08"
+ },
+ {
+  "id": "parr-run",
+  "body": "psc",
+  "title": "Parr Run to Junction 138 kV line rebuild (Potomac Edison)",
+  "where": "Case 26-0802-E-CN-PW",
+  "case": "Case 26-0802-E-CN-PW",
+  "pscCaseId": 86679,
+  "status": "PSC Staff final memo Dec 7, 2026: treat as ordinary course of business, no certificate required",
+  "stage": "awaiting",
+  "stamp": "Staff: no certificate needed",
+  "tone": "grid",
+  "summary": "Potomac Edison wants to rebuild about 12.1 miles of its Parr Run to Junction 138 kV line, built in 1962, in Mineral and Hampshire counties. In a final joint memo dated Dec 7, 2026, PSC Staff recommended the Commission treat the work as ordinary course of business with no certificate required, because it stays inside the existing right of way. The memo says 78 percent of the line's wood structures failed inspection this year. The legal memo puts the cost at about $43.4 million, with West Virginia ratepayers carrying roughly $11.7 million; the engineering memo that follows lists $63,167,000. The next step is a Commission order.",
+  "projects": [],
+  "counties": [
+   "Mineral",
+   "Hampshire"
+  ],
+  "next": {
+   "t": "Commission order on Staff's recommendation (no date set)",
+   "d": ""
+  },
+  "sources": [
+   {
+    "label": "PSC Staff, Final Joint Staff Memorandum, Dec 7, 2026",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675620&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=86679"
+   }
+  ],
+  "verify": "Details are from our Dec 9 Read's reading of the Staff memo; the PSC site refused our reads this week, so we did not re-open it. The memo gives two different cost figures.",
+  "checked": "2026-12-09"
+ },
+ {
+  "id": "apco-irp",
+  "body": "psc",
+  "title": "Appalachian Power and Wheeling Power Integrated Resource Plans",
+  "where": "Cases 25-0859-E-IRP and 25-0860-E-IRP",
+  "case": "Case 25-0859-E-IRP",
+  "pscCaseId": 85371,
+  "status": "Revised Exhibit E filed Dec 10, 2026",
+  "stage": "open",
+  "stamp": "Revised exhibit filed",
+  "tone": "signal",
+  "summary": "The long-term resource plans of AEP's two West Virginia utilities, Appalachian Power (25-0859-E-IRP) and Wheeling Power (25-0860-E-IRP). On Dec 10, 2026 counsel for both companies filed a revised Exhibit E in each case under a Sep 14, 2026 Commission procedural order, the PSC docket shows.",
+  "projects": [
+   "hb2014"
+  ],
+  "counties": [],
+  "next": null,
+  "sources": [
+   {
+    "label": "PSC docket activity, Dec 10 (revised Exhibit E, Appalachian Power)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675880&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 10 (revised Exhibit E, Wheeling Power)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675881&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket, 25-0859-E-IRP",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85371"
+   },
+   {
+    "label": "PSC docket, 25-0860-E-IRP",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85372"
+   }
+  ],
+  "verify": "Drafted from the PSC's case-activity notices only. We have not opened the revised Exhibit E or the Sep 14 order, so we do not know what the exhibit covers or the case's next date.",
+  "checked": "2026-12-14"
  },
  {
   "id": "monarch-air",

@@ -411,7 +411,7 @@
   {"id": "quanta", "name": "Quanta Services", "tranche": "shovels", "group": "Construction and transmission", "listing": "public", "ticker": "PWR", "sec": {"cik": "0001050915"},
    "tie": "Builds transmission lines and substations.", "sources": [], "health": {"status": "stable", "why": "Revenue of $12.0 billion in the quarter ended Sep 30, 2026, up 57% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-10"},
   {"id": "mastec", "name": "MasTec", "tranche": "shovels", "group": "Construction and transmission", "listing": "public", "ticker": "MTZ", "sec": {"cik": "0000015615"},
-   "tie": "Builds power, pipeline, and communications infrastructure.", "sources": [], "health": {"status": "stable", "why": "Revenue of $5.2 billion in the quarter ended Sep 30, 2026, up 30% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-10"},
+   "tie": "Builds power, pipeline, and communications infrastructure.", "sources": [], "health": {"status": "stable", "why": "Revenue of $5.2 billion in the quarter ended Sep 30, 2026, up 30% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-14"},
   {"id": "eqt", "name": "EQT", "tranche": "shovels", "group": "Appalachian gas", "listing": "public", "ticker": "EQT", "sec": {"cik": "0000033213"},
    "tie": "A major natural gas producer in the Appalachian Basin.", "sources": [],
    "catalysts": [
