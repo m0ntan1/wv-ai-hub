@@ -12,7 +12,7 @@ What it checks, for the page text (data/reads.json) and the spoken script (audio
 2. Quotes on the page: 15 words at most (FAIL), and found word for word in the source text when the
    source was compared in full (FLAG when not found; "not checkable" against a feed summary).
 3. Spoken attribution. Every quote said aloud must name, in the same section and shortly before
-   "quote,", the outlet or record it came from (the cited source's label, up to its first comma or
+   the quote (within 400 characters; "quote," is optional since Dec 14, 2026), the outlet or record it came from (the cited source's label, up to its first comma or
    parenthesis). Letters said as "W-O-W-K" count. If the script says it another way ("in its
    eight-K"), add a notes line after the script's '---':  Attribution: <first words of quote> | <words
    the script uses>. Missing attribution is a FAIL.
@@ -192,7 +192,7 @@ def main():
                         ok = True; break
             if not ok:
                 fails.append(f'script {name}: quote "{q}" is said without naming its source aloud '
-                             f'(expected {" or ".join(names) or "a source"} shortly before "quote,"; '
+                             f'(expected {" or ".join(names) or "a source"} shortly before the quote; '
                              f'or add a notes line "Attribution: <first words> | <words used>")')
 
     # 4. credit aloud for an outlet's own reporting, and the thank-you in the outro
