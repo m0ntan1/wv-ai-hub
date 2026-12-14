@@ -983,6 +983,19 @@
   ],
   "timeline": [
    {
+    "d": "2025-03-26",
+    "t": "TransGas Development Systems applies to DEP for air permit R13-3714, an off-grid power plant for the Adams Fork Harless Data Center Energy Campus near Holden.",
+    "kind": "permit",
+    "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=38575"
+   },
+   {
+    "d": "2025-07-09",
+    "t": "DEP opens public comment on R13-3714, saying a preliminary review found the plant will meet state and federal air rules. The notice lists up to 194.30 tons a year of nitrogen oxides and 205.62 tons of carbon monoxide; comments were due Aug. 8, 2025.",
+    "kind": "permit",
+    "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=38575",
+    "noReview": true
+   },
+   {
     "d": "2025-10",
     "t": "DEP issues the paired air permits R13-3714 / R13-3715.",
     "kind": "permit",
@@ -1673,6 +1686,15 @@
     "t": "Mon Power and Potomac Edison answer both reconsideration petitions, saying the PSC already weighed the issues. Three groups (CAG, Solar United Neighbors, Energy Efficient WV) ask it to cancel or delay the surcharge pending a Supreme Court of Appeals appeal.",
     "kind": "psc",
     "src": "https://www.dominionpost.com/2026/12/11/mon-power-potomac-edison-respond-to-request-to-psc-to-reconsider-ok-of-maidsville-energy-center-project/"
+   },
+   {
+    "d": "2026-12-31",
+    "t": "Requested, not set by the PSC: Citizen Action Group, Solar United Neighbors and Energy Efficient WV ask the commission to rule on the pending reconsideration petitions by Dec. 31, 2026, so the Supreme Court of Appeals can review the order before the surcharge starts Mar. 1, 2027.",
+    "kind": "psc",
+    "next": true,
+    "src": "https://wvpublic.org/wp-content/uploads/2026/12/CAG-SUN-EEWV-Response-to-Recon-and-Appl.-to-Modify-Effective-Date-clean.pdf",
+    "reviewBy": "2027-01-04",
+    "reviewWhy": "Check whether the PSC ruled on the request to hold the surcharge."
    },
    {
     "d": "2027-01",
@@ -2497,6 +2519,12 @@
     "t": "DEP receives the air permit application (R14-0041).",
     "kind": "permit",
     "src": "https://ukozvhzgrcnkcatjqfoo.supabase.co/storage/v1/object/public/03-00-air-construction/2026_01_09_CPV_Shay_Energy_Center_R14-0041Applicat_801b8593.pdf"
+   },
+   {
+    "d": "2026-05-21",
+    "t": "DEP's permit folder for the plant (017-00190, holding application R14-0041) shows two air-modeling reports dated Feb. 19, 2026, filed May 21. The folder named Final holds the application and modeling papers, not an issued permit.",
+    "kind": "permit",
+    "src": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/017-00190/Final/"
    },
    {
     "d": "2026-08-12",
