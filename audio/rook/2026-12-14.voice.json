@@ -1,0 +1,107 @@
+{
+ "id": "2026-12-14",
+ "model": "eleven_v4",
+ "voice_id": "u1vKrnJxYEQ6x1XJDwJt",
+ "script": "audio/rook/2026-12-14.script.md",
+ "characters": 4644,
+ "duration_s": 326.1,
+ "sections": [
+  {
+   "section": "intro",
+   "chars": 150,
+   "takes": 1,
+   "match": 0.833,
+   "missed_quotes": []
+  },
+  {
+   "section": "p0",
+   "chars": 636,
+   "takes": 1,
+   "match": 0.871,
+   "missed_quotes": []
+  },
+  {
+   "section": "p1",
+   "chars": 915,
+   "takes": 1,
+   "match": 0.963,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2",
+   "chars": 879,
+   "takes": 1,
+   "match": 0.906,
+   "missed_quotes": []
+  },
+  {
+   "section": "p3",
+   "chars": 1040,
+   "takes": 1,
+   "match": 0.906,
+   "missed_quotes": []
+  },
+  {
+   "section": "p4",
+   "chars": 493,
+   "takes": 1,
+   "match": 0.865,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5",
+   "chars": 142,
+   "takes": 1,
+   "match": 0.857,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "chars": 389,
+   "takes": 1,
+   "match": 0.889,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [
+  {
+   "section": "intro",
+   "match": 0.833,
+   "missed_quotes": []
+  },
+  {
+   "section": "p0",
+   "match": 0.871,
+   "missed_quotes": []
+  },
+  {
+   "section": "p4",
+   "match": 0.865,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5",
+   "match": 0.857,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "match": 0.889,
+   "missed_quotes": []
+  }
+ ],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 2.73,
+  "intro_bass": 8.23,
+  "song_offset": 5.55,
+  "outro_music_in": 289.11,
+  "outro_bass": 320.89,
+  "outro_loops": 3,
+  "length": 326.09,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "credits_used": 1169,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}
