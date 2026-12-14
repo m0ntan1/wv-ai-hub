@@ -8,7 +8,7 @@ import { notifyHTML, wireNotify } from './notify.js';
 import { readsRail, wireListen } from './reads.js';
 
 // Short labels for the date tags in "Coming up".
-const TYPE = { hearing: 'Hearing', psc: 'PSC', court: 'Court', legislature: 'Legislature', protest: 'Rally', community: 'Town hall', government: 'Government', developer: 'Developer open house', money: 'Money' };
+const TYPE = { hearing: 'Hearing', psc: 'PSC', court: 'Court', legislature: 'Legislature', protest: 'Rally', community: 'Town hall', government: 'Government', developer: 'Developer', money: 'Money' };
 const STAGE_COLOR = { prefiling: 'var(--fg-3)', open: 'var(--cyan)', briefing: 'var(--legal)', awaiting: 'var(--signal)', closed: 'var(--fg-2)' };
 
 export function front(main) {
@@ -96,11 +96,14 @@ export function front(main) {
       if (m !== mo) { html += `<div class="fp-mo">${MONTHS[d.getMonth()]} ${d.getFullYear()}</div>`; mo = m; }
       const same = e.date === lastDay; lastDay = e.date;
       const where = [timeRange(e), e.venue, e.county && e.county !== 'Statewide' ? e.county + ' County' : 'Statewide'].filter(Boolean).join(' · ');
-      html += `<a class="fp-ev${n <= 2 ? ' soon' : ''}" href="/calendar?e=${encodeURIComponent(e.id)}"><div class="d">${same ? '' : `${e.approx ? '~' : ''}${d.getDate()}<small>${n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n < 14 ? 'in ' + n + ' days' : DOW[d.getDay()]}</small>`}</div>
+      // An estimated date shows only what its source gives: "~29" when the label names a day, the month alone ("Jan") when it doesn't.
+      const big = e.approx ? (/^~?[A-Z][a-z]{2} \d{1,2}$/.test(e.label || '') ? '~' + d.getDate() : MON[d.getMonth()]) : d.getDate();
+      const small = e.approx ? 'approx.' : n === 0 ? 'Today' : n === 1 ? 'Tomorrow' : n < 14 ? 'in ' + n + ' days' : DOW[d.getDay()];
+      html += `<a class="fp-ev${n <= 2 ? ' soon' : ''}" href="/calendar?e=${encodeURIComponent(e.id)}"><div class="d">${same ? '' : `${big}<small>${small}</small>`}</div>
         <div><div class="t"><span class="fp-tag">${esc(TYPE[e.type] || e.type)}</span>${esc(e.title)}${e.flag ? ' <span title="Not fully confirmed">⚠</span>' : ''}</div><div class="w">${esc(where)}</div></div></a>`;
     });
     const c = county === 'All' ? null : D.counties.find(x => x.name === county);
-    if (c) html += c.standing.map(s => `<div class="fp-std"><b>${esc(s.body)}</b>: ${esc(s.rule)}. ${esc(s.where)}</div>`).join('') + `<p class="fp-note"><a href="/counties/${esc(c.slug)}">${esc(county)} County sheet →</a></p>`;
+    if (c) html += c.standing.map(s => `<div class="fp-std"><b>${esc(s.body)}</b>: ${esc(s.rule.replace(/\.$/, ''))}. ${esc(s.where)}</div>`).join('') + `<p class="fp-note"><a href="/counties/${esc(c.slug)}">${esc(county)} County sheet →</a></p>`;
     if (list.length < all.length) html += `<p class="fp-note"><a href="/calendar">${all.length - list.length} more dates in the calendar →</a> Pick a county to see everything near you.</p>`;
     if (!list.length && !(c && c.standing.length)) html = '<p class="fp-note">Nothing dated yet for this county.</p>';
     main.querySelector('#fpComing').innerHTML = html;
