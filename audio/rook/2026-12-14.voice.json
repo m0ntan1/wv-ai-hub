@@ -4,7 +4,7 @@
  "voice_id": "u1vKrnJxYEQ6x1XJDwJt",
  "script": "audio/rook/2026-12-14.script.md",
  "characters": 4644,
- "duration_s": 326.1,
+ "duration_s": 329.0,
  "sections": [
   {
    "section": "intro",
@@ -30,9 +30,10 @@
   {
    "section": "p2",
    "chars": 879,
-   "takes": 1,
-   "match": 0.906,
-   "missed_quotes": []
+   "takes": 2,
+   "match": 0.91,
+   "missed_quotes": [],
+   "note": "Re-voiced Dec 14 at the editor's request (transition 'Now, MARL.' sounded like an error); spliced into the joined file at 111.22 s, +2.6 dB to match."
   },
   {
    "section": "p3",
@@ -103,5 +104,11 @@
   "file": "assets/audio/music/rook-bed.flac"
  },
  "credits_used": 1169,
- "note": "credits_used is the account counter before and after; it can lag by a minute."
+ "note": "credits_used is the account counter before and after; it can lag by a minute.",
+ "revoice": {
+  "section": "p2",
+  "date": "2026-12-14",
+  "why": "editor: 'Now, MARL' transition clunky",
+  "new_line": "Up north, there's more on the MARL power line."
+ }
 }
