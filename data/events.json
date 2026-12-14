@@ -1249,11 +1249,15 @@
   "date": "2027-03-01",
   "type": "psc",
   "title": "Fort Martin: construction-period surcharge set to start",
-  "desc": "The Generation Projects Surcharge the PSC approved on Nov 17, 2026 for Mon Power and Potomac Edison's Fort Martin gas plant and solar projects, charged while they are built, takes effect Mar 1, 2027, according to three groups' PSC filing as the Dominion Post reports it. The groups have asked the PSC to cancel or delay it while they appeal to the state Supreme Court of Appeals, and reconsideration petitions are pending (Case 26-0108-E-CN).",
+  "desc": "The Generation Projects Surcharge the PSC approved on Nov 17, 2026 for Mon Power and Potomac Edison's Fort Martin gas plant and solar projects, charged while they are built, starts Mar 1, 2027 under the Nov 17 order, according to three groups' Dec 10 PSC filing. The groups have asked the PSC to cancel or delay it while they appeal to the state Supreme Court of Appeals, and reconsideration petitions are pending (Case 26-0108-E-CN).",
   "county": "Statewide",
   "host": "PSC, Case 26-0108-E-CN",
   "project": "fortmartin",
   "sources": [
+   {
+    "label": "Citizen Action Group, Solar United Neighbors and Energy Efficient WV, PSC filing dated Dec 10, 2026 (copy posted by WVPB)",
+    "url": "https://wvpublic.org/wp-content/uploads/2026/12/CAG-SUN-EEWV-Response-to-Recon-and-Appl.-to-Modify-Effective-Date-clean.pdf"
+   },
    {
     "label": "Dominion Post, Dec 10, 2026",
     "url": "https://www.dominionpost.com/2026/12/10/psc-hears-from-maidsville-energy-center-supporters-and-three-groups-planning-lawsuit-over-planned-surcharge/"
@@ -1263,7 +1267,7 @@
     "url": "https://wvpublic.org/story/energy-environment/groups-ask-to-stop-energy-surcharge-on-first-energy-customers/"
    }
   ],
-  "flag": "The Mar 1 date is from the opponents' filing as reported; WVPB says only \"as soon as March.\" We have not opened the order."
+  "flag": "The Mar 1 date is from the three groups' own PSC filing, describing the Nov 17 order; we have not opened the order itself. WVPB says only \"as soon as March.\""
  },
  {
   "id": "manilla-ridge-comments",

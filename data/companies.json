@@ -229,6 +229,9 @@
     {"label": "WVPB: Fort Martin", "url": "https://wvpublic.org/story/energy-environment/application-to-convert-coal-fired-fort-martin-to-gas-submitted-to-psc/"},
     {"label": "Dominion Post: Valley Link", "url": "https://www.dominionpost.com/2026/09/16/psc-opens-case-file-for-valley-link-transmission-line-protests/"}
    ],
+   "catalysts": [
+    {"t": "PSC ruling on the Fort Martin reconsideration petitions (Case 26-0108-E-CN): three groups asked the PSC to rule by Dec 31, 2026. That is their request, not a PSC deadline", "d": "2026-12-31", "approx": true, "src": {"label": "Citizen Action Group, Solar United Neighbors and Energy Efficient WV, PSC filing dated Dec 10, 2026 (copy posted by WVPB)", "url": "https://wvpublic.org/wp-content/uploads/2026/12/CAG-SUN-EEWV-Response-to-Recon-and-Appl.-to-Modify-Effective-Date-clean.pdf"}}
+   ],
    "health": {"status": "stable", "why": "Revenue of $4.2 billion in the quarter ended Mar 31, 2026, up 12% from a year earlier. Profitable in three of the last four quarters, with a loss of about $50 million in the quarter ended Dec 31, 2025. Like most regulated utilities, it carries large long-term debt ($26.3 billion). Figures run through Mar 31, 2026, the latest in the SEC's structured data; a newer report was filed Oct 28, 2026.", "approved": "2026-11-03"}, "checked": "2026-12-10"
   },
   {
