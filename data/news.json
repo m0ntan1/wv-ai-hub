@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T21:53:10Z",
+ "updated": "2026-12-14T14:26:03Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "rts-of-plans-to-sell-monarch-compute-campus-in-west-virginia",
+   "d": "2026-12-13T16:00:00Z",
+   "title": "Nscale denies reports of plans to sell Monarch Compute Campus in West Virginia",
+   "url": "https://www.datacenterdynamics.com/en/news/nscale-denies-reports-of-plans-to-sell-monarch-compute-campus-in-west-virginia/",
+   "source": "DatacenterDynamics",
+   "summary": "Data center and AI cloud firm Nscale has denied reports that it could sell its planned Monarch Compute Campus in West Virginia. Last week, the Financial Times reported that Nscale was considering selling off the large-scale data center project after it was revealed that construct",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-14T14:26:03Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
   {
    "id": "nstruction-mason-county-data-center-while-it-seeks-financing",
    "d": "2026-12-12T04:29:18Z",
@@ -253,6 +267,20 @@
    "via": "wvwatch",
    "seen": "2026-12-11T23:41:50Z",
    "story": "-commission-staff-recommends-denying-marl-power-line-project"
+  },
+  {
+   "id": "h-dan-ives-says-others-will-buy-if-it-shuts-down-cn580vwr9yt",
+   "d": "2026-12-11T09:29:00Z",
+   "title": "Nvidia-Backed Nscale Says It’s ‘Not Selling Monarch,’ Dan Ives Says ‘Others Will Buy’ If It Shuts Down",
+   "url": "https://stocktwits.com/news-articles/markets/equity/nvidia-backed-nscale-says-it-s-not-selling-monarch-dan-ives-says-others-will-buy-if-it-shuts-down/cN580VWR9yt",
+   "source": "Stocktwits",
+   "summary": "Nvidia (NVDA)-backed Nscale on Friday refuted reports and clarified that it is not selling its Monarch, West Virginia, data center campus, while confirming a temporary pause in construction as it ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-14T14:26:03Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
   },
   {
    "id": "cale-pauses-construction-due-to-financing-issues-ar-aa2jmqde",
@@ -5433,35 +5461,6 @@
    "via": "bing-valleylink",
    "seen": "2026-11-03T13:03:33Z",
    "story": "alley-link-hosts-open-house-about-proposed-transmission-line"
-  },
-  {
-   "id": "ross-west-virginia-for-transmission-line-project-ar-aa28wvf3",
-   "d": "2026-07-28T20:36:00Z",
-   "title": "Valley Link holds open houses across West Virginia for transmission line project",
-   "url": "https://www.msn.com/en-us/urban-infrastructure/energy-infrastructure/valley-link-holds-open-houses-across-west-virginia-for-transmission-line-project/ar-AA28WVF3",
-   "source": "MSN",
-   "summary": "KANAWHA COUNTY, W.Va. (WOWK) – A potential transmission line running from Putnam County, West Virginia, to Frederick County, Maryland, has sparked a lot of conversation among West Virginia residents.",
-   "projects": [
-    "valleylink"
-   ],
-   "energy": true,
-   "via": "bing-valleylink",
-   "seen": "2026-11-12T11:27:32Z",
-   "story": "alley-link-hosts-open-house-about-proposed-transmission-line"
-  },
-  {
-   "id": "p-shame-on-them-governor-morrisey-says",
-   "d": "2026-07-23T20:53:44Z",
-   "title": "\"Shame on Them,\" Governor Morrisey Says of Fundamental Data",
-   "url": "https://countryroads.substack.com/p/shame-on-them-governor-morrisey-says",
-   "source": "Country Roads News",
-   "summary": "The comments are a remarkable public rebuke of a technology developer by a governor who has enthusiastically tried to lure data centers to West Virginia",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "countryroads",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "p-shame-on-them-governor-morrisey-says"
   }
  ]
 }
