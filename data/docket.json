@@ -496,7 +496,7 @@
     "url": "https://nearbydatacenters.org/wv/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-14"
  },
  {
   "id": "frr",
@@ -612,6 +612,34 @@
   "checked": "2026-12-14"
  },
  {
+  "id": "gore-doubs",
+  "body": "psc",
+  "title": "Gore-Doubs-Goose Creek transmission upgrade (Potomac Edison)",
+  "where": "NOIE Potomac Edison 26D",
+  "case": "NOIE Potomac Edison 26D",
+  "status": "Notice of intent to file filed Dec 7, 2026; no application yet",
+  "stage": "prefiling",
+  "stamp": "Notice of intent",
+  "tone": "grid",
+  "summary": "Potomac Edison (FirstEnergy) told the PSC on Dec 7, 2026 that it intends to apply for a certificate for this project. PJM, the regional grid operator, awarded Potomac Edison the work: upgrading transmission lines along about 44 miles of existing right of way that starts at the Gore Substation in Frederick County, Virginia, and runs through Clarke County, Virginia, Jefferson County, West Virginia (15.4 miles), and Loudoun County, Virginia. The company says it will mostly use existing rights of way. It also plans two new 138-kV lines in Virginia, between the Stonewall Substation in Clear Brook and a proposed Woodside Substation. The company held public meetings in August 2025, including one at Shepherd University. The notice itself does not tie the project to a data center. Disclosure: our editor owns land on the proposed MARL route and has protested that line; see About.",
+  "projects": [],
+  "counties": [
+   "Jefferson"
+  ],
+  "next": {
+   "t": "Potomac Edison's certificate application to the PSC (no date given)",
+   "d": ""
+  },
+  "sources": [
+   {
+    "label": "FirstEnergy project page (last modified Jan 26, 2026)",
+    "url": "https://www.firstenergycorp.com/about/transmission_projects/westvirginia/gore-doubs.html"
+   }
+  ],
+  "verify": "The Dec 7 notice of intent comes from the PSC's daily filings list (NOIE Potomac Edison 26D); we have not opened the notice itself. Route figures are from FirstEnergy's project page.",
+  "checked": "2026-12-14"
+ },
+ {
   "id": "valleylink",
   "body": "psc",
   "title": "Valley Link 765 kV: protests before the formal application",
@@ -683,11 +711,11 @@
   "where": "Case 26-0965-E-CN",
   "case": "Case 26-0965-E-CN",
   "pscCaseId": 86892,
-  "status": "Filed Nov 2, 2026; PSC Staff recommended further investigation on Dec 7",
+  "status": "Filed Nov 2, 2026; PSC Staff recommended further investigation on Dec 7; no procedural order yet as of Dec 14; case deadline Jul 30, 2027",
   "stage": "open",
   "stamp": "Staff: investigate further",
   "tone": "grid",
-  "summary": "AEP West Virginia Transmission Company and Appalachian Power applied on Nov 2, 2026 for a certificate to rebuild about three miles of 69-kV transmission line between the Darrah and Barnett substations in Huntington, Cabell County. The application also covers rebuilding parts of a 34.5-kV circuit on new double-circuit poles built to 69-kV standards, replacing two circuit breakers at the West Huntington substation, and replacing two miles of 12-kV distribution wire along the route. The companies put the cost at about $24.6 million and estimate a rate impact of $0.00434 a month for a customer using 1,000 kWh. They are not asking for cost recovery in this case. They say the work fixes an overload and other planning violations identified through the regional grid operator PJM, which lists it as a baseline project, and renews aging equipment. Construction would start in the third quarter of 2028 and take about six months. The companies held an open house on Mar 18, 2026. In an initial memo on Dec 7, 2026, PSC Staff said it had reviewed the filings, recommended further investigation, and asked the Commission to enter a procedural order. Staff said its final recommendations will follow on the schedule the Commission sets. The companies may respond to the memo in writing within 10 days.",
+  "summary": "AEP West Virginia Transmission Company and Appalachian Power applied on Nov 2, 2026 for a certificate to rebuild about three miles of 69-kV transmission line between the Darrah and Barnett substations in Huntington, Cabell County. The application also covers rebuilding parts of a 34.5-kV circuit on new double-circuit poles built to 69-kV standards, replacing two circuit breakers at the West Huntington substation, and replacing two miles of 12-kV distribution wire along the route. The companies put the cost at about $24.6 million and estimate a rate impact of $0.00434 a month for a customer using 1,000 kWh. They are not asking for cost recovery in this case. They say the work fixes an overload and other planning violations identified through the regional grid operator PJM, which lists it as a baseline project, and renews aging equipment. Construction would start in the third quarter of 2028 and take about six months. The companies held an open house on Mar 18, 2026. In an initial memo on Dec 7, 2026, PSC Staff said it had reviewed the filings, recommended further investigation, and asked the Commission to enter a procedural order. Staff said its final recommendations will follow on the schedule the Commission sets. The companies could respond to the memo in writing within 10 days. As of Dec 14, 2026, the case's activity list showed no response and no procedural order; the case page lists a deadline of Jul 30, 2027.",
   "projects": [],
   "counties": [
    "Cabell"
@@ -700,9 +728,13 @@
    {
     "label": "PSC Staff, Initial Joint Staff Memorandum, Dec 7, 2026 (on the PSC case page)",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=86892"
+   },
+   {
+    "label": "PSC activity list for Case 26-0965-E-CN (4 entries as of Dec 14, 2026)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/tblCaseActivitiesList.cfm?CaseID=86892"
    }
   ],
-  "checked": "2026-12-08"
+  "checked": "2026-12-14"
  },
  {
   "id": "parr-run",
@@ -846,7 +878,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/dep-permit-bids-detail-significant-mason-county-data-center-environmental-impacts/article_9acbc337-14be-4421-98cf-dc07dcca7254.html"
    }
   ],
-  "checked": "2026-11-18"
+  "checked": "2026-12-14"
  },
  {
   "id": "google-air",
@@ -918,7 +950,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
    }
   ],
-  "checked": "2026-11-18"
+  "checked": "2026-12-14"
  },
  {
   "id": "hb2014",
