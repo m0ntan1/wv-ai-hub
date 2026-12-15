@@ -1,0 +1,115 @@
+{
+ "script": "audio/rsf/rsf-05.script.md",
+ "model": "eleven_v4",
+ "voices": {
+  "rook": "u1vKrnJxYEQ6x1XJDwJt"
+ },
+ "characters": 14858,
+ "duration_s": 1008.1,
+ "sections": [
+  {
+   "section": "intro",
+   "voice": "rook",
+   "chars": 332,
+   "takes": 1,
+   "match": 0.967,
+   "missed_quotes": []
+  },
+  {
+   "section": "recap",
+   "voice": "rook",
+   "chars": 378,
+   "takes": 1,
+   "match": 0.984,
+   "missed_quotes": []
+  },
+  {
+   "section": "place",
+   "voice": "rook",
+   "chars": 585,
+   "takes": 1,
+   "match": 0.93,
+   "missed_quotes": []
+  },
+  {
+   "section": "fortmartin",
+   "voice": "rook",
+   "chars": 3654,
+   "takes": 1,
+   "match": 0.95,
+   "missed_quotes": []
+  },
+  {
+   "section": "neighbors",
+   "voice": "rook",
+   "chars": 1186,
+   "takes": 1,
+   "match": 0.94,
+   "missed_quotes": []
+  },
+  {
+   "section": "decides",
+   "voice": "rook",
+   "chars": 1990,
+   "takes": 1,
+   "match": 0.99,
+   "missed_quotes": []
+  },
+  {
+   "section": "players",
+   "voice": "rook",
+   "chars": 1010,
+   "takes": 1,
+   "match": 1.0,
+   "missed_quotes": []
+  },
+  {
+   "section": "fair",
+   "voice": "rook",
+   "chars": 2981,
+   "takes": 1,
+   "match": 0.976,
+   "missed_quotes": []
+  },
+  {
+   "section": "next",
+   "voice": "rook",
+   "chars": 570,
+   "takes": 1,
+   "match": 0.907,
+   "missed_quotes": []
+  },
+  {
+   "section": "confirm",
+   "voice": "rook",
+   "chars": 1548,
+   "takes": 1,
+   "match": 0.964,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "voice": "rook",
+   "chars": 624,
+   "takes": 1,
+   "match": 0.952,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 9.23,
+  "intro_bass": 20.23,
+  "song_offset": 0.05,
+  "outro_music_in": 950.63,
+  "outro_bass": 1002.91,
+  "outro_loops": 6,
+  "length": 1008.11,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "credits_used": 6841,
+ "note": "credits_used is the account counter before and after; it can lag by a minute.",
+ "credits_note": "Nos. 05 and 06 were voiced at the same time on Dec 15, 2026; the account used 12739 credits for both. This figure is this episode's share by characters."
+}
