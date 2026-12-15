@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T14:26:03Z",
+ "updated": "2026-12-15T12:04:22Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,129 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "p-special-report-46e",
+   "d": "2026-12-15T11:00:54Z",
+   "title": "SPECIAL REPORT:",
+   "url": "https://valleynorthrecord.substack.com/p/special-report-46e",
+   "source": "Valley North Record",
+   "by": "Valley North Record",
+   "summary": "Maryland Challenges Valley Link’s $2.17 Billion Cost Increase",
+   "projects": [
+    "valleylink"
+   ],
+   "via": "valleynorth",
+   "seen": "2026-12-15T12:04:22Z",
+   "story": "p-special-report-46e"
+  },
+  {
+   "id": "gzvfxze1hm2hrqljucwvgtzzebkqzzhboudcwttgzzulkovnkr2e5dg9fs1e",
+   "d": "2026-12-15T05:15:00Z",
+   "title": "Wes Holden: A time for reflection on data centers (Opinion)",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQSnJobVctOXpISlFla0NUNExoS3Fzc0NkN2FiR2E4TVlGVDZWMXA2ZEhLSWRsbWE4TEcybVVEUFRSZmtnVVc4WUZxaTlWdW5RSURZMzE2eW9nWFZUWkROb09pTXNSYklOY1hqOHZmRnBZZGxwcG12YlMwUkhwTlZXUVR1YkVseDJiS2VDYTdqYjlDYTlWOWFzNWtnVmFjNnBhdmJUSFRnRU1RT1lYc2ozQTZOM3NSeC1peF9XU0JWTHRnZTZGd1ZvLXJGZVFXZE1hM2hRQlJUcWVGTzZEbkQzZHBOUDcwTTgzZUlKOVNkR2E5dG9FS1E?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-gazette",
+   "seen": "2026-12-15T12:04:22Z",
+   "story": "gzvfxze1hm2hrqljucwvgtzzebkqzzhboudcwttgzzulkovnkr2e5dg9fs1e"
+  },
+  {
+   "id": "-5-million-in-grant-funding-awarded-for-sammis-redevelopment",
+   "d": "2026-12-15T05:00:59Z",
+   "title": "Over $5 million in grant funding awarded for Sammis redevelopment",
+   "url": "https://www.theintelligencer.net/news/community/2026/12/over-5-million-in-grant-funding-awarded-for-sammis-redevelopment/",
+   "source": "The Intelligencer",
+   "by": "Carson Folio",
+   "summary": "STEUBENVILLE — More than $5 million in grant money coming to the area will be used to help bring new life to the site of the former W.H. Sammis Power Plant. The $5,554,500 in funding has been awarded to the Jefferson County Port Authority for the ETEM State Route 7 ODOT Demolitio",
+   "projects": [],
+   "energy": true,
+   "via": "intelligencer",
+   "seen": "2026-12-15T12:04:22Z",
+   "story": "-5-million-in-grant-funding-awarded-for-sammis-redevelopment"
+  },
+  {
+   "id": "cale-slows-data-center-construction-while-it-seeks-financing",
+   "d": "2026-12-14T23:27:04Z",
+   "title": "State lawmaker weighs in as Nscale pauses data center construction while it seeks financing",
+   "url": "https://www.wsaz.com/2026/12/14/state-lawmaker-weighs-nscale-slows-data-center-construction-while-it-seeks-financing/",
+   "source": "WSAZ",
+   "by": "Kadann Bonecutter",
+   "summary": "Nscale is now working to secure permanent financing, and company officials expect that process to take about 90 days, a state lawmaker said.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wsaz",
+   "seen": "2026-12-15T12:04:22Z",
+   "story": "cale-slows-data-center-construction-while-it-seeks-financing"
+  },
+  {
+   "id": "google-broadcom-reportedly-approached-nscale",
+   "d": "2026-12-14T14:08:00Z",
+   "title": "Google and Broadcom reportedly approached AI cloud provider Nscale last month",
+   "url": "https://cryptobriefing.com/google-broadcom-reportedly-approached-nscale/",
+   "source": "Crypto Briefing",
+   "summary": "Google and Broadcom reportedly approached Nscale last month as the AI neocloud faces paused construction, a $1.02 billion loss and a delayed IPO.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-15T12:04:22Z",
+   "story": "google-broadcom-reportedly-approached-nscale"
+  },
+  {
+   "id": "nscale-nvidia-guarantee-anthropic-data-center",
+   "d": "2026-12-14T07:07:00Z",
+   "title": "Nscale reportedly in talks with Nvidia on guarantee to restart Anthropic data center",
+   "url": "https://cryptobriefing.com/nscale-nvidia-guarantee-anthropic-data-center/",
+   "source": "Crypto Briefing",
+   "summary": "Nscale is reportedly in talks with Nvidia over a guarantee to restart its paused West Virginia data center built for Anthropic's $45B deal.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-15T12:04:22Z",
+   "story": "s-with-nscale-on-financing-its-west-virginia-data-center-nyt"
+  },
+  {
+   "id": "s-with-nscale-on-financing-its-west-virginia-data-center-nyt",
+   "d": "2026-12-14T07:02:00Z",
+   "title": "Nvidia in talks with Nscale on financing its West Virginia data center - NYT",
+   "url": "https://seekingalpha.com/news/4682159-nvidia-in-talks-with-nscale-on-financing-its-west-virginia-data-center---nyt",
+   "source": "Seeking Alpha",
+   "summary": "Nscale is in talks with Nvidia on a financial guarantee to help secure loans for its West Virginia data center, The New York Times reports.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-15T12:04:22Z",
+   "story": "s-with-nscale-on-financing-its-west-virginia-data-center-nyt"
+  },
+  {
+   "id": "vvn0twhkvtvisdnnownooxdnohlfauhgduhvz0m3vdjsynn0vtbsneqyrtnr",
+   "d": "2026-12-14T04:17:00Z",
+   "title": "Shanghai Electric Advances Power Solutions for AI Data Centers and Overseas Grid Upgrades",
+   "url": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxPeWtaSHp2YXBYaVRSVkM3ZzJQLUt3djZkQzRxaXZnUGV4eDhJcklSOEs1QkxacGhwRDI3SE5ZRlN0ZUhsVzE0eUc3TFRhUjhCMnpYUkhuNzMzdDFGc1R4V0FQN2ZDVzZWQThrSVlJSGhPWU1WM3FTN0R5aG0zTkdHYjZrNTFJRzN6dUo0Nkc5U2doV0xrRUlLUGR1LXNkRzJUT3AyQS1WcGtxRXoycXR6VFRjWkllRXVuaXIxS195ODU1OFJyemFIYTdCblRqMWNMcjAxUi1PM1JmbXMwLTZRR0NYZUZ2VElvUURQUktYSWZEbE9xempTaTV6N2wwVVN0TWhKVTViSDNnOWNoOXdNOHlfaUhGdUhVZ0M3VDJsYnN0VTBSNEQyRTNR?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-herald",
+   "seen": "2026-12-15T12:04:22Z",
+   "story": "vvn0twhkvtvisdnnownooxdnohlfauhgduhvz0m3vdjsynn0vtbsneqyrtnr"
+  },
+  {
+   "id": "ftgz2agwzz254zhnrb2gzuk9nbernwlldszdutzjouzbuzzz2q2hfyy1omfe",
+   "d": "2026-12-13T19:17:00Z",
+   "title": "bpx energy and SOCAR reach agreements for US natural gas development",
+   "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa1IzTG5GOVgyQXdaWDB5dTZKcS1RektJUzZZT25TWFdrdm1rbF9HVXVUZDI4VWpOQVFWNkNna2RQa2d3R1EwQXBpNVBLNjZUTUxFNEVXVFNRTWJXLWZGb3lLMkYzOVp1eEh4dnFhbXd5bEt4UVdtdU1iWFVrTkJ3aUF1WUpwVmdKdVF4NERqcGhBOHBFeWNrU1BNcTZFbjlrNjZ5bUE2RVpGVVFoMDNYQmxEcm83Uzh2THpOQ2ItZGFFaEhERElDLWRFTkw1ckM4R0pnMDFUVW5HMWhYRWVkc0hFTGZ2aGwzZ254ZHNrb2gzUk9nbERNWllDSzduTzJOUzBUZzZ2Q2hFYy1oMFE?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-herald",
+   "seen": "2026-12-15T12:04:22Z",
+   "story": "ftgz2agwzz254zhnrb2gzuk9nbernwlldszdutzjouzbuzzz2q2hfyy1omfe"
+  },
   {
    "id": "rts-of-plans-to-sell-monarch-compute-campus-in-west-virginia",
    "d": "2026-12-13T16:00:00Z",
@@ -1299,6 +1422,21 @@
    "story": "technology-articles-nscale-axes-1-65-billion-092442824-html"
   },
   {
+   "id": "p-gomart-to-open-gas-station-and-convenience",
+   "d": "2026-12-08T23:05:58Z",
+   "title": "GoMart to Open Gas Station and Convenience Store in Thomas",
+   "url": "https://countryroads.substack.com/p/gomart-to-open-gas-station-and-convenience",
+   "source": "Country Roads News",
+   "by": "Mat Cloak",
+   "summary": "Plus, Tucker United study says data center would hurt property values and have no long-term impact on local employment",
+   "projects": [
+    "ridgeline"
+   ],
+   "via": "countryroads",
+   "seen": "2026-12-15T12:04:22Z",
+   "story": "p-gomart-to-open-gas-station-and-convenience"
+  },
+  {
    "id": "-result-in-no-jobs-plummeting-home-values-according-to-study",
    "d": "2026-12-08T20:41:15Z",
    "title": "Tucker County data center could result in no jobs, plummeting home values, according to study",
@@ -1986,6 +2124,20 @@
    "via": "bing-coalplant",
    "seen": "2026-11-29T07:39:05Z",
    "story": "illion-gas-plant-that-ratepayer-advocates-fought-ar-aa2is5px"
+  },
+  {
+   "id": "u0fhzwktn1vfql96zexwa1dbrlpwcev2yw8wvunabklvtvzwz3ldsnr3cxm5",
+   "d": "2026-11-28T08:00:00Z",
+   "title": "Mason County data center named one of biggest potential polluters in the US | News",
+   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNWlNnS3dOZzdYczF3Y3ZrSmZ2TXJqck5MRTY1UDhyS0hhdl9tR1JhUmRrNmg4TmU5RndvdkI1UGxGRm5wMEVEWDQ1bHNjSkZJMHE5WUt6NHVwUEZGNmJpUzE1cjlWRkVXSzUxU3pHMlh5LVpjSnlweGVzTUVkQ3NZeXR2UFhuV25XbmZMY2o4T3dpREV2QXo5Sk5odFV6U3pWMUM5OURMSXNsakt1SFNzXzl0UlJrc2x6UlRJUkVoQkxoYnFOOGc3U0FHZWktN1VFQl96ZExWa1dBRlpWcEV2YW8wVUNabklvTVZwZ3lDSnR3cXM5?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-herald",
+   "seen": "2026-12-15T12:04:22Z",
+   "story": "ta-center-named-one-of-biggest-potential-polluters-in-the-us"
   },
   {
    "id": "bzyxm0v2x4bnhwv3r5n2vfcvd3nvb6mldwrnawtg95c3o3d0d3whnmaetscq",
@@ -5309,158 +5461,6 @@
    "via": "bing-dc",
    "seen": "2026-11-09T11:45:31Z",
    "story": "ould-lift-data-center-appeal-to-wv-supreme-court-ar-aa2b453z"
-  },
-  {
-   "id": "wv-intermediate-court-dismisses-environmental-202218200-html",
-   "d": "2026-08-27T13:22:00Z",
-   "title": "WV Intermediate Court dismisses environmental groups’ challenges to Fundamental Data permit",
-   "url": "https://www.yahoo.com/news/us/articles/wv-intermediate-court-dismisses-environmental-202218200.html",
-   "source": "Yahoo",
-   "summary": "Add Yahoo as a preferred source to see more of our stories on Google. (Greenleaf123/Getty Images) The West Virginia Intermediate Court of Appeals dismissed two appeals challenging Fundamental Data's ...",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "bing-ridgeline",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ata-permit-article-8cab2537-09ff-4f66-b690-3a2ea0aa11b1-html"
-  },
-  {
-   "id": "or-computing-at-nscales-mason-county-data-center-ar-aa2b3oze",
-   "d": "2026-08-27T11:11:05Z",
-   "title": "Report: Anthropic reaches $45B deal for computing at Nscale's Mason County data center",
-   "url": "https://www.msn.com/en-us/news/other/report-anthropic-reaches-45b-deal-for-computing-at-nscales-mason-county-data-center/ar-AA2b3OZE",
-   "source": "WCHS on MSN",
-   "summary": "An artificial intelligence company has reportedly reached a deal totaling $45 billion for computing at a West Virginia data center.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-dc",
-   "seen": "2026-11-12T11:27:32Z",
-   "story": "or-computing-at-nscales-mason-county-data-center-ar-aa2b3oze"
-  },
-  {
-   "id": "-link-over-historical-legacy-of-jefferson-county-ar-aa2agz7u",
-   "d": "2026-08-21T17:37:00Z",
-   "title": "Ken Burns condemns North Valley Link over historical legacy of Jefferson County",
-   "url": "https://www.msn.com/en-us/money/general/ken-burns-condemns-north-valley-link-over-historical-legacy-of-jefferson-county/ar-AA2aGz7U",
-   "source": "MSN",
-   "summary": "CHARLESTON, W.Va. (WOWK) — Nationally acclaimed documentary film producer Ken Burns is weighing in on the proposed Valley Link North Power Line project. \"There is no more important fight than Valley ...",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "bing-valleylink",
-   "seen": "2026-11-04T11:06:45Z",
-   "story": "project-will-desecrate-counties-if-moves-forward-ar-aa2aetzv"
-  },
-  {
-   "id": "project-will-desecrate-counties-if-moves-forward-ar-aa2aetzv",
-   "d": "2026-08-21T08:14:00Z",
-   "title": "Ken Burns says new Valley Link project will ‘desecrate’ counties if moves forward",
-   "url": "https://www.msn.com/en-us/news/other/ken-burns-says-new-valley-link-project-will-desecrate-counties-if-moves-forward/ar-AA2aEtZV",
-   "source": "MSN",
-   "summary": "RICHMOND, Va. (WRIC) — Legendary filmmaker Ken Burns has joined the fight against a new Valley Link project slated to bring over 250 miles of power lines to parts of Virginia, West Virginia and ...",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "bing-valleylink",
-   "seen": "2026-11-04T01:27:29Z",
-   "story": "project-will-desecrate-counties-if-moves-forward-ar-aa2aetzv"
-  },
-  {
-   "id": "p-top-county-officials-plead-not-guilty",
-   "d": "2026-08-18T16:28:19Z",
-   "title": "Top County Officials Plead Not Guilty to Misdemeanor Charges",
-   "url": "https://countryroads.substack.com/p/top-county-officials-plead-not-guilty",
-   "source": "Country Roads News",
-   "summary": "Plus, new art gallery opens in Canaan Valley, and WV officials uphold Fundamental Data's air quality permit",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "countryroads",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "p-top-county-officials-plead-not-guilty",
-   "by": "Dan Parks"
-  },
-  {
-   "id": "center-complex-in-west-virginia-clears-site-control-question",
-   "d": "2026-08-18T09:46:00Z",
-   "title": "Contested 5-GW Ridgeline Gas, Solar, and Data-Center Complex in West Virginia Clears Site-Control Question",
-   "url": "https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/",
-   "source": "POWER Magazine",
-   "summary": "The West Virginia Department of Environmental Protection’s (WVDEP) Division of Air Quality (DAQ) has determined that Purcellville, Virginia-based Fundamental Data satisfied the site-control ...",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "bing-dc",
-   "seen": "2026-11-24T02:16:58Z",
-   "story": "center-complex-in-west-virginia-clears-site-control-question"
-  },
-  {
-   "id": "n-west-virginia-spark-concerns-over-water-usage-transparency",
-   "d": "2026-08-17T13:39:00Z",
-   "title": "Data center announcements in West Virginia spark concerns over water usage, transparency",
-   "url": "https://wchstv.com/news/local/data-center-announcements-in-west-virginia-spark-concerns-over-water-usage-transparency",
-   "source": "WCHS-TV",
-   "summary": "WEST VIRGINIA (WCHS) — As data center projects continue to pop up across West Virginia, water usage remains one of the largest concerns. Environmental advocates have been raising those concerns and ...",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-13T19:49:42Z",
-   "story": "n-west-virginia-spark-concerns-over-water-usage-transparency"
-  },
-  {
-   "id": "news-us-articles-wv-dep-says-fundamental-data-100044868-html",
-   "d": "2026-08-17T03:00:00Z",
-   "title": "WV DEP says Fundamental Data controls site of proposed Tucker County data center, power plant",
-   "url": "https://www.yahoo.com/news/us/articles/wv-dep-says-fundamental-data-100044868.html",
-   "source": "Yahoo",
-   "summary": "Add Yahoo as a preferred source to see more of our stories on Google. An anti-data center yard sign sits on the side of the road outside of the Billy Motel & Bar outside of Davis in Tucker County, ...",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "bing-ridgeline",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "news-us-articles-wv-dep-says-fundamental-data-100044868-html"
-  },
-  {
-   "id": "ideos-fundamental-data-responds-west-virginia-225545213-html",
-   "d": "2026-08-13T15:54:00Z",
-   "title": "Fundamental data responds to West Virginia DEP",
-   "url": "https://www.yahoo.com/news/videos/fundamental-data-responds-west-virginia-225545213.html",
-   "source": "Yahoo",
-   "summary": "Add Yahoo as a preferred source to see more of our stories on Google. Fundamental Data, the company behind a data center project in Tucker County, has responded to the WVDEP's request for more ...",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "bing-ridgeline",
-   "seen": "2026-11-07T10:24:04Z",
-   "story": "ideos-fundamental-data-responds-west-virginia-225545213-html"
-  },
-  {
-   "id": "energy-articles-coal-back-favour-us-plant-100010647-html",
-   "d": "2026-07-31T03:00:00Z",
-   "title": "Coal back in favour as US plant bidding war highlights rising demand to power AI",
-   "url": "https://finance.yahoo.com/energy/articles/coal-back-favour-us-plant-100010647.html",
-   "source": "Yahoo Finance",
-   "summary": "One of the US's biggest utilities has outbid a data centre developer to buy a coal plant in West Virginia, as the AI-driven electricity crunch spurs competition for a power source in structural ...",
-   "projects": [],
-   "energy": true,
-   "via": "bing-coalplant",
-   "seen": "2026-11-08T06:14:55Z",
-   "story": "energy-articles-coal-back-favour-us-plant-100010647-html"
-  },
-  {
-   "id": "alley-link-hosts-open-house-about-proposed-transmission-line",
-   "d": "2026-07-29T19:51:00Z",
-   "title": "Valley Link hosts open house about proposed transmission line",
-   "url": "https://www.wsaz.com/2026/07/30/valley-link-hosts-open-house-about-proposed-transmission-line/",
-   "source": "WSAZ",
-   "summary": "POCA, W.Va. (WSAZ) - The Valley Link North project is a 260-mile, high-voltage transmission line spanning from the John Amos power plant in Putnam County all the way to Frederick County, Maryland.",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "bing-valleylink",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "alley-link-hosts-open-house-about-proposed-transmission-line"
   }
  ]
 }
