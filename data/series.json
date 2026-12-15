@@ -784,7 +784,7 @@
   {
    "id": "rsf-04",
    "n": 4,
-   "d": "2026-12-16",
+   "d": "2026-12-15",
    "hour": 12,
    "title": "Harrison and Doddridge, one gas plant in the ground and one on paper",
    "summary": "Two gas power plants in neighboring counties: Kindle Energy's Wolf Summit in Harrison County, under construction with a new gas line before federal regulators, and CPV's Shay Energy Center in Doddridge County, certified by the state but still waiting on its air permit. What's being built, who decides, who's in it, and what we can't confirm yet.",
@@ -1015,7 +1015,556 @@
     "d": "2026-12-15",
     "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 10 and Dec 15, 2026. Dec 6: every fact was re-checked against the original sources, cold. Dec 10: the new material (the Wolf Summit gas line before federal regulators, county actions, the CPV Shay permit status, supporters' voices) was checked and fixed. Dec 15: a timeliness pass before voicing; his verdict was conditional, and every fix was made in the text above, among them describing the Public Service Commission staff's MARL recommendation in our own words with NextEra's answer beside it, and saying the county meetings were scheduled rather than held. Not confirmed, and said so in the episode: Wolf Summit's size (600 megawatts in the releases, 625 in one WV News story); the CPV Shay order and older case files at the Public Service Commission, which we have not read in full; when CPV Shay's air permit will go out for comment; and any agenda naming either plant for the December county meetings. We found no on-the-record opponent of either plant; the other side here is built from the records."
    },
-   "approved": "2026-12-16"
+   "approved": "2026-12-15"
+  },
+  {
+   "id": "rsf-05",
+   "n": 5,
+   "d": "2026-12-15",
+   "hour": 13,
+   "title": "Monongalia County and Fort Martin",
+   "summary": "North of Morgantown, two coal plants sit near each other on the Monongahela River, and both now have gas plans next door. One, FirstEnergy's gas plant at Fort Martin, has the state's approval and a charge headed for power bills, and three groups say they'll take it to the state Supreme Court. What's being built, who decides, who's in it, and what we can't confirm yet.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "fortmartin",
+    "mtnstate-clean",
+    "blockchain-power",
+    "netl-csec"
+   ],
+   "counties": [
+    "Monongalia"
+   ],
+   "companies": [
+    "firstenergy",
+    "longview",
+    "nextera"
+   ],
+   "audio": "audio/rsf/rsf-05.mp3",
+   "blocks": [
+    {
+     "h": "Where we left off",
+     "body": [
+      "No. 04 was Harrison and Doddridge counties: Wolf Summit, a gas plant under construction near Clarksburg, and CPV Shay, a much bigger one in Doddridge County still waiting on its air permit. Neither names a data center as a customer. Today's plant is different. The utility building it told regulators that much of the need comes from data centers [1]."
+     ]
+    },
+    {
+     "h": "The place before",
+     "body": [
+      "Monongalia County is Morgantown and West Virginia University, up against the Pennsylvania line.",
+      "North of Morgantown, along the Monongahela River at Maidsville, two coal plants sit near each other. Fort Martin is the old one. FirstEnergy says its two units came online in 1967 and 1968, make 1,098 megawatts, and employ about 180 people [2]. Longview is the young one. It was finished in 2011 and has one 700-megawatt unit. West Virginia Public Broadcasting called it one of the nation's newest coal plants, and a troubled one, with defects and bankruptcies behind it [3].",
+      "Now both sites have gas plans next door."
+     ]
+    },
+    {
+     "h": "What is being built, and how far along",
+     "body": [
+      "- **Fort Martin gas addition (FirstEnergy's Mon Power and Potomac Edison).** A 1,200-megawatt gas plant at the Fort Martin station, plus 70 megawatts of solar at three sites near Albright, Davis and Weirton [18]. The gas plant is estimated at $2.48 billion, the solar at $182 million [18]. The PSC approved both on Nov. 17 [18]. Construction is planned for 2027, with the plant running in late 2031 [1]. The plan keeps the coal plant running beside it [1]. Utility Dive reports the gas plant is called the Maidsville Energy Center [23].",
+      "- **Who it's for.** The order names no customer [18]. Utility Dive's Charles Paullin, citing commission staff, reported that the plan traces to a data center customer no one has named. Its need would start at 100 megawatts in 2028 and reach 1,012 megawatts by 2033 [23].",
+      "- **The surcharge.** The PSC approved a charge on bills during construction, but not the companies' version. Theirs ran on projected spending; they estimated it would start at about $1.18 a month, or 0.9%, for a residential customer, and news reports give that figure for the approved charge too [23][32]. The PSC's runs on actual spending, resets every six months and starts Mar. 1, 2027 [18][33]. Company exhibits put their version at $15.39 a month by late 2031, WVPB reported, and a FirstEnergy witness called that a \"worst-case scenario,\" expected only with no data centers [6].",
+      "- **If it stops.** The companies wanted the surcharge to keep running if they abandoned the project. The PSC said that waits for a new case [18].",
+      "- **Reconsideration.** Two petitions asked the PSC to rethink the order on Nov. 30, and the case reopened that day [9][19][20]. The answers came in the second week of December. The Gas and Oil Association of West Virginia and the State Building and Construction Trades Council asked the PSC to deny reconsideration. They argued that the PSC had already weighed the plant both ways, with the new data centers and without them, and still found it served the public, The Dominion Post reported [22][33]. Mon Power and Potomac Edison answered both petitions, saying the PSC had already weighed every issue they raise [34]. No ruling date is posted [20].",
+      "- **The Supreme Court.** On Dec. 10, West Virginia Citizen Action Group, Solar United Neighbors and Energy Efficient West Virginia asked the PSC to cancel the surcharge or delay it until the state Supreme Court of Appeals rules on an appeal they planned to file the following week [32][33][35]. They want the court to decide whether it's lawful to make today's customers pay for a plant built for data centers that haven't signed on, and whether the PSC's quick follow-up proceeding on splitting the costs was fair to customers [32][33]. By the companies' own numbers, the groups figure existing customers would put about $515 million into the surcharge [33]. Emmett Pepper of Energy Efficient West Virginia told West Virginia Watch's Henry Culvyhouse, \"this is the first time I've turned to the Supreme Court\" [32]. They also asked the PSC to rule on the reconsideration petitions by Dec. 31 [35].",
+      "- **Coal plant lives.** In a supplement to their long-range plan, dated Dec. 1, the companies put the expected life of their Fort Martin and Harrison coal plants at 2035 and 2040 and note the commission controls any retirement. They plan a life extension study in 2027 [25].",
+      "- **Mountain State Clean Energy (Longview site).** A 1,200-megawatt gas plant and solar, planned since 2019 and permitted, but not built [3]. AEP agreed this summer to buy both the Longview plant and this site. AEP said the sale needs federal antitrust review and FERC approval [3]. Both Longview and Mountain State Clean Energy had applications pending at DEP's air office on Dec. 8; we haven't read what they change [27].",
+      "- **Blockchain Power.** The company says it has five bitcoin mining sites in West Virginia with 107 megawatts combined, and is developing two more [10]. WBOY reported they sit at old coal mine sites in Monongalia, Preston and Tyler counties, including Blacksville [21].",
+      "- **NETL's computing center.** The federal energy lab in Morgantown said in May 2025 that construction was under way on a 14,000-square-foot computing building. It will merge the campus's data centers into one and house its Joule supercomputer [11]. We found no opening date.",
+      "- **MARL.** NextEra's 500-kilovolt line would cross Monongalia, one of four West Virginia counties on its path [12]. Full story in No. 10."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "Not the county, mostly. The Public Service Commission decides whether a utility like Mon Power can build a plant and charge customers for it. AEP's purchase goes to federal regulators [3]. The PSC also decides MARL.",
+      "What the county commission has is a voice, and it has used it on the line. In July 2025 it voted unanimously to oppose MARL [12]. This April it hired outside counsel to intervene at the PSC, WV News reported [13]. On Dec. 4, counsel for the Monongalia, Preston, Hampshire and Mineral county commissions filed one joint reply brief asking the PSC to deny the line [28]. The same day, the PSC's own staff recommended denying it too, arguing it does little for West Virginia, which it would mostly pass through, West Virginia Watch reported. Staff wrote that \"repeated 'insignificant' rate increases begin to add up\" [36]. NextEra, which would build the line, says it answers real reliability needs in the region and in West Virginia [36].",
+      "On data centers, Commissioner Sean Sikora told The Dominion Post in August that HB 2014 \"took a lot of our local control away.\" He also pointed to an older state law that taxes high-tech equipment at salvage value, 5% of cost. He said he'd be open to a data center in the county, but hadn't seen a proposal that pays the community back [14].",
+      "There's been talk of court. In August, the Charleston Gazette-Mail reported that Putnam County Commission President Andy Skidmore said his county's officials were \"looking at\" going to court with Monongalia County over HB 2014. He called it an \"extremely uphill battle\" [26]. No suit has been filed that we've found.",
+      "The county commission met Dec. 10, a day later than usual, because a planned power outage closed the courthouse on Wednesday [17][29]. The agenda had nothing on Fort Martin, MARL or data centers [17]. The county's video of the meeting shows it adopted a records-request policy by voice vote and approved a call for an outside review of its Flock license plate cameras [37]."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "FirstEnergy, through Mon Power and Potomac Edison, building the Fort Martin plant. AEP, buying Longview. The West Virginia Coal Association and the United Mine Workers of America, against the Fort Martin approval. The West Virginia Energy Users Group, which speaks for big industrial power users, for the plant but against the surcharge. The Gas and Oil Association and the State Building and Construction Trades Council, which want the approval to stand [33]. Citizen Action Group, Solar United Neighbors and Energy Efficient West Virginia, headed to the state Supreme Court over the surcharge [32]. West Virginians for Energy Freedom, a coalition that says existing customers shouldn't carry those costs [7]. The county commission, against MARL. And Blockchain Power, running mines on old coal ground.",
+      "Other parties, per the order, include PSC staff, the Consumer Advocate, the Sierra Club, the Chamber of Commerce, manufacturing groups, and Longview Power and Mountain State Clean Energy themselves [18]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The builders' case first. The companies told the PSC they need more power than they have. They put the shortfall at 405 megawatts in 2024, growing to about 1,083 by 2045, much of it from data center growth [1]. They say the shortage starts in 2029 [18]. FirstEnergy has said the gas plant adds to Fort Martin rather than replacing it, WV News reported [7]. Mon Power and Potomac Edison told the PSC they'll file a special contract with their first large new customer, so that its payments cut the surcharge and credit back what others have paid, The Dominion Post reported [34]. Even one objector backs the plant itself. The Energy Users Group told the PSC, \"More gas-fired generation will be a good thing for West Virginia's natural gas industry\" [9].",
+      "Now the other side, which is really three sides.",
+      "Coal and the miners say the plant isn't needed without a signed buyer. Their joint petition calls it \"a speculative venture for data-center customers\" [19]. It says a contract the companies called nearly done in July is still unsigned. It cites the PSC's own math: without data center load, the companies have enough capacity until 2039 [18][19]. If the data centers never come, it says, Fort Martin's closure becomes \"all but inevitable\" [19]. UMWA International President Brian Sanson said regulators, the governor and HB 2014's backers \"just handed utilities a blank check,\" WV News reported [7]. The petition also notes the order never mentions AEP's gas site at Longview, also in Maidsville [19].",
+      "Industry backs the plant but fights the surcharge. The Energy Users Group says it will cost manufacturers at least $165 million before the plants make any power, and that it shifts the risk from FirstEnergy's shareholders to customers [9]. On Dec. 8 the group asked lawmakers for something bigger: the right for large users to buy power on the open market instead, West Virginia Watch's Henry Culvyhouse reported. Emmett Pepper of Energy Efficient West Virginia told the committee the idea gives big users an out and \"leaves the rest of us to pay for it\" [24].",
+      "Ratepayer groups want the data centers to pay. Caity Coyne of West Virginians for Energy Freedom said tech companies \"should be responsible for the infrastructure needed to power them,\" WV News reported [7].",
+      "The fight has reached the Capitol. Del. Evan Hansen, a Monongalia County Democrat, said the plant is \"failing the ratepayer protection pledge,\" West Virginia Watch reported [24]. That's the Governor's promise that data centers, not other customers, pay for what they need [30]. The Governor's office answered that \"FirstEnergy signed the Ratepayer Protection Pledge, and the governor expects the company to honor that commitment\" [24].",
+      "The PSC, for its part, said denying the need would \"turn a blind eye to the reality\" of new large loads. It told the companies to protect existing customers in their contracts with those users, but set no terms [18]."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "- The PSC's answer on reconsideration. No date is posted; the three groups asked for one by Dec. 31 [35].",
+      "- The groups' appeal to the state Supreme Court, which they said they'd file the week of Dec. 14 [32][33].",
+      "- The companies' first surcharge filing and first construction and cost update, both due Jan. 31, 2027. The charge starts Mar. 1 [18].",
+      "- The Legislature's regular session opens Jan. 13 [31].",
+      "- AEP's Longview purchase: federal approvals, then closing [3].",
+      "- The MARL decision, due by Mar. 6, 2027 [16]."
+     ]
+    },
+    {
+     "h": "What we can't confirm yet",
+     "body": [
+      "- **The vote.** The copy of the order we read names no commissioners and shows no vote.",
+      "- **The first surcharge filing date.** The order says Jan. 31, 2027, but one ordering paragraph says Dec. 1, 2026.",
+      "- **The data center customer.** Neither the order nor the petitions name it. The load figures come from one trade report [23].",
+      "- **The starting amount of the surcharge.** Utility Dive and West Virginia Watch report the approved charge starts at $1.18 a month [23][32], and WVPB says just over a dollar [35]. When we read the order in early December, we took $1.18 to be the companies' estimate for their own version [18]. We couldn't re-open the order to settle it.",
+      "- **The answers to the petitions.** We have The Dominion Post's account of them, not the filings [22][33][34].",
+      "- **Which coal plant gets which year.** The supplement gives 2035 and 2040 for Fort Martin and Harrison. Our desk read its narrative for the Dec. 9 and Dec. 10 Reads; it was not re-opened for this piece [25]. The coal petition says the PSC asked the companies to clarify Fort Martin's date [19].",
+      "- **The Supreme Court appeal.** The groups announced it [32]. We hadn't seen it filed when this was written.",
+      "- **The lawsuit talk.** One report, from August [26]. We found nothing since.",
+      "- **When AEP's deal closes.** One report said late 2026 or early 2027; we saw that only as a search excerpt.",
+      "- **Blockchain Power's numbers** are the company's own.",
+      "- **NETL's building.** We found no word on whether it has opened."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "West Virginia Public Broadcasting, \"Application To Build Natural Gas Power Station At Fort Martin Submitted To PSC,\" Feb. 16, 2026 (updated Feb. 17)",
+     "url": "https://wvpublic.org/story/energy-environment/application-to-convert-coal-fired-fort-martin-to-gas-submitted-to-psc/"
+    },
+    {
+     "n": 2,
+     "label": "FirstEnergy, Fort Martin Power Station fact sheet (COMM10364-08-24)",
+     "url": "https://www.firstenergycorp.com/content/dam/corporate/generationmap/files/Fort-Martin-Power-Station-fact-sheet.pdf"
+    },
+    {
+     "n": 3,
+     "label": "West Virginia Public Broadcasting, \"AEP To Buy Longview Power Plant,\" Aug. 3, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/aep-to-buy-longview-power-plant/"
+    },
+    {
+     "n": 6,
+     "label": "West Virginia Public Broadcasting, \"2 Groups Protest PSC's Fort Martin Decision,\" Nov. 19, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/2-groups-protest-pscs-fort-martin-decision/"
+    },
+    {
+     "n": 7,
+     "label": "WV News, \"UMWA, energy advocates blast approval of $2.48 billion West Virginia gas plant,\" Nov. 19, 2026",
+     "url": "https://www.wvnews.com/news/wvnews/coal-miners-warn-of-job-losses-after-west-virginia-approves-fort-martin-gas-plant/article_adff36ab-c268-4edc-9c21-ec766f3f4910.html"
+    },
+    {
+     "n": 9,
+     "label": "West Virginia Energy Users Group, Petition for Reconsideration and/or Clarification, PSC Case 26-0108-E-CN, Nov. 30, 2026 (copy posted by WV MetroNews)",
+     "url": "https://wvmetronews.com/wp-content/uploads/2026/12/26-0108-E-CN-WVEUG-Petition-for-Reconsideration-and-or-Clarification.pdf",
+     "more": [
+      "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675235"
+     ]
+    },
+    {
+     "n": 10,
+     "label": "Blockchain Power Corp., home page (viewed Dec. 6, 2026)",
+     "url": "https://www.blockchain-power.com/"
+    },
+    {
+     "n": 11,
+     "label": "National Energy Technology Laboratory, \"NETL's Computational Science & Engineering Center Is Under Construction,\" May 22, 2025",
+     "url": "https://netl.doe.gov/node/14819"
+    },
+    {
+     "n": 12,
+     "label": "West Virginia Public Broadcasting, \"Monongalia County Commission Joins Neighbors In Opposition To Transmission Line,\" Jul. 31, 2025",
+     "url": "https://wvpublic.org/story/government/monongalia-county-commission-joins-neighbors-in-opposition-to-transmission-line/"
+    },
+    {
+     "n": 13,
+     "label": "WV News, \"Monongalia County Commission hires legal counsel to oppose Mid-Atlantic Resiliency Link project,\" Apr. 29, 2026",
+     "url": "https://www.wvnews.com/morgantownnews/news/local/monongalia-county-commission-hires-legal-counsel-to-oppose-mid-atlantic-resiliency-link-project/article_525c5e6c-f180-4421-a1e0-260d5c2bdc20.html"
+    },
+    {
+     "n": 14,
+     "label": "The Dominion Post (Payton Mandell), \"Data centers in Monongalia County unlikely,\" Aug. 17, 2026",
+     "url": "https://www.dominionpost.com/2026/08/17/data-centers-in-monongalia-county-unlikely/"
+    },
+    {
+     "n": 16,
+     "label": "WV AI Hub site data: cases page (Fort Martin, MARL), calendar and meetings (Monongalia County Commission, Dec 2, 2026), project page (Blockchain Power)",
+     "url": "https://wvaihub.com/cases",
+     "more": [
+      "https://wvaihub.com/calendar",
+      "https://wvaihub.com/projects/blockchain-power"
+     ]
+    },
+    {
+     "n": 17,
+     "label": "Monongalia County Commission, Agenda, Dec. 10, 2026, 10:00 a.m. (posted Dec. 4)",
+     "url": "https://www.monongaliacounty.gov/document_center/Agenda/REGULAR%20MEETINGS/2026/AGENDA%20December%2010,%202026.pdf"
+    },
+    {
+     "n": 18,
+     "label": "Public Service Commission of West Virginia, Commission Order, Case 26-0108-E-CN, Nov. 17, 2026",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307"
+    },
+    {
+     "n": 19,
+     "label": "West Virginia Coal Association and United Mine Workers of America, Joint Petition for Reconsideration, Case 26-0108-E-CN, Nov. 30, 2026",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675225"
+    },
+    {
+     "n": 20,
+     "label": "PSC case page, Case 26-0108-E-CN (active; last reopened Nov. 30, 2026; deadline Mar. 20, 2027; viewed Dec. 6 and Dec. 7, 2026)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85785"
+    },
+    {
+     "n": 21,
+     "label": "Jalyn Lamp, \"Bitcoin mining data centers set up shop in abandoned West Virginia coal mines,\" WBOY, Dec. 4, 2025",
+     "url": "https://www.wboy.com/news/west-virginia/bitcoin-mining-data-centers-set-up-shop-in-abandoned-west-virginia-coal-mines/"
+    },
+    {
+     "n": 22,
+     "label": "PSC Case 26-0108-E-CN, docket entry of Dec. 9, 2026: \"Response in Opposition to Petition for Reconsideration of 11/17/26 Commission Final Order, filed by Counsel for Gas and Oil Association of West Virginia, Inc.\" (title from the PSC's daily filings list for Dec. 9; filing not opened, the PSC refused our read Dec. 10)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675826&NotType=WebDocket"
+    },
+    {
+     "n": 23,
+     "label": "Charles Paullin, \"FirstEnergy utilities get approval for $2.5B gas plant in West Virginia,\" Utility Dive, Nov. 24, 2026",
+     "url": "https://www.utilitydive.com/news/firstenergy-utilities-get-approval-for-25b-gas-plant-in-west-virginia/875646/"
+    },
+    {
+     "n": 24,
+     "label": "Henry Culvyhouse, \"As electricity charges continue to rise in West Virginia, industry wants out,\" West Virginia Watch, Dec. 10, 2026",
+     "url": "https://westvirginiawatch.com/2026/12/10/as-electricity-charges-continue-to-rise-in-west-virginia-industry-wants-out/"
+    },
+    {
+     "n": 25,
+     "label": "PSC Case 25-0857-E-IRP, Mon Power and Potomac Edison supplemental informational filing, dated Dec. 1, 2026 (narrative read by our desk for the Dec. 9 and Dec. 10 Reads; not re-opened for this draft)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675722&NotType=WebDocket"
+    },
+    {
+     "n": 26,
+     "label": "Mike Tony, \"Monarch, Google data center project environmental dangers driving resident opposition,\" Charleston Gazette-Mail, Aug. 29, 2026",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
+    },
+    {
+     "n": 27,
+     "label": "WV DEP Division of Air Quality, open-application list as read Dec. 8, 2026 (R14-0024H, Longview Power, received Jan. 22, 2026; R14-0038B, Mountain State Clean Energy, received Sept. 8, 2026), linked from",
+     "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
+    },
+    {
+     "n": 28,
+     "label": "PSC Case 26-0075-E-CN, \"Joint Reply Brief of Intervenors Monongalia County Commission, Preston County Commission, Hampshire County Commission, and Mineral County Commission,\" Dec. 4, 2026 (pages 1 to 2 of 33 read Dec. 7)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675573"
+    },
+    {
+     "n": 29,
+     "label": "Monongalia County Commission website, notice of a scheduled downtown power outage on Wed. Dec. 9, 2026 (read Dec. 10)",
+     "url": "https://www.monongaliacounty.gov/"
+    },
+    {
+     "n": 30,
+     "label": "Office of the Governor, \"Governor Morrisey, Legislative Leaders Announce Unified Plan for Responsible Data Center Development\" (the Ratepayer Protection Pledge), Aug. 11, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-legislative-leaders-announce-unified-plan-responsible-data-center-0"
+    },
+    {
+     "n": 31,
+     "label": "WV AI Hub, The Road So Far No. 02 (2027 regular session: Jan. 13 to Mar. 13, 2027)",
+     "url": "https://wvaihub.com/series/rsf-02"
+    },
+    {
+     "n": 32,
+     "label": "Henry Culvyhouse, \"Environmental and consumer groups to ask WV Supreme Court to review gas plant,\" West Virginia Watch, Dec. 10, 2026",
+     "url": "https://westvirginiawatch.com/2026/12/10/environmental-and-consumer-groups-to-ask-wv-supreme-court-to-review-gas-plant/"
+    },
+    {
+     "n": 33,
+     "label": "The Dominion Post (no byline on the page), \"PSC hears from Maidsville Energy Center supporters, and three groups planning lawsuit over planned surcharge,\" The Dominion Post, Dec. 10, 2026",
+     "url": "https://www.dominionpost.com/2026/12/10/psc-hears-from-maidsville-energy-center-supporters-and-three-groups-planning-lawsuit-over-planned-surcharge/"
+    },
+    {
+     "n": 34,
+     "label": "David Beard, \"Mon Power/Potomac Edison respond to request to PSC to reconsider OK of Maidsville Energy Center project,\" The Dominion Post, Dec. 11, 2026",
+     "url": "https://www.dominionpost.com/2026/12/11/mon-power-potomac-edison-respond-to-request-to-psc-to-reconsider-ok-of-maidsville-energy-center-project/"
+    },
+    {
+     "n": 35,
+     "label": "Eric Douglas, \"Groups Ask To Stop Energy Surcharge On First Energy Customers,\" West Virginia Public Broadcasting, Dec. 11, 2026 (with the groups' PSC filing attached)",
+     "url": "https://wvpublic.org/story/energy-environment/groups-ask-to-stop-energy-surcharge-on-first-energy-customers/",
+     "more": [
+      "https://wvpublic.org/wp-content/uploads/2026/12/CAG-SUN-EEWV-Response-to-Recon-and-Appl.-to-Modify-Effective-Date-clean.pdf"
+     ]
+    },
+    {
+     "n": 36,
+     "label": "Henry Culvyhouse, \"West Virginia Public Service Commission staff recommends denying MARL power line project,\" West Virginia Watch, Dec. 11, 2026",
+     "url": "https://westvirginiawatch.com/2026/12/11/west-virginia-public-service-commission-staff-recommends-denying-marl-power-line-project/"
+    },
+    {
+     "n": 37,
+     "label": "Monongalia County Commission, meeting video, Dec. 10, 2026 (county YouTube channel; records-request policy vote, Flock review RFQ; outcome from our site's Dec. 14 check)",
+     "url": "https://www.youtube.com/watch?v=81TzeEhmroY"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 06: Putnam County.",
+   "review": {
+    "status": "CONDITIONAL, FIXES MADE",
+    "d": "2026-12-15",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 10 and Dec 15, 2026. Dec 6: every fact was re-checked against the original sources, cold. Dec 10: the new material was checked and fixed. Dec 15: a timeliness pass on the week's filings and news (the answers to the reconsideration petitions, the three groups' request to delay the surcharge, their planned Supreme Court appeal, the PSC staff's MARL recommendation and the county's Dec 10 meeting); his verdict was conditional, and every fix was made in the text above, among them correcting a byline, rewording three passages that followed their sources too closely, and describing the county agenda rather than the meeting. Not confirmed, and said so in the episode: the commission vote, the first surcharge filing date, the data center customer, the surcharge's starting amount, the petition answers (we have The Dominion Post's account, not the filings), which coal plant gets which year, whether the Supreme Court appeal has been filed, and Blockchain Power's numbers, which are the company's own."
+   },
+   "approved": "2026-12-15"
+  },
+  {
+   "id": "rsf-06",
+   "n": 6,
+   "d": "2026-12-15",
+   "hour": 14,
+   "title": "Putnam County, Google's plans in Buffalo",
+   "summary": "In March, Google bought about 1,700 acres along the Kanawha River near Buffalo, and the state certified the project after meetings the public didn't know about. Appalachian Power's Manilla Ridge lines would bring it power. What's being built, who decides, who's in it, and what we can't confirm yet.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "google"
+   ],
+   "counties": [
+    "Putnam"
+   ],
+   "companies": [
+    "alphabet",
+    "aep",
+    "nscale",
+    "anthropic"
+   ],
+   "audio": "audio/rsf/rsf-06.mp3",
+   "blocks": [
+    {
+     "h": "Where we left off",
+     "body": [
+      "No. 05 was Monongalia County, where the Public Service Commission approved a gas plant at Fort Martin and a charge on power bills to help build it, a decision it has since been asked to reconsider, and that three groups say they'll take to the state Supreme Court [28], and where the argument is over who pays if the data centers never come. Keep that question in mind. In Putnam County, the data center has a name, and the promise is that it pays its own way."
+     ]
+    },
+    {
+     "h": "The place before",
+     "body": [
+      "Buffalo is a river town on the Kanawha in Putnam County. Route 62, Charleston Road, runs along the river there [5][7]. At the west end of town, away from the Toyota plant at the other end, is a big stretch of flat ground [2][3].",
+      "That ground had two things going for it. It was flat, and it already had power. An Appalachian Power 765-kilovolt line runs right through the property, MetroNews reported [3].",
+      "In March, Google bought it."
+     ]
+    },
+    {
+     "h": "What is being built, and how far along",
+     "body": [
+      "- **The campus.** Gov. Patrick Morrisey announced on March 27 that Google had bought land in Putnam County and won state approval as a \"High Impact Data Center Project\" [1]. MetroNews put the land at 1,700 acres along Route 62 [2]. The site's owner, its air permit application says, is Cumulus Group LLC, which the Gazette-Mail describes as a Google affiliate [5][7].",
+      "- **Size.** Cumulus told the state it plans eight data center buildings [7]. An Army Corps application describes a parcel on both sides of Charleston Road and says the work would affect more than 34 acres of wetlands and over 45,000 feet of streams, the Gazette-Mail reported [5].",
+      "- **Air permit.** Cumulus applied to the DEP on July 22 for permit R13-3782 [6][7]. The application lists 288 diesel emergency generators, each 2,750 kilowatts, plus 128 cooling towers [7]. It puts the site's potential nitrogen oxide emissions at 249.06 tons a year, just under a 250-ton limit the company proposes to track. It also proposes add-on controls on 68 of the generators [7]. As of December 15 the DEP lists no comment deadline [6].",
+      "- **Jobs.** Morganne Tenney, executive director of the Putnam County Development Authority, told the Herald-Dispatch in June that Google expects more than 1,000 construction jobs and an estimated 400 full-time positions [21].",
+      "- **Power.** The campus would run on the grid through Appalachian Power, with the generators as backup [7][8]. In September, MN8 Energy said its Mammoth Solar project, on a reclaimed mine in Kanawha County, will send Google 86 megawatts through the regional grid, starting around 2028 [8].",
+      "- **Manilla Ridge.** Appalachian Power says demand is rising across the region, Google's campus included [12]. Its answer is a new substation and two stretches of 765-kilovolt line, about four miles each, in Putnam and Mason counties [12][17][18]. At a Dec. 9 open house in Buffalo, the company said no final route has been chosen. Spokesperson George Porter told MetroNews's Jack Carlson the substation would sit on Google's property, and that some routes run north through Mason County and others south through Putnam. Both options end at the company's existing Amos line. About 100 landowners got mailers [17][18].",
+      "- **Who pays.** Porter said Google is \"paying for all of it,\" the line and the substation, so other customers' rates aren't affected [17]. In November, the Gazette-Mail's account of the company's own release said Google had agreed to cover the redundant equipment its site needs [12]. Those may be the same promise in different words. We can't tell yet.",
+      "- **Schedule.** The company planned to close this round of comments Dec. 18, then settle on a final route. It still aims to file with the PSC in the first quarter of 2027. Porter said it hopes to start construction in spring 2028 and finish in about a year [17]."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "The state, mostly. Under HB 2014, the Commerce Department certifies big data centers, and local zoning control goes away [5]. Commerce certified this one in March, after months of meetings the public didn't know about. A records request by the Gazette-Mail turned up a March 27 letter from Commerce Secretary Matthew Herridge. It said Google's affiliate and state staff \"have had standing bi-weekly meetings regarding\" the project, going back more than six months, with Appalachian Power and the county development authority at the table [4].",
+      "The DEP decides the air permit. The PSC will decide Manilla Ridge.",
+      "The county has a voice and has used it. In April, Commission President Andy Skidmore said the county has \"about as much control of what happens there as we do with roads\" [3]. In August, pressed by residents to sue the state, the Gazette-Mail reported, he said the county's officials were \"looking at\" going to court with Monongalia County over HB 2014. He called it an \"extremely uphill battle\" [5].",
+      "The commission's Dec. 15 agenda had no item naming Google, data centers or Manilla Ridge [26].",
+      "On Sept. 29 the commission voted unanimously for a resolution on hyperscale data centers [11]. It says developers should fund \"100 percent of water, sewer, and power upgrades\" and pay for water studies. It also asks for noise and light controls [10]. Skidmore said developers should follow county rules \"as if House Bill 2014 didn't exist\" [10]. The resolution is worded as the commission's stated position, not as an ordinance [10]. Skidmore did say Google is going through the county's planning commission office [10]."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "Google, through Cumulus. Appalachian Power, which would build Manilla Ridge. The Putnam County Commission. The county development authority, which sat in on the early meetings [4].",
+      "Putnam United, a residents' group, which brought its own resolution to the commission in August [5]. It is also part of a statewide coalition, the West Virginia Data Center Accountability Project, launched in September [9].",
+      "Coalfield Development, a nonprofit, which will lead a Google-funded home weatherization program near the site [13].",
+      "And two more lines on the map. Valley Link, a separate 765-kilovolt line, would start in Putnam County and run east. That's No. 13 [16]. And the gas pipeline for Monarch, the Mason County campus from No. 03, would cross Putnam's Poca and Union districts. The DEP holds a stormwater hearing on it Dec. 22 [23]. Monarch itself is pausing construction in stages while its owner works on financing [24], and Nscale says it isn't selling the site [27]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The builders' case first. The Governor said Google will cover 100 percent of the power it uses. He said Google will pay for electric, water and sewer upgrades, \"ensuring those costs are not passed on to residential households\" [1]. Google's project site says it will pay for substations and transmission upgrades [14]. Appalachian Power's president, Brian Abraham, speaking of large-load customers in general, told MetroNews they're \"going to pay their own way\" [22].",
+      "Del. Daniel Linville of Cabell County said the company will be a good neighbor. \"I think they're going to work to be very very good neighbors,\" he told MetroNews [2]. Tenney, of the development authority, wrote to the Herald-Dispatch that while some residents have concerns, \"we've also received many positive messages from constituents\" [21]. At the open house, landowner Dolores Dingess told MetroNews that after seeing the maps, \"we know exactly where it's going to be now, and that's reassuring\" [17].",
+      "Google has put money down, too. In November it announced a $10 million Energy Impact Program for West Virginia. The first $1 million goes to the state Office of Energy for home repairs in six counties, Putnam among them [20]. A portion of the $10 million pays for Coalfield Development to weatherize the 100 low-income homes nearest the site, with paid job training for 60 local people [13][19]. Google also has a company-wide water goal: by 2030, put back more fresh water than it takes, on average [1][14].",
+      "Google's Clay Allsop said in March, \"We are early in the process, and substantial work remains\" [1]. On the closed meetings, he told the Gazette-Mail that \"initial discussions with state and local leadership are a standard part of the process\" [4].",
+      "Now the neighbors. At the April commission meeting, Heather Ransom, who grew up near Buffalo, raised water. \"We are already afraid to drink the water,\" she said, MetroNews reported [3]. In August, emergency room doctor Kyle McCausland, who lives near the county line, warned of lung and heart illness. \"Wait till you see the asthma,\" he told the commission, the Gazette-Mail reported [5]. Putnam United organizer Jessica Lacy said its resolution was about \"the people of Putnam County having a meaningful voice\" [5].",
+      "On the weatherization money, organizers have a name for it: \"charity in lieu of taxes,\" West Virginia Watch's Henry Culvyhouse reported [19]. Putnam United member Alex Cole told him, \"We don't have a solid number on anything,\" meaning how much power and water the campus will use. On bills, he said, \"More demand without more supply equals higher prices.\" He said the group isn't turning the money down, because the houses need the work. But, he said, \"Our group does not want the data center. Period.\" [19]",
+      "At the open house, Greg Carroll, who lives nearby and is with the West Virginia Environmental Council, told MetroNews the law left the town \"no control over air, no control over sound, no control over even traffic\" [17].",
+      "And Ransom, in the coalition's launch release, said residents \"aren't against progress,\" but want \"progress to benefit the residents\" [9].",
+      "Both sides are on the record. The diesel count is the company's own number, in its own filing [7]."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "- **Dec. 22:** the DEP's virtual hearing on the stormwater permit for Monarch's pipeline through Putnam. Written comments run to 5 p.m. on Jan. 4 [23].",
+      "- **First quarter of 2027:** the Manilla Ridge application at the PSC [17]. That's when the promise that Google pays becomes something you can check.",
+      "- **No date posted:** the DEP's preliminary determination on R13-3782, which opens a public comment period [6]."
+     ]
+    },
+    {
+     "h": "What we can't confirm yet",
+     "body": [
+      "- **Appalachian Power's own words.** We still haven't read the company's project page or its Nov. 25 release. The Manilla Ridge facts come from the Gazette-Mail, MetroNews and WSAZ.",
+      "- **What exactly Google pays for.** \"All of it,\" or the redundant equipment. The filing should settle it.",
+      "- **The Army Corps application.** We read the Gazette-Mail's account, not the filing.",
+      "- **The resolution's text.** The county minutes confirm the vote but don't include the text. The quoted words come from MetroNews's transcript of Skidmore reading it aloud.",
+      "- **The certification itself.** Petitions are confidential under state law. We have the Governor's release and the Herridge letter as the Gazette-Mail quoted it, not the certificate.",
+      "- **The lawsuit talk.** It dates to August [5]. We found no suit filed.",
+      "- **Valley Link's starting point.** That it would begin in Putnam County comes from our own line data [16]. We didn't re-check it for this piece.",
+      "- **How the $10 million divides.** We know the first $1 million and that Coalfield gets a part.",
+      "- **Power and water use.** We found no public number for either.",
+      "- **Where the power comes from.** One local paper, the Hurricane Breeze, says a Putnam United member told an Aug. 6 meeting that the first power would come from AEP's Gavin plant in Ohio. We saw that only in the free first paragraph of a paywalled story. One report, not used.",
+      "- **Jobs.** The 400 figure is the development authority's account of Google's estimate, from June."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "Office of the Governor, \"Governor Morrisey Announces Google Data Center Project in Putnam County,\" Mar. 27, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-google-data-center-project-putnam-county"
+    },
+    {
+     "n": 2,
+     "label": "WV MetroNews, \"Google's proposed data center in Buffalo draws both support and concern,\" Mar. 29, 2026",
+     "url": "https://wvmetronews.com/2026/03/29/googles-proposed-data-center-in-buffalo-draws-both-support-and-concern/"
+    },
+    {
+     "n": 3,
+     "label": "WV MetroNews, \"Putnam County residents speak out about proposed Google data center near Buffalo,\" Apr. 14, 2026",
+     "url": "https://wvmetronews.com/2026/04/14/putnam-county-residents-speak-out-about-proposed-google-data-center-near-buffalo/"
+    },
+    {
+     "n": 4,
+     "label": "Mike Tony, Charleston Gazette-Mail, on state approvals one year after HB 2014, May 2, 2026",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/1-year-post-hb-2014-data-center-environmental-protection-transparency-limits-loom/article_e166f9fb-6ec8-4d1e-945a-5ec010e661bd.html"
+    },
+    {
+     "n": 5,
+     "label": "Mike Tony, Charleston Gazette-Mail, \"Monarch, Google data center project environmental dangers driving resident opposition,\" Aug. 29, 2026",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
+    },
+    {
+     "n": 6,
+     "label": "WV DEP Division of Air Quality, NSR Permit Applications list, entry for Cumulus Group LLC, Buffalo, R13-3782, facility 079-00208 (viewed Dec. 6 and Dec. 10, 2026)",
+     "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
+    },
+    {
+     "n": 7,
+     "label": "Cumulus Group LLC, Minor New Source Review permit application to WV DEP, July 22, 2026 (179 pp.)",
+     "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/079-00208/Draft/079-00208APP.pdf"
+    },
+    {
+     "n": 8,
+     "label": "West Virginia Public Broadcasting, \"Google To Source Solar Power For Planned Putnam Data Center,\" Sept. 3, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/google-to-source-solar-power-for-planned-putnam-data-center/"
+    },
+    {
+     "n": 9,
+     "label": "West Virginia Citizen Action Group, \"Communities Unite to Form WV Data Center Accountability Project,\" Sept. 8, 2026",
+     "url": "https://wvcag.org/communities-unite-to-form-wv-data-center-accountability-project/"
+    },
+    {
+     "n": 10,
+     "label": "WV MetroNews, \"Putnam County Commission approves data center resolution; developers must comply with county rules going forward,\" Sept. 29, 2026 (same text carried by WCHS)",
+     "url": "https://wvmetronews.com/2026/09/29/putnam-county-commission-approves-data-center-resolution-developers-must-comply-with-county-rules-going-forward/"
+    },
+    {
+     "n": 11,
+     "label": "Putnam County Commission, minutes of the regular session, Sept. 29, 2026",
+     "url": "https://putnamcountywv.gov/commission/wp-content/uploads/sites/2/2026/07/2026-9-29-3.pdf"
+    },
+    {
+     "n": 12,
+     "label": "Kendra Gilchrist, Charleston Gazette-Mail, \"Appalachian Power Company to host open house for project tied to Buffalo data center,\" Nov. 27, 2026",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/appalachian-power-company-to-host-open-house-for-project-tied-to-buffalo-data-center/article_82d1c01c-753f-4b66-8412-9f1edb2d3ae4.html"
+    },
+    {
+     "n": 13,
+     "label": "West Virginia Public Broadcasting, \"Weatherization Near Planned Data Center To Begin In Putnam County,\" Dec. 4, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/weatherization-near-planned-data-center-to-begin-in-putnam-county/"
+    },
+    {
+     "n": 14,
+     "label": "Google, Buffalo, West Virginia data center project site (viewed Dec. 6, 2026)",
+     "url": "https://www.buffalowvdatacenter.com/"
+    },
+    {
+     "n": 16,
+     "label": "WV AI Hub site data: project page (Google, Buffalo), cases page (Google air permit, county challenge), map (Valley Link line), standing meetings",
+     "url": "https://wvaihub.com/projects/google",
+     "more": [
+      "https://wvaihub.com/cases",
+      "https://wvaihub.com/map"
+     ]
+    },
+    {
+     "n": 17,
+     "label": "Jack Carlson, \"Appalachian Power holds open house in Putnam County on Manilla Ridge Transmission Project,\" WV MetroNews, Dec. 9, 2026",
+     "url": "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/"
+    },
+    {
+     "n": 18,
+     "label": "WSAZ, \"Appalachian Power holds final open house before filing for Manilla Ridge Project,\" Dec. 9, 2026",
+     "url": "https://www.wsaz.com/2026/12/10/appalachian-power-holds-final-open-house-before-filing-manilla-ridge-project/"
+    },
+    {
+     "n": 19,
+     "label": "Henry Culvyhouse, \"'Charity in lieu of taxes,' organizers say about Google donation to West Virginia,\" West Virginia Watch, Dec. 7, 2026",
+     "url": "https://westvirginiawatch.com/2026/12/07/charity-in-lieu-of-taxes-organizers-say-about-google-donation-to-west-virginia/"
+    },
+    {
+     "n": 20,
+     "label": "Google, The Keyword, \"We're launching a $10 million Energy Impact Program in West Virginia,\" Nov. 12, 2026",
+     "url": "https://blog.google/innovation-and-ai/infrastructure-and-cloud/global-network/energy-impact-program-west-virginia/"
+    },
+    {
+     "n": 21,
+     "label": "Sean McCallister, \"Google launches Buffalo data center information website,\" The Herald-Dispatch (HD Media), June 9, 2026",
+     "url": "https://www.herald-dispatch.com/news/putnam_news/google-launches-buffalo-data-center-information-website/article_423f7823-a53a-4528-80d7-a21b53a04f54.html"
+    },
+    {
+     "n": 22,
+     "label": "Jack Carlson, WV MetroNews, \"Appalachian Power bills decreasing after $2.7 billion securitization agreement on Wall Street\" (headline from the page address), Dec. 6, 2026 (Appalachian Power president Brian Abraham on large-load customers)",
+     "url": "https://wvmetronews.com/2026/12/06/appalachian-power-bills-decreasing-after-2-7-billion-securitization-agreement-on-wall-street/"
+    },
+    {
+     "n": 23,
+     "label": "WV DEP Division of Water and Waste Management, Public Notice LMD-182-2026 (Monarch Cloud Campus, LLC; application WVR312808; 315.5 acres; 30-inch gas pipeline and fiber line; Poca and Union districts, Putnam County; virtual hearing 6 p.m. Dec. 22, 2026; comments to 5 p.m. Jan. 4, 2027), published in the Hurricane Breeze, Nov. 19, 2026; DEP notice archive",
+     "url": "https://apps.dep.wv.gov/listserv/"
+    },
+    {
+     "n": 24,
+     "label": "WSAZ, \"Work temporarily pausing in stages at data center site,\" Dec. 9, 2026 (carries Nscale's statement)",
+     "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+    },
+    {
+     "n": 26,
+     "label": "Putnam County Commission, meeting agenda, Dec. 15, 2026, 9 a.m. (read Dec. 15)",
+     "url": "https://putnamcountywv.gov/commission/wp-content/uploads/sites/2/2026/09/December-15th-Commission-Agenda.pdf"
+    },
+    {
+     "n": 27,
+     "label": "Jeff Jenkins, \"Nscale says it's not selling Monarch Compute Campus site,\" WV MetroNews, Dec. 10, 2026",
+     "url": "https://wvmetronews.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/"
+    },
+    {
+     "n": 28,
+     "label": "Henry Culvyhouse, \"Environmental and consumer groups to ask WV Supreme Court to review gas plant,\" West Virginia Watch, Dec. 10, 2026",
+     "url": "https://westvirginiawatch.com/2026/12/10/environmental-and-consumer-groups-to-ask-wv-supreme-court-to-review-gas-plant/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 07: Boone County.",
+   "review": {
+    "status": "CONDITIONAL, FIXES MADE",
+    "d": "2026-12-15",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 10 and Dec 15, 2026. Dec 6: every fact was re-checked against the original sources, cold. Dec 10: the new material was checked and fixed. Dec 15: a timeliness pass (the county's Dec 15 agenda, Appalachian Power's comment schedule, Monarch's pause and the Supreme Court appeal planned in the Fort Martin case); his verdict was conditional, and every fix was made in the text above. Not confirmed, and said so in the episode: Appalachian Power's own words on Manilla Ridge (the facts come from news reports), what exactly Google pays for, the Army Corps application, the full text of the county's resolution, the state certification itself (petitions are confidential), how the $10 million divides, the campus's power and water use, where its power would come from, and the jobs figure, which is the development authority's account of Google's estimate."
+   },
+   "approved": "2026-12-15"
   }
  ]
 }
