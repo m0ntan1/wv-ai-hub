@@ -1,5 +1,58 @@
 [
   {
+    "id": "2026-12-15-statewide-catchup",
+    "d": "2026-12-15",
+    "kind": "catchup",
+    "title": "Valley Link takes Valley North route feedback through Friday, Dec. 18",
+    "counties": [
+      "Statewide"
+    ],
+    "projects": [
+      "valleylink"
+    ],
+    "event": "vl-feedback-close",
+    "body": [
+      "Valley Link says it will keep collecting and weighing public feedback on its Valley North transmission project through Friday, Dec. 18 [1]. After that, the company says, it will choose a preferred route and an alternate for its filings with state regulators, which it expects in mid-2027 [1]. Valley North is about 260 miles of new 765-kilovolt line from Putnam County to Frederick County, Md., with two new substations, one in Hardy County and one in Frederick County [1].",
+      "The company lists three ways to weigh in: its online route map, an email to vlnorth@vltransmission.com, or a voicemail at (304) 207-0120 [1]. That is the company's own feedback round, not a state proceeding. Comments meant for the official record go to the Public Service Commission. In September the PSC opened a case where residents can file protests about the project, Case No. FP Valley Link 26A, before any formal application exists [2]. The Dominion Post reported that 1,412 protests were on file by Sept. 16, and that the formal case is expected in 2027 [2].",
+      "Since our last Valley Link episode on Nov. 17 [3], we covered the company's open house in Ranson and the protest outside it on Nov. 25 [4], and its updated routes for a segment in Virginia on Dec. 1 [5]. Valley Link's page now counts 35 open houses held across West Virginia, Maryland and Virginia this summer and fall [1].",
+      "Those open houses came up again on Dec. 10 at the West Virginia Manufacturers Association's winter convention. Abby Reale, a senior advisor for government and external affairs at FirstEnergy, pointed to them as the company's effort to get information about the line to the public, WV News reported [6]. She also argued the line would help communities along its path, saying a lack of large transmission through the middle of the state helps explain the lack of industry there [6].",
+      "Whatever your view of the line, Friday is the last day of the company's window. The PSC's protest case is a separate route [2]."
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "label": "Valley Link: Valley North project page (opened Dec 15, 2026)",
+        "url": "https://vltransmission.com/valley-north/"
+      },
+      {
+        "n": 2,
+        "label": "The Dominion Post (David Beard), Sep 16, 2026 (fair-use)",
+        "url": "https://www.dominionpost.com/2026/09/16/psc-opens-case-file-for-valley-link-transmission-line-protests/"
+      },
+      {
+        "n": 3,
+        "label": "Rook's Read, Nov 17, 2026",
+        "url": "https://wvaihub.com/reads/2026-11-17"
+      },
+      {
+        "n": 4,
+        "label": "Rook's Read, Nov 25, 2026",
+        "url": "https://wvaihub.com/reads/2026-11-25"
+      },
+      {
+        "n": 5,
+        "label": "Rook's Read, Dec 1, 2026",
+        "url": "https://wvaihub.com/reads/2026-12-01"
+      },
+      {
+        "n": 6,
+        "label": "WV News (Damian Phillips), Dec 10, 2026 (fair-use)",
+        "url": "https://www.wvnews.com/news/wvnews/industry-leaders-urge-public-to-counter-misinformation-surrounding-data-center-transmission-line-projects/article_8c7803d0-9dc7-4a07-b965-fcc5d6b384ba.html"
+      }
+    ],
+    "checked": "makenomistakes Standard, 2026-12-15: 16/16 claims confirmed"
+  },
+  {
     "id": "2026-12-14-wvma-panel-claims",
     "d": "2026-12-14",
     "kind": "longform",
