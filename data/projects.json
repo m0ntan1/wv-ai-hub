@@ -40,8 +40,8 @@
    }
   ],
   "latest": {
-   "d": "Dec 9, 2026",
-   "t": "Nscale said Dec 9 it is beginning \"a managed ramp-down of work\" at Monarch, with construction pausing in stages while it works on project financing. It expects to close that financing in the first quarter of 2027 and says construction will then \"resume and accelerate.\" A holiday shutdown was already planned, and Nscale says critical crews stay on for safety and compliance. Separately, DEP issued Monarch's air permit (R14-0042) on Dec 4."
+   "d": "Dec 14, 2026",
+   "t": "Nscale's construction pause, announced Dec 9, continues while it seeks project financing it expects to close in the first quarter of 2027. West Virginia Watch reports the state hasn't said what became of the forgivable loans tied to the site and DEP hasn't said who would clean up the site if work stalls."
   },
   "history": [
    {
@@ -189,6 +189,12 @@
     "src": "https://x.com/nscale/status/2131408540271050883"
    },
    {
+    "d": "2026-12-14",
+    "t": "West Virginia Watch reports the state hasn't said what became of the forgivable loans tied to the site (it puts them at $65 million; the EDA approved $62.5 million in 2023, of which $25 million was paid out, per the 2023 entry) and that DEP hasn't answered who would clean up the site if work stalls and it is abandoned.",
+    "kind": "media",
+    "src": "https://www.mybuckhannon.com/nscales-pause-on-31-billion-mason-county-data-center-leaves-questions-unanswered/"
+   },
+   {
     "t": "Building 2: whether Nscale and Anthropic announce an agreement. By our count the 60-day negotiating window ran out around Nov 28 unless both sides extended it; if it lapsed, Nscale is free to contract Building 2 with someone else.",
     "kind": "company",
     "next": true,
@@ -282,7 +288,7 @@
     "url": "https://x.com/nscale/status/2131408540271050883"
    }
   ],
-  "checked": "2026-12-11",
+  "checked": "2026-12-15",
   "scale": {
    "n": 864,
    "unit": "reciprocating gas engines",
@@ -588,7 +594,7 @@
     "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/079-00208/Draft/079-00208APP.pdf"
    }
   ],
-  "checked": "2026-12-11",
+  "checked": "2026-12-15",
   "scale": {
    "n": 288,
    "unit": "diesel emergency generators",
@@ -2388,6 +2394,12 @@
   ],
   "timeline": [
    {
+    "d": "2020-09-01",
+    "t": "DOE's NEPA compliance officer signs a categorical exclusion (CX-022345) for the design and build of the JOULE 3.0 / Computational Science and Engineering facility at NETL Morgantown, about 18,000 square feet.",
+    "kind": "government",
+    "src": "https://www.energy.gov/sites/default/files/2020/10/f79/CX-022345_1.pdf"
+   },
+   {
     "d": "2025-05-22",
     "t": "NETL describes the center as under construction.",
     "kind": "government",
@@ -2401,7 +2413,7 @@
    }
   ],
   "verify": "No completion date found. Check whether it has opened.",
-  "checked": "2026-12-07"
+  "checked": "2026-12-15"
  },
  {
   "id": "wolfsummit",
