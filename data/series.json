@@ -1565,6 +1565,269 @@
     "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 10 and Dec 15, 2026. Dec 6: every fact was re-checked against the original sources, cold. Dec 10: the new material was checked and fixed. Dec 15: a timeliness pass (the county's Dec 15 agenda, Appalachian Power's comment schedule, Monarch's pause and the Supreme Court appeal planned in the Fort Martin case); his verdict was conditional, and every fix was made in the text above. Not confirmed, and said so in the episode: Appalachian Power's own words on Manilla Ridge (the facts come from news reports), what exactly Google pays for, the Army Corps application, the full text of the county's resolution, the state certification itself (petitions are confidential), how the $10 million divides, the campus's power and water use, where its power would come from, and the jobs figure, which is the development authority's account of Google's estimate."
    },
    "approved": "2026-12-15"
+  },
+  {
+   "id": "rsf-09",
+   "n": 9,
+   "d": "2026-12-15",
+   "hour": 23,
+   "title": "Tucker and Grant, the high country",
+   "summary": "Near Davis and Thomas, Fundamental Data wants a gas plant to power its own data center campus. Next door in Grant County, Dominion plans a big gas plant at Mount Storm, and the county has come out against EmberClear's Spring Run plant, which is now moving to a new site. What's being built, who decides, who's in it, and what we can't confirm yet.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "ridgeline",
+    "mtstorm"
+   ],
+   "counties": [
+    "Tucker",
+    "Grant"
+   ],
+   "companies": [
+    "fundamental",
+    "dominion"
+   ],
+   "audio": "audio/rsf/rsf-09.mp3",
+   "blocks": [
+    {
+     "h": "The place before",
+     "body": [
+      "Tucker County is ski slopes, dark skies and two towns of about 600 people each, Davis and Thomas, at the edge of the Monongahela National Forest [1].",
+      "It was not always a postcard. Loggers clear-cut the valley around 1900, and people called Davis \"Stump Town,\" the head of a local ski museum told NPR. Coal came next and left the Blackwater River acidic [1]. A century of regrowth, cleanup and a music scene in Thomas made the towns a destination [1].",
+      "Next door in Grant County, the landmark is a power plant. Dominion Energy's Mount Storm coal station makes 1.6 gigawatts and is staying open [9]. Dominion says the station has been in Grant County for more than 60 years [10].",
+      "Now both counties have new gas plants proposed. Grant has two, and its commission has picked a side."
+     ]
+    },
+    {
+     "h": "What is being built, and how far along",
+     "body": [
+      "- **Ridgeline (Fundamental Data LLC, Purcellville, Va.).** A gas-fired power plant on 291 acres near Thomas, the first phase of a data center campus [3][4]. NPR puts the plant at roughly 785 megawatts, with diesel as backup fuel [1]. The full plan, as POWER magazine described it, adds nearly 1.3 gigawatts of solar, 14 data center buildings and a second phase of 3.1 gigawatts of gas [3]. The company's Casey Chapman told NPR \"if fully developed … it would be thousands of acres\" [1]. Target: 2028 [3].",
+      "- **Ridgeline's permit.** DEP issued air permit R13-3713 on Aug. 15, 2025, as a \"synthetic minor\" source, meaning the permit caps its emissions below the line for federal major-source review [3][4]. Three groups appealed. On Feb. 5, 2026, the Air Quality Board rejected 16 of their 17 objections. It agreed with one, on how the plant's potential emissions were figured, and told DEP to add requirements to the permit [4].",
+      "- **Ridgeline's appeal.** On Aug. 26, the Intermediate Court of Appeals dismissed the groups' appeal as \"improvidently docketed.\" State law sends permit appeals to the Supreme Court of Appeals, it said. Because the delay was not the parties' fault, it said it would find \"good cause\" for a late filing there, though it has no power to make the Supreme Court take the case [5]. We found no record that the groups have refiled [6].",
+      "- **Mt. Storm Combined Cycle Station (Dominion Energy).** About 2,600 megawatts of gas power, on about 130 acres of Dominion's Mount Storm property [10]. The air permit application puts it at about 2,752 megawatts: four turbines, with fuel oil as backup and two 4-million-gallon oil tanks [7]. DEP received it July 24, 2026, as permit R14-0043. As of today DEP's list shows no draft permit and no comment period [8]. Startup is planned \"on or about\" 2033 [7].",
+      "- **Spring Run Energy (EmberClear).** A gas-fired, combined-cycle plant first planned for 85 acres in Grant County's Milroy District, in the Spring Run area near Dorcas [11][15]. It is moving. In a Dec. 2 letter that commissioners read aloud on Dec. 8, EmberClear's Raj Suri said the plant would go instead to a site along Inspiration Road, about 10 miles south of Petersburg. He cited flatter ground, more room, and being closer to gas pipelines and power lines, the Grant County Press reported [21]. EmberClear, based in Houston, has pitched Grant County as about 80 miles from Ashburn, Va., near \"Data Center Alley,\" big gas pipelines and Mon Power's 500-kilovolt lines. It is in early development and aims to join PJM's grid queue in 2027 [11]. EmberClear has not published its size in megawatts, and its project page still describes the first site [11]."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "The air permits are the state's call. DEP's Division of Air Quality writes them. Appeals go to the Air Quality Board and then, the appeals court said, to the Supreme Court of Appeals [4][5].",
+      "The counties hold no permit. Grant's commission can say what it thinks, and it has. On Nov. 17 it signed a letter telling EmberClear it would not back the plant, the Grant County Press reported [15][16]. A formal \"Resolution Opposing the Spring Run Energy Project\" was on its Dec. 8 agenda [14]. That meeting is where commissioners read EmberClear's letter moving the plant [21]. We have found no record of how the resolution vote went. The commission meets again Dec. 18 [23]. It is also looking at industrial setback rules [13].",
+      "\"A letter of opposition does not stop the power plant from going up,\" Spring Run Defense Alliance organizer Christine Scott told a meeting later that day, the paper reported [15].",
+      "For Spring Run, one more decider sits in Virginia. EmberClear says the plant is a candidate for Dominion Energy Virginia's search for about 7 gigawatts of new power, \"subject to competitive selection\" [11]."
+     ]
+    },
+    {
+     "h": "The engineer in Belmont",
+     "body": [
+      "In July, the Ridgeline plan came up about 400 miles away. Ted McGavran, who said he was an engineer with Fundamental Data, spoke on July 6 to the city council in Belmont, North Carolina, where he lives. He urged his own officials to consider noise rules for data centers, especially ones with diesel backup. \"We've got a small town, a small compact town, and so a diesel generator makes noise,\" he said, West Virginia Watch reported [20]. Under HB 2014, local governments can't pass noise, light or zoning rules for data centers the state certifies [20]. Whether Ridgeline is certified is unclear.",
+      "He went further. \"We were the guys who basically wrote (HB 2014) and got it through the (West Virginia) Legislature in 2024 and early 2025,\" he said. Because of that, and the plant's own power supply, he said the company \"can do pretty much whatever we want to do up there\" [20].",
+      "The company and the Governor's office both deny it. Fundamental Data told Country Roads News it \"did not draft, write, or play any role in drafting HB 2014,\" and that McGavran \"is not authorized to speak on behalf of the company,\" West Virginia Watch reported. The Governor's spokesman, Lars Dalseide, said the drafting \"was deliberately limited to the Governor's office.\" Gov. Patrick Morrisey wrote on X that McGavran \"is fabricating this story\" [20]. McGavran did not respond to West Virginia Watch before it published.",
+      "West Virginia Watch also lined up two dates. Fundamental Data filed its air permit application the same day HB 2014 was introduced. Elected officials in the area, among them Senate President Randy Smith and members of the Tucker County Commission, have repeatedly said they knew nothing of the company or the project until the application was filed and a resident spotted its legal notice in the Parsons Advocate [20]. The timing alone doesn't show who wrote the bill.",
+      "The remarks also differed in tone from what the company had told the state, West Virginia Watch reported. In June, Commerce cited Fundamental Data for not applying for certification within the 10 days the law gives a company that intends to build a microgrid or a high impact data center. The company answered that the plan was still in the \"conceptual phase,\" so there was no violation, and walked back earlier statements that suggested firmer plans. Commerce rescinded the violation but raised new questions about who owns the land, West Virginia Watch reported. In Belmont, the paper said, McGavran spoke mostly in definite terms. Tucker United's Amy Margolies said he described a complex running on about three to five gigawatts [20].",
+      "Commerce's Andy Malinoski said \"remarks and informal public statements do not substitute for formal regulatory filings.\" If filings show a project \"has progressed beyond the conceptual stage, we will enforce all compliance requirements accordingly,\" he wrote [20]. Margolies, Tucker United's executive director, said her county is being \"held to a different standard\" than his own town. \"In the end, our lives are not conceptual,\" she said [20]."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "In Tucker: Fundamental Data, with Casey Chapman as its public voice and Bowles Rice as counsel [1][5]. Against it: Tucker United, the West Virginia Highlands Conservancy and the Sierra Club, with Appalachian Mountain Advocates as lawyers; Friends of Blackwater joined a related case [5][6]. In Grant: Dominion Energy; EmberClear, led by Raj Suri [12]; the Spring Run Defense Alliance; and the three commissioners, Tyson Riggleman, Scotty Miley and Kevin Hagerty [13]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "Fundamental Data says Ridgeline will bring thousands of jobs while it is built and more than 500 permanent ones. It says the project is privately funded and \"does not rely on taxpayer dollars or place any burden on electricity ratepayers\" [2]. On cost, Chapman said in POWER that the company and its power buyers, not other ratepayers, should pay any grid costs Ridgeline causes. \"We're betting on West Virginia,\" he said [3]. On the blacked-out terms of the land deal filed with the state: \"Private is not the same thing as secret.\" The emission limits, he said, are public [3].",
+      "Some locals agree. Tucker County Sheriff Jake Kopec told NPR the landfill hides the site from Davis and Thomas: \"you would drive past it and not even know it's there.\" He said the county needs the jobs and taxes. \"We have no cops on after midnight in this county\" [1].",
+      "The other side is just as specific. A study commissioned by opponents estimated $19 million to $35 million a year in health damages. Chapman answered that it assumes the plant runs at its permit maximum all year, and \"we're going to operate within those limits\" [1]. In December, Tucker United released a second study, by Shenandoah University economist Michael Hicks. It found no significant gain in long-term jobs and estimated that home values near the site could fall by $32.1 million to $64.2 million, cutting the county's property tax take by nearly $400,000, West Virginia Public Broadcasting reported. It could not measure the effect on tourism [24]. Fundamental Data gave West Virginia Watch no comment on the study [25]. A Northern Virginia Astronomy Club analysis found the first phase could raise sky glow near Blackwater Falls by 528%. The company says it will use \"well-designed\" lighting, but that crew safety comes first [1]. Chip Chase, who helped start a local ski center, put it simply: \"People come here to get away from data centers\" [1]. The Highlands Conservancy says a plant this size should not count as a minor source, and says \"no court has heard the merits\" [6].",
+      "Grant County is a different fight. It is not gas against no gas. The commission's letter to EmberClear cited its long relationship with Dominion, Dominion's own plans at Mount Storm, and doubts about EmberClear's site, the Grant County Press reported [15][16]. Dominion's Ed Baine called the coal station \"an economic engine for West Virginia.\" The Governor's release cites 150 permanent jobs and more than 1,400 during construction. Dominion estimates nearly $950 million in Grant County taxes over 36 years [9]. Dominion told the paper of Spring Run: \"We are not involved in this project\" [17].",
+      "EmberClear makes its own case. It promises high-paying jobs, millions in local taxes, help with the county water system and possibly gas service for the area. It says the plant's water use will be a fraction of farm irrigation [11]. EmberClear now puts the work force at about 700 at the peak of construction and about 35 permanent jobs, the paper reported [21]. \"We build projects for investors,\" Suri told the Grant County Press. He said he could not name the investor yet, but described a large Northeastern investment fund that already owns other power plants [22]. Residents have raised water supply, infrastructure costs and the Spring Run trout hatchery [15]."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "- **The Dec 8 resolution:** on the Grant County Commission's agenda [14]; we have found no record of the result. The commission meets next on Dec. 18 [23].",
+      "- **Dec 10:** an EmberClear community meeting, named on the Nov. 17 agenda; the alliance asked the commission to make it a special meeting [13]. We found no record that it became one, or of what was said.",
+      "- **Spring Run's new site:** acreage, size and a first permit filing; we have found none yet [11][21].",
+      "- **Ridgeline:** whether the groups refile at the Supreme Court of Appeals, and whether it takes the case [5][6].",
+      "- **Mt. Storm:** a DEP draft permit and public comment period, not yet posted [8].",
+      "- **Spring Run:** whether it wins a spot in Dominion's procurement, where final bids are due Dec. 18 and no awards have been made [26], and its PJM queue entry in 2027 [11].",
+      "- **Jan 13, 2027:** the Legislature convenes, through Mar. 13 [27]. Bills to change HB 2014 are covered in No. 02."
+     ]
+    },
+    {
+     "h": "Handle with care",
+     "body": [
+      "House Speaker Roger Hanshaw was the lead sponsor of HB 2014 [18]. He is also one of Fundamental Data's lawyers in the permit appeal; the appeals court's order lists him as counsel with two other Bowles Rice lawyers [5]. He told NPR in an email, \"I am not now, nor have I ever been, employed by Fundamental Data.\" He said his firm represents the company in pending litigation, which is public record [1].",
+      "The groups on the other side of that case have raised it themselves. \"This case also raises serious ethical and conflict-of-interest concerns,\" Olivia Miller, interim executive director of the West Virginia Highlands Conservancy, said in the groups' Aug. 28 statement. With the Legislature likely to take up changes to HB 2014, she said, \"the public deserves a clear answer about whether he will step away from the case or from legislation affecting his client\" [6]. We haven't seen a public answer from the Speaker to that question, and we haven't asked him yet. That is the record, and we draw nothing more from it."
+     ]
+    },
+    {
+     "h": "What we can't confirm yet",
+     "body": [
+      "- **The Dec 8 outcome.** The meeting date has passed. The county posts no video on its own site, and we found no minutes or news report of the resolution vote as of Dec 15. The paper's free summary covers only EmberClear's letter.",
+      "- **Spring Run's new site.** Known to us from the Grant County Press's free summaries of EmberClear's letter and its interview, not the letter itself. No acreage or size yet, and the company's page still shows the first site.",
+      "- **That the Ridgeline appeal has not been refiled.** Nothing on the Highlands Conservancy's site since Aug. 28, and no case number on the Supreme Court's public pages as of Dec 15; those pages are not a full register. Appalachian Mountain Advocates could settle it.",
+      "- **Spring Run's size and any permit filing.** No megawatts published. None on DEP's public list, which is not complete.",
+      "- **The commission's Nov. 17 letter.** We read the paper's free summaries, not the letter. County minutes after Oct. 13 aren't posted.",
+      "- **Who Mt. Storm's power serves.** Site data says Virginia customers, from a report we did not open.",
+      "- **The Belmont recording.** We haven't heard it. WSAZ and West Virginia Watch quote McGavran's claim in different words [19][20].",
+      "- **Commerce's citation and its rescission.** Known to us only from West Virginia Watch. We haven't seen the letters or learned whether Commerce's land question is settled. Ridgeline's certification status is unclear (see No. 02).",
+      "- **The same-day filing.** West Virginia Watch's finding; we haven't matched DEP's application date against the bill's introduction date ourselves.",
+      "- **Ridgeline's diesel tanks and final size.** Tank sizes come from site data and an opponent quoted by NPR. WSAZ calls it a \"10,000-acre\" project [19]; the company told NPR only \"thousands of acres.\""
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "Scott Neuman, \"Plans for a data center threaten scenic wilderness and dark skies in West Virginia,\" NPR, Oct 31, 2026",
+     "url": "https://www.npr.org/2026/10/31/nx-s1-5992790/data-centers-west-virginia-skiing-dark-skies"
+    },
+    {
+     "n": 2,
+     "label": "Fundamental Data, \"About Ridgeline\" (FAQ) and home page, read Dec 6, 2026",
+     "url": "https://fundamentaldata.com/ridgeline/",
+     "more": [
+      "https://fundamentaldata.com/"
+     ]
+    },
+    {
+     "n": 3,
+     "label": "Sonal C. Patel, \"Contested 5-GW Ridgeline Gas, Solar, and Data-Center Complex in West Virginia Clears Site-Control Question,\" POWER, Aug 18, 2026",
+     "url": "https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/"
+    },
+    {
+     "n": 4,
+     "label": "West Virginia Air Quality Board, Memorandum of Decision and Final Order, Appeal No. 25-02-AQB, Feb 5, 2026",
+     "url": "https://aqb.wv.gov/AppealsDocuments/2026.02.05.%2025-02-AQB.%20Memorandum%20of%20Decision%20and%20Final%20Order.pdf"
+    },
+    {
+     "n": 5,
+     "label": "Intermediate Court of Appeals of West Virginia, Order, No. 26-ICA-92, Aug 26, 2026 (court filing as posted by West Virginia Watch)",
+     "url": "https://westvirginiawatch.com/wp-content/uploads/2026/08/26-ICA-92-filed-order.pdf"
+    },
+    {
+     "n": 6,
+     "label": "West Virginia Highlands Conservancy, Tucker United and Sierra Club, \"Groups seek a hearing after procedural dismissals in Fundamental Data permit appeals,\" Aug 28, 2026",
+     "url": "https://www.wvhighlands.org/2026/08/28/groups-seek-a-hearing-after-procedural-dismissals-in-fundamental-data-permit-appeals/"
+    },
+    {
+     "n": 7,
+     "label": "Dominion Energy Virginia, PSD air permit application, Mt. Storm Combined-Cycle Project (R14-0043), July 24, 2026",
+     "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/023-00003/Draft/023-00003_APPL_R14-0043.pdf"
+    },
+    {
+     "n": 8,
+     "label": "WV DEP Division of Air Quality, NSR Permit Applications list, read Dec 6, 2026",
+     "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
+    },
+    {
+     "n": 9,
+     "label": "Office of the Governor, \"Governor Morrisey Announces 2.6 GW Natural Gas Power Plant in Grant County, Existing Coal Station Remains Operational,\" July 28, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-26-gw-natural-gas-power-plant-grant-county-existing-coal"
+    },
+    {
+     "n": 10,
+     "label": "Dominion Energy, Mt. Storm Combined Cycle Station project page, read Dec 6, 2026",
+     "url": "https://www.dominionenergy.com/about/making-energy/power-stations/mt-storm-combined-cycle-station"
+    },
+    {
+     "n": 11,
+     "label": "EmberClear, \"Spring Run Energy\" project page, read Dec 6, 2026",
+     "url": "https://emberclear.com/spring-run-energy/"
+    },
+    {
+     "n": 12,
+     "label": "EmberClear, \"About Us,\" read Dec 6, 2026",
+     "url": "https://emberclear.com/about-us/"
+    },
+    {
+     "n": 13,
+     "label": "Grant County Commission, agenda, Nov 17, 2026",
+     "url": "https://www.grantcountywv.org/agencies/agendas/26-11-17GCCMtgAgenda.pdf"
+    },
+    {
+     "n": 14,
+     "label": "Grant County Commission, agenda, Dec 8, 2026",
+     "url": "https://www.grantcountywv.org/agencies/agendas/26-12-8GCCMtgAgenda.pdf"
+    },
+    {
+     "n": 15,
+     "label": "Tiffany Hess, \"Spring Run Power Plant: Commission takes a stand, but the fight is far from over\" (Nov 20, 2026) and \"Spring Run Alliance plans next steps as county opposes power plant\" (Nov 24, 2026), Grant County Press, free front-page summaries",
+     "url": "https://grantcountypress.com/index.php?option=com_content&view=featured&Itemid=101&limitstart=5"
+    },
+    {
+     "n": 16,
+     "label": "Madison Rose, \"Grant County Commission signs letter of non-support to EmberClear,\" Grant County Press, Nov 24, 2026, free front-page summary",
+     "url": "https://grantcountypress.com/index.php?option=com_content&view=featured&Itemid=101&limitstart=5"
+    },
+    {
+     "n": 17,
+     "label": "Tiffany Hess, \"Dominion confirms Mt. Storm plans, says it is not involved in Spring Run proposal,\" Grant County Press, Dec 1, 2026, free front-page summary",
+     "url": "https://grantcountypress.com/index.php?option=com_content&view=featured&Itemid=101&limitstart=0"
+    },
+    {
+     "n": 18,
+     "label": "WV Legislature, HB 2014 (2025) bill history",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_history.cfm?input=2014&year=2025&sessiontype=RS&btype=bill"
+    },
+    {
+     "n": 19,
+     "label": "Molly Martinez, \"Davis V. Goliath: a small town fight against big data,\" WSAZ, Nov 13, 2026",
+     "url": "https://www.wsaz.com/2026/11/13/davis-v-goliath-small-town-fight-against-big-data/"
+    },
+    {
+     "n": 20,
+     "label": "Caity Coyne, \"Fundamental Data worker says company wrote WV data center law, urges project guardrails in own town,\" West Virginia Watch, Jul 22, 2026 (updated Jul 23)",
+     "url": "https://westvirginiawatch.com/2026/07/22/fundamental-data-rep-says-company-wrote-wv-data-center-law-urges-project-guardrails-in-his-own-town/"
+    },
+    {
+     "n": 21,
+     "label": "Madison Rose, \"EmberClear announces new location for proposed Grant County power plant,\" Grant County Press, Dec 15, 2026, free front-page summary",
+     "url": "https://grantcountypress.com/index.php?option=com_content&view=featured&Itemid=101&limitstart=0"
+    },
+    {
+     "n": 22,
+     "label": "Tiffany Hess, \"EmberClear CEO visits Grant County, discusses proposed power plant and change in location,\" Grant County Press, Dec 15, 2026, free front-page summary",
+     "url": "https://grantcountypress.com/index.php?option=com_content&view=featured&Itemid=101&limitstart=0"
+    },
+    {
+     "n": 23,
+     "label": "Grant County Commission, agenda, Dec 18, 2026",
+     "url": "https://www.grantcountywv.org/agencies/agendas/26-12-18GCCMtgAgenda.pdf",
+     "more": [
+      "https://www.grantcountywv.org/agencies/minutes/CommissionMinutes.php"
+     ]
+    },
+    {
+     "n": 24,
+     "label": "Chris Schulz, \"New Study Indicates Proposed Data Center Will Hurt, Not Help, Local Economy,\" West Virginia Public Broadcasting, Dec 9, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/new-study-indicates-proposed-data-center-will-hurt-not-help-local-economy/"
+    },
+    {
+     "n": 25,
+     "label": "Henry Culvyhouse, \"Tucker County data center could result in no jobs, plummeting home values, according to study,\" West Virginia Watch, Dec 8, 2026",
+     "url": "https://westvirginiawatch.com/2026/12/08/tucker-county-data-center-could-result-in-no-jobs-plummeting-home-values-according-to-study/"
+    },
+    {
+     "n": 26,
+     "label": "Dominion Energy, dispatchable generation proposals page, read Dec 15, 2026",
+     "url": "https://www.dominionenergy.com/about/making-energy/dispatchable-generation-proposals"
+    },
+    {
+     "n": 27,
+     "label": "WV Legislature home page (\"2027 Regular Session, January 13 - March 13, 2027\"), read Dec 15, 2026",
+     "url": "https://www.wvlegislature.gov/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-15",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 10 and Dec 15, 2026. Dec 6: every fact was re-checked against the original sources, cold, and 16 items were fixed. Dec 10: the new Belmont section was checked word for word against its source and fixed. Dec 15: a timeliness pass (EmberClear's move to a new site, the county's Dec 18 agenda, Tucker United's new study, Dominion's bid deadline, the Speaker's paragraph and the spoken script); his verdict was pass with fixes, and every fix was made in the text above. Not confirmed, and said so in the episode: the result of Grant County's Dec 8 resolution vote, EmberClear's new site beyond news summaries, Spring Run's size, whether the Ridgeline appeal has been refiled, the text of the county's Nov 17 letter, who Mount Storm's power will serve, the Belmont recording, Commerce's citation and its rescission, and Ridgeline's diesel tanks and final size."
+   },
+   "approved": "2026-12-15"
   }
  ]
 }
