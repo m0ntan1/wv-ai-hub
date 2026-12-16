@@ -13,7 +13,7 @@ The headlines are the outlets' own words. They are not checked like the rest
 of the site; the page says so. Anything worth keeping goes through the normal
 update shift (desk log, timeline) with verification.
 """
-import argparse, datetime as dt, email.utils, html, json, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
+import argparse, datetime as dt, email.utils, hashlib, html, json, pathlib, re, sys, time, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
@@ -129,6 +129,15 @@ old = json.loads(OUT.read_text()) if OUT.exists() else {'items': []}
 by_url = {i['url']: i for i in old['items']}
 old_story = {i['url']: i.get('story') for i in old['items']}  # snapshot: cluster() edits items in place
 seen_titles = {norm_title(i['title']) for i in old['items']}
+used_ids = {i['id'] for i in old['items']}
+def new_id(url, nt):
+    """The last 60 characters of the URL path, or a hash-suffixed form when another item already holds that id
+    (two outlets on one syndicated slug, or one outlet re-slugging an article). Ids key story grouping, so they must be unique."""
+    base = re.sub(r'[^a-z0-9]+', '-', urllib.parse.urlparse(url).path.lower()).strip('-')[-60:].strip('-') or nt[:40]
+    if base in used_ids:
+        base = base[-51:].strip('-') + '-' + hashlib.sha1(url.encode()).hexdigest()[:8]
+    used_ids.add(base)
+    return base
 added, report = [], []
 for src_list, search in ((CFG['feeds'], False), (CFG['searches'], True)):
     for f in src_list:
@@ -156,7 +165,7 @@ for src_list, search in ((CFG['feeds'], False), (CFG['searches'], True)):
             nt = norm_title(it['title'])
             if url in by_url and it.get('by') and not search and 'by' not in by_url[url]: by_url[url]['by'] = it['by']  # credit older items too
             if url in by_url or nt in seen_titles: continue
-            rec = {'id': re.sub(r'[^a-z0-9]+', '-', urllib.parse.urlparse(url).path.lower()).strip('-')[-60:] or nt[:40],
+            rec = {'id': new_id(url, nt),
                    'd': d.strftime('%Y-%m-%dT%H:%M:%SZ'), 'title': it['title'], 'url': url,
                    'source': outlet_for(url, it['outlet'] or f['name']), **({'by': it['by']} if it.get('by') and not search else {}), 'summary': it['summary'][:280],
                    'projects': projects_of(blob), **({'energy': True} if energy_of(blob) else {}), 'via': f['id'], 'seen': now.strftime('%Y-%m-%dT%H:%M:%SZ')}

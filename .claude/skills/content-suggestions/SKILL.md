@@ -87,8 +87,8 @@ List cards whose status the editor changed since the last run:
 
 - 150 to 400 words, plain and sourced: what happened since the last episode, and what the upcoming event is. Same writing rules as above, and as `docs/update-plan.md` section 4. Every factual sentence carries a `[n]` marker.
 - Add it to `data/articles.json` (create the file as `[]` if it does not exist), newest first:
-  `{id: "<YYYY-MM-DD>-<county slug>-catchup", d, kind: "catchup", title, counties: ["Boone"], projects: [...], event: "<event id>", body: ["paragraph", ...], sources: [{n, label, url}], checked: "makenomistakes Standard, <date>: n/n claims confirmed"}`.
-- Audit it with `.claude/skills/makenomistakes/SKILL.md` at the **Standard** tier before you open the PR; record the result in `checked`.
+  `{id: "<YYYY-MM-DD>-<county slug>-catchup", d, kind: "catchup", title, counties: ["Boone"], projects: [...], event: "<event id>", body: ["paragraph", ...], sources: [{n, label, url}], checked: "<YYYY-MM-DD of the audit>", audit: "makenomistakes Standard: n/n claims confirmed"}`.
+- Audit it with `.claude/skills/makenomistakes/SKILL.md` at the **Standard** tier before you open the PR; put the audit date in `checked` (a plain date; `tools/check.py` rejects anything else) and the result line in `audit`.
 - Run `python3 -I tools/check.py`. Fix every error.
 - Open the pull request titled `Catch-up: <County> before <event short name>`, with the sources listed and the audit line. It says the site lists these articles in the news feed and on the county page once the news-feed change is merged; until then the article is data only.
 
