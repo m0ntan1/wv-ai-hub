@@ -129,7 +129,7 @@ Each card on `/cases` is a collapsed `<details>` (open on a project's own page).
   - the `next.d` date has passed (a `YYYY-MM` date passes when that month ends): "Next step was due …; update pending."
   - `checked` is more than 20 days old: "Not re-checked in N days." Project pages show the same line under Receipts (20 days; 180 for sites already operating).
   - `verify` is open: "One part not confirmed yet."
-  Decided cases (`stage: closed`) skip the first two. `tools/check.py` uses the same rules but warns the runs at 10 days (`--stale-days`), ten days before readers see it. Nothing waits longer than 30 days (`--max-stale-days`): sites already operating, Money roster companies and People entries all warn at 30, and an operating site's page shows the reader line at 30 too. Past 30 days the warning changes to `FLAG: EDITORIAL REVIEW`: the runs stop carrying the record quietly and put it in front of the editor under "Needs your call". It also warns when a dated event is `--event-window` days away (3) and the event's project, or an open case card tied to it, was last checked before that window: re-check before the meeting, not after. An event with no `project` stands for every project in its county. Change the rules in both places.
+  Decided cases (`stage: closed`) skip the first two. Every case not closed needs a `next` with text `t`; leave `d` blank when no date is set, and say so in `t`. `tools/check.py` uses the same rules but warns the runs at 10 days (`--stale-days`), ten days before readers see it. Nothing waits longer than 30 days (`--max-stale-days`): sites already operating, Money roster companies and People entries all warn at 30, and an operating site's page shows the reader line at 30 too. Past 30 days the warning changes to `FLAG: EDITORIAL REVIEW`: the runs stop carrying the record quietly and put it in front of the editor under "Needs your call". It also warns when a dated event is `--event-window` days away (3) and the event's project, or an open case card tied to it, was last checked before that window: re-check before the meeting, not after. An event with no `project` stands for every project in its county. Change the rules in both places.
 
 ### `events.json`
 `{id, date, end?, start?, endt?, type, title, desc?, venue?, address?, virtual?, county, host?, how?, project?, sources[], flag?, approx?, tbd?, label?}`
@@ -138,7 +138,7 @@ Each card on `/cases` is a collapsed `<details>` (open on a project's own page).
 - `county`: a county name or `Statewide`
 
 ### `standing.json`
-`{body, county, rule, where, next?, projects[], url, verify?, note?}`. `rule` is the published schedule in plain words. `next` is a one-off posted date that should be confirmed or cleared every shift.
+`{body, county, rule, where, next?, projects[], url, verify?, note?, checked}`. `rule` is the published schedule in plain words. `next` is a one-off posted date that should be confirmed or cleared every shift. `checked` is the date the schedule was last confirmed against `url` or the note's source; `tools/check.py` sends it to the editor past 30 days, like every other record.
 
 `schedule?` is the same rule in machine form, for the county calendars: `[{day: "MO".."SU", time: "HH:MM", nth?: [1-5 or -1 for last], except?: [...]}]`. Example (Preston): `[{day: "TU", time: "09:30", except: [-1]}, {day: "TU", time: "18:00", nth: [-1]}]` means every Tuesday at 9:30 a.m. except the last one, which is at 6 p.m. Only give a meeting a `schedule` when its rule is confirmed (no `verify`). `tools/build_follow.py` turns it into dated "(regular meeting)" entries for the next 91 days in that county's calendar, each with a note to check the agenda. Every deploy moves the window forward, so subscribers keep getting dates. When a rule changes, update `rule` and `schedule` together. `skip?: ["YYYY-MM-DD"]` drops dates the county has posted as cancelled (holiday weeks), and `extra?: [{date, time, title?}]` adds posted special or moved meetings (such as the January statutory meeting); each needs a source in `note`. Clear past entries in the January re-check.
 
@@ -146,7 +146,7 @@ Each card on `/cases` is a collapsed `<details>` (open on a project's own page).
 `{id, group, name, role, projects[], sources[], checked}`. `role` may contain simple HTML (links), so only the editor writes it. `group` is one of: Companies & Counsel, Residents & Organizations, State Government, Legislators, Counties & Courts, Journalists (groups show in the order they first appear in the file). `checked` is the date the role was last confirmed; `tools/check.py` warns after 30 days (`--people-stale-days`) and sends it to the editor past that. A named private person needs a source showing they chose to be public (`docs/update-plan.md`, rule 4).
 
 ### `network.json`
-`{nodes: [{id, label, kind, sub?, project?}], edges: [{a, b, label, src, note?}], checked}`
+`{nodes: [{id, label, kind, sub?, project?}], edges: [{a, b, label, src, note?}], checked}`. `checked` is the date the edges were last confirmed against their `src`; `tools/check.py` sends the graph to the editor past 30 days.
 - `kind`: `person` · `firm` · `company` · `project` · `case` · `group` · `law`
 - Edges read left to right: `a` + `label` + `b` (for example: Peter Markham, "attorney at", Bowles Rice). **Every edge needs `src`.**
 
