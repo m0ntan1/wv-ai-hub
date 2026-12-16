@@ -1002,7 +1002,7 @@ a.staff:hover { border-color: var(--fg-3); border-top-color: var(--who); }
   .fp-lead { display: flex; flex-direction: column; gap: 0; }
   .fp-colL, .fp-rail { display: contents; }
   .fp-blk { margin: 0 0 26px; }
-  .fp-b-map { order: 1; } .fp-b-reads { order: 2; } .fp-b-coming { order: 3; } .fp-b-news { order: 4; }
+  .fp-b-map { order: 1; } .fp-b-road { order: 2; } .fp-b-reads { order: 3; } .fp-b-coming { order: 4; } .fp-b-news { order: 5; }
   .fp-glance { grid-template-columns: minmax(0, 1fr); }
 }
 @media (max-width: 600px) { .fp-ev .d { font-size: 26px; } .fp-rbanner { flex-wrap: wrap; } .fp-acts { flex-direction: row; } }
@@ -1217,11 +1217,12 @@ body:not(.is-front) .nav { border-top: 0; }
    A hairline runs down between the columns. Then a tinted tallies band, notifications, and a black footer.
    ===================================================================== */
 @media (min-width: 861px) {
-  .fp-lead { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); grid-template-areas: "map reads" "news coming"; column-gap: 0; padding-top: 24px; }
+  .fp-lead { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); grid-template-rows: auto 1fr auto; grid-template-areas: "map reads" "road reads" "news coming"; column-gap: 0; padding-top: 24px; }
   /* Scoped to .fp-lead: the News page reuses .fp-rail and the Reads block, and must keep its own two-column grid. */
   .fp-lead .fp-colL, .fp-lead .fp-rail { display: contents; }
   .fp-b-map { grid-area: map; } .fp-lead .fp-b-reads { grid-area: reads; } .fp-b-news { grid-area: news; } .fp-b-coming { grid-area: coming; }
-  .fp-b-map, .fp-b-news { padding-right: 40px; }
+  .fp-b-road { grid-area: road; align-self: start; }
+  .fp-b-map, .fp-b-road, .fp-b-news { padding-right: 40px; }
   .fp-lead .fp-b-reads, .fp-b-coming { padding-left: 40px; border-left: 1px solid var(--rule); }
   .fp-b-news, .fp-b-coming { margin-top: 32px; padding-top: 24px; border-top: 2px solid var(--fg); }
   .fp-b-coming { padding-left: 40px; }
@@ -1327,3 +1328,20 @@ body:not(.is-front) .nav { border-top: 0; }
 .tab { background: transparent; border: 0; top: 0; padding: 10px 0 9px; color: var(--fg-3); }
 .tab:hover { color: var(--fg); }
 .tab.on { background: transparent; color: var(--fg); border: 0; box-shadow: inset 0 -2px 0 var(--fg); }
+
+/* =====================================================================
+   The Road So Far on the front page (Dec 2026): under the map legend, beside Rook's Read; after the map on phones.
+   Same parts as the Reads rail (.fp-read, .fp-btns); hairline rules, no filled boxes.
+   ===================================================================== */
+.fp-b-road { margin-top: 22px; padding-top: 14px; border-top: 1px solid var(--rule); }
+.fp-b-road .fp-sh { border-bottom: 0; margin-bottom: 0; padding-bottom: 0; }
+.fp-ep { border-bottom: 1px solid var(--rule); padding-top: 6px; }
+.fp-ep time { font-size: 13px; color: var(--fg-3); }
+.fp-road-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 24px; }
+.fp-road-next { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; font-size: 14px; }
+.fp-road-next > span { color: var(--fg-3); font-size: 13px; }
+.fp-road-next ol { list-style: none; display: flex; flex-wrap: wrap; gap: 4px 16px; margin: 0; padding: 0; font-family: var(--text); color: var(--fg-2); }
+.fp-road-next b { font-family: var(--sans); color: var(--fg); font-weight: 700; }
+.fp-b-road .fp-note { margin-top: 8px; }
+@media (max-width: 860px) { .fp-b-road { margin-top: 0; padding-top: 0; border-top: 0; } .fp-road-row { justify-content: flex-start; } }
+.fp-b-road .fp-ep h3 { font-size: 26px; }
