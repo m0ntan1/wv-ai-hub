@@ -61,6 +61,27 @@ export function trendOf(q) {
   if (ys.every(y => y <= -R.pct)) return { dir: 'down', pct: ys[0] };
   return null;
 }
+/** One trend chip (or a plain "no trend call" line) for a quarterly series, using the same rule as the company pages. */
+function trendLine(q, label) {
+  const R = RULE(), t = trendOf(q);
+  const rule = `${R.quarters} quarters in a row at least ${R.pct}% above or below the same quarter a year earlier`;
+  return `<div class="co-sig">${t
+    ? `<span class="tchip" title="${esc(`${label} ${t.dir === 'up' ? 'above' : 'below'} the same quarter a year earlier by at least ${R.pct}% for ${R.quarters} quarters in a row. Latest: ${pctTxt(t.pct)}.`)}">${t.dir === 'up' ? '▲' : '▼'} ${esc(label)} ${pctTxt(t.pct)}</span><span class="dim" style="font-size:12px">Trend arrows appear only after ${rule}.</span>`
+    : `<span class="dim" style="font-size:12px">No trend call: a trend arrow needs ${rule}, the same rule the company pages use.</span>`}</div>`;
+}
+/** Quarterly averages from a FRED monthly series ([['YYYY-MM', v], ...]); only complete quarters before the one holding `lastD`. */
+function fredQuarters(monthly, lastD) {
+  const by = new Map();
+  for (const [ym, v] of monthly || []) {
+    const [y, m] = ym.split('-').map(Number), qi = Math.floor((m - 1) / 3), key = `${y}-${qi}`;
+    if (!by.has(key)) by.set(key, { y, qi, vs: [] });
+    by.get(key).vs.push(v);
+  }
+  const [ly, lm] = (lastD || '9999-12').split('-').map(Number), lastKey = ly * 4 + Math.floor((lm - 1) / 3);
+  return [...by.values()].filter(x => x.vs.length === 3 && x.y * 4 + x.qi < lastKey)
+    .sort((a, b) => (a.y * 4 + a.qi) - (b.y * 4 + b.qi))
+    .map(x => ({ end: `${x.y}-${String(x.qi * 3 + 3).padStart(2, '0')}-${[31, 30, 30, 31][x.qi]}`, v: x.vs.reduce((a, b) => a + b, 0) / 3 }));
+}
 function trendChips(c) {
   const m = sec(c.id)?.metrics, R = RULE();
   if (!m) return '';
@@ -101,6 +122,7 @@ function capexChart() {
   const growth = totals[li] && prevI >= 0 && totals[prevI] ? (totals[li] / totals[prevI] - 1) * 100 : null;
   const derivedAny = sets.some(s => s.q.some(p => ends.includes(p.end) && p.derived));
   return `<div class="sig-hero"><div><b>${totals[li] !== null ? fmtVal(totals[li]) : 'n/a'}</b><span>combined, ${esc(qLabel(ends[li]))} quarter</span></div>${growth !== null ? `<div><b>${pctTxt(growth)}</b><span>vs. the same quarter a year earlier</span></div>` : ''}</div>
+    ${trendLine(ends.map((e, i) => ({ end: e, v: totals[i] })).filter(p => p.v !== null), 'Combined capex')}
     ${chartBox({ type: 'line', title: 'Quarterly cash spent on property and equipment', fmt: 'usd', zero: true, height: 230, xs: ends.map(qLabel), tipX: ends.map(e => 'Quarter ended ' + fmtDate(e)), series,
       note: `From each company's 10-Q and 10-K XBRL data on SEC EDGAR.${derivedAny ? ' Some quarters are derived: the filings report capital spending year to date, so a quarter is that figure minus the previous one.' : ''} Each company tags this figure a little differently in its XBRL data; hover or open the table for exact values.` })}`;
 }
@@ -112,7 +134,8 @@ function fredCard(s) {
   return `<article class="card sig">
     <h3>${esc(s.name)}</h3>
     <div class="sig-big"><b>${fmtVal(f.last.v, fm)}</b>${s.unit !== '%' ? `<small>${esc(s.unit)}</small>` : ''}<span>on ${esc(fmtDate(f.last.d))}</span></div>
-    ${ch !== null ? `<p class="sig-ch">${ch >= 0 ? 'Up' : 'Down'} ${s.unit === '%' ? Math.abs(ch).toFixed(2) + ' percentage points' : fmtVal(Math.abs(ch), fm)} from a year earlier (${fmtVal(f.yearAgo.v, fm)} on ${esc(fmtDate(f.yearAgo.d))})</p>` : ''}
+    ${ch !== null ? `<p class="sig-ch">${s.unit === '%' ? Math.abs(ch).toFixed(2) + ' percentage points' : fmtVal(Math.abs(ch), fm)} ${ch >= 0 ? 'higher' : 'lower'} than a year earlier (${fmtVal(f.yearAgo.v, fm)} on ${esc(fmtDate(f.yearAgo.d))}). That compares two single days, so it is not a trend call.</p>` : ''}
+    ${(q => trendLine(q, q.length ? qLabel(q[q.length - 1].end) + ' quarter avg.' : 'Quarterly avg.'))(fredQuarters(f.monthly, f.last.d))}
     ${chartBox({ type: 'line', fmt: fm, height: 110, xs: f.monthly.map(x => qLabel(x[0] + '-01')), tipX: f.monthly.map(x => 'Average, ' + fmtDate(x[0])), series: [{ label: s.name, color: 'var(--cyan)', v: f.monthly.map(x => x[1]) }], table: false })}
     <p class="dim sig-why"><b>Why it matters.</b> ${esc(s.why)}</p>
     <div class="srcs">${srcLink(s.source)}</div>
@@ -161,7 +184,7 @@ function powerCard() {
       <p class="dim rail-foot">${esc(E.foot)} <b>Why it matters.</b> ${esc(E.why)}</p>
       <div class="srcs">${E.sources.map(srcLink).join('')}</div>
     </div>` : '';
-  return `<section class="card rail-card rail-power" id="power"><div class="kicker">Power prices · checked ${esc(fmtDate((P || E).checked))}</div>${pjm}${eia}</section>`;
+  return `<section class="card rail-card rail-power" id="power"><div class="kicker">Power prices · checked ${esc(fmtDate([P?.checked, E?.checked].filter(Boolean).sort()[0]))}</div>${pjm}${eia}</section>`;
 }
 
 /** Every company on the roster as a small rectangle, grouped by tranche. */
