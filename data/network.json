@@ -251,7 +251,8 @@
   {
    "id": "silicon",
    "label": "Silicon Foundation",
-   "kind": "company"
+   "kind": "company",
+   "sub": "Silicon Foundry Energy LLC (legal name)"
   },
   {
    "id": "warwood",
