@@ -1,4 +1,4 @@
-// Front page: map and news on the left, Rook's three latest Reads and "Coming up" in the right rail,
+// Front page: map, The Road So Far (newest series episode) and news on the left, Rook's three latest Reads and "Coming up" in the right rail,
 // then projects by status and where each case stands. Design: /design (Dec 2026 mockup, version 20).
 import { D, updatedLine } from '../data.js';
 import { esc, safeUrl, toDate, DAYS, MONTHS, MON, DOW, STAGES, STATUS, STATUS_ORDER, statusColor, store, timeRange, isBitcoin } from '../lib.js';
@@ -6,6 +6,7 @@ import { mountMap } from '../map.js';
 import { stories } from './news.js';
 import { notifyHTML, wireNotify } from './notify.js';
 import { readsRail, wireListen } from './reads.js';
+import { roadRail } from './series.js';
 
 // Short labels for the date tags in "Coming up".
 const TYPE = { hearing: 'Hearing', psc: 'PSC', court: 'Court', legislature: 'Legislature', protest: 'Rally', community: 'Town hall', government: 'Government', developer: 'Developer', money: 'Money' };
@@ -43,6 +44,7 @@ export function front(main) {
             ${D.projects.some(isBitcoin) ? '<span><b class="btc">₿</b> Bitcoin mine</span>' : ''}</div>
           <p class="fp-note">Markers are approximate (town or road level). MARL is drawn as a simplified corridor; the faint Valley Link lines are every potential route its developer has published (none chosen yet). Click a county to see its dates.</p>
         </div>
+        ${roadRail()}
         <div class="fp-blk fp-b-news">
           <div class="fp-sh"><h2>In the news</h2><a href="/news">All ${allStories.length} stories →</a></div>
           <div id="fpNews">${allStories.slice(0, 30).map(s => `<div class="fp-story"><a href="${esc(safeUrl(s.lead.url))}" target="_blank" rel="noopener">${esc(s.lead.title)}</a>

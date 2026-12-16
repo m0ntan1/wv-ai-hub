@@ -3,7 +3,8 @@
 // Text is plain text: it is escaped here; only [n] source marks, **bold** and *italic* (case names) are drawn.
 // An episode shows only once the editor approved it ("approved" in the data; data.js filters).
 import { D } from '../data.js';
-import { esc, safeUrl, fmtDate, DAYS, toDate } from '../lib.js';
+import { esc, safeUrl, fmtDate, DAYS, DOW, toDate } from '../lib.js';
+import { parts, playAllLabel } from '../playlist.js';
 
 const STAKE = 'Founder\'s disclosure: WV AI Hub was founded by Rick Thomas (MØNTAN1). He owns land on the proposed MARL transmission route and has filed a protest against it. He works in AI and holds bitcoin.';
 const AI = 'Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Rook and the research team run on Claude, made by Anthropic, which is Monarch\'s anchor tenant. Analysis and opinion, for education only; not investment advice.';
@@ -56,13 +57,47 @@ export function series(main, id) {
       <h1 class="page-h">${esc(seriesName())}</h1>
       <p class="lede">${esc(S.blurb || '')}</p>
       <p class="dim" style="font-size:13.5px;margin-top:10px">Written and voiced by Rook Calloway, an AI persona, with an AI research team; each episode is approved by the editor. <a href="/podcast">Follow in a podcast app →</a></p>
+      ${all.some(e => e.audio) ? `<div class="fp-btns sr-play"><button type="button" class="fp-play" data-play-series=""><span aria-hidden="true">▶</span>${esc(playAllLabel())}</button><span class="dim">Plays every episode in order, from No. 01 or where you left off.</span></div>` : ''}
     </header>
-    <section class="sec">${all.length ? all.map(e => `<article class="pc-ep">
+    ${all.length ? parts().map(p => `<section class="sec sr-part">
+      <div class="sr-part-h"><h2>${esc(p.name)}</h2><span class="dim">${p.eps.length} episode${p.eps.length === 1 ? '' : 's'}</span><button type="button" class="fp-play" data-play-series="${esc(p.name)}"><span aria-hidden="true">▶</span>Play this part</button></div>
+      ${p.eps.map(epItem).join('')}</section>`).join('') + (all.some(e => !e.audio) ? `<section class="sec">${all.filter(e => !e.audio).map(epItem).join('')}</section>` : '') : '<section class="sec"><p class="dim">The first episode is on its way.</p></section>'}
+  </div>`;
+  return seriesName();
+}
+
+function epItem(e) {
+  return `<article class="pc-ep">
       <time datetime="${esc(e.d)}">No. ${String(e.n).padStart(2, '0')} · ${esc(fmtDate(e.d))}${e.part ? ' · ' + esc(e.part) : ''}</time>
       <h3><a href="/series/${esc(e.id)}">${esc(e.title)}</a></h3>
       <p>${esc(e.summary || '')}</p>
       ${e.audio ? `<audio class="rr-audio" controls preload="none" src="${esc(safeUrl(e.audio))}"><a href="${esc(safeUrl(e.audio))}">Listen (MP3)</a></audio>` : ''}
-    </article>`).join('') : '<p class="dim">The first episode is on its way.</p>'}</section>
+    </article>`;
+}
+
+/** Front page block, under the map: the newest episode with Read and Listen (the Listen button is wired by reads.js wireListen),
+ *  then the next few episode numbers. The first upcoming one is named from the newest episode's "next" line. */
+export function roadRail({ ahead = 3 } = {}) {
+  const all = D.series.episodes || [];
+  const e = all[all.length - 1];
+  if (!e) return '';
+  // First sentence of the summary, like the Reads rail's dek.
+  const dek = ((e.summary || '').match(/^.*?[.!?](\s|$)/) || [e.summary || ''])[0].trim();
+  const no = n => 'No. ' + String(n).padStart(2, '0'), t = toDate(e.d);
+  const nextName = (e.next || '').replace(/^.*?No\.\s*\d+\s*:\s*/, '').replace(/\.$/, '');
+  const next = Array.from({ length: ahead }, (_, i) => e.n + 1 + i)
+    .map((n, i) => `<li><b>${no(n)}</b>${i === 0 && nextName ? ' ' + esc(nextName) : ''}</li>`).join('');
+  return `<div class="fp-blk fp-b-road">
+    <div class="fp-sh"><h2>${esc(seriesName())}</h2><a href="/series">All episodes →</a></div>
+    <article class="fp-read fp-ep">
+      <time datetime="${esc(e.d)}">${no(e.n)}${e.part ? ' · ' + esc(e.part.replace(/\s*\(.*\)$/, '')) : ''} · ${DOW[t.getDay()]}, ${esc(fmtDate(e.d, { year: false }))}</time>
+      <h3><a href="/series/${esc(e.id)}">${esc(e.title)}</a></h3>
+      <p>${esc(dek)}</p>
+      <div class="fp-road-row">
+        <div class="fp-btns"><a class="fp-read-btn" href="/series/${esc(e.id)}">Read</a>${e.audio ? `<button type="button" class="fp-play" data-audio="${esc(safeUrl(e.audio))}"><span aria-hidden="true">▶</span>Listen</button><button type="button" class="fp-play pl-all" data-play-series="" title="Every episode in order, from No. 01 or where you left off"><span aria-hidden="true">▶</span>${esc(playAllLabel())}</button>` : ''}</div>
+        <div class="fp-road-next"><span>Coming next</span><ol>${next}</ol></div>
+      </div>
+    </article>
+    <p class="fp-note">${all.length} episode${all.length === 1 ? '' : 's'} so far. Rook is an AI persona with a synthetic voice. <a href="/podcast">Follow in a podcast app →</a></p>
   </div>`;
-  return seriesName();
 }

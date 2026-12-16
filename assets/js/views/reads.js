@@ -95,15 +95,19 @@ export function readsRail({ n = 3, more = false } = {}) {
 export function wireListen(root) {
   let audio = null, playing = null;
   const onClick = ev => {
-    const b = ev.target.closest('.fp-play'); if (!b) return;
+    const b = ev.target.closest('.fp-play[data-audio]'); if (!b) return;
     if (playing === b) { audio.pause(); b.firstChild.textContent = '▶'; playing = null; return; }
     if (audio) { audio.pause(); if (playing) playing.firstChild.textContent = '▶'; }
+    dispatchEvent(new CustomEvent('wvaudio', { detail: 'rail' }));
     audio = new Audio(b.dataset.audio); audio.play().catch(() => { go('/reads'); });
     audio.addEventListener('ended', () => { b.firstChild.textContent = '▶'; playing = null; });
     b.firstChild.textContent = '❚❚'; playing = b;
   };
+  // The series playlist (or anything else) started: stop this one.
+  const onOther = ev => { if (ev.detail !== 'rail' && audio && playing) { audio.pause(); playing.firstChild.textContent = '▶'; playing = null; } };
   root.addEventListener('click', onClick);
-  return () => { root.removeEventListener('click', onClick); if (audio) audio.pause(); };
+  addEventListener('wvaudio', onOther);
+  return () => { root.removeEventListener('click', onClick); removeEventListener('wvaudio', onOther); if (audio) audio.pause(); };
 }
 
 /** The newest Read, for the pinned spot in the news. */
