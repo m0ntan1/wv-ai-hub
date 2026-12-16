@@ -16,7 +16,7 @@
       { "label": "PJM: 2028/29 auction report (Table 2)", "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf" },
       { "label": "PJM: capacity market (RPM)", "url": "https://www.pjm.com/markets-and-operations/rpm" }
     ],
-    "checked": "2026-12-02"
+    "checked": "2026-12-16"
   },
   "eia": {
     "what": "Average retail price of electricity, cents per kilowatt-hour.",
@@ -32,6 +32,6 @@
     "sources": [
       { "label": "EIA: Electric Power Monthly, Table 5.6.A", "url": "https://www.eia.gov/electricity/monthly/epm_table_grapher.php?t=epmt_5_6_a" }
     ],
-    "checked": "2026-12-02"
+    "checked": "2026-12-16"
   }
 }

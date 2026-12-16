@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-16",
  "trendRule": {"pct": 10, "quarters": 2, "note": "A trend arrow shows only when a figure is at least pct percent above or below the same quarter a year earlier for this many quarters in a row."},
  "note": "The Money Desk roster. Hand-curated: a company enters only with a sourced reason. tools/fetch_filings.py reads the sec.cik fields and fills data/filings.json. Health reads are editorial and change only with the editor's approval (status 'pending' until then).",
  "tranches": [
@@ -55,7 +55,7 @@
     {"k": "Balance sheet", "v": "As of June 30, 2026: cash $1,478.4 million, total assets $17,252.0 million, total liabilities $12,359.8 million."},
     {"k": "Anthropic", "v": "Four agreements signed Aug 25, 2026 provide for payments of up to approximately $44.6 billion for GPU infrastructure at Monarch, subject to delivery and service-availability requirements. Nscale must use best efforts to obtain financing for the GPUs and buildings. As of the filing it had no binding commitments for any of that financing."},
     {"k": "Customers", "v": "The largest customer was 52% of revenue in the first half of 2026 and 73% in 2025. Separately, Microsoft statements of work provide for up to approximately $43.8 billion through December 2033."},
-    {"k": "Nvidia", "v": "At least $3.1 billion of convertible notes, including $1.0 billion to be issued to Nvidia, which the Nov 12 amended S-1 said would close on or around Nov 16, 2026. As of Dec 5, 2026, no later filing or report confirms that it closed (see catalysts).", "noReview": true},
+    {"k": "Nvidia", "v": "At least $3.1 billion of convertible notes, including $1.0 billion to be issued to Nvidia, which the Nov 12 amended S-1 said would close on or around Nov 16, 2026. As of Dec 16, 2026, Nscale's EDGAR filing list shows nothing after the Nov 12 amendment, and we have found no report confirming that it closed (see catalysts).", "noReview": true},
     {"k": "Controls", "v": "The company reports material weaknesses in its internal control over financial reporting."},
     {"k": "Going concern", "v": "Reliance on uncommitted financing \"initially raised substantial doubt\" about the company continuing as a going concern; management concluded its plan to defer or cut capital spending if needed resolves that doubt. The Nov 12 amended S-1 says that assessment came before later commitments, some of which cannot be deferred, and that it now needs additional financing for 2027 (see risks)."},
     {"k": "Offering", "v": "Lead bookrunners: Goldman Sachs, J.P. Morgan, and Morgan Stanley. The price range is blank in the S-1."}
@@ -69,7 +69,7 @@
     "The Nov 12 amended S-1 says it placed new GPU and equipment purchase orders, partly to avoid delay penalties in the Anthropic agreements, that raised its near-term capital commitments, some of which cannot be deferred or cancelled, and that it \"will be required to obtain additional financing to meet our forecast obligations in 2027.\""
    ],
    "catalysts": [
-    {"t": "Whether Nvidia's $1.0 billion note purchase closed: the Nov 12 amended S-1 said it would close on or around Nov 16, and no later filing on EDGAR as of Dec 7 reports it (Nscale's EDGAR filing list shows nothing after the Nov 12 amendment)", "src": {"label": "Nscale S-1/A, Nov 12, 2026", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"}, "verify": "The closing date has passed; we found no filing or report confirming that the sale closed."},
+    {"t": "Whether Nvidia's $1.0 billion note purchase closed: the Nov 12 amended S-1 said it would close on or around Nov 16, and no later filing on EDGAR as of Dec 16 reports it (Nscale's EDGAR filing list shows nothing after the Nov 12 amendment)", "src": {"label": "Nscale S-1/A, Nov 12, 2026", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"}, "verify": "The closing date has passed; we found no filing or report confirming that the sale closed."},
     {"t": "IPO pricing: the Nov 12 amended S-1 still has no price range; a further amendment with one, then a final prospectus (form 424B4), comes next", "src": {"label": "Nscale S-1/A, Nov 12, 2026", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"}},
     {"t": "IPO timing: Bloomberg reported Dec 3, 2026 that Nscale has pushed its IPO to 2027 and is weighing a first-quarter listing, with March the likeliest window", "d": "2027-03", "approx": true, "src": {"label": "Bloomberg via Yahoo Finance, Dec 3, 2026", "url": "https://finance.yahoo.com/news/nscale-pushes-planned-ipo-2027-152103362.html"}, "verify": "Only a news report (Bloomberg, citing people familiar with the plans); no SEC filing gives the new timing."},
     {"t": "Financing for the Anthropic build at Monarch: Nscale said Dec 9, 2026 that full financing is not yet secured, began pausing construction in stages, and expects to close project financing in the first quarter of 2027; watch for an 8-K or amendment announcing it", "d": "2027-03", "approx": true, "src": {"label": "WSAZ, Dec 9, 2026 (Nscale statement)", "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"}, "reviewBy": "2027-04-01", "reviewWhy": "The first quarter of 2027 has ended; check whether Monarch's financing closed and construction resumed."},
@@ -310,9 +310,19 @@
    "tie": "Investor and supplier at Monarch: $1.0 billion of Nscale convertible notes or shares (Nscale S-1), and the Vera Rubin GPUs in the Anthropic agreements. Reported to be in talks to guarantee Monarch construction debt.",
    "sources": [
     {"label": "Nscale S-1, Sep 18, 2026", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"},
-    {"label": "TechCrunch: debt guarantee talks", "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/"}
+    {"label": "TechCrunch: debt guarantee talks", "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/"},
+    {"label": "Nvidia 10-Q, quarter ended Oct 25, 2026 (filed Dec 9, 2026)", "url": "https://www.sec.gov/Archives/edgar/data/1045810/000104581026000101/nvda-20261025.htm"}
    ],
-   "health": {"status": "stable", "why": "Revenue of $96.2 billion in the quarter ended Jul 26, 2026, up 106% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-10"
+   "factsAsOf": "From Nvidia's 10-Q for the quarter ended Oct 25, 2026, filed Dec 9, 2026, and Nscale's amended S-1 of Nov 12, 2026.",
+   "facts": [
+    {"k": "Nscale notes", "v": "Nscale's Nov 12 amended S-1 says $1.0 billion of its convertible notes were to be issued to Nvidia, closing on or around Nov 16, 2026. As of Dec 16, 2026, no SEC filing by either company confirms that it closed. Nvidia's 10-Q does not name Nscale.", "noReview": true},
+    {"k": "Guarantees", "v": "Nvidia reports maximum gross exposure of $118.0 billion under guarantees as of Oct 25, 2026: $105.0 billion of credit support for an SB Energy buildout on behalf of an OpenAI affiliate, $9.5 billion of power and systems credit support, and $3.5 billion of land, power, and shell guarantees for neocloud partners. It says it has made no payments under them."},
+    {"k": "Neocloud financing", "v": "The 10-Q says neoclouds \"have experienced, and may continue to experience, delays or changes in planned capital raising and challenges securing land and power or completing data center infrastructure on schedule.\" It does not name which ones."}
+   ],
+   "catalysts": [
+    {"t": "Whether Nvidia's $1.0 billion purchase of Nscale convertible notes closed: due on or around Nov 16, and no filing by either company confirms it as of Dec 16", "src": {"label": "Nscale S-1/A, Nov 12, 2026", "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"}, "verify": "The closing date has passed; we found no filing or report confirming that the sale closed."}
+   ],
+   "health": {"status": "stable", "why": "Revenue of $96.2 billion in the quarter ended Jul 26, 2026, up 106% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-16"
   },
   {
    "id": "blackstone", "name": "Blackstone", "tranche": "backers", "listing": "public", "ticker": "BX",
@@ -397,7 +407,7 @@
   {"id": "wartsila", "name": "Wärtsilä", "tranche": "shovels", "group": "Power generation", "listing": "foreign", "ticker": "WRT1V", "exchange": "Nasdaq Helsinki",
    "tie": "Large gas engines for power plants.", "sources": [], "unknown": "Listed in Finland, so it does not file with the SEC. Its reports are on its own investor site.", "irUrl": "https://www.wartsila.com/investors", "health": {"status": "pending"}, "checked": "2026-12-14"},
   {"id": "siemens-energy", "name": "Siemens Energy", "tranche": "shovels", "group": "Power generation", "listing": "foreign", "ticker": "ENR", "exchange": "Frankfurt",
-   "tie": "Gas turbines and grid equipment.", "sources": [], "unknown": "Listed in Germany, so it does not file with the SEC.", "irUrl": "https://www.siemens-energy.com/global/en/home/investor-relations.html", "health": {"status": "pending"}, "checked": "2026-11-03"},
+   "tie": "Gas turbines and grid equipment.", "sources": [], "unknown": "Listed in Germany, so it does not file with the SEC. Its investor site now carries the Omterra brand (Siemens Energy and Siemens Gamesa); the listed parent is still Siemens Energy AG.", "irUrl": "https://www.omterra.com/global/en/home/investor-relations.html", "health": {"status": "pending"}, "checked": "2026-12-16"},
   {"id": "eaton", "name": "Eaton", "tranche": "shovels", "group": "Electrical gear", "listing": "public", "ticker": "ETN", "sec": {"cik": "0001551182"},
    "tie": "Switchgear, transformers, and power distribution for data centers.", "sources": [], "health": {"status": "stable", "why": "Revenue of $8.5 billion in the quarter ended Jun 30, 2026, up 21% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-10"},
   {"id": "vertiv", "name": "Vertiv", "tranche": "shovels", "group": "Electrical gear", "listing": "public", "ticker": "VRT", "sec": {"cik": "0001674101"},
@@ -405,11 +415,11 @@
   {"id": "hubbell", "name": "Hubbell", "tranche": "shovels", "group": "Electrical gear", "listing": "public", "ticker": "HUBB", "sec": {"cik": "0000048898"},
    "tie": "Utility and electrical components, a read on grid build-out.", "sources": [], "health": {"status": "stable", "why": "Revenue of $1.9 billion in the quarter ended Sep 30, 2026, up 25% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-10"},
   {"id": "schneider", "name": "Schneider Electric", "tranche": "shovels", "group": "Electrical gear", "listing": "foreign", "ticker": "SU", "exchange": "Euronext Paris",
-   "tie": "Power distribution and cooling for data centers.", "sources": [], "unknown": "Listed in France, so it does not file with the SEC.", "irUrl": "https://www.se.com/ww/en/about-us/investor-relations/", "health": {"status": "pending"}, "checked": "2026-11-03"},
+   "tie": "Power distribution and cooling for data centers.", "sources": [], "unknown": "Listed in France, so it does not file with the SEC.", "irUrl": "https://www.se.com/ww/en/about-us/investor-relations/", "health": {"status": "pending"}, "checked": "2026-12-16"},
   {"id": "trane", "name": "Trane Technologies", "tranche": "shovels", "group": "Cooling", "listing": "public", "ticker": "TT", "sec": {"cik": "0001466258"},
    "tie": "Chillers and cooling systems.", "sources": [], "health": {"status": "stable", "why": "Revenue of $6.8 billion in the quarter ended Sep 30, 2026, up 18% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-10"},
   {"id": "daikin", "name": "Daikin", "tranche": "shovels", "group": "Cooling", "listing": "foreign", "ticker": "6367", "exchange": "Tokyo",
-   "tie": "Cooling systems.", "sources": [], "unknown": "Listed in Japan, so it does not file with the SEC.", "irUrl": "https://www.daikin.com/investor", "health": {"status": "pending"}, "checked": "2026-11-03"},
+   "tie": "Cooling systems.", "sources": [], "unknown": "Listed in Japan, so it does not file with the SEC.", "irUrl": "https://www.daikin.com/investor", "health": {"status": "pending"}, "checked": "2026-12-16"},
   {"id": "quanta", "name": "Quanta Services", "tranche": "shovels", "group": "Construction and transmission", "listing": "public", "ticker": "PWR", "sec": {"cik": "0001050915"},
    "tie": "Builds transmission lines and substations.", "sources": [], "health": {"status": "stable", "why": "Revenue of $12.0 billion in the quarter ended Sep 30, 2026, up 57% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-10"},
   {"id": "mastec", "name": "MasTec", "tranche": "shovels", "group": "Construction and transmission", "listing": "public", "ticker": "MTZ", "sec": {"cik": "0000015615"},
@@ -419,9 +429,11 @@
   {"id": "eqt", "name": "EQT", "tranche": "shovels", "group": "Appalachian gas", "listing": "public", "ticker": "EQT", "sec": {"cik": "0000033213"},
    "tie": "A major natural gas producer in the Appalachian Basin.", "sources": [],
    "catalysts": [
-    {"t": "EQT agreed on Oct 25, 2026 to acquire Range Resources in a merger. It filed 14 merger communications (Form 425) with the SEC from Oct 26 to Dec 7, 2026; we have read only the Oct 26 report", "src": {"label": "EQT 8-K, filed Oct 26, 2026", "url": "https://www.sec.gov/Archives/edgar/data/33213/000121390026112245/ea0309601-8k425_eqtcorp.htm"}}
+    {"t": "EQT agreed on Oct 25, 2026 to acquire Range Resources in a merger. It filed 14 merger communications (Form 425) with the SEC from Oct 26 to Dec 7, 2026, none since; we have read only the Oct 26 report", "src": {"label": "EQT 8-K, filed Oct 26, 2026", "url": "https://www.sec.gov/Archives/edgar/data/33213/000121390026112245/ea0309601-8k425_eqtcorp.htm"}},
+    {"t": "Shareholder votes on the Range merger: EQT filed its merger registration (Form S-4) on Dec 14, 2026. Range holders would get 0.987 of an EQT share per Range share, leaving EQT holders with about 73% of the combined company. Both companies hold special meetings once the SEC declares the S-4 effective; no dates are set yet", "src": {"label": "EQT S-4 (preliminary), Dec 14, 2026", "url": "https://www.sec.gov/Archives/edgar/data/33213/000121390026129329/ea0313116-01.htm"}},
+    {"t": "Merger close: the S-4 says EQT and Range expect to complete the merger in the first quarter of 2027, subject to shareholder votes and the antitrust (HSR) waiting period", "d": "2027-03", "approx": true, "src": {"label": "EQT S-4 (preliminary), Dec 14, 2026", "url": "https://www.sec.gov/Archives/edgar/data/33213/000121390026129329/ea0313116-01.htm"}, "reviewBy": "2027-04-01", "reviewWhy": "The first quarter of 2027 has ended; check whether the EQT-Range merger closed."}
    ],
-   "health": {"status": "stable", "why": "Revenue of $1.8 billion in the quarter ended Sep 30, 2026, down 10% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-10"},
+   "health": {"status": "stable", "why": "Revenue of $1.8 billion in the quarter ended Sep 30, 2026, down 10% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-16"},
   {"id": "williams", "name": "Williams", "tranche": "shovels", "group": "Appalachian gas", "listing": "public", "ticker": "WMB", "sec": {"cik": "0000107263"},
    "tie": "Gas pipelines, including lines that serve the Appalachian Basin.", "sources": [], "health": {"status": "stable", "why": "Revenue of $3.1 billion in the quarter ended Jun 30, 2026, up 10% from a year earlier, with a profit in each of the last four quarters. Like most pipeline companies, it carries large long-term debt ($28.1 billion). Figures run through Jun 30, 2026, the latest in the SEC's structured data; a newer report was filed Nov 2, 2026.", "approved": "2026-11-03"}, "checked": "2026-12-10"},
   {"id": "nucor", "name": "Nucor", "tranche": "shovels", "group": "Steel", "listing": "public", "ticker": "NUE", "sec": {"cik": "0000073309"},
