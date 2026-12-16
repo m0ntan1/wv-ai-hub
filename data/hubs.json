@@ -854,7 +854,7 @@
    },
    {
     "title": "Nscale takes over Monarch; Anthropic signs on.",
-    "html": "UK-based Nscale bought Fidelis-affiliated American Intelligence & Power Corp. (AIPCorp) in March 2026 and is developing the planned Monarch Compute Campus in Mason County. Its proposed 2.16 GW gas-fired microgrid is under DEP air review, and Nscale's S-1 says Anthropic agreed to payments of up to approximately $44.6 billion, subject to delivery and availability requirements, for GPU services at the campus. See <a href=\"#proj-monarch\">Project Watch</a>.",
+    "html": "UK-based Nscale bought Fidelis-affiliated American Intelligence & Power Corp. (AIPCorp) in March 2026 and is developing the planned Monarch Compute Campus in Mason County. DEP issued the air permit (R14-0042) for its 2.16 GW gas-fired microgrid on Dec 4, 2026, and Nscale's S-1 says Anthropic agreed to payments of up to approximately $44.6 billion, subject to delivery and availability requirements, for GPU services at the campus. See <a href=\"#proj-monarch\">Project Watch</a>.",
     "sources": [
      {
       "label": "TechCrunch, Oct 2026",
@@ -871,9 +871,13 @@
      {
       "label": "WV DEP, public comment on the Monarch air permit",
       "url": "https://dep.wv.gov/news/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus.aspx"
+     },
+     {
+      "label": "DEP DAQ: signed air permit R14-0042, issued Dec 4, 2026",
+      "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/053-00136_PERM_14-0042_Signed.pdf"
      }
     ],
-    "d": "2026-10-30",
+    "d": "2026-12-04",
     "place": null,
     "county": "Mason",
     "region": "Southwestern",
