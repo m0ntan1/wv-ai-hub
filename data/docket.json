@@ -47,7 +47,7 @@
   "where": "ICA → SCAWV",
   "case": "26-ICA-92; 25-ICA-391",
   "status": "Refiling",
-  "stage": "closed",
+  "stage": "open",
   "stamp": "Dismissed · refiling",
   "tone": "alarm",
   "summary": "On Aug 26 the Intermediate Court of Appeals dismissed both appeals on jurisdiction, not on the merits. Earlier, Judges Daniel Greear and Charles Lorensen recused over ties to Speaker <strong>Roger Hanshaw</strong>'s firm Bowles Rice, and SCAWV refused Fundamental Data's bid to skip the ICA. Appalachian Mountain Advocates says the groups will refile.",
@@ -87,9 +87,14 @@
    {
     "label": "WV News, Aug 2026 (both case numbers)",
     "url": "https://www.wvnews.com/news/wvnews/west-virginia-intermediate-court-dismisses-two-appeals-tied-to-tucker-county-data-center-permits/article_e1084ab9-5dba-4239-90ef-dfadd5e46531.html"
+   },
+   {
+    "label": "Data Center Litigation Observatory, case DCLO-0190 (lists the Supreme Court appeal as pending; viewed Dec 16, 2026)",
+    "url": "https://datacentrelitigation.org/case/DCLO-0190"
    }
   ],
-  "checked": "2026-12-11"
+  "checked": "2026-12-11",
+  "verify": "The Supreme Court of Appeals step comes from a litigation tracker, not the court: datacentrelitigation.org lists a parallel notice of appeal of the Air Quality Board's Feb 5, 2026 order as pending there, and the ICA's Aug 26 order noted good cause for an out-of-time appeal to that court. We have not found the case on the Supreme Court's docket."
  },
  {
   "id": "mingo-suit",
@@ -139,7 +144,10 @@
    "Putnam",
    "Monongalia"
   ],
-  "next": null,
+  "next": {
+   "t": "Any lawsuit by Putnam or Monongalia County over HB 2014. None has been filed; no date set.",
+   "d": ""
+  },
   "sources": [
    {
     "label": "Dominion Post (Sikora)",
@@ -655,7 +663,10 @@
    "valleylink"
   ],
   "counties": [],
-  "next": null,
+  "next": {
+   "t": "Valley Link's certificate application, which will get its own case number (expected late 2026 or early 2027; no date set).",
+   "d": ""
+  },
   "sources": [
    {
     "label": "Dominion Post, Sep 16, 2026",
@@ -786,7 +797,10 @@
    "hb2014"
   ],
   "counties": [],
-  "next": null,
+  "next": {
+   "t": "Next step under the Commission's Sep 14, 2026 procedural order (no date confirmed; we have not opened the order).",
+   "d": ""
+  },
   "sources": [
    {
     "label": "PSC docket activity, Dec 10 (revised Exhibit E, Appalachian Power)",
@@ -867,7 +881,10 @@
    "monarch"
   ],
   "counties": [],
-  "next": null,
+  "next": {
+   "t": "Any further DEP action on the site (no date set).",
+   "d": ""
+  },
   "sources": [
    {
     "label": "Charleston Gazette-Mail",
