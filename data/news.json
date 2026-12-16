@@ -4111,7 +4111,9 @@
    "url": "https://www.wowktv.com/news/west-virginia/mason-county-wv/mason-county-passes-school-excess-levy/",
    "source": "WOWK 13",
    "summary": "MASON COUNTY, W.Va. (WOWK) - The excess levy for Mason County Schools has passed at the polls, and schools could now see major tax revenue from two high-impact data centers coming to the county. According to the Mason County Clerk's office, the levy passed with 52.8% of the vote,",
-   "projects": [],
+   "projects": [
+    "hb2014"
+   ],
    "via": "wowk",
    "seen": "2026-11-04T11:06:45Z",
    "story": "ginia-mason-county-wv-mason-county-passes-school-excess-levy"
@@ -4987,7 +4989,9 @@
    "url": "https://www.msn.com/en-us/news/other/psc-modifies-coal-fired-plant-mandate/ar-AA2fCuSK",
    "source": "WOWK-TV on MSN",
    "summary": "CHARLESTON, W.Va. (WOWK) — The West Virginia Public Service Commission (PSC) modified a lesser-known provision of HB 2014 mandating coal-fired plants remain operational 69% of the year. “HB 2014 was ...",
-   "projects": [],
+   "projects": [
+    "hb2014"
+   ],
    "via": "bing-hb2014",
    "seen": "2026-11-03T13:03:33Z",
    "story": "news-other-psc-modifies-coal-fired-plant-mandate-ar-aa2fcusk"
@@ -5351,7 +5355,9 @@
    "url": "https://www.msn.com/en-us/money/general/psc-hears-public-comment-on-west-virginia-s-microgrid-rules/ar-AA2d9kYe",
    "source": "MSN",
    "summary": "CHARLESTON, W.Va. (WBOY) — Could your electric bill increase under House Bill 2014? That was part of the testimony heard Monday by the Public Service Commission of West Virginia (PSC) in Charleston.",
-   "projects": [],
+   "projects": [
+    "hb2014"
+   ],
    "via": "bing-microgrid",
    "seen": "2026-11-03T13:03:33Z",
    "story": "ublic-comment-on-west-virginia-s-microgrid-rules-ar-aa2d9kye"

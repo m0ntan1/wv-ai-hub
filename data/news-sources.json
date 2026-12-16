@@ -320,7 +320,10 @@
    "silicon foundation",
    "silicon foundry",
    "centre foundry",
-   "barks"
+   "barks",
+   "wheeling data center",
+   "wheeling's data center",
+   "ohio county data center"
   ],
   "monroe": [
    "monroe county"
@@ -336,6 +339,15 @@
   "valleylink": [
    "valley link",
    "valley north"
+  ],
+  "hb2014": [
+   "hb 2014",
+   "hb2014",
+   "house bill 2014",
+   "microgrid district",
+   "high-impact data center",
+   "high impact data center",
+   "power generation and consumption act"
   ]
  },
  "block": [
