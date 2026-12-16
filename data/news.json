@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T12:04:22Z",
+ "updated": "2026-12-16T05:59:36Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,35 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "t2mxrzm5r3njr3ztcmtrauwwx3fhqzlyaep6m0vvn3jsuwjttkp6xzjzcejr",
+   "d": "2026-12-15T15:19:00Z",
+   "title": "Nvidia could provide financial backing for Nscale’s Mason County project",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOOFR0Qm1MRkFDbmFqX1RyQjFNejZHVnRtd3F0RkdsbVpIWV9NdXlKSzdDYVhmTTh6WHlmdG0zQWpsVC1oMVpoYXZ4ZWN6bVhlejZBQV9RaXdRZy10VjNrT2k3OXRfODV1SHczcmhJWWt4THdfeUUwNDN2cVBDX3J2TXRZWUVFOG1EcjFhbS1hdjBvb3VsYTJaZUU4SVN3OV8tQ1FxNE9HVUFQMEpXTm9wN3VVYjVCLW1TTnZ4OGVZQVpMT2MxRzM5R3NJR3ZTcmtraUwwX3FHQzlyaEp6M0VVN3JsUWJTTkp6XzJzcEJR?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-16T05:59:36Z",
+   "story": "t2mxrzm5r3njr3ztcmtrauwwx3fhqzlyaep6m0vvn3jsuwjttkp6xzjzcejr"
+  },
+  {
+   "id": "ss-pro-shops-founder-opposes-valley-link-project-vi-aa2jcohk",
+   "d": "2026-12-15T15:10:39Z",
+   "title": "Bass Pro Shops founder opposes Valley Link project",
+   "url": "https://www.msn.com/en-us/money/economy/bass-pro-shops-founder-opposes-valley-link-project/vi-AA2jCOHk",
+   "source": "WBOY Clarksburg on MSN",
+   "summary": "Bass Pro Shops Founder Johnny Morris has spoken out against the proposed Valley Link transmission line project that could cross through several West Virginia counties on its way to Frederick, Md.",
+   "projects": [
+    "valleylink"
+   ],
+   "energy": true,
+   "via": "bing-valleylink",
+   "seen": "2026-12-16T05:59:36Z",
+   "story": "ss-pro-shops-founder-opposes-valley-link-project-vi-aa2jcohk"
+  },
   {
    "id": "p-special-report-46e",
    "d": "2026-12-15T11:00:54Z",
@@ -67,6 +96,20 @@
    "via": "intelligencer",
    "seen": "2026-12-15T12:04:22Z",
    "story": "-5-million-in-grant-funding-awarded-for-sammis-redevelopment"
+  },
+  {
+   "id": "-articles-datacenter-financing-gone-elon-musk-113520317-html",
+   "d": "2026-12-15T03:35:00Z",
+   "title": "‘Datacenter Financing Is Gone’: Elon Musk Just Issued a Stark New Warning. What That Means for Anthropic Stock as Nscale Pauses West Virginia Plans.",
+   "url": "https://finance.yahoo.com/technology/ai/articles/datacenter-financing-gone-elon-musk-113520317.html",
+   "source": "Yahoo Finance",
+   "summary": "Data center financing may be at risk, according to Elon Musk, as Nscale, which supports Anthropic, pauses a major buildout.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-16T05:59:36Z",
+   "story": "-articles-datacenter-financing-gone-elon-musk-113520317-html"
   },
   {
    "id": "cale-slows-data-center-construction-while-it-seeks-financing",
@@ -498,6 +541,20 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "news-business-article318509781-html",
+   "d": "2026-12-11T03:45:00Z",
+   "title": "Dell shares slide as Nscale financing woes put AI data center project on hold",
+   "url": "https://www.miamiherald.com/news/business/article318509781.html",
+   "source": "Miami Herald",
+   "summary": "Dell shares fell 7% on Friday amid concerns over its exposure to Nvidia-backed Nscale, which is facing financing challenges and has paused construction at its flagship data center project in West ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-16T05:59:36Z",
    "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
   },
   {
@@ -2235,6 +2292,19 @@
    "via": "vamercury",
    "seen": "2026-12-06T00:12:33Z",
    "story": "rger-hearings-wrap-up-at-the-scc-decision-expected-by-jan-11"
+  },
+  {
+   "id": "ziwkxlbhdqdy0ytl80aexmmfd6v2i0vhbmtkdmbxlkyxn2dgytx2pvvf9ouq",
+   "d": "2026-11-25T08:00:00Z",
+   "title": "Miner allies fight for help to breathe at UMWA Labor Day gathering in Boone County",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPMEtqNzZibkRUcWRBZDN5cXV5UmoyNE9Xa3FKOFprTVQtaXBYYTFmQzQ4UHNBMmViNEp1M1JzU0RkZzJUeEhmbHpnNm9OZlNQR29OQ3NrUzZIMEZzQzlsTGpzRThleDVzN0UxcExGZWhxTVFEcGNnR3A0OExrNnpFa21RMExnVjlnWDNFQnNPamlNWjFKR1VLeVQzNk5qSWVhSi1OM0ZiRjhsbHhvTkhGVU5EeGR5dTVxTC1ZcUJSZjlIUUhaRUVLekwtcm1tR0cyOXZiWkxlbHdqdy0yTl80aExmMFd6V2I0VHBMTkdmbXlkYXN2dGYtX2pvVF9OUQ?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-herald",
+   "seen": "2026-12-16T05:59:36Z",
+   "story": "ziwkxlbhdqdy0ytl80aexmmfd6v2i0vhbmtkdmbxlkyxn2dgytx2pvvf9ouq"
   },
   {
    "id": "data-centers-wont-raise-power-bills-he-previews-2027-session",
@@ -5390,77 +5460,6 @@
    "via": "bing-hb2014",
    "seen": "2026-11-13T19:49:42Z",
    "story": "outpacing-west-virginia-s-outdated-revenue-model-ar-aa2bmlul"
-  },
-  {
-   "id": "ter-procedural-dismissals-in-fundamental-data-permit-appeals",
-   "d": "2026-08-28T17:09:45Z",
-   "title": "Groups seek a hearing after procedural dismissals in Fundamental Data permit appeals",
-   "url": "https://www.wvhighlands.org/2026/08/28/groups-seek-a-hearing-after-procedural-dismissals-in-fundamental-data-permit-appeals/",
-   "source": "WV Highlands Conservancy",
-   "summary": "FOR IMMEDIATE RELEASE August 28, 2026 Contact: Olivia Miller, Interim Executive Director, West Virginia Highlands Conservancy, olivia.miller@wvhighlands.org Nikki Forrester, Director of Communications, Tucker United, comms@tuckerunited.com Jim Kotcon, West Virginia Chapter […] Th",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "wvhc",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ter-procedural-dismissals-in-fundamental-data-permit-appeals",
-   "by": "Jordan Howes"
-  },
-  {
-   "id": "ains-momentum-with-reported-45-billion-agreement-ar-aa2b876u",
-   "d": "2026-08-28T10:21:16Z",
-   "title": "West Virginia’s AI push gains momentum with reported $45 billion agreement",
-   "url": "https://www.msn.com/en-us/news/other/west-virginia-s-ai-push-gains-momentum-with-reported-45-billion-agreement/ar-AA2b876u",
-   "source": "WVNS-TV on MSN",
-   "summary": "CHARLESTON, WV (WVNS) – Governor Patrick Morrisey applauded Nscale over a reported $45 billion investment in AI at its West Virginia data center campus. According to a press release from the West ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-dc",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "ains-momentum-with-reported-45-billion-agreement-ar-aa2b876u"
-  },
-  {
-   "id": "pics-45-billion-nscale-deal-buys-460-megawatts-of-vera-rubin",
-   "d": "2026-08-28T08:30:00Z",
-   "title": "Anthropic's $45 Billion Nscale Deal Buys 460 Megawatts Of Vera Rubin",
-   "url": "https://www.forbes.com/sites/jonmarkman/2026/08/28/anthropics-45-billion-nscale-deal-buys-460-megawatts-of-vera-rubin/",
-   "source": "Forbes",
-   "summary": "Forbes contributors publish independent expert analyses and insights. Analyzing tech stocks through the prism of cultural change. This voice experience is generated by AI. Learn more. This voice ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-08T19:44:40Z",
-   "story": "pics-45-billion-nscale-deal-buys-460-megawatts-of-vera-rubin"
-  },
-  {
-   "id": "ata-permit-article-8cab2537-09ff-4f66-b690-3a2ea0aa11b1-html",
-   "d": "2026-08-28T08:08:00Z",
-   "title": "W.Va. Intermediate Court dismisses environmental groups’ challenges to Fundamental Data permit",
-   "url": "https://www.register-herald.com/news/state_region/w-va-intermediate-court-dismisses-environmental-groups-challenges-to-fundamental-data-permit/article_8cab2537-09ff-4f66-b690-3a2ea0aa11b1.html",
-   "source": "The Register-Herald",
-   "summary": "CHARLESTON — The West Virginia Intermediate Court of Appeals dismissed two appeals challenging Fundamental Data’s proposed Tucker County data center and power plant this week, ruling that it does not ...",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "bing-ridgeline",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ata-permit-article-8cab2537-09ff-4f66-b690-3a2ea0aa11b1-html"
-  },
-  {
-   "id": "ould-lift-data-center-appeal-to-wv-supreme-court-ar-aa2b453z",
-   "d": "2026-08-27T13:35:39Z",
-   "title": "Judges’ orders could lift data center appeal to WV Supreme Court",
-   "url": "https://www.msn.com/en-us/news/other/judges-orders-could-lift-data-center-appeal-to-wv-supreme-court/ar-AA2b453z",
-   "source": "WBOY 12 News on MSN",
-   "summary": "West Virginia's Intermediate Court of Appeals ruled in two orders issued Wednesday that it lacks jurisdiction in the legal dispute over a state air quality permit for a Tucker County data center.",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "bing-dc",
-   "seen": "2026-11-09T11:45:31Z",
-   "story": "ould-lift-data-center-appeal-to-wv-supreme-court-ar-aa2b453z"
   }
  ]
 }
