@@ -10,6 +10,7 @@ WARNINGS (exit 0) are a to-do list for the next update shift: past "next" dates,
 stale checks, markers outside their county, ⚠ Verify items still open.
 """
 import argparse, datetime, json, re, sys, pathlib, urllib.request, concurrent.futures
+from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ap = argparse.ArgumentParser()
@@ -139,6 +140,8 @@ for k in DK:
     sources_ok(k.get('sources'), w)
     if k.get('stage') != 'closed': stale(k, w)
     n = k.get('next')
+    if k.get('stage') != 'closed' and not (n and n.get('t')):
+        warn(f'{w}: a {k.get("stage")} case needs a "next" step (leave d blank when no date is set)')
     if n and n.get('d'):
         is_date(n['d'], w + '/next')
         if k.get('stage') != 'closed' and date_passed(n['d']):
@@ -193,6 +196,9 @@ for s in ST:
         if k not in {'site', 'youtube', 'facebook', 'x', 'instagram', 'linkedin', 'live', 'minutes'}: err(f'{w}: unknown link kind {k!r}')
         if not str(u).startswith('http'): err(f'{w}: bad {k} link {u!r}')
     if s.get('next'): warn(f'{w}: "next posted: {s["next"]}" is a one-off date; confirm or clear it each shift')
+    # Meeting schedules change with each new commission; nothing waits past the 30-day ceiling.
+    if not s.get('checked'): warn(f"{w}: no 'checked' date")
+    else: stale(s, w, a.max_stale_days)
 
 # ---------------------------------------------------------------- people + network + hubs + desk
 for x in PPL:
@@ -204,6 +210,8 @@ for x in PPL:
     else:
         m = stale_msg(f"people/{x['name']}", c, min(a.people_stale_days, a.max_stale_days))
         if m: warn(m + ('' if 'EDITORIAL REVIEW' in m else '; confirm the role still holds'))
+if not NET.get('checked'): warn("network: no 'checked' date")
+else: stale(NET, 'network', a.max_stale_days)
 nids = {n['id'] for n in NET['nodes']}
 if len(nids) != len(NET['nodes']): err('network: duplicate node ids')
 for n in NET['nodes']:
@@ -222,8 +230,17 @@ TOPIC_IDS = {t['id'] for t in META.get('hubTopics', [])}
 REGIONS = set(META.get('hubRegions', [])) | {'Statewide'}
 if not TOPIC_IDS or len(REGIONS) < 2: err('meta.json: hubTopics and hubRegions are required for the Hubs feed')
 HUB_IDS = {h['id'] for h in HUBS}
-try: RECEIPT_HUB_TITLES = {r['title'] for r in json.loads((ROOT / 'data' / 'receipts.json').read_text())['rows'] if r['sec'].startswith('hub:')}
-except Exception as ex: RECEIPT_HUB_TITLES = None; err(f'data/receipts.json: cannot parse ({ex})')
+try:
+    RECEIPTS = json.loads((ROOT / 'data' / 'receipts.json').read_text())
+    RECEIPT_HUB_TITLES = {r['title'] for r in RECEIPTS['rows'] if r['sec'].startswith('hub:')}
+except Exception as ex: RECEIPTS = RECEIPT_HUB_TITLES = None; err(f'data/receipts.json: cannot parse ({ex})')
+# The Receipts page prints summary.* as its headline counts, so they must match the rows the table lists.
+if RECEIPTS is not None:
+    counted = Counter(r.get('status') for r in RECEIPTS['rows'])
+    summ = RECEIPTS.get('summary', {})
+    for k in sorted(set(counted) | set(summ)):
+        if summ.get(k, 0) != counted.get(k, 0):
+            err(f"receipts.json: summary.{k} is {summ.get(k, 0)} but {counted.get(k, 0)} rows have status {k!r}; recompute the summary from the rows")
 hub_titles = set()
 for h in HUBS:
     hw = f"hubs/{h['id']}"

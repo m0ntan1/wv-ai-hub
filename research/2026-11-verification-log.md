@@ -442,5 +442,21 @@ The Hubs page became one feed tagged by place and topic. Every story got a date,
 | Tucker County | Report projects $19M to $35M in health damages from the Ridgeline project in Tucker County. | 2026-01-14 | schema.org datePublished and article text (Jan 14, 2026) | tucker-county | Tucker | Allegheny Highlands | Research, Energy and compute |
 | Tucker County | Groups appeal for blacked-out Ridgeline permit data. | 2025-10-20 | page metadata + label month (from: WV Public Broadcasting, Oct 2025) | tucker-county | Tucker | Allegheny Highlands | Public safety and government, Energy and compute |
 
+## Warwood developer name (corrected Dec 4, 2026)
+**What was wrong.** Pages called the Warwood (Wheeling) developer "Silicon Foundation Energy." No record uses that name.
+**What the records say.**
+- WV Secretary of State: Silicon Foundry Energy, LLC, organization 610123, formed Dec 4, 2025, office at the Warwood site ([apps.sos.wv.gov](https://apps.sos.wv.gov/business/corporations/organization.aspx?org=610123)). No registered trade name for "Silicon Foundation" (searched Dec 3, 2026).
+- Site deed, Ohio County Deed Book 1108, p. 107, as reported by [WTOV9](https://wtov9.com/news/local/warwood-town-hall-set-as-proposed-data-center-site-draws-scrutiny-warwood-data-center-silicon-foundry-energy-town-hall-ohio-county-property-records-laura-wakim-chapman-house-bill-2014).
+- The Barks complaint names Silicon Foundry Energy LLC, doing business as Silicon Foundation, per [The Intelligencer](https://www.theintelligencer.net/news/top-headlines/2026/08/attorney-general-intervenes-in-suit-against-warwood-data-center-project/). We have not read the court file.
+**What the site says now.** The project, company, case and people pages use "Silicon Foundation" as the display name and give the legal name beside it. The connections graph node carries the legal name as its sub-line (added Dec 16, 2026). The name stays marked ⚠ Verify until the company confirms which name it wants.
+**Commit.** 7ca9843 (Dec 4, 2026).
+
+## Fort Martin case reopened (corrected Dec 5, 2026)
+**What was wrong.** After the PSC's Nov 17, 2026 final order approving the plant, our case card for 26-0108-E-CN showed the case as closed.
+**What the records say.**
+- PSC docket activity, Nov 30, 2026: two petitions for reconsideration were filed, by the WV Coal Association (joint with the UMWA, per the Dominion Post) and by the WV Energy Users Group ([Coal Association petition](http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675225&NotType=WebDocket), [WVEUG petition](http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675235&NotType=WebDocket); [WVEUG copy posted by WV MetroNews](https://wvmetronews.com/wp-content/uploads/2026/12/26-0108-E-CN-WVEUG-Petition-for-Reconsideration-and-or-Clarification.pdf)).
+- PSC case page, viewed by the editor in a browser on Dec 2, 2026: active, last reopened Nov 30, 2026, deadline Mar 20, 2027. The PSC site blocks automated tools, so this rests on the editor's view. The Mar 20, 2027 date already appears in the PSC's Mar 17, 2026 order ([copy posted by WBOY](https://www.wboy.com/wp-content/uploads/sites/43/2026/03/MonPower.pdf)), so it is the case's original deadline, not a new one for the petitions.
+**What the site says now.** The card shows the case as awaiting a ruling on reconsideration, with the reopening and the deadline marked ⚠ Verify for the reason above.
+
 ## Re-running
 Serve the site locally, run `node verification/inventory.js` (with `SP` set to a scratch folder), fetch each URL into `pages/`, convert with `python3 -I verification/html2txt.py pages`, write extracts with `python3 -I verification/extracts.py extracts`, then run `python3 -I verification/verify_final.py <scratch>`.
