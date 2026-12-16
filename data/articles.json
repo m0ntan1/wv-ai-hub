@@ -50,7 +50,8 @@
         "url": "https://www.wvnews.com/news/wvnews/industry-leaders-urge-public-to-counter-misinformation-surrounding-data-center-transmission-line-projects/article_8c7803d0-9dc7-4a07-b965-fcc5d6b384ba.html"
       }
     ],
-    "checked": "makenomistakes Standard, 2026-12-15: 16/16 claims confirmed"
+    "checked": "2026-12-15",
+    "audit": "makenomistakes Standard: 16/16 claims confirmed"
   },
   {
     "id": "2026-12-14-wvma-panel-claims",
@@ -203,7 +204,8 @@
         "url": "https://www.wvnews.com/news/wvnews/wv-psc-wraps-up-marl-transmission-line-hearings-early-decision-expected-in-march/article_a1fb5fa1-a2f7-4b2f-89d4-cc1670893763.html"
       }
     ],
-    "checked": "makenomistakes Standard, 2026-12-07: 14/14 claims confirmed"
+    "checked": "2026-12-07",
+    "audit": "makenomistakes Standard: 14/14 claims confirmed"
   },
   {
     "id": "2026-12-07-mineral-catchup",
@@ -256,6 +258,7 @@
         "url": "https://www.wvnews.com/news/wvnews/wv-psc-wraps-up-marl-transmission-line-hearings-early-decision-expected-in-march/article_a1fb5fa1-a2f7-4b2f-89d4-cc1670893763.html"
       }
     ],
-    "checked": "makenomistakes Standard, 2026-12-07: 17/17 claims confirmed"
+    "checked": "2026-12-07",
+    "audit": "makenomistakes Standard: 17/17 claims confirmed"
   }
 ]
