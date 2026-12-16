@@ -1569,8 +1569,8 @@
   {
    "id": "rsf-07",
    "n": 7,
-   "d": "2026-12-16",
-   "hour": 12,
+   "d": "2026-12-15",
+   "hour": 21,
    "title": "Boone County, a data center on a mine",
    "summary": "The state certified Project Country Roads, an AI data center campus on the old Hobet strip mine north of Danville, without telling the public. What the documents a newspaper obtained say, the public water and sewer work planned at the same site, who decides, what neighbors asked at the Danville meeting, and what we can't confirm yet.",
    "part": "Part II, The Ground",
@@ -1766,10 +1766,10 @@
    "next": "The Road So Far No. 08: Berkeley County.",
    "review": {
     "status": "PASS WITH FIXES",
-    "d": "2026-12-16",
-    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 16, 2026. Dec 6: every fact was re-checked against the original sources, cold; seven items were fixed. Dec 16: a freshness pass (the state water council's Dec 17 agenda, the governor's water dashboard, the county's new website and its election results, a WOWK report on the Danville meeting, and DEP's open air-permit list); twelve fixes, every one made in the text above. Not confirmed, and said so in the episode: nearly every project number, which comes from documents only one newspaper has seen; whether the certification is final; TensorWave's role; Appalachian Power's service plan; who the public water and sewer work at the site is for; the petition's water-use figure; whether the County Commission has discussed the project; DEP water permits; and how many people live near the site."
+    "d": "2026-12-15",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 15, 2026. Dec 6: every fact was re-checked against the original sources, cold; seven items were fixed. Dec 15: a freshness pass (the state water council's Dec 17 agenda, the governor's water dashboard, the county's new website and its election results, a WOWK report on the Danville meeting, and DEP's open air-permit list); twelve fixes, every one made in the text above. Not confirmed, and said so in the episode: nearly every project number, which comes from documents only one newspaper has seen; whether the certification is final; TensorWave's role; Appalachian Power's service plan; who the public water and sewer work at the site is for; the petition's water-use figure; whether the County Commission has discussed the project; DEP water permits; and how many people live near the site."
    },
-   "approved": "2026-12-16"
+   "approved": "2026-12-15"
   }
  ]
 }
