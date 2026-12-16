@@ -1,5 +1,53 @@
 [
   {
+    "id": "2026-12-16-putnam-catchup",
+    "d": "2026-12-16",
+    "kind": "catchup",
+    "title": "Manilla Ridge: Appalachian Power takes landowner feedback through Friday, Dec. 18",
+    "counties": [
+      "Putnam"
+    ],
+    "projects": [
+      "google"
+    ],
+    "event": "manilla-ridge-comments",
+    "body": [
+      "Appalachian Power is asking landowners near its Manilla Ridge transmission project to send feedback by Friday, Dec. 18 [1]. There are two ways to weigh in: the comment form on the company's project page, or a call to 833-236-7697 [1]. This is the company's own feedback round. No case is before the Public Service Commission yet; the company aims to file there in the first quarter of 2027, spokesperson George Porter told MetroNews [2].",
+      "The company says it is building new transmission in Putnam and Mason counties to meet rising demand in the region, including Google's planned data center campus in Buffalo, and that Google has agreed to pay for the redundant electrical infrastructure needed to serve it [1]. The plan includes a new substation and two lines of about 4 miles each, connecting to an existing line north of Buffalo, WSAZ reported [3]. MetroNews reported the lines would carry 765 kV and that no final route has been chosen: some options run north through Mason County, others south through Putnam County [2].",
+      "We covered the company's Dec. 9 open house in Buffalo on Dec. 10 [4] and noted the Dec. 18 date on Dec. 15 [5]. Porter told WSAZ the company sent information to about 100 landowners and will weigh what they say as it adjusts possible routes [3]. He told MetroNews that because Google will pay for the line and substation, other customers' rates will not be affected [2]. Not everyone is convinced. Greg Carroll, a local resident who works with the West Virginia Environmental Council, told MetroNews that House Bill 2014 left communities like Buffalo with \"no control over air, no control over sound, no control over even traffic\" [2].",
+      "After Friday, the company says it will compile the feedback and settle on a final route before filing with the PSC [2]. Its project page puts construction between early 2028 and mid-2029 [1]."
+    ],
+    "sources": [
+      {
+        "n": 1,
+        "label": "AEP Transmission: Manilla Ridge Transmission Project page (opened Dec 16, 2026)",
+        "url": "https://www.aeptransmission.com/westvirginia/ManillaRidge/"
+      },
+      {
+        "n": 2,
+        "label": "WV MetroNews (Jack Carlson), Dec 9, 2026 (fair-use)",
+        "url": "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/"
+      },
+      {
+        "n": 3,
+        "label": "WSAZ, Dec 10, 2026 (fair-use)",
+        "url": "https://www.wsaz.com/2026/12/10/appalachian-power-holds-final-open-house-before-filing-manilla-ridge-project/"
+      },
+      {
+        "n": 4,
+        "label": "Rook's Read, Dec 10, 2026",
+        "url": "https://wvaihub.com/reads/2026-12-10"
+      },
+      {
+        "n": 5,
+        "label": "Rook's Read, Dec 15, 2026",
+        "url": "https://wvaihub.com/reads/2026-12-15"
+      }
+    ],
+    "checked": "2026-12-16",
+    "audit": "makenomistakes Standard: 16/16 claims confirmed"
+  },
+  {
     "id": "2026-12-15-statewide-catchup",
     "d": "2026-12-15",
     "kind": "catchup",
