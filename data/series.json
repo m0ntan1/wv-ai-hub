@@ -1565,6 +1565,220 @@
     "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 10 and Dec 15, 2026. Dec 6: every fact was re-checked against the original sources, cold. Dec 10: the new material was checked and fixed. Dec 15: a timeliness pass (the county's Dec 15 agenda, Appalachian Power's comment schedule, Monarch's pause and the Supreme Court appeal planned in the Fort Martin case); his verdict was conditional, and every fix was made in the text above. Not confirmed, and said so in the episode: Appalachian Power's own words on Manilla Ridge (the facts come from news reports), what exactly Google pays for, the Army Corps application, the full text of the county's resolution, the state certification itself (petitions are confidential), how the $10 million divides, the campus's power and water use, where its power would come from, and the jobs figure, which is the development authority's account of Google's estimate."
    },
    "approved": "2026-12-15"
+  },
+  {
+   "id": "rsf-08",
+   "n": 8,
+   "d": "2026-12-15",
+   "hour": 22,
+   "title": "Berkeley County, the first one certified",
+   "summary": "West Virginia's first certified data center site, Penzance's Bedington campus, sits in Berkeley County, and the county still has no straight answer on what it may do there. The stormwater permit that is still pending, the county's letters to the DEP and the Attorney General and the answers it got, the new talk of a county data center ordinance, and what we can't confirm yet.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "penzance"
+   ],
+   "counties": [
+    "Berkeley"
+   ],
+   "companies": [
+    "penzance"
+   ],
+   "audio": "audio/rsf/rsf-08.mp3",
+   "blocks": [
+    {
+     "h": "The place before",
+     "body": [
+      "Berkeley County is the middle of West Virginia's Eastern Panhandle. Martinsburg is the county seat. It is one of the few places in the state that keeps getting bigger.",
+      "The Census Bureau puts the county at about 139,500 people in mid-2025. That's up from about 122,000 at the 2020 count. Over the same years the state as a whole shrank [2].",
+      "The site is near Bedington, in the Falling Waters District [1][3]. Before House Bill 2014, the county says, it reviewed big projects itself, through subdivision review, a stormwater ordinance and building codes. The county's prosecutor says one data center project had gone far through the Planning Commission before the law took effect [6]."
+     ]
+    },
+    {
+     "h": "What is being built, and how far along",
+     "body": [
+      "**Bedington Campus, by Penzance. Certified, not started.** - **Developer:** Penzance, a Washington, D.C., firm [9]. The permit applicant is Bedington Owner LLC, which works out of Penzance's D.C. office [3]. - **Scale:** $4 billion at full build-out, 548 acres, about 1.9 million square feet, 600 megawatts of IT capacity [1]. - **Jobs claimed:** about 1,000 construction and 125 permanent [1]. - **State money:** none, the Governor's office says [1]. - **Certification:** announced February 26, 2026, as the state's first. The release calls it a \"High Impact Intelligence Center\" [1]. It isn't the only one anymore: in March the Governor announced state approval for a Google campus in Putnam County [20], and in September, two more in Mason County [21]. In November, the Charleston Gazette-Mail reported a fifth, in Boone County, certified in September without an announcement [24]. We have that on background for now and are working to confirm it ourselves. - **Stormwater permit:** still an application, not a permit. Permit number WVR 113565, filed as \"Project Blue Jay.\" The Observer reported in July that the DEP had accepted it as complete. It covers grading of 147.66 acres for phase one, inside a site of about 565 acres, and listed a November 15 start [3]. - **Status today:** the DEP's own list of pending applications, checked December 16, shows it submitted July 21 with the status \"Tech Corr Requested\" (technical corrections requested), and no administrative-complete date [18]. It is still listed as pending; we found no draft permit and no public notice [15][18]. The DEP's process puts a 30-day comment period after a draft approval [3]. November 15 has passed, and we found no report of grading. - **Tenant:** none named. Penzance said it would talk with neighbors \"once a tenant is identified\" [3]."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "The state. The Department of Commerce certifies. Once certified, a project is outside county zoning, building permits and what the law calls the county's \"legal jurisdiction\" [6].",
+      "The DEP still writes the environmental permits, including the construction stormwater permit [5][8].",
+      "That leaves one hard question. Berkeley County and its Public Service Stormwater District share a stormwater permit called an MS4 permit. The DEP issues it under a federal clean-water program. It covers the urban area and some land that drains into it [8]. The district is also under a federal consent decree. Under the two, the county side reviews construction plans and inspects work sites [6]. So who does that at a certified site?",
+      "The county asked twice.",
+      "On August 28, Commission Legal Director Anthony Delligatti wrote the DEP after two meetings with its staff. He wrote that the Commission was not using stormwater rules to \"delay, condition, or defeat this project.\" It would accept a ruling that the job now sits with the DEP. It just wanted the answer in writing [5].",
+      "On September 18, Interim Prosecuting Attorney Raymond Boyce Jr. sent the Attorney General a 10-page request with ten questions [6]. Does \"county\" mean only the Commission, or the sheriff and the courts too? Does local power stop at certification, or later? And on stormwater: can the county side still carry out its permit duties at the site? He wrote that he was not asking about the law's constitutionality [6].",
+      "On October 9, Attorney General J.B. McCuskey declined. His office is defending HB 2014 in *Barks v. Silicon Foundation*, a suit in Ohio County. Boyce had noted that the Wheeling project in that case isn't certified. The AG's reply said the plaintiffs challenge the same section, so any reading \"could bear directly\" on that case. \"Your request involves both ongoing and anticipated litigation,\" the letter said [7].",
+      "The DEP answered on October 26. Scott Driver, chief of its Office of Legal Services, wrote that the county is \"legally bound to comply\" with its MS4 permit. That includes ordinances \"across the entirety of the covered area\" [8]. The two-page letter does not name the data center. It does not say whether the site is inside that area, or whether the county may inspect there."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "**Penzance.** Founder Victor Tolkan praised \"a truly business-friendly environment\" and pointed to HB 2014 [1]. Its July statement said \"additional permits will be needed\" before construction [3]. In October, a commissioner reported a productive meeting with Penzance's Tom Boland [12].",
+      "**The County Commission.** President Eddie Gochenour said in February he was \"very optimistic about this project\" [1]. In July the Commission agreed to send developers a letter of recommended practices on stormwater, setbacks, noise and lighting. Its minutes say that guidance has no regulatory force under HB 2014 [4]. On October 29 the Commission adopted the county's new comprehensive plan, unanimously; staff said the next work would be more guidance on data centers [12]. On November 2, county planning staff told the Planning Commission a stand-alone ordinance is being discussed, covering data centers along with wind and solar farms. County Commissioner John Hardy, who also sits on the Planning Commission, said he wanted something in place in case HB 2014 is overturned [19].",
+      "**The prosecutor and the legal director**, who put the county's questions on paper [5][6].",
+      "**The DEP and the Attorney General**, who answered them, in part and not at all [7][8].",
+      "**Commerce**, which the county says has not told it which parcels are certified [6].",
+      "**Residents.** At an October 22 hearing on that comprehensive plan, speakers wanted the Commission to get a clear legal answer on HB 2014, pass rules it could enforce, and come out against the Bedington project [11]. Rupok Bhuiyan of No Data Centers in the Eastern Panhandle said in September, \"we are fighting multiple data centers planned right next to people's homes\" [14]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The builders' case is plain. A $4 billion campus, no state money, 125 permanent jobs, and a revenue stream that sends 30 percent to the host county [1]. Commerce says that before HB 2014, more than 50 counties had no tool to say yes or no to projects this big, or to oversee them [16]. Penzance says it has applied for a first permit and that more will be needed [3]. And Berkeley has been adding people for years [2].",
+      "The county's case is narrower than it might sound. It says it was never one of those 50; it had rules and used them [6]. We found no suit by the county. It told the DEP in writing that it does not want to block the project [5]. Its question is practical. It holds a permit, under a federal program, that says it must police runoff. A state law says it may not regulate the site. The county says the state has not even told it where the site's legal edges are [5][6].",
+      "There's also a mixed signal from the state. The prosecutor's letter says Commerce's plan, as sent to the Governor on August 7, does not exempt certified projects from \"local\" law. The copy now on the state's website, dated August 11, lists \"federal and state laws\" [6][16]. Either way, the county still has no ruling on what it may do at the site."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "- **Stormwater permit WVR 113565:** the DEP's list shows technical corrections requested. After that would come a draft decision, then a 30-day public comment period. No date [3][18].",
+      "- **Grading:** the application listed November 15. That date has passed; we found no report it began.",
+      "- **County rules:** a separate data center ordinance is under discussion [19]. We found nothing more on it in the county's posted minutes and agendas through mid-December [13].",
+      "- ***Barks*:** the AG tied his refusal to it. A court-docket website lists two orders on November 4 and an amended complaint on November 23. We haven't read them, and we found no news report of a ruling [17].",
+      "- **The Legislature:** the next session opens January 13 [22]. We found no bill filed yet that would change the law's local-control rules [23]."
+     ]
+    },
+    {
+     "h": "What we can't confirm yet",
+     "body": [
+      "- **Whether the Bedington site is inside the county's MS4 area.** The DEP letter doesn't say.",
+      "- **Whether the plan's wording changed.** The prosecutor describes the August 7 version as covering local law, and wrote on September 18 that the plan had not been amended. The posted file is dated August 11 and was created August 26; it doesn't say local. We haven't seen the August 7 copy. His letter says one was enclosed. The posted file was unchanged on December 16.",
+      "- **Where the stormwater application stands.** The Observer reported in July that the DEP accepted it as complete [3]. The DEP's own list leaves that column blank and shows technical corrections requested [18]. We haven't read the permit file itself. A community group's page gives a much larger grading area than the Observer did; we haven't matched either number to the file.",
+      "- **Commerce's account.** The county says Commerce won't identify the footprint. We haven't asked Commerce.",
+      "- **Penzance's account** of the grading-plan language the county called inconsistent. Not asked.",
+      "- **The November 12 Commission minutes.** Approved, but not posted.",
+      "- **The four letters** come from MetroNews's upload of a records request, not from a county site."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "Office of the Governor, \"Governor Morrisey Announces $4 Billion Private Investment in West Virginia's First High Impact Intelligence Center,\" Feb 26, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-4-billion-private-investment-west-virginias-first-high-impact"
+    },
+    {
+     "n": 2,
+     "label": "U.S. Census Bureau, county population estimates, Vintage 2025 (co-est2025-alldata.csv)",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv"
+    },
+    {
+     "n": 3,
+     "label": "\"Bedington Data Center Project Seeks Construction Permit,\" The Observer (Jefferson County), Jul 30, 2026",
+     "url": "https://observerwv.com/bedington-data-center-project-seeks-construction-permit/"
+    },
+    {
+     "n": 4,
+     "label": "Berkeley County Commission, minutes of Jul 9, 2026",
+     "url": "https://www.berkeleywv.org/AgendaCenter/ViewFile/Minutes/_07092026-1670"
+    },
+    {
+     "n": 5,
+     "label": "Anthony J. Delligatti, Legal Director, Berkeley County Commission, letter to Charles Scott Driver, WVDEP, Aug 28, 2026 (6 pp., obtained by WV MetroNews by records request; DocumentCloud)",
+     "url": "https://www.documentcloud.org/documents/28841309-hidc-letter-following-dep-meetings/"
+    },
+    {
+     "n": 6,
+     "label": "Raymond E. Boyce Jr., Interim Prosecuting Attorney of Berkeley County, request to Attorney General J.B. McCuskey for a formal opinion on W. Va. Code § 5B-2-21b(d)(4), Sep 18, 2026 (10 pp.; DocumentCloud, via WV MetroNews)",
+     "url": "https://www.documentcloud.org/documents/28833119-ag-opinion-request-final/"
+    },
+    {
+     "n": 7,
+     "label": "Office of the Attorney General (John B. McCuskey; Holly J. Wilson, Principal Deputy Solicitor General), letter to Raymond E. Boyce Jr., Oct 9, 2026 (2 pp.; DocumentCloud, via WV MetroNews)",
+     "url": "https://www.documentcloud.org/documents/28833120-20261009-ltr-from-wvag-to-berk-cty-pros-atty/"
+    },
+    {
+     "n": 8,
+     "label": "WVDEP Office of Legal Services (Scott Driver, Chief), letter to Anthony J. Delligatti, Oct 26, 2026 (2 pp.; DocumentCloud, via WV MetroNews)",
+     "url": "https://www.documentcloud.org/documents/28841308-berkeley-county-commission-ms4-response/"
+    },
+    {
+     "n": 9,
+     "label": "Brad McElhinny, \"County wants more specifics on local control of high-impact data centers, but AG declines,\" WV MetroNews, Oct 26, 2026",
+     "url": "https://wvmetronews.com/2026/10/26/county-wants-more-specifics-on-local-control-of-high-impact-data-centers-but-ag-declines/"
+    },
+    {
+     "n": 11,
+     "label": "Berkeley County Commission, minutes of Oct 22, 2026 (comprehensive plan public hearing)",
+     "url": "https://www.berkeleywv.org/AgendaCenter/ViewFile/Minutes/_10222026-1767"
+    },
+    {
+     "n": 12,
+     "label": "Berkeley County Commission, minutes of Oct 29, 2026",
+     "url": "https://www.berkeleywv.org/AgendaCenter/ViewFile/Minutes/_10292026-1773"
+    },
+    {
+     "n": 13,
+     "label": "Berkeley County Agenda Center (Commission, Planning Commission and Stormwater District agendas and minutes, Aug to Dec 2026; Nov 12 and Dec 10 minutes not posted, checked Dec 16)",
+     "url": "https://www.berkeleywv.org/agendacenter"
+    },
+    {
+     "n": 14,
+     "label": "WV Citizen Action Group, \"Communities Unite to Form WV Data Center Accountability Project,\" Sep 8, 2026",
+     "url": "https://wvcag.org/?p=16377"
+    },
+    {
+     "n": 15,
+     "label": "WVDEP, Construction Stormwater General Permit page (no notice for WVR 113565 listed, checked Dec 6, 2026)",
+     "url": "https://dep.wv.gov/wwe/programs/stormwater/csw/pages/home.aspx"
+    },
+    {
+     "n": 16,
+     "label": "West Virginia Department of Commerce, \"West Virginia Responsible Data Center Development Plan,\" dated Aug 11, 2026 (posted file created Aug 26, 2026; \"Regulatory Requirements\" bullet, Principle V, printed p. 6)",
+     "url": "https://westvirginia.gov/wp-content/uploads/2026/08/Data-Center-Principles-August-2026-FINAL-8-26.pdf"
+    },
+    {
+     "n": 17,
+     "label": "Trellis (court-docket website), free case page for Ohio County Circuit Court No. CC-35-2026-C-125 (events list only; documents behind subscription, not opened), checked Dec 6, 2026",
+     "url": "https://trellis.law/case/54069/cc-35-2026-c-125/polly-barks-v-silicon-foundry-energy-llc"
+    },
+    {
+     "n": 18,
+     "label": "WVDEP, pending applications search (Office of Water Resources), permit WVR113565, Bedington Owner LLC, \"Project Blue Jay,\" checked Dec 16, 2026",
+     "url": "https://apps.dep.wv.gov/WebApp/_dep/search/Applications/ApQuery_new.cfm?office=OWR"
+    },
+    {
+     "n": 19,
+     "label": "Berkeley County Planning Commission, minutes of Nov 2, 2026 (item 8, staff/counsel discussion)",
+     "url": "https://www.berkeleywv.org/AgendaCenter/ViewFile/Minutes/_11022026-1775"
+    },
+    {
+     "n": 20,
+     "label": "Office of the Governor, \"Governor Morrisey Announces Google Data Center Project in Putnam County,\" Mar 27, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-google-data-center-project-putnam-county"
+    },
+    {
+     "n": 21,
+     "label": "Mike Tony, \"Morrisey hails state certifications for two Mason County data center projects,\" The Herald-Dispatch, Sep 3, 2026",
+     "url": "https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html"
+    },
+    {
+     "n": 22,
+     "label": "WV MetroNews, \"State school board member, lawmaker weigh in on education reform ahead of legislative session,\" Dec 14, 2026 (subhead: session \"begins Jan. 13\")",
+     "url": "https://wvmetronews.com/2026/12/14/state-school-board-member-lawmaker-weigh-in-on-education-reform-ahead-of-legislative-session/"
+    },
+    {
+     "n": 24,
+     "label": "\"WV certified Boone County data center campus project without public announcement,\" Charleston Gazette-Mail, Nov 7, 2026 (subscriber story; held on background, not yet corroborated by us)",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-certified-boone-county-data-center-campus-project-without-public-announcement/article_71b7db6a-652f-44fb-a6ba-b3cd7f17babf.html"
+    },
+    {
+     "n": 23,
+     "label": "West Virginia Legislature, Bill Status, 2027 Regular Session (table empty, checked Dec 16, 2026)",
+     "url": "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2027&sessiontype=RS&btype=bill"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 09: Tucker and Grant counties.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-16",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 16, 2026. Dec 6: every fact was re-checked against the original sources, cold; ten items were fixed. Dec 16: a freshness pass on every changed line (the DEP's list of pending applications, the county's minutes and agendas through mid-December, the Planning Commission's Nov 2 minutes, the Governor's and newspapers' reports of other certifications, the Commerce plan file and the Legislature's bill list); three wording fixes, every one made in the text above. Not confirmed, and said so in the episode: whether the site is inside the county's stormwater permit area, whether the Commerce plan's wording changed, where the stormwater application stands and how many acres it covers, Commerce's and Penzance's accounts (not yet asked), the Boone County certification (one newspaper's report, held on background), the county's Nov 12 minutes (not posted), and the four letters, which come from a newsroom's upload of a records request."
+   },
+   "approved": "2026-12-15"
   }
  ]
 }
