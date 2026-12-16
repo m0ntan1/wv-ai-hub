@@ -40,8 +40,8 @@
    }
   ],
   "latest": {
-   "d": "Dec 14, 2026",
-   "t": "Nscale's construction pause, announced Dec 9, continues while it seeks project financing it expects to close in the first quarter of 2027. West Virginia Watch reports the state hasn't said what became of the forgivable loans tied to the site and DEP hasn't said who would clean up the site if work stalls."
+   "d": "Dec 15, 2026",
+   "t": "WV News reports, citing the New York Times, that Nvidia is in talks to back Monarch's financing, reportedly with a guarantee to help Nscale get construction loans. No agreement has been announced. Nscale's pause, announced Dec 9, continues while it seeks financing it expects to close in the first quarter of 2027."
   },
   "history": [
    {
@@ -195,6 +195,12 @@
     "src": "https://www.mybuckhannon.com/nscales-pause-on-31-billion-mason-county-data-center-leaves-questions-unanswered/"
    },
    {
+    "d": "2026-12-15",
+    "t": "WV News reports, citing a New York Times report, that Nvidia is in talks to provide financial backing for Monarch, reportedly a guarantee to help Nscale get construction loans. No agreement has been announced and no terms are public.",
+    "kind": "media",
+    "src": "https://www.wvnews.com/news/wvnews/nvidia-could-provide-financial-backing-for-nscale-s-mason-county-project/article_9ee4daf5-608c-4fa6-a584-a46b59585e15.html"
+   },
+   {
     "t": "Building 2: whether Nscale and Anthropic announce an agreement. By our count the 60-day negotiating window ran out around Nov 28 unless both sides extended it; if it lapsed, Nscale is free to contract Building 2 with someone else.",
     "kind": "company",
     "next": true,
@@ -288,7 +294,7 @@
     "url": "https://x.com/nscale/status/2131408540271050883"
    }
   ],
-  "checked": "2026-12-15",
+  "checked": "2026-12-16",
   "scale": {
    "n": 864,
    "unit": "reciprocating gas engines",
@@ -2123,6 +2129,12 @@
     "t": "NOAA and the WV High Technology Foundation announce a $30M expansion that more than doubles capacity.",
     "kind": "context",
     "src": "https://shinnstonnews.com/west-virginia-high-tech-foundation-and-noaa-announce-major-expansion-in-fairmont/"
+   },
+   {
+    "d": "2024-08-27",
+    "t": "NOAA signs a task order (1305M424F0170) with General Dynamics Information Technology to update compute and file systems at its Fairmont supercomputing center; $99,350,257.88 obligated as of the federal record last modified Dec 14, 2026, with work running Feb 26, 2025 to Sep 30, 2031.",
+    "kind": "money",
+    "src": "https://api.usaspending.gov/api/v2/awards/CONT_AWD_1305M424F0170_1330_DOCST133018CQ0073_1330/"
    }
   ],
   "sources": [
@@ -2400,6 +2412,18 @@
     "src": "https://www.energy.gov/sites/default/files/2020/10/f79/CX-022345_1.pdf"
    },
    {
+    "d": "2023-06-22",
+    "t": "DOE's NEPA compliance officer signs a categorical exclusion (CX-028426) for a separate NETL Morgantown building, the Simulation Based Engineering User Center (SBEUC): a high-performance computer in a modular data center designed for installation as a free-standing structure.",
+    "kind": "government",
+    "src": "https://www.energy.gov/sites/default/files/2023-08/CX-028426.pdf"
+   },
+   {
+    "d": "2024-04-17",
+    "t": "NETL's Morgantown facility map labels Building 50 the Joule Simulation Based Engineering User Center (SBEUC) and shows a separate footprint for the future CSE / Joule 3.0 building. It also lists Building 48 as the B-7 Emergency Generator; the map does not say what that generator serves.",
+    "kind": "context",
+    "src": "https://netl.doe.gov/sites/default/files/netl-file/26HRP_NETLMap.pdf"
+   },
+   {
     "d": "2025-05-22",
     "t": "NETL describes the center as under construction.",
     "kind": "government",
@@ -2413,7 +2437,7 @@
    }
   ],
   "verify": "No completion date found. Check whether it has opened.",
-  "checked": "2026-12-15"
+  "checked": "2026-12-16"
  },
  {
   "id": "wolfsummit",
