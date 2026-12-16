@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T05:59:36Z",
+ "updated": "2026-12-16T17:23:03Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "h3nxm5ckriz1qwqwowoufhwvb5ow9srwtqwjfitxo3szdxnmdhemzsexj4sq",
+   "d": "2026-12-16T15:35:00Z",
+   "title": "Project Tamarack approximate site location",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaTVoWEZ0ZEphb204WGVxT01NbUIxdjdJRXVVYUQyT1JFMnZSaVVHT05sa1dRdHNnc1plMm1zWFp2elZkN2szaFphTGc5Z2ZsLWxFWUJMOEkyUzhvLWhud1FpeU5LRzY5RmxwaUsya3A4cGNpcFhicERYWUd2YmFhdE82b3l4OG1STWxGX0k3Umh3NXM5ckRiZ1QwQWowOUFHWVB5OW9SRWtQWjFiTXo3SzdxNmdhemZseXJ4SQ?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [
+    "tamarack"
+   ],
+   "via": "gnews-gazette",
+   "seen": "2026-12-16T17:23:03Z",
+   "story": "h3nxm5ckriz1qwqwowoufhwvb5ow9srwtqwjfitxo3szdxnmdhemzsexj4sq"
+  },
   {
    "id": "t2mxrzm5r3njr3ztcmtrauwwx3fhqzlyaep6m0vvn3jsuwjttkp6xzjzcejr",
    "d": "2026-12-15T15:19:00Z",
@@ -5454,18 +5468,6 @@
    "via": "bing-dc",
    "seen": "2026-11-19T11:50:40Z",
    "story": "-center-impact-report-released-by-treasurer-pack-ar-aa2bn258"
-  },
-  {
-   "id": "outpacing-west-virginia-s-outdated-revenue-model-ar-aa2bmlul",
-   "d": "2026-09-01T07:50:49Z",
-   "title": "‘Negotiating the pennies left in the couch’: Data centers outpacing West Virginia’s outdated revenue model",
-   "url": "https://www.msn.com/en-us/money/general/negotiating-the-pennies-left-in-the-couch-data-centers-outpacing-west-virginia-s-outdated-revenue-model/ar-AA2bmlUL",
-   "source": "WBOY 12 News on MSN",
-   "summary": "CHARLESTON, W.Va. (WOWK) — West Virginia could be falling behind its neighbors if it stays committed to the decades-old revenue models for taxing multi-billion-dollar data center developments. One by ...",
-   "projects": [],
-   "via": "bing-hb2014",
-   "seen": "2026-11-13T19:49:42Z",
-   "story": "outpacing-west-virginia-s-outdated-revenue-model-ar-aa2bmlul"
   }
  ]
 }
