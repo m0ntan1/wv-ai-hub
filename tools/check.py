@@ -133,6 +133,8 @@ for k in DK:
         if f not in k: err(f'{w}: missing {f}')
     if k.get('stage') not in STAGES: err(f'{w}: unknown stage {k.get("stage")!r}')
     if k.get('body') not in {'courts', 'psc', 'dep', 'legislature'}: err(f'{w}: unknown body {k.get("body")!r}')
+    if k.get('body') == 'psc' and re.match(r'^Case \d{2}-\d{4}-', str(k.get('case', ''))) and not k.get('pscCaseId'):
+        warn(f'{w}: PSC case with no pscCaseId, so the card has no PSC case-page or activity-list links (find the CaseID= in the case page address)')
     for pid in k.get('projects', []):
         if pid not in PIDS | EXTRA: err(f'{w}: unknown project {pid!r}')
     # Same rules as needsUpdate() in assets/js/lib.js (readers see "Not re-checked" at 20 days; we warn at --stale-days, 10).
@@ -241,6 +243,9 @@ if RECEIPTS is not None:
     for k in sorted(set(counted) | set(summ)):
         if summ.get(k, 0) != counted.get(k, 0):
             err(f"receipts.json: summary.{k} is {summ.get(k, 0)} but {counted.get(k, 0)} rows have status {k!r}; recompute the summary from the rows")
+    # Two byte-identical rows read as one item counted twice. Same-titled events need their dates in the row title.
+    for row, n in Counter(json.dumps(r, sort_keys=True) for r in RECEIPTS['rows']).items():
+        if n > 1: err(f"receipts.json: {n} identical rows ({json.loads(row).get('sec')}: {json.loads(row).get('title')!r}); if they are different items, make the titles say which")
 hub_titles = set()
 for h in HUBS:
     hw = f"hubs/{h['id']}"
@@ -281,6 +286,7 @@ news_path = ROOT / 'data' / 'news.json'
 if news_path.exists():
     try:
         NEWS = json.loads(news_path.read_text())
+        ids_unique(NEWS.get('items', []), 'news')  # ids key story grouping (story = lead item's id)
         for i in NEWS.get('items', []):
             w = f"news/{i.get('id')}"
             if not i.get('title') or not str(i.get('url', '')).startswith(('https://', 'http://')) or not i.get('source'): err(f'{w}: needs title, url, and source')
@@ -440,6 +446,8 @@ if ap_.exists():
             for f in ['id', 'd', 'kind', 'title', 'counties', 'projects', 'body', 'sources', 'checked']:
                 if f not in x: err(f'{w}: missing {f}')
             is_date(x.get('d'), w)
+            if not (isinstance(x.get('checked'), str) and len(x['checked']) == 10 and is_date(x['checked'], w + ' checked')):
+                err(f"{w}: checked must be the YYYY-MM-DD date of the audit (got {x.get('checked')!r}); put the audit line in 'audit'")
             kind = x.get('kind')
             if kind not in ('catchup', 'longform'): err(f"{w}: kind must be 'catchup' or 'longform' (got {kind!r})")
             if kind == 'longform' and not x.get('dek'): err(f'{w}: a longform article needs a dek (one-line summary)')
@@ -703,6 +711,20 @@ if a.links:
             if code != 200:
                 (warn if 'psc.state.wv.us' in u or code in (401, 403, 429) else err)(f'link {code}: {u}')
     print(f'checked {len(urls)} links')
+
+# ---------------------------------------------------------------- template placeholders left in the data (e.g. "{events}")
+PLACEHOLDER = re.compile(r'^\{[a-z_]+\}$')
+def walk_strings(o, path):
+    if isinstance(o, dict):
+        for k, v in o.items(): yield from walk_strings(v, f'{path}.{k}')
+    elif isinstance(o, list):
+        for i, v in enumerate(o): yield from walk_strings(v, f'{path}[{i}]')
+    elif isinstance(o, str): yield path, o
+for f in sorted((ROOT / 'data').glob('*.json')):
+    try: doc = json.loads(f.read_text())
+    except Exception: continue  # parse errors are reported where each file is loaded
+    for path, v in walk_strings(doc, f.name):
+        if PLACEHOLDER.match(v.strip()): err(f'{path}: unfilled placeholder {v!r}')
 
 for w in warnings: print('WARN ', w)
 for e in errors: print('ERROR', e)
