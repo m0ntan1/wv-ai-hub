@@ -69,6 +69,7 @@ The Read runs about 9 AM Eastern, after the morning swarm: Hermes (about 6 AM), 
    - `data/projects.json`: add a `timeline[]` item `{d, t, kind, src}` (map the sheet's `kind` to the site's vocabulary in DOCS.md; `deadline` becomes `hearing` or `government`, `finding` becomes the closest fit) and replace `latest` when the new item is newer. Skip it if the project's timeline already has that date and case or permit number.
    - `data/docket.json`: `next`, `stage`, `stamp` and a new `sources[]` entry, only when a primary PSC or court document says so.
    - `data/events.json`: dated hearings, comment deadlines and meetings.
+   - `data/desk.json`: one to three new lines a day (`{d, t, project?, src}`, newest first, `src` the primary record you re-opened), for the day's most important cleared rows, so the desk log never goes quiet on a weekday that had news. Write `t` as one plain, dated sentence; no line on a day with no cleared rows. (Editor's call, Dec 16, 2026.)
    - Set `checked` to today on each record you re-confirmed.
 5. Never in this step: a project's `status`, a new project, a new docket card, `data/companies.json`, `data/people.json`, `data/network.json`, or a private person's name. Propose those under "Needs your call". Protest and support letters are counts only. Anything about MARL keeps the editor's disclosure. Write "expected", "planned" or "will" only with a `reviewBy` date (DOCS.md).
 6. Swarm findings are leads for the Read too. Rook may use a row he re-opened in item 3; the Read cites the primary record, not the swarm report.
@@ -230,7 +231,7 @@ It voices each section on `eleven_v4` with its neighbors as context, transcribes
 
 ## 7. Open the pull request
 
-Commit `data/reads.json`, any `checked`-only stamps from step 1b, the swarm site updates from step 1c (`data/projects.json`, `data/docket.json`, `data/events.json`) and `audio/rook/<id>.*` (the script, and the MP3 and receipt if voiced) and push the branch. Never commit the source ledger, the saved source texts or the originality report: they stay private. Open a pull request titled `Rook's Read: <Day, Mon D>: <title>`, or update the open one as described in step 0.1. Never merge it. The body has:
+Commit `data/reads.json`, any `checked`-only stamps from step 1b, the swarm site updates from step 1c (`data/projects.json`, `data/docket.json`, `data/events.json`, `data/desk.json`) and `audio/rook/<id>.*` (the script, and the MP3 and receipt if voiced) and push the branch. Never commit the source ledger, the saved source texts or the originality report: they stay private. Open a pull request titled `Rook's Read: <Day, Mon D>: <title>`, or update the open one as described in step 0.1. Never merge it. The body has:
 
 0. If you carried Reads over in step 0.4, open with one line per pull request: `Replaces #<number>. Merging is the editor's approval; close #<number> after merging this.` and name the carried Reads by date and title. Then the Read from item 1 below.
 1. The Read as it will appear, with its numbered sources, and the word count.
