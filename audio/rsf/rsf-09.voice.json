@@ -1,0 +1,114 @@
+{
+  "script": "audio/rsf/rsf-09.script.md",
+  "model": "eleven_v4",
+  "voices": {
+    "rook": "u1vKrnJxYEQ6x1XJDwJt"
+  },
+  "characters": 16566,
+  "duration_s": 1110.8,
+  "sections": [
+    {
+      "section": "intro",
+      "voice": "rook",
+      "chars": 348,
+      "takes": 1,
+      "match": 1.0,
+      "missed_quotes": []
+    },
+    {
+      "section": "place",
+      "voice": "rook",
+      "chars": 792,
+      "takes": 1,
+      "match": 0.942,
+      "missed_quotes": []
+    },
+    {
+      "section": "card",
+      "voice": "rook",
+      "chars": 3034,
+      "takes": 1,
+      "match": 0.914,
+      "missed_quotes": []
+    },
+    {
+      "section": "decides",
+      "voice": "rook",
+      "chars": 1120,
+      "takes": 1,
+      "match": 0.984,
+      "missed_quotes": []
+    },
+    {
+      "section": "belmont",
+      "voice": "rook",
+      "chars": 3084,
+      "takes": 1,
+      "match": 0.989,
+      "missed_quotes": []
+    },
+    {
+      "section": "players",
+      "voice": "rook",
+      "chars": 475,
+      "takes": 1,
+      "match": 0.986,
+      "missed_quotes": []
+    },
+    {
+      "section": "fair",
+      "voice": "rook",
+      "chars": 3415,
+      "takes": 1,
+      "match": 0.951,
+      "missed_quotes": []
+    },
+    {
+      "section": "next",
+      "voice": "rook",
+      "chars": 918,
+      "takes": 1,
+      "match": 0.927,
+      "missed_quotes": []
+    },
+    {
+      "section": "care",
+      "voice": "rook",
+      "chars": 1121,
+      "takes": 1,
+      "match": 0.992,
+      "missed_quotes": []
+    },
+    {
+      "section": "confirm",
+      "voice": "rook",
+      "chars": 1733,
+      "takes": 1,
+      "match": 0.984,
+      "missed_quotes": []
+    },
+    {
+      "section": "outro",
+      "voice": "rook",
+      "chars": 526,
+      "takes": 1,
+      "match": 0.96,
+      "missed_quotes": []
+    }
+  ],
+  "needs_ear_check": [],
+  "music": {
+    "lead": 0.0,
+    "intro_cue": "Calloway",
+    "intro_music_in": 10.09,
+    "intro_bass": 21.09,
+    "song_offset": 0.05,
+    "outro_music_in": 1066.25,
+    "outro_bass": 1105.57,
+    "outro_loops": 4,
+    "length": 1110.77,
+    "file": "assets/audio/music/rook-bed.flac"
+  },
+  "credits_used": 7625,
+  "note": "credits_used is the account counter before and after; it can lag by a minute."
+}
