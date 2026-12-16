@@ -321,10 +321,6 @@
   "project": "marl",
   "sources": [
    {
-    "label": "Valley North Record",
-    "url": "https://valleynorthrecord.substack.com/p/regional-osint-db7"
-   },
-   {
     "label": "PSC docket",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
    },
@@ -399,10 +395,6 @@
   "host": "PSC, Case 26-0075-E-CN",
   "project": "marl",
   "sources": [
-   {
-    "label": "Valley North Record",
-    "url": "https://valleynorthrecord.substack.com/p/regional-osint-db7"
-   },
    {
     "label": "WV News",
     "url": "https://www.wvnews.com/news/wvnews/wv-psc-wraps-up-marl-transmission-line-hearings-early-decision-expected-in-march/article_a1fb5fa1-a2f7-4b2f-89d4-cc1670893763.html"
@@ -550,20 +542,19 @@
   "id": "affordable-rally",
   "date": "2027-01-26",
   "start": "10:00",
-  "endt": "12:00",
   "type": "protest",
   "title": "WV Rally for Affordable Energy",
   "desc": "A rally on electricity costs, data-center expansion, energy infrastructure, and environmental concerns.",
-  "venue": "South Steps, State Capitol",
+  "venue": "South steps (Kanawha Blvd. side), State Capitol",
   "address": "1900 Kanawha Blvd. E., Charleston, WV 25305",
   "county": "Kanawha",
-  "host": "WV Utility Impact Project, with the Valley North Opposition Alliance",
+  "host": "WV Utility Impact Project",
   "how": "Open to the public.",
   "project": "valleylink",
   "sources": [
    {
-    "label": "Valley North Record",
-    "url": "https://valleynorthrecord.substack.com/p/regional-osint-db7"
+    "label": "WV Utility Impact Project: event listing (AllEvents)",
+    "url": "https://allevents.in/charleston/rally-for-affordable-energy/200030795079147"
    }
   ]
  },
@@ -729,20 +720,18 @@
  {
   "id": "p-stopvl",
   "date": "2026-11-02",
-  "start": "14:00",
-  "endt": "18:00",
   "type": "protest",
-  "title": "Stop Valley Link peaceful protest",
-  "desc": "Info table at the gazebo.",
+  "title": "Valley Link protest at the Barbour County Courthouse",
+  "desc": "Barbour County residents gathered at the courthouse on Monday afternoon to protest the Valley North line, WBOY reported.",
   "venue": "Barbour County Courthouse",
   "address": "26 N. Main St., Philippi, WV 26416",
   "county": "Barbour",
-  "host": "Stop Valley Link",
+  "host": "Barbour County residents",
   "project": "valleylink",
   "sources": [
    {
-    "label": "Valley North Record",
-    "url": "https://valleynorthrecord.substack.com/p/regional-osint-db7"
+    "label": "WBOY (Alex Wilson), Nov 2, 2026",
+    "url": "https://www.wboy.com/news/barbour/protesters-in-barbour-county-gather-to-block-valley-link/"
    }
   ]
  },

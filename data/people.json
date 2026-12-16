@@ -147,10 +147,6 @@
   ],
   "sources": [
    {
-    "label": "Valley North Record",
-    "url": "https://valleynorthrecord.substack.com/p/regional-osint-db7"
-   },
-   {
     "label": "PSC docket",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
    }
@@ -696,8 +692,12 @@
     "url": "https://wvpublic.org/story/energy-environment/application-to-convert-coal-fired-fort-martin-to-gas-submitted-to-psc/"
    },
    {
-    "label": "Valley North Record",
-    "url": "https://valleynorthrecord.substack.com/p/regional-osint-db7"
+    "label": "PSC docket, MARL (Case 26-0075-E-CN)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+   },
+   {
+    "label": "Valley Link: Valley North project page",
+    "url": "https://vltransmission.com/valley-north/"
    }
   ],
   "checked": "2026-12-10"
@@ -942,8 +942,12 @@
   ],
   "sources": [
    {
-    "label": "Valley North Record",
-    "url": "https://valleynorthrecord.substack.com/p/regional-osint-db7"
+    "label": "Stop Valley Link / Valley North Opposition Alliance (own site)",
+    "url": "https://stopvalleylink.info/"
+   },
+   {
+    "label": "WV Utility Impact Project: rally listing (AllEvents)",
+    "url": "https://allevents.in/charleston/rally-for-affordable-energy/200030795079147"
    }
   ],
   "checked": "2026-12-02"
