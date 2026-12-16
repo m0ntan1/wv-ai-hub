@@ -10,6 +10,7 @@ WARNINGS (exit 0) are a to-do list for the next update shift: past "next" dates,
 stale checks, markers outside their county, ⚠ Verify items still open.
 """
 import argparse, datetime, json, re, sys, pathlib, urllib.request, concurrent.futures
+from collections import Counter
 
 ROOT = pathlib.Path(__file__).resolve().parents[1]
 ap = argparse.ArgumentParser()
@@ -222,8 +223,17 @@ TOPIC_IDS = {t['id'] for t in META.get('hubTopics', [])}
 REGIONS = set(META.get('hubRegions', [])) | {'Statewide'}
 if not TOPIC_IDS or len(REGIONS) < 2: err('meta.json: hubTopics and hubRegions are required for the Hubs feed')
 HUB_IDS = {h['id'] for h in HUBS}
-try: RECEIPT_HUB_TITLES = {r['title'] for r in json.loads((ROOT / 'data' / 'receipts.json').read_text())['rows'] if r['sec'].startswith('hub:')}
-except Exception as ex: RECEIPT_HUB_TITLES = None; err(f'data/receipts.json: cannot parse ({ex})')
+try:
+    RECEIPTS = json.loads((ROOT / 'data' / 'receipts.json').read_text())
+    RECEIPT_HUB_TITLES = {r['title'] for r in RECEIPTS['rows'] if r['sec'].startswith('hub:')}
+except Exception as ex: RECEIPTS = RECEIPT_HUB_TITLES = None; err(f'data/receipts.json: cannot parse ({ex})')
+# The Receipts page prints summary.* as its headline counts, so they must match the rows the table lists.
+if RECEIPTS is not None:
+    counted = Counter(r.get('status') for r in RECEIPTS['rows'])
+    summ = RECEIPTS.get('summary', {})
+    for k in sorted(set(counted) | set(summ)):
+        if summ.get(k, 0) != counted.get(k, 0):
+            err(f"receipts.json: summary.{k} is {summ.get(k, 0)} but {counted.get(k, 0)} rows have status {k!r}; recompute the summary from the rows")
 hub_titles = set()
 for h in HUBS:
     hw = f"hubs/{h['id']}"
