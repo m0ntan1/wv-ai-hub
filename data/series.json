@@ -1567,6 +1567,211 @@
    "approved": "2026-12-15"
   },
   {
+   "id": "rsf-07",
+   "n": 7,
+   "d": "2026-12-15",
+   "hour": 21,
+   "title": "Boone County, a data center on a mine",
+   "summary": "The state certified Project Country Roads, an AI data center campus on the old Hobet strip mine north of Danville, without telling the public. What the documents a newspaper obtained say, the public water and sewer work planned at the same site, who decides, what neighbors asked at the Danville meeting, and what we can't confirm yet.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "country-roads"
+   ],
+   "counties": [
+    "Boone",
+    "Lincoln"
+   ],
+   "companies": [
+    "lm-core",
+    "tensorwave",
+    "aep"
+   ],
+   "audio": "audio/rsf/rsf-07.mp3",
+   "blocks": [
+    {
+     "h": "Where we left off",
+     "body": [
+      "No. 06 was Putnam County, where Google bought flat ground in Buffalo with a big power line already running through it, and where the promise is that the data center pays its own way. In Boone County, the ground is an old strip mine, and the state has never announced the project at all."
+     ]
+    },
+    {
+     "h": "The place before",
+     "body": [
+      "This one starts on a mountain that isn't there anymore.",
+      "The Hobet mine sits north of Danville, on the line between Boone and Lincoln counties [1][4]. NASA satellite pictures show it in 1984 as a small cut west of the Coal River. By 2009 it covered more than 10,000 acres. Its waste rock filled hollows, and nearly all of one stream, Connelly Branch. In 2009 the federal EPA stepped in on a permit to push it further [8].",
+      "The mining stopped. In 2016 the state gave the site a new name, Rock Creek Development Park, and pitched it for industry, business and homes [13]. Jennifer Bias Bryant, who organized the December 3 meeting in Danville, worked at Hobet six years when it was active [4]. Former state Sen. Ron Stollings called it a \"nice, big, flat area\" [3].",
+      "This year, that ground has come up twice. In April, the state's Office of Energy listed Hobet as \"Site 1\" for a federal nuclear campus. The state backed out by a letter on September 30 [9][10]. Now it's a data center."
+     ]
+    },
+    {
+     "h": "What is being built, and how far along",
+     "body": [
+      "**Project Country Roads, by LM Core Energy Services. Certified, not announced, not started.** - **Developer:** LM Core Energy Services, of Houston. CEO Jarrette Lewis [1]. - **Tenant:** the certification notice says LM Core named TensorWave, a Las Vegas AI cloud startup, as an anticipated tenant [1]. - **Certified:** by a Department of Commerce letter dated September 30, on a petition filed August 17. Commerce Secretary Matthew Herridge signed it [1]. - **Size, per the notice:** roughly 3,557 acres and about 1.4 gigawatts of electric demand when the whole campus is built [1]. - **Bigger numbers, from other documents:** an unsigned June 22 draft agreement with the state talks of about 3,702 acres, $9.65 billion through the first phase, and 10 gigawatts by 2034. Other papers mention up to 8,000 acres. An August investor deck pitches 400 megawatts by late 2027 [1]. - **Jobs, per the unsigned draft:** 2,000 to 3,000 at the peak of construction, 200 to 400 permanent [1]. - **Power:** the petition says Appalachian Power drew up a service plan. It starts with 200 megawatts of temporary service, then permanent service from a new 765-kilovolt station on the Culloden-Wyoming line [1]. - **Water:** the petition lists on-site wastewater treatment discharging to the Little Coal River [1]. - **Land:** under a July 24 purchase agreement with Cassingham LLC, part of the Dickinson family's companies [1]. - **Public water and sewer at the old mine:** the governor's water dashboard lists a $5.45 million Boone County PSD waterline to the development park on the former Hobet mine, in planning [14]. A new application for a small wastewater plant at the park's industrial site is on a state water council committee's December 17 agenda [15]. Neither record says who the service is for. - **On the ground:** still in planning, with permits needed, MetroNews reported December 4 [5].",
+      "Everything on this card but the last two lines comes from documents the Charleston Gazette-Mail obtained and described. We have not seen them, and the state hasn't released them."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "Not Boone County. Under House Bill 2014, a certified data center is outside local zoning. We covered that law in No. 01.",
+      "The Department of Commerce certifies. A legislative rule makes developers' letters of intent confidential. In January 2026, Del. Kayla Young, D-Kanawha, asked lawmakers to make redacted filings public. Republicans on the rule-making committee voted her amendment down. There's \"no way for them to appeal something that they don't know exists,\" she said [1].",
+      "Commerce hasn't announced it. Spokesperson Andy Malinoski said projects stay confidential \"until they receive final approval,\" and then the state releases the details [1]. The notice itself adds a condition: an unspecified \"Supplemental Project Commitment\" [1].",
+      "The DEP handles air and water permits. It told the Gazette-Mail in November it had no application and had held no pre-application meeting [1]. Its open air-permit list, checked again December 16, shows nothing in LM Core's name [11].",
+      "The County Commission meets in the Courthouse Annex in Madison. Commissioners are Brett Kuhn, the president, Jacob Messer and Jeff Petry. The county's new website posts no agendas yet [12]. Messer lost his primary in May to Chuck Gibson [16], who won the seat in November and takes it in January [12][17]."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "**LM Core.** Lewis told the Gazette-Mail the company was \"exploring a potential development.\" He said it would make community engagement a centerpiece \"once details are finalized\" [1]. The company's petition, as the paper described it, proposed eight listening sessions, in towns from Madison and Danville to Hamlin. No dates have been set that we found [1].",
+      "**The company and the bill.** LM Core's investor deck, as the Gazette-Mail reported it, says it \"co-authored\" HB 2014. Ann Ali, the House's deputy chief of staff, says the Governor's Office drafted it, and no company was involved once it reached the House [1].",
+      "**State officials.** In a December 2025 letter the Gazette-Mail reported on, then-Del. Daniel Linville, R-Cabell, wrote Lewis that the DEP shows companies \"the path to 'yes'.\" Linville now works for the Governor as director of special projects [2].",
+      "**The people at the Danville meeting.** The Danville Community Center was full on December 3, WCHS reported [6]. \"What happens to the value of our property, flooding, our health,\" one woman asked [5]. Another woman said her son is moving six hours away [5]. \"Everybody is worried to death,\" a man said [5].",
+      "Gary Sanders put it this way at the podium: \"Nobody is against tax revenue; nobody is against jobs. Secrecy, we are against,\" WOWK reported [18]. Evan Cullison, who said he has hunted on the old mine for 23 years, said he understands warm water discharged from the site would heat the streams past what bass and trout can survive. Cole Mitchell called Hobet \"the closest thing we have to public land\" [18].",
+      "**Jennifer Bias Bryant**, who organized it, lost a House race this fall by 86 votes to Del. Josh Holstein, R-Boone [4][9]. She told MetroNews residents feel \"blindsided\" [4].",
+      "**Del. Mike Pushkin**, D-Kanawha, who chairs the state Democratic Party, was there too [6][7][18]. He recalled the nuclear plan, then the data center talk. \"The problem is people are not leveling with you,\" he said, WCHS reported [6]. WOWK reported that he called HB 2014 one of the state's worst laws and said he wants it repealed [18]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The builders' case is real. This is old mine land, not a hayfield. Stollings says Boone has struggled since coal's downturn [3]. The unsigned draft talks of billions in investment and hundreds of lasting jobs [1]. Appalachian Power says any new big user goes through its standard planning so costs stay \"fair and affordable for all customers\" [1]. Lewis says residents will help \"shape plans\" [1].",
+      "Stollings isn't against it. He'd put the data centers back from the best ground and keep room for stores and hotels. Done that way, \"it could be a win-win situation,\" he said [3]. His worry is the money. He says HB 2014 sends much of the tax to the state. With coal severance taxes, Boone once kept \"seven cents\" on the dollar, he said [3].",
+      "The neighbors' case is just as real. They ask about floods, property values, health and the water, and get few answers [5][6][18]. As one speaker put it, they aren't against jobs; they're against the secrecy [18]. Bias Bryant asked people on the campaign trail what they wanted at Hobet. \"Not one single answer,\" she said, was a data center [4]. She'd rather see a factory."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "- **A state announcement.** Commerce says it releases details at final approval. None yet [1].",
+      "- **DEP permits.** Air and water applications, and public hearings. The unsigned draft expected \"contested public hearings\" on both [1]. No air application in LM Core's name is on file as of December 16 [11].",
+      "- **State water money.** The Infrastructure and Jobs Development Council's technical review and funding committee meets December 17. The Rock Creek wastewater plant is on its agenda among projects that meet technical review requirements, are eligible to pursue funding, or both. The agenda says eligibility lets a project seek money outside the council; that is no promise the council will fund it [15]. No record ties the plant to the data center.",
+      "- **Listening sessions.** Eight proposed, no dates [1].",
+      "- **Power.** Any Appalachian Power filing for the new station or service. We haven't searched the Public Service Commission's cases yet.",
+      "- **The county.** A new commissioner, Chuck Gibson, takes his seat in January [12][17].",
+      "- **The Legislature.** The 2027 session starts in January. Bias Bryant hopes lawmakers carry these questions there [4]. Pushkin says he wants HB 2014 repealed [18]."
+     ]
+    },
+    {
+     "h": "What we can't confirm yet",
+     "body": [
+      "- **Nearly every project number.** The acres, gigawatts, dollars, jobs and schedule come from the certification notice, petition, draft agreement and investor deck, as described by one outlet, the Gazette-Mail. We have seen none of those papers.",
+      "- **Whether the certification is final.** The notice says \"approves.\" Commerce says details stay confidential until final approval.",
+      "- **TensorWave's role.** It's named as an anticipated tenant. We know of no signed lease.",
+      "- **Appalachian Power's plan.** It comes from LM Core's petition. The utility declined to comment on the project.",
+      "- **Who the public water and sewer work is for.** The waterline and the small wastewater plant are at the same old mine, a 12,000-acre site when the state renamed it in 2016. No record we've read ties them to the data center, or says whether LM Core's land is inside the park.",
+      "- **Water use.** The petition lists 4,000 to 5,000 gallons a day, as reported. We'd want the figure and units checked against the petition itself, so it stays off the fact card.",
+      "- **County action.** The county's website posts no Commission agendas. Its minutes are kept with the County Clerk's records, which we haven't searched. We don't know if the Commission has discussed the project.",
+      "- **Water permits.** We checked the DEP's open air list. We did not search its water permit records.",
+      "- **How many people live near the site.** The petition lists a church at 0.8 miles, a school at 2.6 miles, and a fire department site as the nearest residence, at 1.9 miles. We have no headcount."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "Mike Tony, \"WV certified Boone County data center campus project without public announcement,\" Charleston Gazette-Mail, Nov 7, 2026 (updated Nov 18)",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-certified-boone-county-data-center-campus-project-without-public-announcement/article_71b7db6a-652f-44fb-a6ba-b3cd7f17babf.html"
+    },
+    {
+     "n": 2,
+     "label": "Mike Tony, \"WV One-Stop Shop Permitting Program sparks concern about potential rubber-stamping,\" Charleston Gazette-Mail, Nov 10, 2026",
+     "url": "https://www.wvgazettemail.com/news/politics/wv-one-stop-shop-permitting-program-sparks-concern-about-potential-rubber-stamping/article_4a3844f6-11cb-4793-9f64-d339549bed8e.html"
+    },
+    {
+     "n": 3,
+     "label": "Jack Carlson, \"Former state lawmaker hoping for economic development beyond data centers in Boone County,\" WV MetroNews, Nov 9, 2026",
+     "url": "https://wvmetronews.com/2026/11/09/former-state-lawmaker-hoping-for-economic-development-beyond-data-centers-in-boone-county/"
+    },
+    {
+     "n": 4,
+     "label": "Jack Carlson, \"Boone County residents invited to data center discussion in Danville,\" WV MetroNews, Dec 3, 2026",
+     "url": "https://wvmetronews.com/2026/12/03/boone-county-residents-invited-to-data-center-discussion-in-danville-on-thursday-night/"
+    },
+    {
+     "n": 5,
+     "label": "Jeff Jenkins, \"Boone County residents ask questions at Hobet data center at community meeting,\" WV MetroNews, Dec 4, 2026",
+     "url": "https://wvmetronews.com/2026/12/04/boone-county-residents-ask-questions-at-hobet-data-center-community-meeting/"
+    },
+    {
+     "n": 6,
+     "label": "Joseph DiCristofaro, \"Boone residents question property, flooding and health impacts of proposed data center,\" WCHS-TV, Dec 3, 2026",
+     "url": "https://wchstv.com/news/local/boone-residents-question-property-flooding-and-health-impacts-of-proposed-data-center"
+    },
+    {
+     "n": 7,
+     "label": "Daniel Woods, \"MetroNews Decision 2026: Data centers, transmission lines highlight issues driving voter turnout in West Virginia,\" WV MetroNews, Oct 30, 2026",
+     "url": "https://wvmetronews.com/2026/10/30/data-centers-transmission-lines-highlight-issues-driving-voter-turnout-in-west-virginia/"
+    },
+    {
+     "n": 8,
+     "label": "NASA Earth Observatory, \"Growth of Mountaintop Mine, West Virginia, 1984-2009\" (Landsat 5; caption by Rebecca Lindsey)",
+     "url": "https://science.nasa.gov/earth/earth-observatory/growth-of-mountaintop-mine-west-virginia-1984-2009-43000/"
+    },
+    {
+     "n": 9,
+     "label": "Mike Tony, \"WV backs away from nuclear campus and waste storage pursuit after Gazette-Mail report,\" Charleston Gazette-Mail, Oct 1, 2026 (updated Oct 9)",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-backs-away-from-nuclear-campus-and-waste-storage-pursuit-after-gazette-mail-report/article_7fbba126-3b8e-4604-a57b-e225aec3328c.html"
+    },
+    {
+     "n": 10,
+     "label": "Steven Allen Adams, \"West Virginia withdraws from consideration for Nuclear Lifecycle Innovation Campus,\" The Intelligencer, Sep 30, 2026",
+     "url": "https://www.theintelligencer.net/news/top-headlines/2026/09/west-virginia-withdraws-from-consideration-for-nuclear-lifecycle-innovation-campus/"
+    },
+    {
+     "n": 11,
+     "label": "WVDEP Division of Air Quality, NSR Permit Applications page and its Open Permit Application List (rechecked Dec 16, 2026: 69 rows; one Boone County entry, Keyrock Energy LLC, NE-2 Site, R13-3801, not this project; none for LM Core)",
+     "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
+    },
+    {
+     "n": 12,
+     "label": "Boone County Commission, county website (Commission and Meetings & boards pages), read Dec 16, 2026",
+     "url": "https://boonecountywv.com/offices/commission/",
+     "more": [
+      "https://boonecountywv.com/offices/commission/meetings-and-boards/"
+     ]
+    },
+    {
+     "n": 13,
+     "label": "Ashton Marra, \"Hobet Mine Site 'Poised' for Transformation into Rock Creek Development Park,\" West Virginia Public Broadcasting, Oct 27, 2016",
+     "url": "https://wvpublic.org/story/wvpb-news/hobet-mine-site-poised-for-transformation-into-rock-creek-development-park/"
+    },
+    {
+     "n": 14,
+     "label": "Water and Wastewater Projects Dashboard (governor's dashboard, published by the West Virginia Infrastructure and Jobs Development Council), project 2023W-2491, Boone County PSD, Rock Creek Development Park line extension, read Dec 16, 2026",
+     "url": "https://experience.arcgis.com/experience/578a8968bd514b3cb73e0bb086940b79"
+    },
+    {
+     "n": 15,
+     "label": "West Virginia Infrastructure and Jobs Development Council, Technical Review and Funding Committee meeting agenda, Dec 17, 2026 (item II, 2026E-2853, and footnote 1)",
+     "url": "https://www.wvinfrastructure.com/agenda/index.php"
+    },
+    {
+     "n": 16,
+     "label": "Cameron Maynard, \"Gibson defeats Messer for county commissioner in Boone primary,\" Coal Valley News, May 12, 2026 (updated May 16)",
+     "url": "https://www.coalvalleynews.com/news/gibson-defeats-messer-for-county-commissioner-in-boone-primary/article_c3ffcbfe-1f56-4110-95d5-0c496c9d3fc7.html"
+    },
+    {
+     "n": 17,
+     "label": "Boone County, 2026 General Election results, \"For County Commissioner\" (county election-night reporting site, read Dec 16, 2026)",
+     "url": "https://results.enr.clarityelections.com/WV/Boone/127499/"
+    },
+    {
+     "n": 18,
+     "label": "Mitchell Hoy, \"Residents raise concerns over proposed West Virginia data center campus,\" WOWK 13 News, Dec 4, 2026",
+     "url": "https://www.wowktv.com/top-stories/residents-raise-concerns-over-proposed-west-virginia-data-center-campus/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 08: Berkeley County.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-15",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 15, 2026. Dec 6: every fact was re-checked against the original sources, cold; seven items were fixed. Dec 15: a freshness pass (the state water council's Dec 17 agenda, the governor's water dashboard, the county's new website and its election results, a WOWK report on the Danville meeting, and DEP's open air-permit list); twelve fixes, every one made in the text above. Not confirmed, and said so in the episode: nearly every project number, which comes from documents only one newspaper has seen; whether the certification is final; TensorWave's role; Appalachian Power's service plan; who the public water and sewer work at the site is for; the petition's water-use figure; whether the County Commission has discussed the project; DEP water permits; and how many people live near the site."
+   },
+   "approved": "2026-12-15"
+  },
+  {
    "id": "rsf-09",
    "n": 9,
    "d": "2026-12-15",
