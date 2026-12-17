@@ -140,7 +140,7 @@ upcoming = [e for e in events if e.get('date') and not e.get('tbd') and not e.ge
 PUB = {'@type': 'Organization', '@id': SITE + '/#publisher', 'name': 'MØNTAN1'}
 
 # ---------------------------------------------------------------- home + 404
-home_desc = "West Virginia citizen journalism: the tech and power buildout, with receipts. Data centers, power plants and lines, PSC and court dockets, public meetings."
+home_desc = "West Virginia citizen journalism. The tech and power buildout in the Mountain State - with receipts. Data centers, power plants and lines, PSC and court dockets, public meetings."
 page('/', 'West Virginia AI Hub: data centers and hearings, mapped', clip(home_desc, 155),
      '<h1>West Virginia\'s AI Hub</h1>\n<p>The tech and power buildout in the Mountain State - with receipts.</p>\n'
      + ul([a(f'/projects/{p["id"]}', p['name']) + f' ({esc(p["place"])}): {esc(STATUS.get(p["status"], p["status"]))}' for p in projects]),
@@ -221,7 +221,7 @@ for r in reads:
             f'<p>By Rook Calloway, MØNTAN1 AI columnist · {esc(r["d"])}. Rook is an AI persona; this Read was checked by Mercer Lang and approved by the editor. Analysis and opinion, not investment advice.</p>\n'
             + ''.join(f'<p>{esc(x)}</p>\n' for x in paras) + '<h2>Sources</h2>' + srcs(r.get('sources')))
     ld = {'@type': 'NewsArticle', 'headline': clip(r['title'], 110), 'datePublished': r['d'], 'dateModified': (r.get('mercer') or {}).get('d') or r['d'],
-          'author': ROOK, 'publisher': PUB, 'image': SITE + '/assets/og-image.png', 'mainEntityOfPage': f'{SITE}/reads/{r["id"]}',
+          'author': ROOK, 'publisher': PUB, 'image': SITE + '/assets/og-image-v2.png', 'mainEntityOfPage': f'{SITE}/reads/{r["id"]}',
           'description': desc, 'isAccessibleForFree': True}
     page(f'/reads/{r["id"]}', r['title'], desc, body, r['d'], ld,
          [('Home', '/'), ("Rook's Read", '/reads'), (r['title'], f'/reads/{r["id"]}')])
@@ -242,7 +242,7 @@ for x in longreads:
             + ''.join(f'<h2>{esc(t[3:])}</h2>\n' if t.startswith('## ') else f'<p>{esc(t)}</p>\n' for t in paras)
             + '<h2>Sources</h2>' + srcs(x.get('sources')))
     ld = {'@type': 'NewsArticle', 'headline': clip(x['title'], 110), 'datePublished': x['d'], 'dateModified': x.get('checked') or x['d'],
-          'author': {'@type': 'Organization', 'name': 'WV AI Hub', 'url': SITE}, 'publisher': PUB, 'image': SITE + '/assets/og-image.png',
+          'author': {'@type': 'Organization', 'name': 'WV AI Hub', 'url': SITE}, 'publisher': PUB, 'image': SITE + '/assets/og-image-v2.png',
           'mainEntityOfPage': f'{SITE}/stories/{x["id"]}', 'description': desc, 'isAccessibleForFree': True}
     page(f'/stories/{x["id"]}', x['title'], desc, body, x.get('checked') or x['d'], ld,
          [('Home', '/'), ('News', '/news'), (x['title'], f'/stories/{x["id"]}')])
@@ -331,7 +331,7 @@ for e in ser_eps:
     body += '<h2>Sources</h2>' + srcs(e.get('sources'))
     desc = clip(e.get('summary') or e['title'], 155)
     ld = {'@type': 'NewsArticle', 'headline': clip(full, 110), 'datePublished': e['d'], 'dateModified': e['d'],
-          'author': ROOK, 'publisher': PUB, 'image': SITE + '/assets/og-image.png', 'mainEntityOfPage': f'{SITE}/series/{e["id"]}',
+          'author': ROOK, 'publisher': PUB, 'image': SITE + '/assets/og-image-v2.png', 'mainEntityOfPage': f'{SITE}/series/{e["id"]}',
           'description': desc, 'isAccessibleForFree': True}
     page(f'/series/{e["id"]}', full, desc, body, e['d'], ld, [('Home', '/'), (SER_NAME, '/series'), (e['title'], f'/series/{e["id"]}')])
 if ser_eps:

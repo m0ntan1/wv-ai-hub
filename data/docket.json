@@ -106,7 +106,7 @@
   "stage": "closed",
   "stamp": "Dismissed w/o prejudice",
   "tone": "dim",
-  "summary": "Judge <strong>Robert Chambers</strong> dismissed the TransGas claims in March and the agency claims on Jun 22, 2026. Attorney <strong>Stephen New</strong> (Beckley) plans new suits under EPCRA with adjacent residents and has named Penzance and QTS as future targets.",
+  "summary": "Judge <strong>Robert Chambers</strong> dismissed the claims against TransGas on Mar 18, 2026, finding the residents had not shown standing, and the claims against the federal agencies on Jun 22, 2026 (no standing, and no final agency action to review). Both dismissals were without prejudice, so the residents can refile. They were represented by attorney <strong>Stephen New</strong> (Beckley).",
   "projects": [
    "adams-tg",
    "adams-h"
@@ -115,15 +115,19 @@
   "next": null,
   "sources": [
    {
-    "label": "Charleston Gazette-Mail, Jun 30, 2026",
-    "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
-   },
-   {
     "label": "S.D. W.Va. case 3:25-cv-00714, court filing (Justia copy)",
     "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/8/"
+   },
+   {
+    "label": "S.D. W.Va. 3:25-cv-00714, docket (Justia copy)",
+    "url": "https://dockets.justia.com/docket/west-virginia/wvsdce/3:2025cv00714/242696"
+   },
+   {
+    "label": "S.D. W.Va. 3:25-cv-00714, Jun 22, 2026 opinion and order (Justia copy)",
+    "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/33/"
    }
   ],
-  "checked": "2026-12-11"
+  "checked": "2026-12-17"
  },
  {
   "id": "county-challenge",
@@ -131,11 +135,11 @@
   "title": "Possible county challenge to HB 2014",
   "where": "Putnam & Monongalia Commissions",
   "case": "",
-  "status": "Under discussion",
+  "status": "No suit filed",
   "stage": "prefiling",
-  "stamp": "Under discussion",
+  "stamp": "No suit filed",
   "tone": "dim",
-  "summary": "Putnam Commission President <strong>Andy Skidmore</strong> says the county has talked with Monongalia County about suing over HB 2014. Monongalia Commissioner <strong>Sean Sikora</strong> says the law takes rights from counties. No suit has been filed. On Sep 29 the Putnam Commission instead adopted a resolution saying data center developers should fund 100 percent of water, sewer, and power upgrades. Skidmore said developers should follow county rules \"as if House Bill 2014 didn't exist.\"",
+  "summary": "No county has sued over HB 2014. Monongalia Commissioner <strong>Sean Sikora</strong> says the law took local control away from counties. Before the November election, Putnam House candidate <strong>Michael Mosteller</strong> was urging county commissions and town councils to challenge the law's constitutionality, without success, Mountain State Spotlight reported Oct 28. On Sep 29 the Putnam Commission instead adopted a resolution saying data center developers should fund 100 percent of water, sewer, and power upgrades. Commission President <strong>Andy Skidmore</strong> said developers should follow county rules \"as if House Bill 2014 didn't exist.\"",
   "projects": [
    "google",
    "fortmartin"
@@ -154,8 +158,8 @@
     "url": "https://www.dominionpost.com/2026/08/17/data-centers-in-monongalia-county-unlikely/"
    },
    {
-    "label": "Charleston Gazette-Mail, Aug 2026",
-    "url": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
+    "label": "Mountain State Spotlight, Oct 28, 2026 (Mosteller)",
+    "url": "https://mountainstatespotlight.org/2026/10/28/data-center-opposition/"
    },
    {
     "label": "WCHS, Sep 29, 2026 (Putnam resolution)",
@@ -166,7 +170,7 @@
     "url": "https://marshallparthenon.com/42324/news/data-center-resolution-signed-by-putnam-co-commission/"
    }
   ],
-  "checked": "2026-12-08"
+  "checked": "2026-12-17"
  },
  {
   "id": "marl",

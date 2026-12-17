@@ -1,7 +1,8 @@
 # Preserve legacy paths after the /assets/ restructure so cached social
 # previews, bookmarked URLs, and search-engine results continue to resolve.
 
-/og-image.png            /assets/og-image.png            301
+/og-image.png            /assets/og-image-v2.png         301
+/assets/og-image.png     /assets/og-image-v2.png         301
 /favicon.svg             /assets/favicon.svg             301
 /favicon-16x16.png       /assets/favicon-16x16.png       301
 /favicon-32x32.png       /assets/favicon-32x32.png       301

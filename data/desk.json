@@ -1,5 +1,23 @@
 [
  {
+  "d": "2026-12-17",
+  "t": "Tamarack's stormwater application file at DEP (WVR113632) is public. A preliminary geotechnical report in it says the Mason County site is landslide-susceptible, more slides could occur during grading, and old underground mines lie beneath parts of the site.",
+  "project": "tamarack",
+  "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingApplicationSearchPage.cfm"
+ },
+ {
+  "d": "2026-12-17",
+  "t": "The Daily Yonder reports astrophotographers and the Blackwater Falls State Park Foundation fear Ridgeline will add a \"light dome\" over Blackwater Falls State Park; the foundation applied for DarkSky recognition in Dec 2023. Fundamental Data told NPR it plans \"well-designed\" lighting.",
+  "project": "ridgeline",
+  "src": "https://dailyyonder.com/west-virginia-astrophotographers-worry-data-center-will-threaten-dark-skies/2026/12/17/"
+ },
+ {
+  "d": "2026-12-14",
+  "t": "The Sierra Club's West Virginia Chapter argues in its December newsletter that Mon Power's Fort Martin gas plant case relies on a presumed data center customer with no firm contract in view, leaving ratepayers the risk.",
+  "project": "fortmartin",
+  "src": "https://www.sierraclub.org/west-virginia/blog/2026/12/december-currents-2026"
+ },
+ {
   "d": "2026-12-11",
   "t": "A poll released by Jackson County radio station WMOV and American Pulse Research and Polling finds 62% of 708 registered voters oppose data centers and 29.9% support them. After respondents heard more information, support rose to 43.1% and opposition fell to 50.1%, The Inter-Mountain reports. The survey ran Nov 12 to 18.",
   "src": "https://www.theintermountain.com/news/local-news/2026/12/poll-majority-opposes-data-centers-though-numbers-shift-when-new-info-is-presented/"

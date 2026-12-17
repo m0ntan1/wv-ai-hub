@@ -376,8 +376,8 @@
    }
   ],
   "latest": {
-   "d": "Oct 17, 2026",
-   "t": "A stormwater plan filed with the DEP estimates construction from Mar 1, 2027 to Apr 5, 2029 on six building pads (Gazette-Mail). Starwood has announced no timeline of its own. (One report; we have not opened the plan.)"
+   "d": "Nov 11, 2026",
+   "t": "The developer's preliminary geotechnical report, filed with DEP for the stormwater permit (WVR113632), says the site is landslide-susceptible and more slides could occur during grading, with old underground mines beneath parts of it. The plan covers six building pads on 227 acres; its Nov 20 update estimates work from Dec 31, 2026 to Apr 5, 2029."
   },
   "history": [
    {
@@ -394,11 +394,25 @@
     "src": "https://westvirginiawatch.com/2026/09/08/new-data-center-project-coming-to-mason-county-wv-spearheaded-by-florida-based-real-estate-group/"
    },
    {
-    "d": "2026-09",
-    "t": "A stormwater pollution prevention plan filed with the DEP for Starwood affiliate Tamarack Investment Holdings LLC covers six building pads, about 227 acres of disturbance, and estimates construction from Mar 1, 2027 to Apr 5, 2029.",
+    "d": "2026-09-18",
+    "t": "Tamarack's stormwater pollution prevention plan for WVR113632 (dated Sep 18, updated Nov 20, 2026) covers six building pads for future buildings, access roads, permanent stormwater basins and related work within about 227.03 acres. The updated plan estimates construction from Dec 31, 2026 to Apr 5, 2029; the application form lists Mar 1, 2027 as the start.",
     "kind": "permit",
-    "src": "https://www.wvgazettemail.com/news/energy_and_environment/dep-permit-bids-detail-significant-mason-county-data-center-environmental-impacts/article_9acbc337-14be-4421-98cf-dc07dcca7254.html",
-    "verify": "Only the Gazette-Mail has reported the plan; we have not opened the DEP filing. The dates are the plan's estimates."
+    "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingApplicationSearchPage.cfm",
+    "verify": "Read Dec 17, 2026 from the plan (\"Project Tamarack Construction SWPPP.pdf\", version 3, uploaded Nov 23) in DEP's public application file. The Charleston Gazette-Mail reported the plan first. To open it: DEP's public application search, Search by Permit \"WVR113632\", open the application, then its attachments list."
+   },
+   {
+    "d": "2026-09-15",
+    "t": "Tamarack Investment Holdings LLC signs its application for DEP construction stormwater coverage (WVR113632): mass grading and pad work for future data center buildings on 227.03 disturbed acres, 1.6 million cubic yards of cut, 13 dry detention ponds, and on-site 1,000-gallon gasoline and 10,000-gallon diesel tanks. Estimated start Mar 1, 2027; completion Apr 5, 2029. The geotechnical report is a separate attachment we have not seen.",
+    "kind": "permit",
+    "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingApplicationSearchPage.cfm",
+    "verify": "From DEP's public application record for WVR113632 (eSS public application search; printout read Dec 17, 2026). To open it: DEP's public application search, Search by Permit \"WVR113632\", open the application, then its attachments list."
+   },
+   {
+    "d": "2026-11-11",
+    "t": "A preliminary geotechnical report by Terracon (dated Oct 23, 2026), filed with DEP in the stormwater application, says the site lies in an area susceptible to landslides and that its claystones and shales are known to be highly susceptible. LiDAR shows numerous existing landslide features, many likely to be removed in grading, but more \"could be present and/or occur during the site grading.\" It also notes 1930s-1960s underground coal mines beneath parts of the site; whether retreat mining, which can cause subsidence, took place is unknown. The Charleston Gazette-Mail reported the landslide concerns first.",
+    "kind": "permit",
+    "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingApplicationSearchPage.cfm",
+    "verify": "Report pages 6-10, read Dec 17, 2026 from the application's public attachments list (\"Tamarack Preliminary Geotechnical Report.pdf\", uploaded Nov 11, 2026). It is a preliminary, desktop-and-boring study; Terracon recommends more borings in the design phase. To open it: DEP's public application search, Search by Permit \"WVR113632\", open the application, then its attachments list."
    },
    {
     "d": "2026-09-03",
@@ -413,11 +427,11 @@
     "src": "https://www.wsaz.com/2026/09/04/total-shocker-residents-react-second-data-center-coming-mason-county/"
    },
    {
-    "t": "DEP action on the stormwater construction permit, and whether work starts on the plan's estimated Mar 1, 2027 date.",
+    "t": "DEP action on the stormwater construction permit (hearing Jan 4, comments close Jan 14, 2027), and whether work starts on the estimated date: Dec 31, 2026 in the plan's Nov 20 update, Mar 1, 2027 on the application form.",
     "kind": "permit",
     "next": true,
-    "src": "https://www.wvgazettemail.com/news/energy_and_environment/dep-permit-bids-detail-significant-mason-county-data-center-environmental-impacts/article_9acbc337-14be-4421-98cf-dc07dcca7254.html",
-    "verify": "The start date comes from one news report of the plan."
+    "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingApplicationSearchPage.cfm",
+    "verify": "Start dates are the developer's estimates in DEP's application file. To open it: DEP's public application search, Search by Permit \"WVR113632\", open the application, then its attachments list."
    }
   ],
   "sources": [
@@ -450,7 +464,7 @@
     "url": "https://apps.dep.wv.gov/listserv/"
    }
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "redactions": [
    {
     "label": "Certification petition",
@@ -649,7 +663,7 @@
    },
    {
     "k": "Legal",
-    "v": "DEP air permit R13-3713 (Fundamental Data LLC; comment period opened Jun 18, 2025). The Air Quality Board dismissed one appeal Sep 4, 2025 (25-01-AQB) and upheld the permit Feb 5, 2026 (25-02-AQB). The Intermediate Court of Appeals dismissed both follow-on appeals on jurisdiction Aug 26, 2026 (26-ICA-92 and 25-ICA-391), and the groups say they will refile. The Commerce violation notice (Jun 18) was rescinded Jul 1."
+    "v": "DEP air permit R13-3713 (Fundamental Data LLC; comment period opened Jun 18, 2025). The Air Quality Board dismissed one appeal Sep 4, 2025 (25-01-AQB) and upheld the permit Feb 5, 2026 (25-02-AQB). The Intermediate Court of Appeals dismissed both follow-on appeals on jurisdiction Aug 26, 2026 (26-ICA-92 and 25-ICA-391), and the groups say they will refile. MetroNews reported that the Commerce violation notice (Jun 18) was rescinded Jul 1; we have not seen the rescission letter."
    },
    {
     "k": "People",
@@ -657,8 +671,8 @@
    }
   ],
   "latest": {
-   "d": "Dec 9, 2026",
-   "t": "A study commissioned by Tucker United (economist Michael Hicks) finds no significant long-term job gain and estimates home values could fall $32.1 million to $64.2 million from the data center and power plant together (WVPB). The groups have not yet refiled their air-permit appeal at the Supreme Court of Appeals."
+   "d": "Dec 17, 2026",
+   "t": "The Daily Yonder reports astrophotographers and the Blackwater Falls State Park Foundation fear a \"light dome\" from Ridgeline over a park seeking dark-sky recognition; Fundamental Data told NPR it plans \"well-designed\" lighting."
   },
   "history": [
    {
@@ -717,9 +731,9 @@
    },
    {
     "d": "2026-06-18",
-    "t": "Commerce issues a notice that the company missed the certification deadline. It is rescinded Jul 1–2.",
+    "t": "Commerce issues a notice that the company missed the certification deadline. MetroNews reported Jul 2 that the notice was rescinded.",
     "kind": "government",
-    "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+    "src": "https://wvmetronews.com/2026/07/02/state-rescinds-violation-notice-against-fundamental-data-because-project-is-in-conceptual-phase/"
    },
    {
     "d": "2026-08-17",
@@ -750,6 +764,12 @@
     "t": "Study by Shenandoah University economist Michael Hicks, commissioned by Tucker United: no significant long-term job increase, home values down an estimated $32.1M to $64.2M for the data center and power plant combined ($25.6M to $54.4M of it from the data center), up to $35M a year in health damages from added fine-particle pollution.",
     "kind": "community",
     "src": "https://wvpublic.org/story/energy-environment/new-study-indicates-proposed-data-center-will-hurt-not-help-local-economy/"
+   },
+   {
+    "d": "2026-12-17",
+    "t": "The Daily Yonder (Julia Tilton) reports that astrophotographers and the Blackwater Falls State Park Foundation, which has sought DarkSky recognition for the park since Dec 2023, fear Ridgeline will add a \"light dome\" to Tucker County's night sky. Fundamental Data told NPR it plans \"well-designed\" lighting and did not answer the Yonder.",
+    "kind": "media",
+    "src": "https://dailyyonder.com/west-virginia-astrophotographers-worry-data-center-will-threaten-dark-skies/2026/12/17/"
    },
    {
     "t": "Appeals refiled at the Supreme Court of Appeals, which the ICA said has jurisdiction over the final-permit appeal. None found as of Nov 18, 2026.",
@@ -816,7 +836,7 @@
     "url": "https://www.wvnews.com/news/wvnews/west-virginia-intermediate-court-dismisses-two-appeals-tied-to-tucker-county-data-center-permits/article_e1084ab9-5dba-4239-90ef-dfadd5e46531.html"
    }
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "scale": {
    "n": 30,
    "unit": "million gallons of diesel storage",
@@ -865,12 +885,12 @@
    },
    {
     "k": "Legal",
-    "v": "Federal suit by 10 residents (S.D. W.Va., case 3:25-cv-00714) dismissed without prejudice by Judge Robert Chambers, Jun 22, 2026. Attorney Stephen New plans EPCRA suits."
+    "v": "Federal suit by 10 residents (S.D. W.Va., case 3:25-cv-00714). Judge Robert Chambers dismissed the claims against TransGas on Mar 18, 2026 (no standing) and the claims against the federal agencies on Jun 22, 2026 (no standing; no final agency action to review). Both dismissals were without prejudice."
    }
   ],
   "latest": {
    "d": "Jun 22, 2026",
-   "t": "Judge Chambers dismissed the claims against the Army Corps, Fish & Wildlife, and FERC (no final agency action). Plaintiffs can refile."
+   "t": "Judge Chambers dismissed the claims against the Army Corps, Fish & Wildlife, and FERC, without prejudice: the residents had not shown standing, and they did not challenge a final agency action."
   },
   "history": [
    {
@@ -898,28 +918,24 @@
     "src": "https://westvirginiawatch.com/2025/12/05/mingo-county-residents-file-federal-lawsuit-against-company-building-power-plants-data-center-in-wv/"
    },
    {
-    "d": "2026-03",
-    "t": "Judge Robert Chambers dismisses the claims against TransGas.",
+    "d": "2026-03-18",
+    "t": "Judge Robert Chambers dismisses the claims against TransGas without prejudice. The residents had not shown standing.",
     "kind": "court",
-    "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+    "src": "https://dockets.justia.com/docket/west-virginia/wvsdce/3:2025cv00714/242696"
    },
    {
     "d": "2026-06-22",
-    "t": "The agency claims are dismissed without prejudice. Plaintiffs can refile.",
+    "t": "The judge dismisses the claims against the federal agencies, and with them the suit, without prejudice. The residents can refile.",
     "kind": "court",
-    "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+    "src": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/33/"
    },
    {
-    "t": "New suits under EPCRA, which attorney Stephen New says he plans.",
+    "t": "Whether the residents refile. No new suit naming TransGas appears in the federal court archive (CourtListener) as of Dec 17, 2026.",
     "kind": "court",
     "next": true
    }
   ],
   "sources": [
-   {
-    "label": "Gazette-Mail",
-    "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
-   },
    {
     "label": "WV Watch: lawsuit",
     "url": "https://westvirginiawatch.com/2025/12/05/mingo-county-residents-file-federal-lawsuit-against-company-building-power-plants-data-center-in-wv/"
@@ -935,15 +951,23 @@
    {
     "label": "S.D. W.Va. case 3:25-cv-00714, court filing (Justia copy)",
     "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/8/"
+   },
+   {
+    "label": "S.D. W.Va. 3:25-cv-00714, docket (Justia copy)",
+    "url": "https://dockets.justia.com/docket/west-virginia/wvsdce/3:2025cv00714/242696"
+   },
+   {
+    "label": "S.D. W.Va. 3:25-cv-00714, Jun 22, 2026 opinion and order (Justia copy)",
+    "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/33/"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-17",
   "scale": {
    "n": 117,
    "unit": "gas engines at this plant",
    "color": "gas",
    "caption": "Gas engines in the Twisted Gun plant. The Harless plant has another 117.",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "src": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/33/"
   },
   "loc": {
    "label": "DEP air notice, TransGas Adams Fork, Aug 28 2025 (2002 Twisted Gun Rd; latitude/longitude)",
@@ -1642,8 +1666,8 @@
    }
   ],
   "latest": {
-   "d": "Dec 10, 2026",
-   "t": "Mon Power and Potomac Edison answer the reconsideration petitions, and three groups ask the PSC to cancel or delay the surcharge, set to start Mar 1, 2027, while they appeal to the state Supreme Court of Appeals (Dominion Post)."
+   "d": "Dec 14, 2026",
+   "t": "The Sierra Club's West Virginia Chapter argues the case leans on a presumed data center customer with no firm contract in view, leaving ratepayers the risk (its December newsletter). Mon Power and Potomac Edison told the PSC on Dec 10 that the PSC already weighed the no-contract question."
   },
   "history": [
    {
@@ -1714,6 +1738,12 @@
     "src": "https://www.dominionpost.com/2026/12/11/mon-power-potomac-edison-respond-to-request-to-psc-to-reconsider-ok-of-maidsville-energy-center-project/"
    },
    {
+    "d": "2026-12-14",
+    "t": "The Sierra Club's West Virginia Chapter, in its December newsletter, argues that Mon Power's case relies heavily on a new large-load customer, presumed to be a data center, with no firm contract in view, so ratepayers would carry the cost if that customer is never built. (An advocacy group's view; the coal groups raised the no-contract question Nov 30.)",
+    "kind": "community",
+    "src": "https://www.sierraclub.org/west-virginia/blog/2026/12/december-currents-2026"
+   },
+   {
     "d": "2026-12-31",
     "t": "Requested, not set by the PSC: Citizen Action Group, Solar United Neighbors and Energy Efficient WV ask the commission to rule on the pending reconsideration petitions by Dec. 31, 2026, so the Supreme Court of Appeals can review the order before the surcharge starts Mar. 1, 2027.",
     "kind": "psc",
@@ -1760,7 +1790,7 @@
     "url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
    }
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "loc": {
    "label": "OpenStreetMap: Fort Martin Power Station",
    "url": "https://www.openstreetmap.org/search?query=Fort%20Martin%20Power%20Station"

@@ -10,6 +10,15 @@
 
 West Virginia is deciding, right now, how data centers, power plants and transmission lines get built here, and who pays for them. This site puts the public record in one place, with a source on every line: the projects, the PSC and DEP filings, the court cases, the hearings and meetings where you can show up, and the people and companies involved. It's open source so anyone can check the work, or fork it for their own state, county or town.
 
+<p align="center">
+  <a href="https://wvaihub.com/map">
+    <picture>
+      <source media="(prefers-color-scheme: light)" srcset="assets/readme-wv-light.png">
+      <img src="assets/readme-wv.png" alt="Map of West Virginia's 55 counties. Every county, one public record: data centers, power plants and power lines, the PSC and DEP cases, and the meetings where you can show up. wvaihub.com/map" width="100%">
+    </picture>
+  </a>
+</p>
+
 ---
 
 ## Where the editor stands
@@ -21,7 +30,7 @@ The site reports the record. The one exception is the [About page](https://wvaih
 - **I use AI every day.**
 - **I'm a Bitcoiner.**
 - **I own land in the proposed path of the MARL line.** I've filed a letter of protest with the PSC in that case, and I have not given surveyors permission to enter my land.
-- **Rook's Read runs on Claude, made by Anthropic,** which is the anchor tenant at the [Monarch project](https://wvaihub.com/projects/monarch). Every Read that touches Monarch says so.
+- **Our AI runs on Claude, made by Anthropic,** which is the anchor tenant at the [Monarch project](https://wvaihub.com/projects/monarch). Every Read and episode that touches Monarch says so.
 
 Knowing all that, judge the site by its sources. Every claim links to one, and anything we couldn't confirm is marked ⚠ Verify.
 
@@ -41,19 +50,21 @@ Knowing all that, judge the site by its sources. Every claim links to one, and a
 | [Cases](https://wvaihub.com/cases) | Court, PSC, DEP and legislative matters from not yet filed to decided, with case numbers and next dates. |
 | [Calendar](https://wvaihub.com/calendar) | Hearings, comment deadlines, county meetings and town halls. Subscribe to everything, or follow one county or project. |
 | [Counties](https://wvaihub.com/counties) | A page and a printable field sheet per county, each with its own calendar and RSS feed. |
+| [News & Reads](https://wvaihub.com/news) | Outside headlines on AI, data centers and power, linked as published, plus our own work, marked. |
+| [Legislature 2027](https://wvaihub.com/session) | Session play-by-play on the bills that touch data centers and the power they use, each line linked to the Legislature's own record. |
 | [People](https://wvaihub.com/people) | Who's connected to whom, with a source on every link. |
 | [Money](https://wvaihub.com/money) and [Rook's Read](https://wvaihub.com/reads) | SEC filings for the companies involved, and a weekday column by Rook Calloway, an AI columnist, edited by Rick Thomas. [How a Read gets made](https://wvaihub.com/desk). |
-| [Podcast](https://wvaihub.com/podcast) | The WV AI Hubcast: Rook's Read and The Road So Far as audio, on [Apple Podcasts](https://podcasts.apple.com/us/podcast/wv-ai-hubcast/id6845096280), [Spotify](https://open.spotify.com/show/04QqJeKy84xv7mpgTklWb1) and other apps, or by [RSS](https://wvaihub.com/podcast.xml). |
-| [Receipts](https://wvaihub.com/receipts) | The method and the item-by-item verification log. Turn on **Receipts mode** in the header to see sources inline everywhere. |
+| [Podcast](https://wvaihub.com/podcast) | The WV AI Hubcast: each weekday's Rook's Read read aloud in about six minutes, with every claim linked on the episode's page. On [Apple Podcasts](https://podcasts.apple.com/us/podcast/wv-ai-hubcast/id6845096280), [Spotify](https://open.spotify.com/show/04QqJeKy84xv7mpgTklWb1) and other podcast apps. |
+| [How we check](https://wvaihub.com/receipts) | The method and the item-by-item verification log. Turn on **Receipts mode** in the header to see sources inline everywhere. |
 
-**Follow without an account:** [all dates (.ics)](https://wvaihub.com/calendar.ics), [desk log (RSS)](https://wvaihub.com/feed.xml), [Rook's Read (RSS)](https://wvaihub.com/rook.xml), the WV AI Hubcast on [Apple Podcasts](https://podcasts.apple.com/us/podcast/wv-ai-hubcast/id6845096280) or [Spotify](https://open.spotify.com/show/04QqJeKy84xv7mpgTklWb1) ([podcast RSS](https://wvaihub.com/podcast.xml)), plus a Follow box with a calendar and RSS feed on every county and project page.
+**Follow without an account:** [all dates (.ics)](https://wvaihub.com/calendar.ics), [desk log (RSS)](https://wvaihub.com/feed.xml), [Rook's Read (RSS)](https://wvaihub.com/rook.xml), the WV AI Hubcast on [Apple Podcasts](https://podcasts.apple.com/us/podcast/wv-ai-hubcast/id6845096280) or [Spotify](https://open.spotify.com/show/04QqJeKy84xv7mpgTklWb1) ([podcast feed](https://wvaihub.com/podcast.xml)), plus a Follow box with a calendar and RSS feed on every county and project page.
 
 ---
 
 ## How it runs
 
 - **The site** is plain HTML, CSS and JavaScript modules. All content is readable JSON in `data/`. No framework and no backend.
-- **At deploy, Netlify runs three small Python scripts** (`netlify.toml`): `tools/stamp.py` (the "Data updated" time), `tools/build_pages.py` (one real HTML page per route, so search engines and share previews see real pages), and `tools/build_follow.py` (a calendar and RSS feed per county and project). Their output isn't committed.
+- **At deploy, Netlify runs five small Python scripts** (`netlify.toml`): `tools/stamp.py` (the "Data updated" time), `tools/changes.py` (the date each case card last changed), `tools/build_pages.py` (one real HTML page per route, so search engines and share previews see real pages), `tools/build_follow.py` (a calendar and RSS feed per county and project), and `tools/build_feeds.py` (the site-wide calendar, RSS feeds and the podcast feed, so a new Read reaches podcast apps on deploy). The per-page HTML and per-county feeds aren't committed.
 - **GitHub Actions** pull news headlines a few times a day (`.github/workflows/news.yml`) and check the data on every push and pull request (`check.yml`).
 - **The AI desk.** Weekdays, Rook drafts a Read from the day's news, filings and case files; Mercer audits it for sourcing and fairness; it arrives as a pull request, and the editor reviews every word before it merges. The instructions are in `.claude/skills/`.
 
@@ -86,12 +97,12 @@ assets/css/         watch.css: all styles, both themes, print
 assets/js/          main.js (routes), data.js, lib.js, map.js, parts.js, views/*.js (about.js holds the About text)
 data/               The content: projects, docket, events, standing, people, network, news, filings, reads, and more
 tools/              check.py, build_feeds.py, and the deploy scripts above; fetch_news.py and fetch_filings.py collect
-assets/scripts/     Image scripts for the share card, favicons, README banner and GitHub card
+assets/scripts/     Image scripts for the share card, favicons, README banner and state map, and GitHub card
 docs/  research/    How the site is kept current; sourced dossier and verification logs
 .claude/skills/     The rooks-read, makenomistakes and content-suggestions skills used by the scheduled runs
 ```
 
-Images: `pip install Pillow`, then `python3 assets/scripts/generate_og.py` (share card), `generate_github_card.py` (this banner and the GitHub social preview), and `generate_favicons.py`.
+Images: `pip install Pillow`, then `python3 assets/scripts/generate_og.py` (share card), `generate_github_card.py` (this banner and the GitHub social preview), `generate_readme_map.py` (the state map above, dark and light), and `generate_favicons.py`.
 
 ---
 
@@ -123,7 +134,7 @@ The editor's workflows also run on **[Hermes Agent](https://hermes-agent.nousres
 
 ## License
 
-[MIT](LICENSE). The fonts in `assets/scripts/fonts/` (Instrument Serif, JetBrains Mono, DM Sans) stay under the SIL Open Font License 1.1.
+[MIT](LICENSE). The fonts in `assets/scripts/fonts/` (Instrument Serif, Source Serif 4, JetBrains Mono, DM Sans) stay under the SIL Open Font License 1.1.
 
 **About the data.** The facts in `data/` come from public records, and every entry links its source. Headlines and short summaries in `data/news.json` belong to the outlets that published them; they are here to point readers to the original reporting. The MIT license covers our code and our own writing, not those outlets' work. If you fork, keep the source links.
 
