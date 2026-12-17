@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:18:05Z",
+ "updated": "2026-12-17T10:01:02Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "for-financing-here-s-what-that-means-for-nvidia-ar-aa2jkvye",
+   "d": "2026-12-17T00:00:02Z",
+   "title": "Nscale just paused a $45 billion Anthropic data center while it looks for financing. Here's what that means for Nvidia.",
+   "url": "https://www.msn.com/en-us/money/general/nscale-just-paused-a-45-billion-anthropic-data-center-while-it-looks-for-financing-here-s-what-that-means-for-nvidia/ar-AA2jKVyE",
+   "source": "The Motley Fool on MSN",
+   "summary": "Nvidia is tied to the Nscale project as an investor, a chip supplier, and a possible loan backer. The bigger question is what the pause says about the AI build-out.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-17T10:01:02Z",
+   "story": "-articles-datacenter-financing-gone-elon-musk-113520317-html"
+  },
   {
    "id": "lltgrnn0hfdwfnndrdoun0cfvytha5wjbmunfem1pcz19poe10ejhkb1jduq",
    "d": "2026-12-16T23:30:00Z",
@@ -488,6 +502,18 @@
    "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
   },
   {
+   "id": "tqudfwrejcmxpkvgkwwtjjyvrqzvhhodbuotr6efjhq2jysvrldwpit1oxsg",
+   "d": "2026-12-11T08:30:00Z",
+   "title": "TeraWulf to double data center size near Ashland; Ky. Power to add unit at Big Sandy",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPR00tUlhpTElxMTQ4S2dMMUhmVGpVYmJBRS1hM3ZaOUhRWFRudGlzbTBka0RublcteDR2TWlTcXJET2Z2YXdDVldveF9VVmhnMnlNRHoyWHMxYThsZzlvbkE4bUhyMmVDcmJpenRaNXJKVmZBYkZLRzJHWTg4RUNXU3piQ2djcnAyb0pZM19WcnZmOTkyalNTRlptN3gtcllVbVZSaUlfdWFON2ZydVR4UURieHBxMWd0NG1qMGtobGRkVEVfQ0ZnZVVpV2tQUDFwREJCMXpkVGkwWTJjYVRQZVhhODBUOTR6eFJhQ2JySVRldWpIT1oxSg?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-gazette",
+   "seen": "2026-12-17T10:01:02Z",
+   "story": "tqudfwrejcmxpkvgkwwtjjyvrqzvhhodbuotr6efjhq2jysvrldwpit1oxsg"
+  },
+  {
    "id": "-caterpillar-stock-plunges-8-as-an-ai-data-center-hits-pause",
    "d": "2026-12-11T07:08:00Z",
    "title": "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause",
@@ -938,6 +964,20 @@
    "via": "bing-dc",
    "seen": "2026-12-11T05:57:21Z",
    "story": "-at-data-center-anthropic-promised-45b-toward-160310846-html"
+  },
+  {
+   "id": "nscale-pausing-its-data-center-project-in-west-virginia-html",
+   "d": "2026-12-10T07:57:00Z",
+   "title": "KeyBanc’s John Vinh on whether Nscale’s data center pause in West Virginia could impact Nvidia",
+   "url": "https://www.cnbc.com/video/2026/12/10/keybancas-john-vinh-on-nvidia-backed-nscale-pausing-its-data-center-project-in-west-virginia.html",
+   "source": "CNBC",
+   "summary": "John Vinh, managing director at KeyBanc Capital Markets, joins ‘Squawk on the Street’ to discuss his reaction to Nvidia-backed Nscale’s decision to pause its data center project in West Virginia and ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-17T10:01:02Z",
+   "story": "nscale-pausing-its-data-center-project-in-west-virginia-html"
   },
   {
    "id": "les-anthropic-data-center-on-hold-as-nvidias-austerity-bites",
@@ -3130,7 +3170,7 @@
    "energy": true,
    "via": "gnews-wvnews",
    "seen": "2026-11-18T01:00:22Z",
-   "story": "jozulsqudisne3anz6ckvqueczbuhwcm9nlwxnr2owdljzcmz5vxhxtgi4rw"
+   "story": "p-public-comment-4da"
   },
   {
    "id": "d1nosuf2wc1by0q0z0ndnnotwv91n0xqrelkzzbhmu03ugfry1pymvzrzgdr",
@@ -5411,6 +5451,22 @@
    "via": "bing-umwa",
    "seen": "2026-11-06T15:12:47Z",
    "story": "row-membership-while-keeping-west-virginia-roots-ar-aa2bkswd"
+  },
+  {
+   "id": "p-geologists-study-cites-abandoned",
+   "d": "2026-09-02T13:01:06Z",
+   "title": "Geologists’ Study Cites Abandoned Mine Dangers at Power Plant Site",
+   "url": "https://countryroads.substack.com/p/geologists-study-cites-abandoned",
+   "source": "Country Roads News",
+   "by": "Dan Parks",
+   "summary": "Fundamental Data says “all areas relevant to its construction plans are stable”",
+   "projects": [
+    "ridgeline"
+   ],
+   "energy": true,
+   "via": "countryroads",
+   "seen": "2026-12-17T10:01:02Z",
+   "story": "p-geologists-study-cites-abandoned"
   }
  ]
 }
