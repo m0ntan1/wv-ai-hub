@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T17:57:46Z",
+ "updated": "2026-12-17T22:13:44Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -28,6 +28,74 @@
  ],
  "items": [
   {
+   "id": "multistate-complaint-against-regional-electric-grid-operator",
+   "d": "2026-12-17T22:05:26Z",
+   "title": "W.Va. Joins Multistate Complaint Against Regional Electric Grid Operator",
+   "url": "https://wvpublic.org/story/energy-environment/w-va-joins-multistate-complaint-against-regional-electric-grid-operator/",
+   "source": "WV Public Broadcasting",
+   "by": "Chris Schulz",
+   "summary": "The complaint seeks reforms to PJM to protect ratepayers, improve grid reliability and give states a greater voice in regional energy decisions. The post W.Va. Joins Multistate Complaint Against Regional Electric Grid Operator appeared first on West Virginia Public Broadcasting .",
+   "projects": [],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-17T22:13:44Z",
+   "story": "17-west-virginia-joins-other-states-in-complaint-against-pjm"
+  },
+  {
+   "id": "17-west-virginia-joins-other-states-in-complaint-against-pjm",
+   "d": "2026-12-17T21:03:15Z",
+   "title": "West Virginia joins other states in complaint against PJM",
+   "url": "https://westvirginiawatch.com/2026/12/17/west-virginia-joins-other-states-in-complaint-against-pjm/",
+   "source": "West Virginia Watch",
+   "by": "Henry Culvyhouse",
+   "summary": "West Virginia officials, along with 12 other states and the nation’s capital, are asking federal regulators to give them more say in how the regional grid is run.",
+   "projects": [],
+   "energy": true,
+   "via": "wvwatch",
+   "seen": "2026-12-17T22:13:44Z",
+   "story": "17-west-virginia-joins-other-states-in-complaint-against-pjm"
+  },
+  {
+   "id": "ir3nzctlqwvvxtevwuklemi1mytjivlcycnbymufnr2rkzm8ysujirg9love",
+   "d": "2026-12-17T21:00:00Z",
+   "title": "West Virginian organizations and residents speak out against PSC decision on approved Mon Power gas plant",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxPS3hHdTh0RjVCVnhUdmtvV0ZXMm14QzE5dUdMclhrNk5RTDR0Y0JBUDZMcnFrR0l0MnUyWldaa2NYR3NYbmpZOHI5QkhXQktrSFV5am1BajExTmpxbTBhVXVNb3Zpcl85NGhMZjB5MzR5VWctcmUtOTI4QlVOa3ZkRWxpcnVGdEx6ZDk1Y1R2WFFQTUMzanNlM0ZEVEsyOENGWFZwSXRzdWNOUTdPblJrM0VocHdqMFgzYnBSbzl2M3dWaDZMS1dHdXZjU05ZXzY2QnViR3NzcTlqWVVXTEVwUklEMi1mYTJIVlcycnByMUFnR2RkZm8ySUJIRG9LOVE?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-17T22:13:44Z",
+   "story": "ir3nzctlqwvvxtevwuklemi1mytjivlcycnbymufnr2rkzm8ysujirg9love"
+  },
+  {
+   "id": "story-economy-another-coal-mine-set-to-close",
+   "d": "2026-12-17T20:09:45Z",
+   "title": "Another Coal Mine Set To Close",
+   "url": "https://wvpublic.org/story/economy/another-coal-mine-set-to-close/",
+   "source": "WV Public Broadcasting",
+   "by": "Eric Douglas",
+   "summary": "Multiple news organizations have reported a coal company in Raleigh County is set to close, but the state has not yet received the Worker Adjustment and Retraining Notification (WARN). The post Another Coal Mine Set To Close appeared first on West Virginia Public Broadcasting .",
+   "projects": [],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-17T22:13:44Z",
+   "story": "story-economy-another-coal-mine-set-to-close"
+  },
+  {
+   "id": "v3wgtmugu1nhvnuvpwekt0am5tue1idw1pm2vybmhscy12bhc3tg9fwkm2vq",
+   "d": "2026-12-17T18:35:00Z",
+   "title": "Groups appeal to West Virginia Supreme Court to cancel utility bill surcharge for gas plant",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNYm9GbDZyeHc4T28zX2RlLXZSMmZBY0x4a3J2anF3SnFtSE53MHR2d0hHZVdHNzZVb013RmNyTnY4Tng3dXMyUmhQQXNSeEwtWjdCTmxMNFpibFo2R0NZRjA1cW9BZS1TM3lXdTVzenNZVXNMOTVJT2ZHellFcENDeDhfRHdPVjFfWXVsbnhvbld3dmdfVk95NzE1a3VzTEdGWUVkcnp2OWllbGtXUl9MekJaSElwVHJReTBVRDlkWDRiYTI3NUo0YjdmTDJtOUM0VzJmaEQ2bUEyakV3WGtMUGU1NHVnUVpWekt0am5TUE1IdW1PM2Vybmhscy12bHc3TG9fWkM2VQ?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-17T22:13:44Z",
+   "story": "v3wgtmugu1nhvnuvpwekt0am5tue1idw1pm2vybmhscy12bhc3tg9fwkm2vq"
+  },
+  {
    "id": "dwrhpsv0hiwxvgbzvdedytafhwr3dybhjowvdfymjtb3losjf2cm96vwuzqq",
    "d": "2026-12-17T17:30:00Z",
    "title": "Ohio, West Virginia join multistate complaint seeking PJM governance reforms",
@@ -38,7 +106,7 @@
    "energy": true,
    "via": "gnews-wvnews",
    "seen": "2026-12-17T17:57:46Z",
-   "story": "lltgrnn0hfdwfnndrdoun0cfvytha5wjbmunfem1pcz19poe10ejhkb1jduq"
+   "story": "17-west-virginia-joins-other-states-in-complaint-against-pjm"
   },
   {
    "id": "2026-12-17-certainty-and-maybe-in-mason-county-west-virginia",
@@ -70,6 +138,20 @@
    "story": "hclyxz2tiwwy3zdhvyjzhtwljsmffwee4mjqycdhwckrwawuws3lwrk1jefc"
   },
   {
+   "id": "ghs-sale-of-flagship-west-virginia-data-center-report-886217",
+   "d": "2026-12-17T09:30:00Z",
+   "title": "Nscale weighs sale of flagship West Virginia data center: report",
+   "url": "https://www.techtarget.com/news/nscale-weighs-sale-of-flagship-west-virginia-data-center-report/886217/",
+   "source": "TechTarget",
+   "summary": "Nscale’s board is reportedly considering selling its flagship West Virginia data center as the company struggles to secure project financing.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-17T22:13:44Z",
+   "story": "ghs-sale-of-flagship-west-virginia-data-center-report-886217"
+  },
+  {
    "id": "for-financing-here-s-what-that-means-for-nvidia-ar-aa2jkvye",
    "d": "2026-12-17T00:00:02Z",
    "title": "Nscale just paused a $45 billion Anthropic data center while it looks for financing. Here's what that means for Nvidia.",
@@ -94,7 +176,7 @@
    "energy": true,
    "via": "gnews-wvnews",
    "seen": "2026-12-17T00:18:05Z",
-   "story": "lltgrnn0hfdwfnndrdoun0cfvytha5wjbmunfem1pcz19poe10ejhkb1jduq"
+   "story": "17-west-virginia-joins-other-states-in-complaint-against-pjm"
   },
   {
    "id": "t2mxrzm5r3njr3ztcmtrauwwx3fhqzlyaep6m0vvn3jsuwjttkp6xzjzcejr",
@@ -5388,85 +5470,6 @@
    "via": "gnews-gazette",
    "seen": "2026-11-06T15:12:47Z",
    "story": "kddc0shleztfodwzaofzwsurrck93owhgyu9dnvfnbfp4vfdpmutoxzr5a1u"
-  },
-  {
-   "id": "ratjrfsjqxd0jdegvjajhpculxem96mtzoy2m0tjdzmjlwdgzuvy1nnjzpyw",
-   "d": "2026-10-05T14:23:29Z",
-   "title": "Trump defends data centers in Ohio as he rallies to boost Jon Husted in a tight Senate race",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPX01vZ0hjVDJKb2pXWDY5cENmUDdfcmtHMFcyel81VFIyRXFiTmtvSjl3Unp6dzhjMnRZS09hSUZYdnh1UUJnVXktY1hpSHNJRlF5Y0d1Y25vODZVSEFWSDlyWHBqZHFBZHVuOUk3dks0SEhJeFg5TWtOWXVqREprM21xNThoek9uSnprNE43VUpYc2I1bndCNVcwcUtxLVRJZVV4Y1libWpHZEJRWlZyYmtCcGFNR1EwRUVrNGxCSnRua18wbGYwcXk1R1ZIWWRaTjRFSjQxd0JDeGVjajhPcUlxem96MTZOY2M0TjdZMjlwdGZuVy1NNjZpYw?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-herald",
-   "seen": "2026-11-17T16:11:26Z",
-   "story": "ratjrfsjqxd0jdegvjajhpculxem96mtzoy2m0tjdzmjlwdgzuvy1nnjzpyw"
-  },
-  {
-   "id": "p-old-shop-n-save-property-in-davis",
-   "d": "2026-10-04T19:04:41Z",
-   "title": "Old Shop ‘N Save Property in Davis is Subdivided and For Sale",
-   "url": "https://countryroads.substack.com/p/old-shop-n-save-property-in-davis",
-   "source": "Country Roads News",
-   "summary": "Plus, Tucker County Commissioners say they haven’t signed data center secrecy agreements",
-   "projects": [],
-   "via": "countryroads",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "p-old-shop-n-save-property-in-davis",
-   "by": "Dan Parks"
-  },
-  {
-   "id": "ublic-comment-on-west-virginia-s-microgrid-rules-ar-aa2d9kye",
-   "d": "2026-09-28T15:05:00Z",
-   "title": "PSC hears public comment on West Virginia’s microgrid rules",
-   "url": "https://www.msn.com/en-us/money/general/psc-hears-public-comment-on-west-virginia-s-microgrid-rules/ar-AA2d9kYe",
-   "source": "MSN",
-   "summary": "CHARLESTON, W.Va. (WBOY) — Could your electric bill increase under House Bill 2014? That was part of the testimony heard Monday by the Public Service Commission of West Virginia (PSC) in Charleston.",
-   "projects": [
-    "hb2014"
-   ],
-   "via": "bing-microgrid",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ublic-comment-on-west-virginia-s-microgrid-rules-ar-aa2d9kye"
-  },
-  {
-   "id": "news-videos-bill-danoff-co-writer-country-214900739-html",
-   "d": "2026-09-16T14:49:00Z",
-   "title": "Bill Danoff, co-writer of 'Country roads' says proposed Valley Link power line would 'bludgeon' West Virginia",
-   "url": "https://www.yahoo.com/news/videos/bill-danoff-co-writer-country-214900739.html",
-   "source": "Yahoo",
-   "summary": "Add Yahoo as a preferred source to see more of our stories on Google. Bill Danoff, co-writer of the iconic West Virginia anthem \"Take Me Home Country Roads\" has joined country music legend Marty ...",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "bing-valleylink",
-   "seen": "2026-11-11T17:14:54Z",
-   "story": "news-videos-bill-danoff-co-writer-country-214900739-html"
-  },
-  {
-   "id": "gh-costly-upgrades-to-aging-coal-plants-to-meet-power-demand",
-   "d": "2026-09-15T12:06:00Z",
-   "title": "West Virginia lawmakers weigh future of aging coal plants as power demand grows",
-   "url": "https://wchstv.com/news/local/west-virginia-lawmakers-weigh-costly-upgrades-to-aging-coal-plants-to-meet-power-demand",
-   "source": "WCHS-TV",
-   "summary": "CHARLESTON, W.Va. (WCHS) — West Virginia lawmakers are weighing how much to invest in keeping the state’s aging coal-fired power plants running as demand for electricity grows. Representatives from ...",
-   "projects": [],
-   "energy": true,
-   "via": "bing-coalplant",
-   "seen": "2026-11-08T13:38:35Z",
-   "story": "gh-costly-upgrades-to-aging-coal-plants-to-meet-power-demand"
-  },
-  {
-   "id": "2026-09-13-data-center-plan",
-   "d": "2026-09-13T10:00:00Z",
-   "title": "Morrisey’s data center plan includes local involvement. West Virginia communities are still in the dark.",
-   "url": "https://mountainstatespotlight.org/2026/09/13/data-center-plan/",
-   "source": "Mountain State Spotlight",
-   "by": "Josephine Johnson",
-   "summary": "Gov. Patrick Morrisey’s 20-year data center development plan promises protections for communities, water and power bills. But some provisions aren’t backed by law, and local officials say projects are moving ahead without their input. Morrisey’s data center plan includes local in",
-   "projects": [],
-   "via": "spotlight-dc",
-   "seen": "2026-12-06T00:12:33Z",
-   "story": "2026-09-13-data-center-plan"
   }
  ]
 }
