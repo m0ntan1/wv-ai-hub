@@ -865,12 +865,12 @@
    },
    {
     "k": "Legal",
-    "v": "Federal suit by 10 residents (S.D. W.Va., case 3:25-cv-00714) dismissed without prejudice by Judge Robert Chambers, Jun 22, 2026. Attorney Stephen New plans EPCRA suits."
+    "v": "Federal suit by 10 residents (S.D. W.Va., case 3:25-cv-00714). Judge Robert Chambers dismissed the claims against TransGas on Mar 18, 2026 (no standing) and the claims against the federal agencies on Jun 22, 2026 (no standing; no final agency action to review). Both dismissals were without prejudice."
    }
   ],
   "latest": {
    "d": "Jun 22, 2026",
-   "t": "Judge Chambers dismissed the claims against the Army Corps, Fish & Wildlife, and FERC (no final agency action). Plaintiffs can refile."
+   "t": "Judge Chambers dismissed the claims against the Army Corps, Fish & Wildlife, and FERC, without prejudice: the residents had not shown standing, and they did not challenge a final agency action."
   },
   "history": [
    {
@@ -898,28 +898,24 @@
     "src": "https://westvirginiawatch.com/2025/12/05/mingo-county-residents-file-federal-lawsuit-against-company-building-power-plants-data-center-in-wv/"
    },
    {
-    "d": "2026-03",
-    "t": "Judge Robert Chambers dismisses the claims against TransGas.",
+    "d": "2026-03-18",
+    "t": "Judge Robert Chambers dismisses the claims against TransGas without prejudice. The residents had not shown standing.",
     "kind": "court",
-    "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+    "src": "https://dockets.justia.com/docket/west-virginia/wvsdce/3:2025cv00714/242696"
    },
    {
     "d": "2026-06-22",
-    "t": "The agency claims are dismissed without prejudice. Plaintiffs can refile.",
+    "t": "The judge dismisses the claims against the federal agencies, and with them the suit, without prejudice. The residents can refile.",
     "kind": "court",
-    "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+    "src": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/33/"
    },
    {
-    "t": "New suits under EPCRA, which attorney Stephen New says he plans.",
+    "t": "Whether the residents refile. No new suit naming TransGas appears in the federal court archive (CourtListener) as of Dec 17, 2026.",
     "kind": "court",
     "next": true
    }
   ],
   "sources": [
-   {
-    "label": "Gazette-Mail",
-    "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
-   },
    {
     "label": "WV Watch: lawsuit",
     "url": "https://westvirginiawatch.com/2025/12/05/mingo-county-residents-file-federal-lawsuit-against-company-building-power-plants-data-center-in-wv/"
@@ -935,15 +931,23 @@
    {
     "label": "S.D. W.Va. case 3:25-cv-00714, court filing (Justia copy)",
     "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/8/"
+   },
+   {
+    "label": "S.D. W.Va. 3:25-cv-00714, docket (Justia copy)",
+    "url": "https://dockets.justia.com/docket/west-virginia/wvsdce/3:2025cv00714/242696"
+   },
+   {
+    "label": "S.D. W.Va. 3:25-cv-00714, Jun 22, 2026 opinion and order (Justia copy)",
+    "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/33/"
    }
   ],
-  "checked": "2026-11-18",
+  "checked": "2026-12-17",
   "scale": {
    "n": 117,
    "unit": "gas engines at this plant",
    "color": "gas",
    "caption": "Gas engines in the Twisted Gun plant. The Harless plant has another 117.",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "src": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/33/"
   },
   "loc": {
    "label": "DEP air notice, TransGas Adams Fork, Aug 28 2025 (2002 Twisted Gun Rd; latitude/longitude)",

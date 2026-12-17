@@ -31,12 +31,6 @@
    "sub": "ICA chief judge"
   },
   {
-   "id": "markham",
-   "label": "Peter Markham",
-   "kind": "person",
-   "sub": "attorney"
-  },
-  {
    "id": "fundamental",
    "label": "Fundamental Data",
    "kind": "company"
@@ -176,6 +170,12 @@
    "sub": "Putnam Commission president"
   },
   {
+   "id": "mosteller",
+   "label": "Michael Mosteller",
+   "kind": "person",
+   "sub": "2026 House candidate, Putnam"
+  },
+  {
    "id": "county-suit",
    "label": "Possible county suit over HB 2014",
    "kind": "case",
@@ -229,13 +229,6 @@
    "kind": "project",
    "sub": "Mingo Co.",
    "project": "adams-tg"
-  },
-  {
-   "id": "qts",
-   "label": "QTS Kearneysville",
-   "kind": "project",
-   "sub": "Berkeley / Jefferson",
-   "project": "qts"
   },
   {
    "id": "mccuskey",
@@ -296,56 +289,50 @@
   {
    "a": "hanshaw",
    "b": "bowles-rice",
-   "label": "attorney at",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "label": "partner at",
+   "src": "https://www.bowlesrice.com/people-Roger-Hanshaw.html"
   },
   {
    "a": "w-lorensen",
    "b": "bowles-rice",
-   "label": "attorney at",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
-  },
-  {
-   "a": "markham",
-   "b": "bowles-rice",
-   "label": "attorney at",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/new-permits-eyed-for-mason-co-data-center-tied-project-after-eight-figure-wv-support/article_6a2e5e86-a19e-442d-831c-24f1760bbf80.html"
+   "label": "partner at",
+   "src": "https://www.bowlesrice.com/people-William-Lorensen.html"
   },
   {
    "a": "hanshaw",
    "b": "fundamental",
-   "label": "listed as counsel in the air-permit appeal (Mar 16, 2026 filing)",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "label": "counsel in the Ridgeline air-permit appeal (Mar 20, 2026 brief)",
+   "src": "https://westvirginiawatch.com/wp-content/uploads/2026/08/26-ICA-92-filed-order.pdf"
   },
   {
    "a": "fundamental",
    "b": "ridgeline",
    "label": "developer",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "src": "https://westvirginiawatch.com/2026/08/27/wv-intermediate-court-dismisses-environmental-groups-challenges-to-fundamental-data-permit/"
   },
   {
    "a": "w-lorensen",
    "b": "ica",
-   "label": "on the case",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "label": "counsel for Fundamental Data",
+   "src": "https://westvirginiawatch.com/wp-content/uploads/2026/08/26-ICA-92-filed-order.pdf"
   },
   {
    "a": "c-lorensen",
    "b": "w-lorensen",
    "label": "father of",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "src": "https://www.legalnewsline.com/west-virginia-record/two-of-three-ica-judges-ask-off-tucker-data-center-cases/article_c5512316-9c93-4cee-82a0-b9bf2a756f37.html"
   },
   {
    "a": "c-lorensen",
    "b": "ica",
-   "label": "recused",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "label": "recused (granted Jun 11, 2026)",
+   "src": "https://westvirginiawatch.com/wp-content/uploads/2026/08/26-ICA-92-filed-order.pdf"
   },
   {
    "a": "greear",
    "b": "ica",
-   "label": "recused",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "label": "recused (granted Jun 11, 2026)",
+   "src": "https://westvirginiawatch.com/wp-content/uploads/2026/08/26-ICA-92-filed-order.pdf"
   },
   {
    "a": "ica",
@@ -357,25 +344,25 @@
    "a": "tucker-united",
    "b": "ica",
    "label": "appellant",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "src": "https://westvirginiawatch.com/wp-content/uploads/2026/08/26-ICA-92-filed-order.pdf"
   },
   {
    "a": "wvhc",
    "b": "ica",
    "label": "appellant",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "src": "https://westvirginiawatch.com/wp-content/uploads/2026/08/26-ICA-92-filed-order.pdf"
   },
   {
    "a": "sierra",
    "b": "ica",
    "label": "appellant",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "src": "https://westvirginiawatch.com/wp-content/uploads/2026/08/26-ICA-92-filed-order.pdf"
   },
   {
    "a": "ama",
    "b": "ica",
    "label": "counsel for appellants",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "src": "https://westvirginiawatch.com/wp-content/uploads/2026/08/26-ICA-92-filed-order.pdf"
   },
   {
    "a": "preservati",
@@ -384,17 +371,10 @@
    "src": "https://wvmetronews.com/2026/07/02/state-rescinds-violation-notice-against-fundamental-data-because-project-is-in-conceptual-phase/"
   },
   {
-   "a": "markham",
-   "b": "mgs",
-   "label": "wrote to the DEP for",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/new-permits-eyed-for-mason-co-data-center-tied-project-after-eight-figure-wv-support/article_6a2e5e86-a19e-442d-831c-24f1760bbf80.html",
-   "note": "Told the DEP the project had shifted from hydrogen to data centers."
-  },
-  {
    "a": "mgs",
    "b": "fidelis",
    "label": "affiliate of",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/new-permits-eyed-for-mason-co-data-center-tied-project-after-eight-figure-wv-support/article_6a2e5e86-a19e-442d-831c-24f1760bbf80.html"
+   "src": "https://mountainstatespotlight.org/2025/09/28/data-center-residents-questions-unanswered/"
   },
   {
    "a": "aipcorp",
@@ -405,20 +385,21 @@
   {
    "a": "mgs",
    "b": "monarch",
-   "label": "site became",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/new-permits-eyed-for-mason-co-data-center-tied-project-after-eight-figure-wv-support/article_6a2e5e86-a19e-442d-831c-24f1760bbf80.html"
+   "label": "gave up its biomass permit as site plans turned to data centers",
+   "src": "https://www.wvnews.com/rivercities/data-center-focus-leads-fidelis-affiliate-to-abandon-mason-county-biomass-project/article_f033babd-68e6-4b90-b754-c1483cd0d855.html",
+   "note": "WV News, free opening paragraphs; the photo with the story is captioned as the Monarch campus."
   },
   {
    "a": "nscale",
    "b": "aipcorp",
    "label": "acquired Mar 2026",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/new-permits-eyed-for-mason-co-data-center-tied-project-after-eight-figure-wv-support/article_6a2e5e86-a19e-442d-831c-24f1760bbf80.html"
+   "src": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"
   },
   {
    "a": "nscale",
    "b": "monarch",
    "label": "developer",
-   "src": "https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html"
+   "src": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"
   },
   {
    "a": "anthropic",
@@ -435,8 +416,8 @@
   {
    "a": "crowder",
    "b": "monarch",
-   "label": "signed Aug 11 violation letter",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
+   "label": "directs the DAQ, which issued an Aug 11 dust violation notice (resolved Dec 3)",
+   "src": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/053-00136_Final_Determination_R14-0042.pdf"
   },
   {
    "a": "mason-united",
@@ -460,13 +441,13 @@
    "a": "morrisey",
    "b": "monarch",
    "label": "announced certification",
-   "src": "https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html"
+   "src": "https://governor.wv.gov/article/governor-morrisey-announces-more-81-billion-new-investment-west-virginia-business-summit"
   },
   {
    "a": "morrisey",
    "b": "tamarack",
    "label": "announced certification",
-   "src": "https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html"
+   "src": "https://governor.wv.gov/article/governor-morrisey-announces-more-81-billion-new-investment-west-virginia-business-summit"
   },
   {
    "a": "morrisey",
@@ -483,14 +464,15 @@
   {
    "a": "morrisey",
    "b": "hb2014",
-   "label": "championed",
-   "src": "https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html"
+   "label": "signed (introduced on his behalf)",
+   "src": "https://governor.wv.gov/article/governor-patrick-morrisey-signs-power-generation-and-consumption-and-one-stop-shop"
   },
   {
    "a": "cumulus",
    "b": "google-proj",
    "label": "developer",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
+   "src": "https://www.herald-dispatch.com/business/vast-environmental-harm-inflicted-projected-for-monarch-google-data-center-sites/article_ad676321-f0d4-477e-b8d4-f57df22ba87f.html",
+   "note": "Herald-Dispatch, free photo captions (\"Google affiliate Cumulus Group LLC\")."
   },
   {
    "a": "putnam-united",
@@ -500,9 +482,15 @@
   },
   {
    "a": "skidmore",
+   "b": "google-proj",
+   "label": "says Google is following county rules",
+   "src": "https://wchsnetwork.com/2026/09/29/putnam-county-commission-approves-data-center-resolution-developers-must-comply-with-county-rules-going-forward/"
+  },
+  {
+   "a": "mosteller",
    "b": "county-suit",
-   "label": "says Putnam discussed suing",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
+   "label": "urged counties and towns to sue; none did",
+   "src": "https://mountainstatespotlight.org/2026/10/28/data-center-opposition/"
   },
   {
    "a": "sikora",
@@ -514,7 +502,7 @@
    "a": "county-suit",
    "b": "hb2014",
    "label": "would challenge",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/monarch-google-data-center-project-environmental-dangers-driving-resident-opposition/article_b35e6ed1-15af-4975-9772-54b89bb5a013.html"
+   "src": "https://mountainstatespotlight.org/2026/10/28/data-center-opposition/"
   },
   {
    "a": "penzance-co",
@@ -526,13 +514,13 @@
    "a": "stephen-new",
    "b": "mingo-suit",
    "label": "counsel for residents",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "src": "https://dockets.justia.com/docket/west-virginia/wvsdce/3:2025cv00714/242696"
   },
   {
    "a": "chambers",
    "b": "mingo-suit",
-   "label": "dismissed",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "label": "dismissed (Mar 18 and Jun 22, 2026)",
+   "src": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/33/"
   },
   {
    "a": "mingo-suit",
@@ -544,19 +532,7 @@
    "a": "transgas",
    "b": "adams",
    "label": "developer",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
-  },
-  {
-   "a": "stephen-new",
-   "b": "penzance",
-   "label": "said he would file suit over its project",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
-  },
-  {
-   "a": "stephen-new",
-   "b": "qts",
-   "label": "said he would file suit over its project",
-   "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+   "src": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/33/"
   },
   {
    "a": "mccuskey",
@@ -609,8 +585,8 @@
   {
    "a": "monarch",
    "b": "hb2014",
-   "label": "certified under",
-   "src": "https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html"
+   "label": "certified (High Impact Data Center)",
+   "src": "https://governor.wv.gov/article/governor-morrisey-announces-more-81-billion-new-investment-west-virginia-business-summit"
   },
   {
    "a": "penzance",
@@ -619,5 +595,5 @@
    "src": "https://governor.wv.gov/article/governor-morrisey-announces-4-billion-private-investment-west-virginias-first-high-impact"
   }
  ],
- "checked": "2026-11-03"
+ "checked": "2026-12-17"
 }
