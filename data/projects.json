@@ -376,8 +376,8 @@
    }
   ],
   "latest": {
-   "d": "Oct 17, 2026",
-   "t": "A stormwater plan filed with the DEP estimates construction from Mar 1, 2027 to Apr 5, 2029 on six building pads (Gazette-Mail). Starwood has announced no timeline of its own. (One report; we have not opened the plan.)"
+   "d": "Nov 11, 2026",
+   "t": "The developer's preliminary geotechnical report, filed with DEP for the stormwater permit (WVR113632), says the site is landslide-susceptible and more slides could occur during grading, with old underground mines beneath parts of it. The application covers 227 acres of grading, estimated Mar 2027 to Apr 2029."
   },
   "history": [
    {
@@ -404,8 +404,15 @@
     "d": "2026-09-15",
     "t": "Tamarack Investment Holdings LLC signs its application for DEP construction stormwater coverage (WVR113632): mass grading and pad work for future data center buildings on 227.03 disturbed acres, 1.6 million cubic yards of cut, 13 dry detention ponds, and on-site 1,000-gallon gasoline and 10,000-gallon diesel tanks. Estimated start Mar 1, 2027; completion Apr 5, 2029. The geotechnical report is a separate attachment we have not seen.",
     "kind": "permit",
-    "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingApplicationSearchPage.cfm",
-    "verify": "From DEP's own application record (electronic submission printout, printed Dec 17, 2026; search the DEP public application search for permit ID WVR113632)."
+    "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingAppIndex.cfm?application_id=1400357&dep_office_id=OWR&permit_id=WVR113632",
+    "verify": "From DEP's public application record for WVR113632 (eSS public application search; printout read Dec 17, 2026)."
+   },
+   {
+    "d": "2026-11-11",
+    "t": "A preliminary geotechnical report by Terracon (dated Oct 23, 2026), filed with DEP in the stormwater application, says the site lies in an area susceptible to landslides and that its claystones and shales are known to be highly susceptible. LiDAR shows numerous existing landslide features, many likely to be removed in grading, but more \"could be present and/or occur during the site grading.\" It also notes 1930s-1960s underground coal mines beneath parts of the site; whether retreat mining, which can cause subsidence, took place is unknown. The Charleston Gazette-Mail reported the landslide concerns first.",
+    "kind": "permit",
+    "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingAppIndex.cfm?application_id=1400357&dep_office_id=OWR&permit_id=WVR113632",
+    "verify": "Report pages 6-10, read Dec 17, 2026 from the application's public attachments list (\"Tamarack Preliminary Geotechnical Report.pdf\", uploaded Nov 11, 2026). It is a preliminary, desktop-and-boring study; Terracon recommends more borings in the design phase."
    },
    {
     "d": "2026-09-03",
