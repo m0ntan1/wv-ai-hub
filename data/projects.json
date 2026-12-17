@@ -1183,6 +1183,10 @@
     "v": "About 300 acres across two counties: two buildings, a switching station, and a water tank."
    },
    {
+    "k": "Cleanup",
+    "v": "IB10 Martinsburg LLC, the landowner news reports tie to QTS, entered DEP's Voluntary Remediation program (VRP #25066, notice Apr 16, 2026) for about 308.8 acres of former apple orchard near Hospice Lane and Charles Town Road. DEP's notice lists arsenic, chromium, lead and pesticides, and says the planned redevelopment \"includes the development of a data center complex.\""
+   },
+   {
     "k": "Status",
     "v": "Berkeley Planning Commission approved the concept plan (Mar 2025). Jefferson County had received no plans."
    },
@@ -1192,8 +1196,8 @@
    }
   ],
   "latest": {
-   "d": "2025–26",
-   "t": "Trackers list the first building for 2030, with expansions through 2031. No 2026 Jefferson County filing found."
+   "d": "2026-04-16",
+   "t": "DEP's notice of IB10 Martinsburg LLC's voluntary cleanup application (VRP #25066) is the newest public record found. Trackers list the first building for 2030. No 2026 Jefferson County planning filing found."
   },
   "history": [
    {
@@ -1210,7 +1214,13 @@
     "src": "https://observerwv.com/plan-for-data-center-complex-near-kearneysville-approved"
    },
    {
-    "t": "Any Jefferson County filing. None found as of Nov 2026.",
+    "d": "2026-04-16",
+    "t": "DEP gives notice that IB10 Martinsburg LLC has applied to clean up the former orchard under its Voluntary Remediation program (VRP #25066). The notice says the site's redevelopment includes \"a data center complex.\"",
+    "kind": "permit",
+    "src": "https://wvlegals.com/public-notice-31737/"
+   },
+   {
+    "t": "Any Jefferson County planning filing. None found as of Dec 2026.",
     "kind": "permit",
     "next": true
    }
@@ -1221,6 +1231,10 @@
     "url": "https://observerwv.com/plan-for-data-center-complex-near-kearneysville-approved"
    },
    {
+    "label": "DEP notice, VRP #25066 (via WV Legals)",
+    "url": "https://wvlegals.com/public-notice-31737/"
+   },
+   {
     "label": "Baxtel",
     "url": "https://baxtel.com/campus/qts-kearneysville-campus"
    },
@@ -1229,7 +1243,7 @@
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
    }
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-17"
  },
  {
   "id": "summit",

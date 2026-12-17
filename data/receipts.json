@@ -1,7 +1,7 @@
 {
  "checked": "2026-11-03",
  "summary": {
-  "ok": 194,
+  "ok": 197,
   "psc": 11,
   "verify": 8
  },
@@ -1629,11 +1629,12 @@
    "sec": "project",
    "title": "QTS Kearneysville Campus",
    "status": "ok",
-   "note": "",
+   "note": "Dec 17, 2026: added the Cleanup fact and a timeline item from DEP's VRP #25066 notice (read in full); the QTS link to IB10 Martinsburg LLC rests on the Observer's Apr 2025 report.",
    "urls": [
     "https://observerwv.com/plan-for-data-center-complex-near-kearneysville-approved",
     "https://baxtel.com/campus/qts-kearneysville-campus",
-    "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+    "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html",
+    "https://wvlegals.com/public-notice-31737/"
    ],
    "method": [
     "page"
@@ -2713,6 +2714,46 @@
    "urls": [
     "https://governor.wv.gov/article/governor-morrisey-announces-powerflo-expansion-wood-county",
     "https://wvmetronews.com/2026/07/08/powerflo-solutions-plans-manufacturing-center-at-former-site-of-hino-motors/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "hub:Parkersburg",
+   "title": "BHE Renewables builds a solar microgrid to power TIMET's Ravenswood titanium plant.",
+   "status": "ok",
+   "note": "Added Dec 17, 2026 from the email-alias sweep. Capacity, 70% share, behind-the-meter and 2027 date from the News and Sentinel story (read in full); construction under way from DEP's G40-C notice text.",
+   "urls": [
+    "https://www.newsandsentinel.com/news/business/2025/08/bhe-renewables-timet-mark-progress-on-500m-ravenswood-projects/",
+    "https://wvlegals.com/public-notice-29435/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "hub:Tucker County",
+   "title": "DEP took comments on stormwater coverage for the 37-turbine Catamount Wind project.",
+   "status": "ok",
+   "note": "Added Dec 17, 2026 from the email-alias sweep. All facts from DEP's hearing notice LMD-161-2026 (also read in DEP's notice archive, message 40663). Dec 17: wording fixes after Mercer's check.",
+   "urls": [
+    "https://wvlegals.com/dep-public-notice-lmd-161-2026-0930/",
+    "https://apps.dep.wv.gov/listserv/api.cfc?method=searchArchive&query=Catamount&startDate=2026-09-01&endDate=2026-10-31&listID=1&offset=0&count=20"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "hub:Berkeley County",
+   "title": "Eastern Panhandle grid work: two new substations and a $91 million line rebuild the utility ties to \"load growth.\"",
+   "status": "ok",
+   "note": "Added Dec 17, 2026 from the email-alias sweep. All facts from the three legal notices, read in full. The Inwood substation notice names no applicant, so the story does not name one. Dec 17: wording fixes after Mercer's check.",
+   "urls": [
+    "https://wvlegals.com/public-service-commission-of-west-virginia-charleston-case-no-26-0135-e-cn-pw/",
+    "https://wvlegals.com/public-notice-30610/",
+    "https://wvlegals.com/legals-week-of-nov-16-20/"
    ],
    "method": [
     "page"
