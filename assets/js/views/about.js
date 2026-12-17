@@ -39,7 +39,7 @@ export const ABOUT_HTML = `
   <div class="side-box act" id="stake">
     <h4>My stake, in plain view</h4>
     <ul class="ab-list">
-      <li><b>I work in the AI industry.</b></li>
+      <li><b>I use AI every day.</b></li>
       <li><b>I'm a bitcoiner.</b></li>
       <li><b>I own land in the proposed path of the MARL line.</b> I've filed a letter of protest with the PSC in that case, and I have not given surveyors permission to enter my land. If you have a stake, learn your rights as a landowner and a ratepayer, and talk to a lawyer about them.</li>
       <li><b>Our AI runs on Claude, made by Anthropic,</b> which is the anchor tenant at the <a href="/projects/monarch">Monarch project</a>. Every Read and episode that touches Monarch says so.</li>
