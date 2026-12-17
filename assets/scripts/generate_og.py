@@ -1,10 +1,14 @@
 #!/usr/bin/env python3
-"""Generate the WV AI Hub share card (assets/og-image.png, 1200x630) in the broadsheet look.
+"""Generate the WV AI Hub share card (assets/og-image-v2.png, 1200x630) in the broadsheet look.
 
 Matches the site since Dec 2026: near-black page, centered Instrument Serif masthead with
 the light-blue "AI", hairline rules, Source Serif 4 tagline, DM Sans labels. No project
 counts on the card (they go stale; editor's pick, Dec 2, 2026). Text is sized to stay
 readable when a feed shrinks the card to phone width (about a third of full size).
+
+When the card changes, bump the file name (og-image-v3.png, ...) here, in index.html, in
+tools/build_pages.py and in _redirects: Facebook, LinkedIn, X and iMessage cache share
+images by address, so a redrawn card under the old name keeps showing the old one.
 
 Usage: python3 assets/scripts/generate_og.py
 """
@@ -99,6 +103,6 @@ def card(W=1200, H=630):
 
 
 if __name__ == "__main__":
-    out = REPO / "assets/og-image.png"
+    out = REPO / "assets/og-image-v2.png"
     card().save(out, "PNG", optimize=True)
     print(f"Wrote {out} ({out.stat().st_size // 1024} KB)")
