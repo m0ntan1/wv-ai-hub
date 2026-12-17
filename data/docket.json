@@ -659,13 +659,13 @@
   "stage": "prefiling",
   "stamp": "Pre-filing",
   "tone": "grid",
-  "summary": "On Sep 14, 2026 the PSC opened this file so residents can comment before Valley Link (Dominion / FirstEnergy / Transource) files for a certificate. It is not the official case. The real application will get its own number, expected late 2026 or early 2027, with a preferred route due early 2027. The Barbour, Upshur, Lewis, and Preston County Commissions oppose the line. PJM's latest update puts Valley Link at $5.1 billion, up from $2.9 billion in 2024, and moves in-service past 2029. The PSC file added two more protest letters on Dec 3 and Dec 4. Between Dec 8 and Dec 11 the file added six more protest letters (three in one Dec 8 entry, one on Dec 10, two on Dec 11).",
+  "summary": "On Sep 14, 2026 the PSC opened this file so residents can comment before Valley Link (Dominion / FirstEnergy / Transource) files for a certificate. It is not the official case. The real application will get its own number. Valley Link now says it will pick preferred and alternate routes after its feedback window closes Dec 18, 2026, and expects its state filings in mid-2027. The Barbour, Upshur, Lewis, and Preston County Commissions oppose the line. PJM's latest update puts Valley Link at $5.1 billion, up from $2.9 billion in 2024, and moves in-service past 2029. The PSC file added two more protest letters on Dec 3 and Dec 4. Between Dec 8 and Dec 11 the file added six more protest letters (three in one Dec 8 entry, one on Dec 10, two on Dec 11).",
   "projects": [
    "valleylink"
   ],
   "counties": [],
   "next": {
-   "t": "Valley Link's certificate application, which will get its own case number (expected late 2026 or early 2027; no date set).",
+   "t": "Valley Link's certificate application, which will get its own case number (Valley Link expects its state filings in mid-2027; no date set).",
    "d": ""
   },
   "sources": [
@@ -712,6 +712,10 @@
    {
     "label": "PSC docket activity, Dec 11 (protest letter)",
     "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675984&NotType=WebDocket"
+   },
+   {
+    "label": "Valley Link: Valley North project page (read Dec 17, 2026)",
+    "url": "https://vltransmission.com/valley-north/"
    }
   ],
   "checked": "2026-12-14"

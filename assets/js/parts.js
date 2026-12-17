@@ -75,12 +75,12 @@ export function eventCard(e) {
 export function eventRow(e) {
   const d = toDate(e.date);
   return `<a class="ev-row" href="/calendar?e=${esc(e.id)}">
-    <div class="d">${e.tbd || !e.date ? '<span>TBD</span><b>·</b>' : `<span>${DOW[d.getDay()].toUpperCase()}</span><b>${d.getDate()}</b><span style="color:var(--fg-3)">${MON[d.getMonth()].toUpperCase()}</span>`}</div>
+    <div class="d">${e.tbd || !e.date ? '<span>TBD</span><b>·</b>' : e.approx && e.label ? `<span>ABOUT</span><b style="font-size:12px;line-height:1.25;padding-top:3px">${esc(e.label.replace(/^~/, '')).replace(' ', '<br>')}</b>` : `<span>${DOW[d.getDay()].toUpperCase()}</span><b>${d.getDate()}</b><span style="color:var(--fg-3)">${MON[d.getMonth()].toUpperCase()}</span>`}</div>
     <div><div class="t">${esc(e.title)} ${vfy(e.flag)}</div><div class="w">${esc([timeRange(e), e.venue, e.county && e.county !== 'Statewide' ? D.countyLabel(e, ' Co.') : e.county].filter(Boolean).join(' · '))}</div></div></a>`;
 }
 export function standingCard(s) {
   return `<div class="card cx-st">
-    <h4>${esc(s.body)}</h4><div class="c"><a href="${countyHref(s.county)}" style="color:inherit">${esc(s.county)} Co.</a> · ${s.projects.map(id => `<a href="${D.projLink(id)}" style="color:inherit">${esc(D.projName(id))}</a>`).join(', ')}</div>
+    <h4>${esc(s.body)}</h4><div class="c"><a href="${countyHref(s.county)}" style="color:inherit">${esc(s.county)} Co.</a>${s.projects.length ? ' · ' : ''}${s.projects.map(id => `<a href="${D.projLink(id)}" style="color:inherit">${esc(D.projName(id))}</a>`).join(', ')}</div>
     <p><b>When</b>${esc(s.rule)}</p><p><b>Where</b>${esc(s.where)}</p>
     ${s.next ? `<p><b>Next posted</b>${esc(s.next)}</p>` : ''}
     ${s.note ? `<p>${esc(s.note)}</p>` : ''}
