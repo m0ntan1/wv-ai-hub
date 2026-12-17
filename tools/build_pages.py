@@ -73,6 +73,13 @@ def set_meta(doc, attr, key, value):
 
 pages = []  # (path, lastmod) for the sitemap
 
+# Share cards for pages that have their own (assets/scripts/generate_page_cards.py); every other page keeps the site card.
+CARDS = {
+    '/podcast': ('/assets/og-podcast-v1.png', 'WV AI Hubcast cover art: Rook\'s Read, every weekday, read aloud by an AI columnist. wvaihub.com/podcast'),
+    '/projects': ('/assets/og-projects-v1.png', 'Map of West Virginia with the data center, power plant, power line and bitcoin mine projects WV AI Hub tracks. wvaihub.com/projects'),
+    '/counties': ('/assets/og-counties-v1.png', 'Map of West Virginia\'s 55 counties: what is proposed near you. wvaihub.com/counties'),
+}
+
 def page(path, title, desc, body, lastmod=UPDATED, ld=None, crumbs=None, robots=None, files=None, follow=None):
     """path like '/projects/monarch'. files: output files relative to OUT (default: path + '.html')."""
     # The site name goes on the end only when it fits Google's ~60-character title width.
@@ -88,6 +95,11 @@ def page(path, title, desc, body, lastmod=UPDATED, ld=None, crumbs=None, robots=
     d = set_meta(d, 'name', 'twitter:title', full_title)
     d = set_meta(d, 'name', 'twitter:description', desc)
     if path != '/': d = set_meta(d, 'property', 'og:type', 'article' if ld and ld.get('@type') == 'NewsArticle' else 'website')
+    if path in CARDS:
+        img, alt = CARDS[path]
+        d = set_meta(d, 'property', 'og:image', SITE + img)
+        d = set_meta(d, 'property', 'og:image:alt', alt)
+        d = set_meta(d, 'name', 'twitter:image', SITE + img)
     if robots: d = set_meta(d, 'name', 'robots', robots)
     if follow:  # (name, 'counties/mason'): this page's own RSS and calendar feeds (tools/build_follow.py)
         d = d.replace('</head>', f'<link rel="alternate" type="application/rss+xml" title="{esc(follow[0])} · WV AI Hub" href="/feeds/{follow[1]}.xml">\n'
