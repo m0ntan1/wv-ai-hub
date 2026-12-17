@@ -637,7 +637,7 @@
   ],
   "lat": 39.154,
   "lng": -79.466,
-  "developer": "Fundamental Data LLC (Purcellville, VA). Responsible individual Casey Chapman. Counsel: Speaker Roger Hanshaw (Bowles Rice).",
+  "developer": "Fundamental Data LLC (Purcellville, VA). Responsible individual Casey Chapman.",
   "facts": [
    {
     "k": "Scale",
@@ -653,7 +653,7 @@
    },
    {
     "k": "People",
-    "v": "Tucker United (Amy Margolies), WV Highlands Conservancy (Olivia Miller), Sierra Club WV. Davis Council voted 5-0 against."
+    "v": "Tucker United (Amy Margolies), WV Highlands Conservancy (Olivia Miller), Sierra Club WV. Davis Council voted 5-0 against. The Gazette-Mail reports that House Speaker Roger Hanshaw joined a court filing for Fundamental Data as a lawyer with Bowles Rice."
    }
   ],
   "latest": {
@@ -699,7 +699,7 @@
    },
    {
     "d": "2026-03-16",
-    "t": "House Speaker Roger Hanshaw (Bowles Rice) becomes counsel to Fundamental Data.",
+    "t": "House Speaker Roger Hanshaw joins a court filing for Fundamental Data as a lawyer with Bowles Rice, the Gazette-Mail reports.",
     "kind": "people",
     "src": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
    },

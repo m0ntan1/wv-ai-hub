@@ -458,5 +458,14 @@ The Hubs page became one feed tagged by place and topic. Every story got a date,
 - PSC case page, viewed by the editor in a browser on Dec 2, 2026: active, last reopened Nov 30, 2026, deadline Mar 20, 2027. The PSC site blocks automated tools, so this rests on the editor's view. The Mar 20, 2027 date already appears in the PSC's Mar 17, 2026 order ([copy posted by WBOY](https://www.wboy.com/wp-content/uploads/sites/43/2026/03/MonPower.pdf)), so it is the case's original deadline, not a new one for the petitions.
 **What the site says now.** The card shows the case as awaiting a ruling on reconsideration, with the reopening and the deadline marked ⚠ Verify for the reason above.
 
+## Cold site audit (corrected Dec 16, 2026)
+**What was wrong.** A page-by-page read of the live site found three places where a reader was told something the records do not support.
+**What the records say.**
+- Valley Link filing date: the company's Valley North project page says the team "will continue collecting and evaluating public feedback through Dec. 18 before identifying preferred and alternate routes for inclusion in state regulatory filings expected in mid-2027" ([vltransmission.com](https://vltransmission.com/valley-north/), read Dec 17, 2026). Our Calendar entry and case card said "late 2026 or early 2027."
+- Advisory council: the Governor's Nov 10, 2026 release names the council's chair, puts the council at about 15 members, and says "Additional Council appointments will be announced in the coming weeks, with its first meeting expected before the end of the year." Our Calendar entry still said no members had been announced. The release's headline and its text give the council's name differently, so the entry uses a plain description until the council has its own page or agenda.
+- News page: three obituaries (dated Nov 14 and Nov 21, 2026) were gathered as outside headlines because words in them matched our search terms. They were never about the beat.
+**What the site says now.** The Calendar and the Valley Link case card say mid-2027. The council entry reports the Nov 10 naming of the chair and says no meeting date was found on Dec 17, 2026. The obituaries are gone, the collector's block list screens obituary wording in titles and summaries, and the checker fails if one gets through.
+**Commit.** 931de54 (Dec 16, 2026).
+
 ## Re-running
 Serve the site locally, run `node verification/inventory.js` (with `SP` set to a scratch folder), fetch each URL into `pages/`, convert with `python3 -I verification/html2txt.py pages`, write extracts with `python3 -I verification/extracts.py extracts`, then run `python3 -I verification/verify_final.py <scratch>`.

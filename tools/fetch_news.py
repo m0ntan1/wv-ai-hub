@@ -115,9 +115,13 @@ def relevant(t, wv_outlet=False):
     return any(m in s for m in MATCH + ENERGY) and (wv_outlet or any(w in s for w in WV) or bool(projects_of(t)))
 def energy_of(t):
     return any(m in low(t) for m in ENERGY)
+NEEDS = {pid: [w.lower() for w in words] for pid, words in CFG.get('projectNeeds', {}).items()}
 def projects_of(t):
+    """Project tags by keyword. A project listed under projectNeeds also needs one of its place words in the text,
+    so a company's project in another state (Google in Ohio) is not tagged to its West Virginia one."""
     s = low(t)
-    return [pid for pid, words in CFG['projects'].items() if any(w in s for w in words)]
+    return [pid for pid, words in CFG['projects'].items()
+            if any(w in s for w in words) and (pid not in NEEDS or any(n in s for n in NEEDS[pid]))]
 HOST_NAMES = {f['url'].split('/')[2].replace('www.', ''): f['name'] for f in CFG['feeds']}
 def outlet_for(url, given):
     host = urllib.parse.urlparse(url).netloc.replace('www.', '')

@@ -305,12 +305,19 @@ if news_path.exists():
     try:
         NEWS = json.loads(news_path.read_text())
         ids_unique(NEWS.get('items', []), 'news')  # ids key story grouping (story = lead item's id)
+        # A project under projectNeeds (data/news-sources.json) is tagged only when the text also names its place:
+        # an Ohio story about a Google data center was tagged to Google's Buffalo, W.Va. project.
+        _needs = {}
+        try: _needs = json.loads((ROOT / 'data' / 'news-sources.json').read_text()).get('projectNeeds', {})
+        except Exception as ex: err(f'data/news-sources.json: cannot parse ({ex})')
         for i in NEWS.get('items', []):
             w = f"news/{i.get('id')}"
             if not i.get('title') or not str(i.get('url', '')).startswith(('https://', 'http://')) or not i.get('source'): err(f'{w}: needs title, url, and source')
             if not re.match(r'^\d{4}-\d{2}-\d{2}T', str(i.get('d', ''))): err(f'{w}: bad timestamp {i.get("d")!r}')
             for pid in i.get('projects', []):
                 if pid not in PIDS | EXTRA: err(f'{w}: unknown project tag {pid!r}')
+                if pid in _needs and not any(n.lower() in (i.get('title', '') + ' ' + i.get('summary', '')).lower() for n in _needs[pid]):
+                    warn(f'{w}: tagged {pid!r} but the title and summary name none of {_needs[pid]}; is it about another state? ("{i.get("title", "")[:60]}")')
             # Obituaries matched the energy keywords ("retired coal miner") and reached the News page. Private people, off the beat.
             if re.search(r'passed away|survived by|funeral home|obituar', (i.get('title', '') + ' ' + i.get('summary', '') + ' ' + i.get('url', '')), re.I):
                 err(f'{w}: looks like an obituary ("{i.get("title", "")[:50]}"); remove it (the block list in data/news-sources.json keeps new ones out)')

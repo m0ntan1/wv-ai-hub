@@ -350,6 +350,14 @@
    "power generation and consumption act"
   ]
  },
+ "projectNeeds": {
+  "google": [
+   "buffalo",
+   "putnam county",
+   "west virginia",
+   "w.va"
+  ]
+ },
  "block": [
   "more headlines",
   "androguider.com",
@@ -357,7 +365,8 @@
   "passed away",
   "survived by",
   "funeral home",
-  "obituar"
+  "obituar",
+  "approximate site location"
  ],
  "syndicators": [
   "yahoo.com",
