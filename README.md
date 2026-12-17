@@ -43,9 +43,10 @@ Knowing all that, judge the site by its sources. Every claim links to one, and a
 | [Counties](https://wvaihub.com/counties) | A page and a printable field sheet per county, each with its own calendar and RSS feed. |
 | [People](https://wvaihub.com/people) | Who's connected to whom, with a source on every link. |
 | [Money](https://wvaihub.com/money) and [Rook's Read](https://wvaihub.com/reads) | SEC filings for the companies involved, and a weekday column by Rook Calloway, an AI columnist, edited by Rick Thomas. [How a Read gets made](https://wvaihub.com/desk). |
+| [Podcast](https://wvaihub.com/podcast) | The WV AI Hubcast: Rook's Read and The Road So Far as audio, on [Apple Podcasts](https://podcasts.apple.com/us/podcast/wv-ai-hubcast/id6845096280), [Spotify](https://open.spotify.com/show/04QqJeKy84xv7mpgTklWb1) and other apps, or by [RSS](https://wvaihub.com/podcast.xml). |
 | [Receipts](https://wvaihub.com/receipts) | The method and the item-by-item verification log. Turn on **Receipts mode** in the header to see sources inline everywhere. |
 
-**Follow without an account:** [all dates (.ics)](https://wvaihub.com/calendar.ics), [desk log (RSS)](https://wvaihub.com/feed.xml), [Rook's Read (RSS)](https://wvaihub.com/rook.xml), plus a Follow box with a calendar and RSS feed on every county and project page.
+**Follow without an account:** [all dates (.ics)](https://wvaihub.com/calendar.ics), [desk log (RSS)](https://wvaihub.com/feed.xml), [Rook's Read (RSS)](https://wvaihub.com/rook.xml), the WV AI Hubcast on [Apple Podcasts](https://podcasts.apple.com/us/podcast/wv-ai-hubcast/id6845096280) or [Spotify](https://open.spotify.com/show/04QqJeKy84xv7mpgTklWb1) ([podcast RSS](https://wvaihub.com/podcast.xml)), plus a Follow box with a calendar and RSS feed on every county and project page.
 
 ---
 

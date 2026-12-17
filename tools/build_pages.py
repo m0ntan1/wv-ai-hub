@@ -343,19 +343,25 @@ if ser_eps:
 # ---------------------------------------------------------------- podcast
 # The WV AI Hubcast page: how to follow the show and the episodes in the feed (the same rule as tools/build_feeds.py).
 POD = meta.get('podcast', {})
+# Directory links (same order as assets/js/listen.js DIRS); a link shows only once it is filled in.
+POD_LINKS = POD.get('links', {})
+POD_DIRS = [('apple', 'Apple Podcasts'), ('spotify', 'Spotify'), ('amazon', 'Amazon Music'), ('pocketcasts', 'Pocket Casts'),
+            ('youtube', 'YouTube Music'), ('fountain', 'Fountain'), ('overcast', 'Overcast'), ('podcastindex', 'Podcast Index')]
 pod_eps = [r for r in reads if r.get('audio') and r['d'] >= POD.get('first_episode', '')]
 page('/podcast', 'WV AI Hubcast: the West Virginia data center podcast',
      clip("Rook's Read every weekday as a podcast: West Virginia's data center, AI, and power buildout in about six minutes, with sources. Hosted by an AI persona with a synthetic voice.", 155),
      '<h1>WV AI Hubcast</h1>\n<p>West Virginia\'s data center, AI, and power buildout, read aloud with receipts, every weekday. '
      'Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas and approved by a human editor before release.</p>\n'
-     f'<p>Feed address for any podcast app: {a(SITE + "/podcast.xml", SITE + "/podcast.xml")}</p>\n<h2>Episodes</h2>\n'
+     + (f'<p>Listen on {", ".join(a(POD_LINKS[k], label) for k, label in POD_DIRS if POD_LINKS.get(k))}.</p>\n' if any(POD_LINKS.get(k) for k, _ in POD_DIRS) else '')
+     + f'<p>Feed address for any podcast app: {a(SITE + "/podcast.xml", SITE + "/podcast.xml")}</p>\n<h2>Episodes</h2>\n'
      + ul([a(f'/series/{e["id"]}', f"{SER_NAME} No. {e['n']:02d}: {e['title']}") + f' ({esc(e["d"])})' for e in reversed(ser_eps) if e.get('audio')]
           + [a(f'/reads/{r["id"]}', r['title']) + f' ({esc(r["d"])})' for r in pod_eps]),
      pod_eps[0]['d'] if pod_eps else UPDATED,
      {'@type': 'PodcastSeries', 'name': 'WV AI Hubcast', 'url': SITE + '/podcast', 'webFeed': SITE + '/podcast.xml',
       'image': SITE + '/assets/podcast-cover-v3.jpg', 'inLanguage': 'en-US',
       'description': "West Virginia's data center, AI, and power buildout, read aloud with receipts. Hosted by Rook Calloway, an AI persona with a synthetic voice.",
-      'publisher': {'@type': 'Organization', 'name': 'WV AI Hub', 'url': SITE + '/'}},
+      'publisher': {'@type': 'Organization', 'name': 'WV AI Hub', 'url': SITE + '/'},
+      'sameAs': [POD_LINKS[k] for k, _ in POD_DIRS if POD_LINKS.get(k)]},
      [('Home', '/'), ('Podcast', '/podcast')])
 
 # ---------------------------------------------------------------- legislative session play-by-play
