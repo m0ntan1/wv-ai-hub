@@ -401,6 +401,13 @@
     "verify": "Only the Gazette-Mail has reported the plan; we have not opened the DEP filing. The dates are the plan's estimates."
    },
    {
+    "d": "2026-09-15",
+    "t": "Tamarack Investment Holdings LLC signs its application for DEP construction stormwater coverage (WVR113632): mass grading and pad work for future data center buildings on 227.03 disturbed acres, 1.6 million cubic yards of cut, 13 dry detention ponds, and on-site 1,000-gallon gasoline and 10,000-gallon diesel tanks. Estimated start Mar 1, 2027; completion Apr 5, 2029. The geotechnical report is a separate attachment we have not seen.",
+    "kind": "permit",
+    "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingApplicationSearchPage.cfm",
+    "verify": "From DEP's own application record (electronic submission printout, printed Dec 17, 2026; search the DEP public application search for permit ID WVR113632)."
+   },
+   {
     "d": "2026-09-03",
     "t": "Certified as a High Impact Data Center at The Greenbrier.",
     "kind": "certified",
@@ -450,7 +457,7 @@
     "url": "https://apps.dep.wv.gov/listserv/"
    }
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "redactions": [
    {
     "label": "Certification petition",
