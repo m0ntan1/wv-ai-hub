@@ -465,7 +465,7 @@
   "id": "nvidia",
   "group": "Companies & Counsel",
   "name": "Nvidia",
-  "role": "Reported Oct 30 to be weighing a debt guarantee for Monarch. No deal had been reported as of Dec 2, 2026.",
+  "role": "Reported Oct 30 to be weighing a debt guarantee for Monarch. On Dec 15, 2026 WV News reported, citing the New York Times, that Nvidia was in talks to back Monarch's financing. No agreement had been announced as of Dec 15, 2026.",
   "projects": [
    "monarch"
   ],
@@ -477,6 +477,10 @@
    {
     "label": "The Next Web (Nov 2026)",
     "url": "https://thenextweb.com/news/nscale-ipo-filing-debt-nvidia-anthropic"
+   },
+   {
+    "label": "WV News, Dec 15, 2026 (citing the New York Times)",
+    "url": "https://www.wvnews.com/news/wvnews/nvidia-could-provide-financial-backing-for-nscale-s-mason-county-project/article_9ee4daf5-608c-4fa6-a584-a46b59585e15.html"
    }
   ],
   "checked": "2026-12-03"
@@ -755,7 +759,7 @@
   "id": "wv-highlands-conservancy",
   "group": "Residents & Organizations",
   "name": "WV Highlands Conservancy",
-  "role": "Olivia Miller (Interim Executive Director; won the House of Delegates District 80 race in Nov 2026, 3,012 votes to 499 on the Secretary of State's results site; the Secretary of State certified the House races on Dec 16, 2026, WV News reported), Luanne McGovern.",
+  "role": "Olivia Miller (Interim Executive Director; won the House of Delegates District 80 race in Nov 2026, 3,012 votes to 499 on the Secretary of State's results site; the Secretary of State certified the 2026 general election results on Dec 16, 2026, WV News reported), Luanne McGovern.",
   "projects": [
    "ridgeline"
   ],

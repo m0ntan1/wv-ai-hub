@@ -89,7 +89,7 @@ export function project(main, id) {
       <aside>
         <div class="side-box act">
           <h4>Take part</h4>
-          ${upcoming[0] ? `<p><b>Next date:</b> ${esc(upcoming[0].title)}, ${esc(fmtDate(upcoming[0].date))}.</p>` : `<p>${tbd[0] ? '<b>Pending:</b> ' + esc(tbd[0].title) + '.' : 'No scheduled public date right now.'}</p>`}
+          ${upcoming[0] ? `<p><b>Next date:</b> ${esc(upcoming[0].title)}, ${esc(upcoming[0].approx && upcoming[0].label ? upcoming[0].label : fmtDate(upcoming[0].date))}.</p>` : `<p>${tbd[0] ? '<b>Pending:</b> ' + esc(tbd[0].title) + '.' : 'No scheduled public date right now.'}</p>`}
           ${standing[0] ? `<p style="margin-top:8px"><b>${esc(standing[0].body)}:</b> ${esc(standing[0].rule)}. ${esc(standing[0].where)}.</p>` : ''}
           <div style="display:flex;gap:6px;flex-wrap:wrap;margin-top:10px">${upcoming[0] && upcoming[0].date && !upcoming[0].approx ? `<button type="button" class="btn pri" data-ics="${esc(upcoming[0].id)}">+ Add to calendar</button>` : ''}${p.counties.map(c => `<a class="btn" href="${countyHref(c)}">⎙ ${esc(c)} sheet</a>`).join('')}</div>
         </div>

@@ -39,7 +39,8 @@
   "where": "Commission Chambers, 400 W. Stephen St., Suite 205, Martinsburg",
   "projects": [
    "penzance",
-   "qts"
+   "qts",
+   "valleylink"
   ],
   "url": "https://www.berkeleywv.org/agendacenter",
   "video": "https://www.youtube.com/@BerkeleyCountyWVLive",
@@ -65,7 +66,9 @@
   "county": "Braxton",
   "rule": "1st and 3rd Fridays, 9:00 a.m.",
   "where": "Braxton County Courthouse, Sutton",
-  "projects": [],
+  "projects": [
+   "valleylink"
+  ],
   "url": "https://www.braxtoncountywv.gov/county-commission",
   "verify": "From a January 2023 news report of the year's schedule. Confirm with the county clerk.",
   "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
@@ -139,7 +142,8 @@
   "rule": "1st and 3rd Tuesdays, 4:00 p.m.",
   "where": "Administrative Annex, 99 Court St., Suite 201, West Union",
   "projects": [
-   "cpvshay"
+   "cpvshay",
+   "valleylink"
   ],
   "url": "https://www.doddridgecountywv.gov/county-commission",
   "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
@@ -177,7 +181,9 @@
   "rule": "2nd and 4th Tuesdays (inferred from posted agenda dates)",
   "where": "5 Highland Ave., Petersburg",
   "projects": [
-   "ridgeline"
+   "ridgeline",
+   "mtstorm",
+   "valleylink"
   ],
   "verify": "The county does not publish a schedule; this pattern is inferred from its posted agendas.",
   "url": "https://www.grantcountywv.org/agencies/agendas/CommissionAgendas.php",
@@ -275,9 +281,10 @@
   "where": "General Services Building, 3rd floor, 229 S. 3rd St., Clarksburg",
   "projects": [
    "fbi-cjis",
-   "wolfsummit"
+   "wolfsummit",
+   "valleylink"
   ],
-  "url": "https://www.harrisoncountywv.gov/agenda.aspx",
+  "url": "https://www.harrisoncountywv.gov/meetings.html",
   "video": "https://www.youtube.com/@harrisoncounty5979",
   "watch_note": "Live by Zoom. The county's YouTube channel has no uploads since June 2023.",
   "links": {
@@ -286,7 +293,7 @@
    "facebook": "https://www.facebook.com/Harrison-County-WV-103726991762433",
    "x": "https://x.com/county_wv",
    "instagram": "https://www.instagram.com/harrisoncountywv",
-   "minutes": "https://www.harrisoncountywv.com/minutes.aspx"
+   "minutes": "https://www.harrisoncountywv.gov/meetings.html"
   },
   "checked": "2026-12-04"
  },
@@ -295,7 +302,9 @@
   "county": "Jackson",
   "rule": "Thursdays",
   "where": "Jackson County Courthouse, 100 Court St., Ripley",
-  "projects": [],
+  "projects": [
+   "valleylink"
+  ],
   "url": "https://jacksoncounty.wv.gov/countygovernmentagencies/Pages/countycommission.aspx",
   "verify": "From a regional council directory; a May 2026 meeting fell on a Wednesday. Confirm with the county clerk.",
   "watch_note": "No video posted that we could find. Attend in person or check the agenda for a call-in line.",
@@ -311,7 +320,10 @@
   "where": "Charles Town",
   "projects": [
    "qts",
-   "summit"
+   "summit",
+   "irs-ecc",
+   "uscg-osc",
+   "valleylink"
   ],
   "url": "https://www.jeffersoncountywv.org/county-government/elected-officials/county-commission/meeting-session-information",
   "video": "https://www.jeffersoncountywv.org/find-it-fast/agendas-minutes-and-webcasts",
@@ -393,7 +405,8 @@
   "rule": "2nd and 4th Wednesdays, 10:00 a.m.",
   "where": "J. Harper Meredith Building, 4th floor, Fairmont",
   "projects": [
-   "hoglick"
+   "hoglick",
+   "noaa-fairmont"
   ],
   "url": "https://www.marioncountywv.com/departments/county_commission/index.php",
   "links": {
@@ -509,7 +522,10 @@
   "where": "County Courthouse, 2nd floor, 243 High St., Morgantown",
   "projects": [
    "fortmartin",
-   "marl"
+   "marl",
+   "blockchain-power",
+   "netl-csec",
+   "mtnstate-clean"
   ],
   "url": "https://www.monongaliacounty.gov/commission/meeting_schedule/index.php",
   "video": "https://www.youtube.com/@monongaliacountycommission5650",
@@ -687,7 +703,9 @@
   "rule": "Tuesdays 9:30 a.m.; the last Tuesday of the month at 6:00 p.m.",
   "where": "Suite 202, Kingwood",
   "projects": [
-   "marl"
+   "marl",
+   "blockchain-power",
+   "valleylink"
   ],
   "url": "https://www.prestoncountywv.gov/197/County-Commission",
   "links": {
@@ -730,7 +748,8 @@
   "rule": "2nd Tuesday 9:00 a.m. and last Tuesday 5:00 p.m.",
   "where": "Putnam County Justice Building, Winfield",
   "projects": [
-   "google"
+   "google",
+   "valleylink"
   ],
   "url": "https://putnamcountywv.gov/commission/",
   "video": "https://www.youtube.com/@putnamcountycommissionwv8441",
@@ -860,7 +879,8 @@
   "rule": "2nd Wednesday 9:00 a.m. and 4th Wednesday 4:00 p.m.",
   "where": "Courthouse courtroom, 215 1st St., Parsons",
   "projects": [
-   "ridgeline"
+   "ridgeline",
+   "valleylink"
   ],
   "url": "https://tuckercountycommission.com/county-commission",
   "links": {

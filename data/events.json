@@ -690,11 +690,15 @@
   "tbd": true,
   "type": "psc",
   "title": "Valley Link files its formal PSC application",
-  "desc": "Expected late 2026 or early 2027, with a preferred route in early 2027. It will get a new E-CN case number. Until then, comments go to FP Valley Link 26A.",
+  "desc": "Valley Link says it will pick preferred and alternate routes after its feedback window closes Dec 18, 2026, and expects to make its state regulatory filings in mid-2027. The application will get a new E-CN case number. Until then, comments go to FP Valley Link 26A.",
   "county": "Statewide",
   "host": "Valley Link Transmission Co.",
   "project": "valleylink",
   "sources": [
+   {
+    "label": "Valley Link: Valley North project page (read Dec 17, 2026)",
+    "url": "https://vltransmission.com/valley-north/"
+   },
    {
     "label": "How to comment (FP Valley Link 26A)",
     "url": "https://www.dominionpost.com/2026/09/16/psc-opens-case-file-for-valley-link-transmission-line-protests/"
@@ -705,17 +709,22 @@
   "id": "tbd-council",
   "tbd": true,
   "type": "government",
-  "title": "Data Center Advisory Council launches",
-  "desc": "Promised in the Governor's Aug 11 plan to recommend setbacks, noise, and site standards. No roster or start date has been published.",
+  "title": "Data center advisory council: first meeting",
+  "desc": "The Governor's Aug 11 plan promised an advisory council on setbacks, noise and site standards. On Nov 10, 2026 the governor's office named Chris Morris to chair its new advisory council on responsible digital manufacturing and said more appointments would be announced \"in the coming weeks, with its first meeting expected before the end of the year.\" We have found no roster or meeting date.",
   "county": "Statewide",
-  "host": "Commerce Dept. Data Economy Office",
+  "host": "Governor's office",
   "project": "hb2014",
   "sources": [
+   {
+    "label": "Governor's office, Nov 10, 2026",
+    "url": "https://governor.wv.gov/article/governor-morrisey-names-chris-morris-lead-advisory-council-responsible-digital"
+   },
    {
     "label": "Gazette-Mail",
     "url": "https://www.wvgazettemail.com/news/energy_and_environment/the-same-story-morrisey-data-center-plan-doubles-down-on-industry-regulation-gaps/article_e22e72d4-4aa9-4696-8396-51e98d4f3e08.html"
    }
-  ]
+  ],
+  "flag": "No further appointments or meeting date found when we looked on Dec 17, 2026."
  },
  {
   "id": "p-stopvl",
@@ -1283,6 +1292,25 @@
    {
     "label": "WV MetroNews (Jack Carlson), Dec 9, 2026",
     "url": "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/"
+   }
+  ]
+ },
+ {
+  "id": "vl-hardy-commission",
+  "date": "2026-09-15",
+  "start": "18:00",
+  "type": "government",
+  "title": "Hardy County Commission public meeting on Valley Link North",
+  "desc": "An information and comment meeting on the proposed Valley Link North line \"and other similar or related transmission line and energy infrastructure projects.\" The commission's notice said no action or vote would be taken.",
+  "venue": "Hardy County Health Department Conference Room",
+  "address": "421 E. Jackson St., Moorefield, WV 26836",
+  "county": "Hardy",
+  "host": "Hardy County Commission",
+  "project": "valleylink",
+  "sources": [
+   {
+    "label": "Hardy County Commission notice (via WV Legals)",
+    "url": "https://wvlegals.com/notice-of-public-meeting-20/"
    }
   ]
  }

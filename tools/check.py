@@ -186,6 +186,9 @@ for e in EV:
     sources_ok(e.get('sources'), w, required=False)
     if e.get('flag'): warn(f'{w}: ⚠ Verify still open: {e["flag"][:80]}')
     if e.get('tbd') and e.get('date') and e['date'] < TODAY: warn(f'{w}: marked TBD but has a past date')
+    # An approximate date ("Jan 2027", "~Dec 29") is stored as a full date for sorting. Without a label
+    # the pages would print that placeholder day as if it were the real one.
+    if e.get('approx') and not e.get('label'): err(f'{w}: approx date needs a label (what readers see instead of {e.get("date")})')
 for s in ST:
     w = f"standing/{s.get('body')}"
     if s.get('county') not in COUNTIES: err(f'{w}: unknown county {s.get("county")!r}')
@@ -201,6 +204,18 @@ for s in ST:
     # Meeting schedules change with each new commission; nothing waits past the 30-day ceiling.
     if not s.get('checked'): warn(f"{w}: no 'checked' date")
     else: stale(s, w, a.max_stale_days)
+# A county commission's card lists the projects and lines in its county. The list is typed by hand,
+# so a project added later (Mt. Storm in Grant, the federal sites) was missing from its commission's card.
+_in_county = {}
+for _x in list(P) + list(LINES):
+    for _c in _x.get('counties', []): _in_county.setdefault(_c, set()).add(_x.get('id'))
+for s in ST:
+    if str(s.get('body', '')).endswith('County Commission'):
+        _miss = sorted(_in_county.get(s.get('county'), set()) - set(s.get('projects', [])))
+        if _miss: err(f"standing/{s['body']}: projects list is missing {', '.join(_miss)} (in {s['county']} County per projects.json / lines.json)")
+_met = {s.get('county') for s in ST}
+for _c in sorted({c for p in P if p.get('status') != 'operating' for c in p.get('counties', [])} - _met):
+    warn(f'standing: {_c} County has a tracked project but no standing meeting listed; its county sheet and project page show none')
 
 # ---------------------------------------------------------------- people + network + hubs + desk
 for x in PPL:
@@ -285,6 +300,9 @@ for x in DESK:
     if not x.get('src', '').startswith('http'): err(f"desk/{x.get('d')}: missing source")
     if x.get('project') and x['project'] not in PIDS | EXTRA: err(f"desk/{x.get('d')}: unknown project {x['project']!r}")
 if META.get('updated', '') < max(x['d'] for x in DESK): warn('meta.updated is older than the newest desk item; bump meta.updated')
+# County sheets print meta.updated as "DATA CHECKED", and build_pages.py judges "upcoming" against it.
+_newest = max([c for c in [r.get('checked') for r in list(P) + list(DK)] if isinstance(c, str) and re.match(r'^\d{4}-\d{2}-\d{2}$', c)] or [''])
+if _newest and _newest <= TODAY and META.get('updated', '') < _newest: warn(f'meta.updated ({META.get("updated")}) is older than the newest project or case stamp ({_newest}); county sheets show it as "Data checked". Bump meta.updated')
 
 # ---------------------------------------------------------------- news (optional; built by tools/fetch_news.py)
 news_path = ROOT / 'data' / 'news.json'
@@ -298,6 +316,10 @@ if news_path.exists():
             if not re.match(r'^\d{4}-\d{2}-\d{2}T', str(i.get('d', ''))): err(f'{w}: bad timestamp {i.get("d")!r}')
             for pid in i.get('projects', []):
                 if pid not in PIDS | EXTRA: err(f'{w}: unknown project tag {pid!r}')
+            # Obituaries matched the energy keywords ("retired coal miner") and reached the News page. Private people, off the beat.
+            if re.search(r'passed away|survived by|funeral home|obituar', (i.get('title', '') + ' ' + i.get('summary', '') + ' ' + i.get('url', '')), re.I):
+                err(f'{w}: looks like an obituary ("{i.get("title", "")[:50]}"); remove it (the block list in data/news-sources.json keeps new ones out)')
+            if str(i.get('title', '')).rstrip().endswith(':'): warn(f'{w}: headline is only a label ("{i["title"]}"); fetch_news.py should have joined its subtitle')
         upd = NEWS.get('updated', '')[:10]
         if upd and upd <= TODAY and (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(upd)).days > 7:
             warn(f'news: last gathered {upd}. Run python3 -I tools/fetch_news.py to refresh the headlines.')
@@ -704,6 +726,8 @@ if a.links:
     for lst in [*(p['sources'] for p in P), *(k['sources'] for k in DK), *(e.get('sources', []) for e in EV), *(x['sources'] for x in PPL), *(l['sources'] for l in LINES)]:
         urls.update(s['url'] for s in lst)
     urls.update(e['src'] for e in NET['edges']); urls.update(x['src'] for x in DESK); urls.update(s['url'] for s in ST)
+    for s in ST: urls.update(u for u in [s.get('video'), *(s.get('links') or {}).values()] if u)  # the minutes link on a county sheet was dead
+    for p in P: urls.update(t['src'] for t in p.get('timeline', []) if t.get('src'))
     for h in HUBS:
         for s in h['stories']: urls.update(x['url'] for x in s['sources'])
     def fetch(u):

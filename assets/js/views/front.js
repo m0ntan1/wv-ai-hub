@@ -17,7 +17,6 @@ export function front(main) {
   const counties = [...new Set(D.counties.map(c => c.name))].sort();
   let county = store.get('fpCounty') || 'All';
   if (county !== 'All' && !counties.includes(county)) county = 'All';
-  const tracked = D.projects.filter(p => p.status !== 'operating');
   const operating = D.projects.filter(p => p.status === 'operating');
   const used = STATUS_ORDER.filter(k => D.projects.some(p => p.status === k && !isBitcoin(p)));
   const allStories = stories();
@@ -37,11 +36,11 @@ export function front(main) {
     <section class="fp-lead">
       <div class="fp-colL">
         <div class="fp-blk fp-b-map">
-          <div class="fp-sh"><h2 class="quiet">${tracked.length} projects, ${D.lines.length} power lines</h2><a href="/projects">All projects →</a></div>
+          <div class="fp-sh"><h2 class="quiet">${D.projects.length} projects (${operating.length} already operating), ${D.lines.length} power lines</h2><a href="/projects">All projects →</a></div>
           <div id="fpMap"></div>
           <div class="fp-legend">${used.map(k => `<span><i class="lg lg-${k}" style="--c:${statusColor(k)}"></i>${esc(STATUS[k].label)} · ${D.projects.filter(p => p.status === k && !isBitcoin(p)).length}</span>`).join('')}
             <span><i class="lg lg-line"></i>Proposed power line</span>
-            ${D.projects.some(isBitcoin) ? '<span><b class="btc">₿</b> Bitcoin mine</span>' : ''}</div>
+            ${D.projects.some(isBitcoin) ? `<span><b class="btc">₿</b> Bitcoin mine · ${D.projects.filter(isBitcoin).length}</span>` : ''}</div>
           <p class="fp-note">Markers are approximate (town or road level). MARL is drawn as a simplified corridor; the faint Valley Link lines are every potential route its developer has published (none chosen yet). Click a county to see its dates.</p>
         </div>
         ${roadRail()}

@@ -38,7 +38,7 @@ export function calendar(main, q) {
     <div class="cx-pickbar" id="cxPickBar" hidden><span id="cxPickN"></span><button type="button" class="btn pri" data-pick-go>Add to my calendar</button></div>
     <section class="sec">
       <div class="sec-h">Standing public meetings</div>
-      <p class="dim" style="font-size:14px;max-width:820px">Regular county commission, city council, and development authority meetings in every county with a mapped project. Most include public comment. Schedules are as each body publishes them, so confirm the agenda before you go.</p>
+      <p class="dim" style="font-size:14px;max-width:820px">Regular county commission, city council, and development authority meetings in the counties we cover. Most include public comment. Schedules are as each body publishes them, so confirm the agenda before you go.</p>
       <div class="cx-st-grid" id="cxStanding"></div>
     </section>
   </div>`;
