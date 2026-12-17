@@ -155,6 +155,7 @@ for src_list, search in ((CFG['feeds'], False), (CFG['searches'], True)):
                 if it['outlet'] and it['title'].endswith(' - ' + it['outlet']): it['title'] = it['title'][:-len(it['outlet']) - 3].strip()
                 it['summary'] = ''
                 if f.get('wvOutlet'): it['outlet'] = f['name']
+            if it['title'].rstrip().endswith(':') and it['summary']: it['title'] = it['title'].rstrip() + ' ' + (it['summary'] if len(it['summary']) <= 160 else it['summary'][:160].rsplit(' ', 1)[0] + '…')  # a label-only title ("SPECIAL REPORT:") takes its subtitle
             blob = it['title'] + ' ' + it['summary']
             if not relevant(blob, f.get('wvOutlet', False)): continue
             url = clean_url(it['url'])
@@ -194,7 +195,7 @@ def cluster(items):
     return items
 
 cutoff = now - dt.timedelta(days=KEEP_DAYS)
-items = [i for i in by_url.values() if dt.datetime.fromisoformat(i['d'].replace('Z', '+00:00')) >= cutoff and not any(b in (i['url'] + ' ' + i['title']).lower() for b in BLOCK)]
+items = [i for i in by_url.values() if dt.datetime.fromisoformat(i['d'].replace('Z', '+00:00')) >= cutoff and not any(b in (i['url'] + ' ' + i['title'] + ' ' + i.get('summary', '')).lower() for b in BLOCK)]
 items.sort(key=lambda i: i['d'], reverse=True)
 items = cluster(items[:MAX_ITEMS])
 print('\n'.join(report))

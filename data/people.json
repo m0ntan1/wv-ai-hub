@@ -465,7 +465,7 @@
   "id": "nvidia",
   "group": "Companies & Counsel",
   "name": "Nvidia",
-  "role": "Reported Oct 30 to be weighing a debt guarantee for Monarch. No deal had been reported as of Dec 2, 2026.",
+  "role": "Reported Oct 30 to be weighing a debt guarantee for Monarch. On Dec 15, 2026 WV News reported, citing the New York Times, that Nvidia was in talks to back Monarch's financing. No agreement had been announced as of Dec 15, 2026.",
   "projects": [
    "monarch"
   ],
@@ -477,6 +477,10 @@
    {
     "label": "The Next Web (Nov 2026)",
     "url": "https://thenextweb.com/news/nscale-ipo-filing-debt-nvidia-anthropic"
+   },
+   {
+    "label": "WV News, Dec 15, 2026 (citing the New York Times)",
+    "url": "https://www.wvnews.com/news/wvnews/nvidia-could-provide-financial-backing-for-nscale-s-mason-county-project/article_9ee4daf5-608c-4fa6-a584-a46b59585e15.html"
    }
   ],
   "checked": "2026-12-03"
