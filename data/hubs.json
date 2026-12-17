@@ -940,8 +940,8 @@
     ]
    },
    {
-    "title": "Eastern Panhandle grid work: two new substations and a $91 million line rebuild for \"load growth.\"",
-    "html": "Potomac Edison asked the PSC (case 26-0135-E-CN) to rebuild about 27.3 miles of its Messick Road-Morgan 138 kV line, 10.9 miles of it in Morgan County, at about $91.2 million in all and $39 million in West Virginia. Its notice says the work is \"needed to remediate thermal violations due to electrical load growth.\" Berkeley County planners took up a 138 kV substation on 7.25 acres off Sulphur Springs Road in Inwood in March, and Ranson's Planning Commission held a Dec 7 hearing on a Potomac Edison substation off N. Mildred St. None of the notices names a customer.",
+    "title": "Eastern Panhandle grid work: two new substations and a $91 million line rebuild the utility ties to \"load growth.\"",
+    "html": "Potomac Edison asked the PSC (case 26-0135-E-CN) to rebuild about 27.3 miles of its Messick Road-Morgan 138 kV line, 10.9 miles of it in West Virginia (Morgan County), at about $91.2 million in all and $39 million in West Virginia. Its notice says the work is \"needed to remediate thermal violations due to electrical load growth.\" Berkeley County planners set an April 6 hearing on a 138 kV substation on 7.25 acres off Sulphur Springs Road in Inwood, and Ranson's Planning Commission scheduled a Dec 7 hearing on a Potomac Edison substation off N. Mildred St. None of the notices names a customer.",
     "sources": [
      {
       "label": "PSC notice, case 26-0135-E-CN (via WV Legals)",
@@ -1025,14 +1025,14 @@
    },
    {
     "title": "BHE Renewables builds a solar microgrid to power TIMET's Ravenswood titanium plant.",
-    "html": "BHE Renewables is building a microgrid of about 106 megawatts of solar panels plus battery storage on the former Century Aluminum site in Jackson County. It will supply about 70% of the power for TIMET's new titanium melt plant across the road, behind the meter, and is due to be finished in 2027 (News and Sentinel, Aug 2025). An early-2026 DEP air notice for a rock crusher \"at the construction site of Ravenswood Microgrid\" shows the work under way. It powers a factory, not a data center.",
+    "html": "BHE Renewables is building a microgrid of about 106 megawatts of solar panels plus battery storage on the former Century Aluminum site in Jackson County. It will supply about 70% of the power for TIMET's new titanium melt plant across the road, behind the meter, and is due to be finished in 2027 (News and Sentinel, Aug 2025). An early-2026 air-permit notice filed with DEP for a rock crusher \"at the construction site of Ravenswood Microgrid\" shows the work under way. It powers a factory, not a data center.",
     "sources": [
      {
       "label": "News and Sentinel, Aug 2025",
       "url": "https://www.newsandsentinel.com/news/business/2025/08/bhe-renewables-timet-mark-progress-on-500m-ravenswood-projects/"
      },
      {
-      "label": "DEP air notice, G40-C (via WV Legals)",
+      "label": "Safeco air-permit notice to DEP, G40-C (via WV Legals)",
       "url": "https://wvlegals.com/public-notice-29435/"
      }
     ],
@@ -1366,12 +1366,16 @@
     ]
    },
    {
-    "title": "DEP takes comments on stormwater coverage for the 37-turbine Catamount Wind project.",
-    "html": "Catamount Wind LLC, care of Clearway Energy Group, applied to DEP for construction stormwater coverage (WVR113586) to build up to 37 wind turbines on about 4,900 leased acres in Tucker and Grant counties. The work would disturb 850 acres and add about 21.5 miles of new or improved roads, a substation and a transmission line. DEP held a virtual public hearing Nov 2, 2026. The site is in the Mount Storm area.",
+    "title": "DEP took comments on stormwater coverage for the 37-turbine Catamount Wind project.",
+    "html": "Catamount Wind LLC, care of Clearway Energy Group, applied to DEP for construction stormwater coverage (WVR113586) to build up to 37 wind turbines on about 4,900 leased acres in Tucker and Grant counties. The work would disturb 850 acres and add about 21.5 miles of new or improved roads, a substation and a transmission line. DEP held a virtual public hearing Nov 2, 2026.",
     "sources": [
      {
       "label": "DEP public notice LMD-161-2026 (via WV Legals)",
       "url": "https://wvlegals.com/dep-public-notice-lmd-161-2026-0930/"
+     },
+     {
+      "label": "DEP notice archive, message 40663 (search: Catamount)",
+      "url": "https://apps.dep.wv.gov/listserv/api.cfc?method=searchArchive&query=Catamount&startDate=2026-09-01&endDate=2026-10-31&listID=1&offset=0&count=20"
      }
     ],
     "d": "2026-09-30",

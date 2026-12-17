@@ -2734,11 +2734,12 @@
   },
   {
    "sec": "hub:Tucker County",
-   "title": "DEP takes comments on stormwater coverage for the 37-turbine Catamount Wind project.",
+   "title": "DEP took comments on stormwater coverage for the 37-turbine Catamount Wind project.",
    "status": "ok",
-   "note": "Added Dec 17, 2026 from the email-alias sweep. All facts from DEP's hearing notice LMD-161-2026 (also read in DEP's notice archive, message 40663).",
+   "note": "Added Dec 17, 2026 from the email-alias sweep. All facts from DEP's hearing notice LMD-161-2026 (also read in DEP's notice archive, message 40663). Dec 17: wording fixes after Mercer's check.",
    "urls": [
-    "https://wvlegals.com/dep-public-notice-lmd-161-2026-0930/"
+    "https://wvlegals.com/dep-public-notice-lmd-161-2026-0930/",
+    "https://apps.dep.wv.gov/listserv/api.cfc?method=searchArchive&query=Catamount&startDate=2026-09-01&endDate=2026-10-31&listID=1&offset=0&count=20"
    ],
    "method": [
     "page"
@@ -2746,9 +2747,9 @@
   },
   {
    "sec": "hub:Berkeley County",
-   "title": "Eastern Panhandle grid work: two new substations and a $91 million line rebuild for \"load growth.\"",
+   "title": "Eastern Panhandle grid work: two new substations and a $91 million line rebuild the utility ties to \"load growth.\"",
    "status": "ok",
-   "note": "Added Dec 17, 2026 from the email-alias sweep. All facts from the three legal notices, read in full. The Inwood substation notice names no applicant, so the story does not name one.",
+   "note": "Added Dec 17, 2026 from the email-alias sweep. All facts from the three legal notices, read in full. The Inwood substation notice names no applicant, so the story does not name one. Dec 17: wording fixes after Mercer's check.",
    "urls": [
     "https://wvlegals.com/public-service-commission-of-west-virginia-charleston-case-no-26-0135-e-cn-pw/",
     "https://wvlegals.com/public-notice-30610/",
