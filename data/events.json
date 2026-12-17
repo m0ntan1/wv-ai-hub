@@ -412,10 +412,10 @@
   "type": "legislature",
   "title": "Legislative interim meetings",
   "desc": "The last interim meetings before the 2027 session.",
-  "venue": "Location to be announced",
+  "venue": "State Capitol",
   "county": "Statewide",
   "host": "WV Legislature",
-  "how": "Open to the public. Agendas are posted about a week ahead.",
+  "how": "Open to the public. Agendas are posted on the Legislature's interim page.",
   "project": "hb2014",
   "sources": [
    {
@@ -617,7 +617,7 @@
   "county": "Statewide",
   "host": "PSC, Case 26-0108-E-CN",
   "project": "fortmartin",
-  "flag": "From the PSC case page as the editor viewed it on Dec 2, 2026. The page does not say what the deadline is for. The Mar 17, 2026 order reads \"The statuary deadline is March 20, 2027\"; we have found no posted deadline for ruling on the reconsideration petitions.",
+  "flag": "From the PSC case page as the editor viewed it on Dec 2, 2026. The page does not say what the deadline is for. The Mar 17, 2026 order reads \"The statuary deadline is March 20, 2027\"; we have found no posted deadline for ruling on the reconsideration petitions. The PSC's emailed docket notice for Nov 30 lists the Coal Association's petition with the words \"Case remains closed pending further Commission order\"; we have not re-opened the case page to see how it reads now (Dec 17, 2026).",
   "sources": [
    {
     "label": "PSC case page, viewed by the editor Dec 2, 2026",

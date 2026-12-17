@@ -755,7 +755,7 @@
   "id": "wv-highlands-conservancy",
   "group": "Residents & Organizations",
   "name": "WV Highlands Conservancy",
-  "role": "Olivia Miller (Interim Executive Director; won the House of Delegates District 80 race in Nov 2026 in unofficial results; we have not yet seen the certified result), Luanne McGovern.",
+  "role": "Olivia Miller (Interim Executive Director; won the House of Delegates District 80 race in Nov 2026, 3,012 votes to 499 on the Secretary of State's results site; the Secretary of State certified the House races on Dec 16, 2026, WV News reported), Luanne McGovern.",
   "projects": [
    "ridgeline"
   ],
@@ -771,6 +771,14 @@
    {
     "label": "WV News (election)",
     "url": "https://www.wvnews.com/morgantownnews/news/local/democrats-republicans-split-monongalia-county-house-of-delegates-victories/article_94b430ce-09ab-443c-8db0-44fc24d772a1.html"
+   },
+   {
+    "label": "WV Secretary of State: 2026 General Election results",
+    "url": "https://results.enr.clarityelections.com/WV/127496/web.345435/#/summary"
+   },
+   {
+    "label": "WV News (Steven Allen Adams), Dec 16, 2026 (certification)",
+    "url": "https://www.wvnews.com/news/wvnews/w-va-secretary-of-state-warner-certifies-2026-midterm-election/article_eac85e48-183a-4ca0-bfd3-c5a337722fef.html"
    }
   ],
   "checked": "2026-12-03"
