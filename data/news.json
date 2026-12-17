@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T17:23:03Z",
+ "updated": "2026-12-17T00:18:05Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,19 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "lltgrnn0hfdwfnndrdoun0cfvytha5wjbmunfem1pcz19poe10ejhkb1jduq",
+   "d": "2026-12-16T23:30:00Z",
+   "title": "West Virginia joins in filing FERC complaint against PJM, seeking greater role in operations",
+   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPb0hIUnVIV1VYUkhPWUFjQVk2dDZoNGxCVjVnV0ZlcmlHR1dFZmtJMlppaDFnaEJmMEFKZkNveldQclUzOHBxbnptYWtVTGwwQUJQVVNOb3RRTjQxYXByOEh3WGwtcGVGb2Ffa01qQ09ocmJ2RVpFeU1oYzRfU1ZKUWxRd1JlOXZadE1jNjhpalFMYV9XUWhuckJQSGRZZXZLS3Y2cTRGRU1xRUMxaTA4d0E4am1lZlJFd3NJdGtSMVptUWNIbjFaZkpxWHQtZ3FGWERBSmtfYzBDMlllTGRnN0hfdWFNNDRDOUN0cFVYTHA5WjBmUnFEM1pCZ19pOE10ejhKb1JDUQ?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-17T00:18:05Z",
+   "story": "lltgrnn0hfdwfnndrdoun0cfvytha5wjbmunfem1pcz19poe10ejhkb1jduq"
+  },
   {
    "id": "h3nxm5ckriz1qwqwowoufhwvb5ow9srwtqwjfitxo3szdxnmdhemzsexj4sq",
    "d": "2026-12-16T15:35:00Z",
@@ -362,6 +375,18 @@
    "via": "gnews-wvnews",
    "seen": "2026-12-11T23:41:50Z",
    "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "as-disappointed-by-ai-data-center-building-pause-vi-aa2jn5kj",
+   "d": "2026-12-11T15:51:29Z",
+   "title": "West Virginia governor says he was disappointed by AI data center building pause",
+   "url": "https://www.msn.com/en-us/news/other/west-virginia-governor-says-he-was-disappointed-by-ai-data-center-building-pause/vi-AA2jn5kj",
+   "source": "CBS News on MSN",
+   "summary": "West Virginia Governor Patrick Morrisey joins \"The Takeout\" to discuss the pause in development of a major AI data center in his state amid financing concerns.",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-17T00:18:05Z",
+   "story": "as-disappointed-by-ai-data-center-building-pause-vi-aa2jn5kj"
   },
   {
    "id": "2026-12-11-whats-going-on-with-nscale",
@@ -5441,33 +5466,6 @@
    "via": "bing-umwa",
    "seen": "2026-11-06T15:12:47Z",
    "story": "row-membership-while-keeping-west-virginia-roots-ar-aa2bkswd"
-  },
-  {
-   "id": "p-geologists-study-cites-abandoned",
-   "d": "2026-09-02T13:01:06Z",
-   "title": "Geologists’ Study Cites Abandoned Mine Dangers at Power Plant Site",
-   "url": "https://countryroads.substack.com/p/geologists-study-cites-abandoned",
-   "source": "Country Roads News",
-   "summary": "Fundamental Data says “all areas relevant to its construction plans are stable”",
-   "projects": [
-    "ridgeline"
-   ],
-   "via": "countryroads",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "p-geologists-study-cites-abandoned",
-   "by": "Dan Parks"
-  },
-  {
-   "id": "-center-impact-report-released-by-treasurer-pack-ar-aa2bn258",
-   "d": "2026-09-01T14:37:32Z",
-   "title": "Data center impact report released by Treasurer Pack",
-   "url": "https://www.msn.com/en-us/news/other/data-center-impact-report-released-by-treasurer-pack/ar-AA2bn258",
-   "source": "WVNS-TV on MSN",
-   "summary": "CHARLESTON, WV (WVNS) – A tax analysis report on two key data center projects in West Virginia was released by State Treasurer Larry Pack. According to a press release from the West Virginia State ...",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-19T11:50:40Z",
-   "story": "-center-impact-report-released-by-treasurer-pack-ar-aa2bn258"
   }
  ]
 }
