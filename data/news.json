@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T10:01:02Z",
+ "updated": "2026-12-17T17:57:46Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,48 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "dwrhpsv0hiwxvgbzvdedytafhwr3dybhjowvdfymjtb3losjf2cm96vwuzqq",
+   "d": "2026-12-17T17:30:00Z",
+   "title": "Ohio, West Virginia join multistate complaint seeking PJM governance reforms",
+   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNbXNrdmpvQ09ld01sQ21pWlNDOWxSY2xxX3pWVWJ3enJMTHlYcHRIZEVDOXpaUHlKdC1fS1pQVzJPVW03VElFbmRwTXpfYjR1VHpody0tdnc4dUZfTzd3WjhQbTdRWVRDMGRQeGR6Mm04MEU1M29CMkpqQmJYelRJc1hJZlhHWlZjcF9zY19YbVJVQ3NsZFJtM2h0YlprMklfUXhhd1I2TjJwM2pjd1F2SFg1T0hYSGVpazc5SFRPQXNHSnBKSmdwRHpSV0hiWXVGbzVDeDYtaFhWR3dybHJOWVdfYmJtb3loSjF2cm96VWUzQQ?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-17T17:57:46Z",
+   "story": "lltgrnn0hfdwfnndrdoun0cfvytha5wjbmunfem1pcz19poe10ejhkb1jduq"
+  },
+  {
+   "id": "2026-12-17-certainty-and-maybe-in-mason-county-west-virginia",
+   "d": "2026-12-17T10:55:01Z",
+   "title": "Commentary: Certainty and maybe in Mason County, West Virginia",
+   "url": "https://westvirginiawatch.com/2026/12/17/certainty-and-maybe-in-mason-county-west-virginia/",
+   "source": "West Virginia Watch",
+   "by": "Andrew Donaldson",
+   "summary": "For good, bad or indifferent, Mason County, West Virginia, finds itself the focus of international headlines, national debate and local angst about what it all means. Plenty of big feelings, strong words and dizzying financial numbers involved. As part of his excellent explainer ",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wvwatch",
+   "seen": "2026-12-17T17:57:46Z",
+   "story": "2026-12-17-certainty-and-maybe-in-mason-county-west-virginia"
+  },
+  {
+   "id": "hclyxz2tiwwy3zdhvyjzhtwljsmffwee4mjqycdhwckrwawuws3lwrk1jefc",
+   "d": "2026-12-17T10:45:00Z",
+   "title": "Mason County data center project faces landslide red flags amid permit request",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQZElFWktCbkcyVWpmb1JXa0VjWXdWNmZGZjNUZlJFMlM4RHVFTFVMMzFXS3VRcHBvVmJkZ0lLWld1NTg0QjBmR3ZvVl9WeVF0cHktVjBwaFJ1Q2RkT0liN1FiblRaMUlOX21BcVJ1X21jY3dMYThIZ24wU0xGNjBycm9TS2xrdmxxUjFqMzhSVlkzM01SUG9PaWc3c1hrWXpPakVlQ2NIcWpEN095RHlpR29iZ3EtMVhlcnlPalRiWHV3VHZ0RXJjelhrYWNhWnVGcDZzdF9GMTRQeklfWURpX2dlbWRFNm5hclYxZ2tIWWY3ZDhVYjZhTWljSmFFWEE4MjQycDhWckRWaWUwS3lWRk1JeFc?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-gazette",
+   "seen": "2026-12-17T17:57:46Z",
+   "story": "hclyxz2tiwwy3zdhvyjzhtwljsmffwee4mjqycdhwckrwawuws3lwrk1jefc"
+  },
   {
    "id": "for-financing-here-s-what-that-means-for-nvidia-ar-aa2jkvye",
    "d": "2026-12-17T00:00:02Z",
@@ -5425,48 +5467,6 @@
    "via": "spotlight-dc",
    "seen": "2026-12-06T00:12:33Z",
    "story": "2026-09-13-data-center-plan"
-  },
-  {
-   "id": "p-county-commission-debate-with-mike",
-   "d": "2026-09-12T19:08:07Z",
-   "title": "County Commission Debate with Mike Rosenau and Jon Bush: Editor’s Note",
-   "url": "https://countryroads.substack.com/p/county-commission-debate-with-mike",
-   "source": "Country Roads News",
-   "summary": "Country Roads News will moderate the October 17 event in Parsons, West Virginia. The proposed data center, Corridor H, and EMS services will be key issues.",
-   "projects": [],
-   "via": "countryroads",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "p-county-commission-debate-with-mike",
-   "by": "Dan Parks"
-  },
-  {
-   "id": "row-membership-while-keeping-west-virginia-roots-ar-aa2bkswd",
-   "d": "2026-09-07T12:58:00Z",
-   "title": "UMWA looks beyond coal to grow membership while keeping West Virginia roots",
-   "url": "https://www.msn.com/en-us/society-culture-and-history/social-issues/umwa-looks-beyond-coal-to-grow-membership-while-keeping-west-virginia-roots/ar-AA2bKswd",
-   "source": "MSN",
-   "summary": "The United Mine Workers of America has long been closely tied to West Virginia’s coalfields, but union leaders said the organization is working to grow as the industry changes. UMWA ...",
-   "projects": [],
-   "energy": true,
-   "via": "bing-umwa",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "row-membership-while-keeping-west-virginia-roots-ar-aa2bkswd"
-  },
-  {
-   "id": "p-geologists-study-cites-abandoned",
-   "d": "2026-09-02T13:01:06Z",
-   "title": "Geologists’ Study Cites Abandoned Mine Dangers at Power Plant Site",
-   "url": "https://countryroads.substack.com/p/geologists-study-cites-abandoned",
-   "source": "Country Roads News",
-   "by": "Dan Parks",
-   "summary": "Fundamental Data says “all areas relevant to its construction plans are stable”",
-   "projects": [
-    "ridgeline"
-   ],
-   "energy": true,
-   "via": "countryroads",
-   "seen": "2026-12-17T10:01:02Z",
-   "story": "p-geologists-study-cites-abandoned"
   }
  ]
 }
