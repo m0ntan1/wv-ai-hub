@@ -3,6 +3,24 @@
   "log": "research/2026-11-verification-log.md",
   "items": [
     {
+      "d": "2026-12-16",
+      "what": "Valley Link Transmission: the Calendar and the case card said the company expected to file its state applications in \"late 2026 or early 2027.\" The company's Valley North project page says the filings are expected in mid-2027, after routes are chosen. Both now say mid-2027.",
+      "link": "/cases",
+      "log": "cold-site-audit-corrected-dec-16-2026"
+    },
+    {
+      "d": "2026-12-16",
+      "what": "Data center advisory council: the Calendar said no members had been announced. The Governor's office named the council's chair on Nov 10, 2026, said more appointments were coming, and said a first meeting was expected before the end of the year. The entry now says that, and that we found no meeting date when we looked on Dec 17.",
+      "link": "/calendar",
+      "log": "cold-site-audit-corrected-dec-16-2026"
+    },
+    {
+      "d": "2026-12-16",
+      "what": "News page: three obituaries were listed as outside headlines because their text matched our search terms. They were removed, and the collector now screens obituaries out.",
+      "link": "/news",
+      "log": "cold-site-audit-corrected-dec-16-2026"
+    },
+    {
       "d": "2026-12-05",
       "what": "Fort Martin gas plant case (26-0108-E-CN): our case card treated the case as closed after the PSC's Nov 17 approval. The case was reopened on Nov 30, when two reconsideration petitions were filed, and the case page lists a Mar 20, 2027 deadline. The card now shows the case as awaiting a ruling on reconsideration.",
       "link": "/projects/fortmartin",
