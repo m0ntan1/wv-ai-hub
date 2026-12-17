@@ -657,8 +657,8 @@
    }
   ],
   "latest": {
-   "d": "Dec 9, 2026",
-   "t": "A study commissioned by Tucker United (economist Michael Hicks) finds no significant long-term job gain and estimates home values could fall $32.1 million to $64.2 million from the data center and power plant together (WVPB). The groups have not yet refiled their air-permit appeal at the Supreme Court of Appeals."
+   "d": "Dec 17, 2026",
+   "t": "The Daily Yonder reports astrophotographers and the Blackwater Falls State Park Foundation fear a \"light dome\" from Ridgeline over a park seeking dark-sky recognition; Fundamental Data told NPR it plans \"well-designed\" lighting."
   },
   "history": [
    {
@@ -752,6 +752,12 @@
     "src": "https://wvpublic.org/story/energy-environment/new-study-indicates-proposed-data-center-will-hurt-not-help-local-economy/"
    },
    {
+    "d": "2026-12-17",
+    "t": "The Daily Yonder (Julia Tilton) reports that astrophotographers and the Blackwater Falls State Park Foundation, which has sought DarkSky recognition for the park since Dec 2023, fear Ridgeline will add a \"light dome\" to Tucker County's night sky. Fundamental Data told NPR it plans \"well-designed\" lighting and did not answer the Yonder.",
+    "kind": "media",
+    "src": "https://dailyyonder.com/west-virginia-astrophotographers-worry-data-center-will-threaten-dark-skies/2026/12/17/"
+   },
+   {
     "t": "Appeals refiled at the Supreme Court of Appeals, which the ICA said has jurisdiction over the final-permit appeal. None found as of Nov 18, 2026.",
     "kind": "court",
     "next": true,
@@ -816,7 +822,7 @@
     "url": "https://www.wvnews.com/news/wvnews/west-virginia-intermediate-court-dismisses-two-appeals-tied-to-tucker-county-data-center-permits/article_e1084ab9-5dba-4239-90ef-dfadd5e46531.html"
    }
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "scale": {
    "n": 30,
    "unit": "million gallons of diesel storage",
@@ -1642,8 +1648,8 @@
    }
   ],
   "latest": {
-   "d": "Dec 10, 2026",
-   "t": "Mon Power and Potomac Edison answer the reconsideration petitions, and three groups ask the PSC to cancel or delay the surcharge, set to start Mar 1, 2027, while they appeal to the state Supreme Court of Appeals (Dominion Post)."
+   "d": "Dec 14, 2026",
+   "t": "The Sierra Club's West Virginia Chapter argues the case leans on a presumed data center customer with no firm contract in view, leaving ratepayers the risk (its December newsletter). Mon Power and Potomac Edison told the PSC on Dec 10 that the PSC already weighed the no-contract question."
   },
   "history": [
    {
@@ -1714,6 +1720,12 @@
     "src": "https://www.dominionpost.com/2026/12/11/mon-power-potomac-edison-respond-to-request-to-psc-to-reconsider-ok-of-maidsville-energy-center-project/"
    },
    {
+    "d": "2026-12-14",
+    "t": "The Sierra Club's West Virginia Chapter, in its December newsletter, argues that Mon Power's case relies heavily on a new large-load customer, presumed to be a data center, with no firm contract in view, so ratepayers would carry the cost if that customer is never built. (An advocacy group's view; the coal groups raised the no-contract question Nov 30.)",
+    "kind": "community",
+    "src": "https://www.sierraclub.org/west-virginia/blog/2026/12/december-currents-2026"
+   },
+   {
     "d": "2026-12-31",
     "t": "Requested, not set by the PSC: Citizen Action Group, Solar United Neighbors and Energy Efficient WV ask the commission to rule on the pending reconsideration petitions by Dec. 31, 2026, so the Supreme Court of Appeals can review the order before the surcharge starts Mar. 1, 2027.",
     "kind": "psc",
@@ -1760,7 +1772,7 @@
     "url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
    }
   ],
-  "checked": "2026-12-14",
+  "checked": "2026-12-17",
   "loc": {
    "label": "OpenStreetMap: Fort Martin Power Station",
    "url": "https://www.openstreetmap.org/search?query=Fort%20Martin%20Power%20Station"
