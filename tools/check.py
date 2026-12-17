@@ -261,6 +261,11 @@ if RECEIPTS is not None:
     # Two byte-identical rows read as one item counted twice. Same-titled events need their dates in the row title.
     for row, n in Counter(json.dumps(r, sort_keys=True) for r in RECEIPTS['rows']).items():
         if n > 1: err(f"receipts.json: {n} identical rows ({json.loads(row).get('sec')}: {json.loads(row).get('title')!r}); if they are different items, make the titles say which")
+    # Every calendar entry needs a Receipts row. Two entries with one title carry their dates in the row title ("Title, Nov 9-11").
+    _ev_rows = {r['title'] for r in RECEIPTS['rows'] if r['sec'] == 'event'}
+    for e in EV:
+        if e.get('title') and not any(t == e['title'] or t.startswith(e['title'] + ',') for t in _ev_rows):
+            warn(f"events/{e.get('id')}: no Receipts row titled {e['title']!r}. Open its source, then add the row (sec \"event\") to data/receipts.json")
 hub_titles = set()
 for h in HUBS:
     hw = f"hubs/{h['id']}"
