@@ -1285,5 +1285,24 @@
     "url": "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/"
    }
   ]
+ },
+ {
+  "id": "vl-hardy-commission",
+  "date": "2026-09-15",
+  "start": "18:00",
+  "type": "government",
+  "title": "Hardy County Commission public meeting on Valley Link North",
+  "desc": "An information and comment meeting on the proposed Valley Link North line \"and other similar or related transmission line and energy infrastructure projects.\" The commission's notice said no action or vote would be taken.",
+  "venue": "Hardy County Health Department Conference Room",
+  "address": "421 E. Jackson St., Moorefield, WV 26836",
+  "county": "Hardy",
+  "host": "Hardy County Commission",
+  "project": "valleylink",
+  "sources": [
+   {
+    "label": "Hardy County Commission notice (via WV Legals)",
+    "url": "https://wvlegals.com/notice-of-public-meeting-20/"
+   }
+  ]
  }
 ]
