@@ -1,9 +1,10 @@
 {
  "checked": "2026-11-03",
+ "updated": "2026-12-17",
  "summary": {
-  "ok": 197,
-  "psc": 11,
-  "verify": 8
+  "ok": 206,
+  "psc": 13,
+  "verify": 10
  },
  "rows": [
   {
@@ -1773,9 +1774,10 @@
    "sec": "event",
    "title": "Legislative interim meetings, Nov 9-11",
    "status": "ok",
-   "note": "",
+   "note": "Checked Dec 17, 2026. The Legislature's agenda lists the PSC's rule 150 CSR 41 before the Rule-Making Review Committee on Tuesday, Nov. 10.",
    "urls": [
-    "https://www.wvlegislature.gov/committees/interims/interims.cfm"
+    "https://www.wvlegislature.gov/committees/interims/interims.cfm",
+    "https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.cfm?day1=11/09/2026"
    ],
    "method": [
     "page"
@@ -1893,15 +1895,15 @@
   },
   {
    "sec": "event",
-   "title": "MARL initial briefs due (unconfirmed)",
-   "status": "verify",
-   "note": "Date from Valley North Record; no PSC briefing order seen.",
+   "title": "MARL initial briefs and proposed orders due",
+   "status": "psc",
+   "note": "Checked Dec 17, 2026 from the PSC's emailed docket notice for Nov 23, which lists initial briefs filed that day by Staff, the Consumer Advocate, the applicant, WVEUG, four county commissions and others. The due date itself is as WV News reported it; that part of the story is for subscribers and was not re-read, and we have not opened the PSC's scheduling order or the briefs.",
    "urls": [
-    "https://valleynorthrecord.substack.com/p/regional-osint-db7",
-    "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+    "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745",
+    "https://www.wvnews.com/news/wvnews/wv-psc-wraps-up-marl-transmission-line-hearings-early-decision-expected-in-march/article_a1fb5fa1-a2f7-4b2f-89d4-cc1670893763.html"
    ],
    "method": [
-    "page"
+    "psc-notice"
    ]
   },
   {
@@ -1918,23 +1920,26 @@
   },
   {
    "sec": "event",
-   "title": "MARL reply briefs due (unconfirmed)",
-   "status": "verify",
-   "note": "Date from Valley North Record; no PSC briefing order seen.",
+   "title": "MARL reply briefs due",
+   "status": "psc",
+   "note": "Checked Dec 17, 2026 from the PSC's emailed docket notice for Dec 4, which lists reply briefs filed that day by Staff, the applicant, WVEUG, four county commissions and others. The due date itself is as WV News reported it; that part of the story is for subscribers and was not re-read. We have not opened the briefs.",
    "urls": [
-    "https://valleynorthrecord.substack.com/p/regional-osint-db7"
+    "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675537&NotType=WebDocket",
+    "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745",
+    "https://www.wvnews.com/news/wvnews/wv-psc-wraps-up-marl-transmission-line-hearings-early-decision-expected-in-march/article_a1fb5fa1-a2f7-4b2f-89d4-cc1670893763.html"
    ],
    "method": [
-    "page"
+    "psc-notice"
    ]
   },
   {
    "sec": "event",
    "title": "Legislative interim meetings, Dec 6-8",
    "status": "ok",
-   "note": "",
+   "note": "Checked Dec 17, 2026 against the Legislature's schedule and posted agendas.",
    "urls": [
-    "https://www.wvlegislature.gov/committees/interims/interims.cfm"
+    "https://www.wvlegislature.gov/committees/interims/interims.cfm",
+    "https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.cfm?day1=12/06/2026"
    ],
    "method": [
     "page"
@@ -1978,13 +1983,17 @@
   },
   {
    "sec": "event",
-   "title": "Fort Martin decision deadline",
+   "title": "Fort Martin: PSC case deadline",
    "status": "verify",
-   "note": "Feb 2027 deadline reported by Dominion Post; article not retrievable.",
+   "note": "Checked Dec 17, 2026. The Mar 17, 2026 order reads \"The statuary deadline is March 20, 2027.\" Not confirmed: that the case was reopened on Nov 30. The PSC's Nov 30 docket notice lists the Coal Association's petition with the words \"Case remains closed pending further Commission order.\" The case page needs a fresh look.",
    "urls": [
+    "https://www.wboy.com/wp-content/uploads/sites/43/2026/03/MonPower.pdf",
     "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85785"
    ],
-   "method": []
+   "method": [
+    "page",
+    "psc-notice"
+   ]
   },
   {
    "sec": "event",
@@ -2017,19 +2026,6 @@
    "note": "",
    "urls": [
     "https://wvlegals.com/public-service-commission-of-west-virginia-charleston-case-no-26-0508-e-42t-monongahela-power-company-and-the-potomac-edison-company/"
-   ],
-   "method": [
-    "page"
-   ]
-  },
-  {
-   "sec": "event",
-   "title": "Monarch air permit R14-0042: DEP final decision",
-   "status": "ok",
-   "note": "",
-   "urls": [
-    "https://www.wsaz.com/2026/10/21/data-center-air-pollution-permit-under-public-review/",
-    "https://nearbydatacenters.org/wv/"
    ],
    "method": [
     "page"
@@ -2073,11 +2069,11 @@
   },
   {
    "sec": "event",
-   "title": "Data Center Advisory Council launches",
-   "status": "ok",
-   "note": "",
+   "title": "Data center advisory council: first meeting",
+   "status": "verify",
+   "note": "Checked Dec 17, 2026 against the Governor's Nov 10 release: the chair's appointment, more appointments \"in the coming weeks\" and a first meeting expected before the end of the year. No meeting date has been published, so the entry has no date.",
    "urls": [
-    "https://www.wvgazettemail.com/news/energy_and_environment/the-same-story-morrisey-data-center-plan-doubles-down-on-industry-regulation-gaps/article_e22e72d4-4aa9-4696-8396-51e98d4f3e08.html"
+    "https://governor.wv.gov/article/governor-morrisey-names-chris-morris-lead-advisory-council-responsible-digital"
    ],
    "method": [
     "page"
@@ -2085,11 +2081,11 @@
   },
   {
    "sec": "event",
-   "title": "Stop Valley Link peaceful protest",
+   "title": "Valley Link protest at the Barbour County Courthouse",
    "status": "ok",
-   "note": "",
+   "note": "Checked Dec 17, 2026 from a copy of WBOY's Nov 2, 2026 report saved Dec 16, which replaced the earlier citation. The report places the protest at the county courthouse on Monday afternoon; the street address is ours.",
    "urls": [
-    "https://valleynorthrecord.substack.com/p/regional-osint-db7"
+    "https://www.wboy.com/news/barbour/protesters-in-barbour-county-gather-to-block-valley-link/"
    ],
    "method": [
     "page"
@@ -2109,9 +2105,9 @@
   },
   {
    "sec": "event",
-   "title": "Monarch air permit comment deadline",
+   "title": "Monarch air permit: written comments due before 5 p.m.",
    "status": "ok",
-   "note": "Corrected Nov 3, 2026: DEP's notice gives 5 p.m. Nov 13. It was earlier reported as Oct 30.",
+   "note": "Corrected Nov 3, 2026: DEP's notice gives 5 p.m. Nov 13. It was earlier reported as Oct 30. Re-checked Dec 17, 2026 against DEP's notice.",
    "urls": [
     "https://dep.wv.gov/news/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus.aspx"
    ],
@@ -2345,6 +2341,183 @@
    "note": "",
    "urls": [
     "https://wtov9.com/news/local/warwood-residents-state-delegate-raise-concerns-over-proposed-data-center-at-town-hall-warwood-data-center-local-control-house-bill-2014-shawn-fluharty-health-concerns-environmental-impact-wheeling"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Community town hall on data center development (Danville)",
+   "status": "verify",
+   "note": "Checked Dec 17, 2026. WV MetroNews gives 6 p.m. Dec 3 at 731 Hopkins Ave. in Danville and reports the meeting was held. Not confirmed: the hosts, the end time and the line about panelists, which come from the organizers' Facebook listings (sign-in required). MetroNews calls the building the former Danville Elementary School in its notice and the Danville Community Center in its report.",
+   "urls": [
+    "https://wvmetronews.com/2026/12/03/boone-county-residents-invited-to-data-center-discussion-in-danville/",
+    "https://wvmetronews.com/2026/12/04/boone-county-residents-ask-questions-at-hobet-data-center-community-meeting/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Interim Judiciary: one-stop permitting portal update",
+   "status": "ok",
+   "note": "Checked Dec 17, 2026 against the Legislature's posted agenda: Monday, Dec. 7, 9 to 11 a.m., Senate Chamber.",
+   "urls": [
+    "https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.cfm?day1=12/06/2026"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Interim Energy and Public Works: power affordability",
+   "status": "ok",
+   "note": "Checked Dec 17, 2026 against the Legislature's posted agenda: Tuesday, Dec. 8, 2 to 4 p.m., House Chamber, with the speakers named.",
+   "urls": [
+    "https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.cfm?day1=12/06/2026"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Mineral County Commission: MARL line update on the agenda",
+   "status": "ok",
+   "note": "Checked Dec 17, 2026 against the county's posted agenda (PDF). This row covers the agenda only, not what was said at the meeting.",
+   "urls": [
+    "https://www.mineralwv.gov/wp-content/uploads/2026/12/Agenda-12-09-2026.pdf"
+   ],
+   "method": [
+    "extract",
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Valley Link: last day for Valley North route feedback",
+   "status": "ok",
+   "note": "Checked Dec 17, 2026 against Valley Link's project page: feedback through Dec. 18, state filings expected in mid-2027, 35 open houses.",
+   "urls": [
+    "https://vltransmission.com/valley-north/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Fort Martin: first construction and cost update",
+   "status": "verify",
+   "note": "Checked Dec 17, 2026. WDTV reports the companies must update the commission on construction and costs starting in January 2027. We have not opened the Nov 17 order, so the day shown is approximate.",
+   "urls": [
+    "https://www.wdtv.com/2026/11/17/west-virginia-psc-approves-natural-gas-plant-mon-county-three-solar-projects/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Wheeling City Council approves data center ordinance",
+   "status": "ok",
+   "note": "Checked Dec 17, 2026. WTRF reports the Nov 17 first reading; WV MetroNews reports the Dec 1 approval, the closed-loop water requirement and the special use permit after a public hearing. We have not opened the ordinance text.",
+   "urls": [
+    "https://www.wtrf.com/top-stories/wheeling-city-council-reads-first-ordinance-on-data-centers/",
+    "https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Appalachian Power open house: Manilla Ridge transmission project",
+   "status": "ok",
+   "note": "Checked Dec 17, 2026 against Appalachian Power's project page (place, no formal presentation) and WV MetroNews's Dec 9 report that it was held. The substation's 765 kV rating comes from the Gazette-Mail report linked on the calendar entry.",
+   "urls": [
+    "https://www.aeptransmission.com/westvirginia/ManillaRidge/",
+    "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Monongalia County Commission (moved to Thursday)",
+   "status": "ok",
+   "note": "Checked Dec 17, 2026 against the county's meeting videos: the Dec. 2 vote to move the meeting because of a planned Mon Power outage, and the Dec. 10 votes on the FOIA policy and the Flock review request.",
+   "urls": [
+    "https://www.youtube.com/watch?v=81TzeEhmroY",
+    "https://www.youtube.com/watch?v=lbNKXdaikfo&t=1446s",
+    "https://www.monongaliacounty.gov/commission/meeting_schedule/index.php"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "DEP virtual hearing: Monarch gas pipeline stormwater permit (Putnam)",
+   "status": "ok",
+   "note": "Checked Dec 17, 2026 against DEP public notice LMD-182-2026 (Nov 19, 2026) in DEP's notice archive, which has no link to a single notice: search the archive for WVR312808.",
+   "urls": [
+    "https://apps.dep.wv.gov/listserv/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "DEP virtual hearing: Tamarack data center stormwater permit (Mason)",
+   "status": "ok",
+   "note": "Checked Dec 17, 2026 against DEP public notice LMD-187-2026 (Dec 1, 2026) in DEP's notice archive, which has no link to a single notice: search the archive for WVR113632.",
+   "urls": [
+    "https://apps.dep.wv.gov/listserv/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Fort Martin: construction-period surcharge set to start",
+   "status": "verify",
+   "note": "Checked Dec 17, 2026. The three groups' Dec 10 filing says the surcharge takes effect Mar 1, 2027. That is their description of the Nov 17 order, which we have not opened.",
+   "urls": [
+    "https://wvpublic.org/wp-content/uploads/2026/12/CAG-SUN-EEWV-Response-to-Recon-and-Appl.-to-Modify-Effective-Date-clean.pdf",
+    "https://www.dominionpost.com/2026/12/10/psc-hears-from-maidsville-energy-center-supporters-and-three-groups-planning-lawsuit-over-planned-surcharge/"
+   ],
+   "method": [
+    "extract",
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Manilla Ridge: last day for landowner feedback to Appalachian Power",
+   "status": "ok",
+   "note": "Checked Dec 17, 2026 against Appalachian Power's project page (feedback by Friday, Dec. 18) and WV MetroNews's Dec 9 report (PSC filing planned for the first quarter of 2027).",
+   "urls": [
+    "https://www.aeptransmission.com/westvirginia/ManillaRidge/",
+    "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Hardy County Commission public meeting on Valley Link North",
+   "status": "ok",
+   "note": "Checked Dec 17, 2026 against the commission's published notice: Sept. 15, 2026, 6 p.m., Health Department conference room in Moorefield, no action or vote. This row covers the notice only, not what was said at the meeting.",
+   "urls": [
+    "https://wvlegals.com/notice-of-public-meeting-20/"
    ],
    "method": [
     "page"
