@@ -377,7 +377,7 @@
   ],
   "latest": {
    "d": "Nov 11, 2026",
-   "t": "The developer's preliminary geotechnical report, filed with DEP for the stormwater permit (WVR113632), says the site is landslide-susceptible and more slides could occur during grading, with old underground mines beneath parts of it. The application covers 227 acres of grading, estimated Mar 2027 to Apr 2029."
+   "t": "The developer's preliminary geotechnical report, filed with DEP for the stormwater permit (WVR113632), says the site is landslide-susceptible and more slides could occur during grading, with old underground mines beneath parts of it. The plan covers six building pads on 227 acres; its Nov 20 update estimates work from Dec 31, 2026 to Apr 5, 2029."
   },
   "history": [
    {
@@ -394,11 +394,11 @@
     "src": "https://westvirginiawatch.com/2026/09/08/new-data-center-project-coming-to-mason-county-wv-spearheaded-by-florida-based-real-estate-group/"
    },
    {
-    "d": "2026-09",
-    "t": "A stormwater pollution prevention plan filed with the DEP for Starwood affiliate Tamarack Investment Holdings LLC covers six building pads, about 227 acres of disturbance, and estimates construction from Mar 1, 2027 to Apr 5, 2029.",
+    "d": "2026-09-18",
+    "t": "Tamarack's stormwater pollution prevention plan for WVR113632 (dated Sep 18, updated Nov 20, 2026) covers six building pads for future buildings, access roads, permanent stormwater basins and related work within about 227.03 acres. The updated plan estimates construction from Dec 31, 2026 to Apr 5, 2029; the application form lists Mar 1, 2027 as the start.",
     "kind": "permit",
-    "src": "https://www.wvgazettemail.com/news/energy_and_environment/dep-permit-bids-detail-significant-mason-county-data-center-environmental-impacts/article_9acbc337-14be-4421-98cf-dc07dcca7254.html",
-    "verify": "Only the Gazette-Mail has reported the plan; we have not opened the DEP filing. The dates are the plan's estimates."
+    "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingApplicationSearchPage.cfm",
+    "verify": "Read Dec 17, 2026 from the plan (\"Project Tamarack Construction SWPPP.pdf\", version 3, uploaded Nov 23) in DEP's public application file. The Charleston Gazette-Mail reported the plan first. To open it: DEP's public application search, Search by Permit \"WVR113632\", open the application, then its attachments list."
    },
    {
     "d": "2026-09-15",
@@ -427,11 +427,11 @@
     "src": "https://www.wsaz.com/2026/09/04/total-shocker-residents-react-second-data-center-coming-mason-county/"
    },
    {
-    "t": "DEP action on the stormwater construction permit, and whether work starts on the plan's estimated Mar 1, 2027 date.",
+    "t": "DEP action on the stormwater construction permit (hearing Jan 4, comments close Jan 14, 2027), and whether work starts on the estimated date: Dec 31, 2026 in the plan's Nov 20 update, Mar 1, 2027 on the application form.",
     "kind": "permit",
     "next": true,
-    "src": "https://www.wvgazettemail.com/news/energy_and_environment/dep-permit-bids-detail-significant-mason-county-data-center-environmental-impacts/article_9acbc337-14be-4421-98cf-dc07dcca7254.html",
-    "verify": "The start date comes from one news report of the plan."
+    "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingApplicationSearchPage.cfm",
+    "verify": "Start dates are the developer's estimates in DEP's application file. To open it: DEP's public application search, Search by Permit \"WVR113632\", open the application, then its attachments list."
    }
   ],
   "sources": [
