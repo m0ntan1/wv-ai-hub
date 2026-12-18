@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:34:08Z",
+ "updated": "2026-12-18T12:57:35Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -28,6 +28,44 @@
  ],
  "items": [
   {
+   "id": "vmstr2wwrvbmmxq0ewqmjivhnywxffrje3zwjra3zvv2vizlo1ztzjmufpna",
+   "d": "2026-12-18T11:34:00Z",
+   "title": "Groups appeal surcharge for Monongalia County data center power plant that could add $14 a month to bills",
+   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPQVJwd1ZabWF5V2JKY0dFeWFPaWFMYm5vd3ZreWtoSHkxMHdKaFlWcUwwUk5haWhiVXdMN1hzcmk0Ym01VFM5dEVXMWFIZUdyQ3lpWF90ZXJzNDJUUW8tUS1XejJpdzFhdjBpSFJZY2YwZFJqZVI0UzZyRklpWjJ3SnN0TU5seERIQlpHYTBEd0l6NjA3UGNNWVVkVzcwXzkzUVdWdlBrOC1QTXN1VmJBWG5rek0tSTByUFc0SFZyREVETXRYSnRVRkR3Q1ktTTFZUzk5QWhXQVVMSTR2WWRvbmMxQ0EwQmJIVHNYWXFFRjE3ZWJra3ZvV2VIZlo1ZTZJMUFpNA?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-18T12:57:35Z",
+   "story": "v3wgtmugu1nhvnuvpwekt0am5tue1idw1pm2vybmhscy12bhc3tg9fwkm2vq"
+  },
+  {
+   "id": "ly3bwmwtwshhtc0vsn0xjwgrutmo4ckvub0plotfjtlblekdnbzlkdzrevui",
+   "d": "2026-12-18T11:15:00Z",
+   "title": "Google pledges $1.M to Putnam County projects as data center pushback continues",
+   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQTnctd3B0aHdGQzRiZDJGYTBNcHRaMmZLWU0yYlNwLXZJUWNBZlpDRUlXLTYyXzhBVTc2bzJXaFgzNnp5UThCYWd2Smt6WXJ3al9UNTl4OC1WUE1iTlJTZ3lNQndKaWk2eU1nY2hkV0FRVUNyck1HYTliVmJIVmRTRXdvRTFQMzdBNGUwWi1iSGdMMmtXZWVnN05UakdqdE5xVE1ycHNhUTQ4SGVIZUVQYkthajZhVUMxUTdXZkVxOTN0eFk5NjhZNWtrYXQyYkViYU9qTU5YVnJ6OEpLY3BwMWtWSHhTc0VsN0xjWGRuTmo4ckVUb0pLOTFjTlBlekdnbzlKdzREVUI?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-gazette",
+   "seen": "2026-12-18T12:57:35Z",
+   "story": "ly3bwmwtwshhtc0vsn0xjwgrutmo4ckvub0plotfjtlblekdnbzlkdzrevui"
+  },
+  {
+   "id": "zvfndvvsczdzsejgaxpbqlfqc01yt0rqz09xrnf5n196qjd1zekydtezwerr",
+   "d": "2026-12-18T10:45:00Z",
+   "title": "As WV fights PJM over affordability, PSC aids coal, data centers at customers' expense",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxQZlpaS292WUJwV2FyVTBSSTRuV2h0eWtpSlptRVZwWWNPTG5iX1JTdk1Qb3RTR1VRS0dJSEM2NkhlaHFHRGhvVTlmM0hXS1ZHUzhXaVZiNWVKRk1JbnkybHY1VUwzSkhVVXpHVzB1Q3ZxUTJ6dHBxQk9wWUJFTnFMRXFCVWd2M0c2ZXpnMGpseWNMWVQ2LW1GV1hGb0xhejMwVEVSTzFUMkxFWWNLQy1reXQ5NlE3cVZIdHVEbmF2X3ZIWnltTTlJdnZDZnZsZWJqa28yTzd3QXlLY09LdGVnLUdhTTVCcmtYcS1kYU9LZVFNdVVsczdzSEJGaXpBQlFqc01yT0RQZ09xRnF5N196Qjd1ZEkydTEzWERR?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-gazette",
+   "seen": "2026-12-18T12:57:35Z",
+   "story": "zvfndvvsczdzsejgaxpbqlfqc01yt0rqz09xrnf5n196qjd1zekydtezwerr"
+  },
+  {
    "id": "2026-12-18-google-invests-putnam-county",
    "d": "2026-12-18T03:45:13Z",
    "title": "Google invests in Putnam County",
@@ -38,6 +76,20 @@
    "via": "wsaz",
    "seen": "2026-12-18T05:34:08Z",
    "story": "2026-12-18-google-invests-putnam-county"
+  },
+  {
+   "id": "nscale-west-virginia-gas-data-center-methane",
+   "d": "2026-12-18T02:08:00Z",
+   "title": "Nscale’s off-grid West Virginia AI campus plans to run on methane-emitting gas engines",
+   "url": "https://cryptobriefing.com/nscale-west-virginia-gas-data-center-methane/",
+   "source": "Crypto Briefing",
+   "summary": "Nscale's off-grid Monarch AI campus in West Virginia plans 864 gas engines, as methane concerns grow around the AI data center boom.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-18T12:57:35Z",
+   "story": "nscale-west-virginia-gas-data-center-methane"
   },
   {
    "id": "sey-says-nscale-told-him-data-center-pause-is-temporary-blip",
@@ -440,6 +492,18 @@
    "via": "bing-dc",
    "seen": "2026-12-14T14:26:03Z",
    "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "nters-drove-lasting-job-growth-from-1997-to-2025-ar-aa2jt3x7",
+   "d": "2026-12-13T09:54:00Z",
+   "title": "Study finds no evidence West Virginia data centers drove lasting job growth from 1997 to 2025",
+   "url": "https://www.msn.com/en-us/money/economy/study-finds-no-evidence-west-virginia-data-centers-drove-lasting-job-growth-from-1997-to-2025/ar-AA2jt3X7",
+   "source": "The Cool Down on MSN",
+   "summary": "The study projected total property value losses of up to $64.2 million.",
+   "projects": [],
+   "via": "bing-microgrid",
+   "seen": "2026-12-18T12:57:35Z",
+   "story": "nters-drove-lasting-job-growth-from-1997-to-2025-ar-aa2jt3x7"
   },
   {
    "id": "nstruction-mason-county-data-center-while-it-seeks-financing",
@@ -2668,6 +2732,19 @@
    "via": "bing-valleylink",
    "seen": "2026-11-27T12:41:03Z",
    "story": "emand-more-article-91e5d426-b1e4-43bf-a788-3eace16acb12-html"
+  },
+  {
+   "id": "0ts1qbeh1cezks1vpsv9fukq2otz1s1zetwh6ztlzwef0nui4ahnnzel6mee",
+   "d": "2026-11-23T08:00:00Z",
+   "title": "WV especially prone to health, energy bill harm from EPA power plant rule repeal moves",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxQbWdpMzM1eFZoak13UzJMUEdjLUYydk53SXRub1p4b0VuTmZ2Y2czemFjZ3h1b1ZrRkNtRFhlWU80N1Mtb2FJeFdtd1g3elRHRzY4QS1WcGVHa1dkd2QycTJhLVVxOXFVeE5kR0REd1Q2M1ZxZV9tNlBJb05MUzVHc0RvSTluZThwa3JDZlBDcXBvVHUycjFUUldFLThaR1llV2dtc2R4Wkxmbk5xVmZEc05tSV9KdWtNOWktVW8xbWxWZlhlVDV6M3FlYlpKbVZSX0R4b0E0TS1qbEh1cEZKS1VPSV9FUkQ2OTZ1S1ZETWh6ZTlzWEF0NUI4aHNnZEl6MEE?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-herald",
+   "seen": "2026-12-18T12:57:35Z",
+   "story": "0ts1qbeh1cezks1vpsv9fukq2otz1s1zetwh6ztlzwef0nui4ahnnzel6mee"
   },
   {
    "id": "ugfwuufmetb3szlyuku0svrlq2nsavbzakfmx3vkelpwmeplmmpfrhljm0xr",
@@ -5338,6 +5415,20 @@
    "story": "2mzdybxdvcwvou2nvsu5vtunxu1i1budoy3q4agzdc0llx3dmtkr6wghzdda"
   },
   {
+   "id": "2026-10-19-689398",
+   "d": "2026-10-18T17:06:00Z",
+   "title": "Mason Levy Question Brings HB 2014 Into Focus",
+   "url": "https://wvmetronews.com/2026/10/19/689398/",
+   "source": "WV MetroNews",
+   "summary": "State Treasurer Larry Pack last week released a six-page analysis entitled Tax Impact of Data Centers on Local Communities — Mason County. It has people talking. Good. More discussion about how HB ...",
+   "projects": [
+    "hb2014"
+   ],
+   "via": "bing-hb2014",
+   "seen": "2026-12-18T12:57:35Z",
+   "story": "2026-10-19-689398"
+  },
+  {
    "id": "-be-bulldozed-to-make-room-for-an-ai-data-center-ar-aa2es61w",
    "d": "2026-10-17T10:08:00Z",
    "title": "West Virginia's rare chestnut grove could be bulldozed to make room for an AI data center",
@@ -5387,94 +5478,6 @@
    "via": "gnews-herald",
    "seen": "2026-11-06T15:12:47Z",
    "story": "ymvffutqtdxdkmgfjwxuxu2toufptcgzamlplodngumhfvgf1buxtnlzxzlk"
-  },
-  {
-   "id": "vhek14x01ccdjya3oxudbuxzd6cvpsz1burddhnerweliwrdlybuprq1uxma",
-   "d": "2026-10-16T07:00:00Z",
-   "title": "Former Commerce Secretary Ed Gaunch urges West Virginians to follow facts, not feelings on data center development",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPOGx0V1FpcDN3dHZUWlFQSC1sN2hwekJnQ213Y1k2X1JDTkpzbEo4bHduMjNycnU1NldvMmdMakV2bDlOT0FxTnlLTVo4TjgwakZhaUI3VE9KWFlsX0FQM0hGSHdZUlpRc2FHMzB4SVZDY1ZYb0dMV21jRi1HRWNRcWw2S2Q3V1FWM0lqZjRfZm11d3BXTHBlTjhnNDJkUkRqMTl6UDRDTzJoNHUxSlhZLXVrSENMbnlBc09uRW10TTRqTnJxZkhKZDFucmN6V3RrSzNQc1VQQTR5enh5MTRfOWRBU1E1VWVHek14X01CcDJya3oxUDBuXzd6cVpsZ1BURDdHNERWelIwRDlybUpRQ1UxMA?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "vhek14x01ccdjya3oxudbuxzd6cvpsz1burddhnerweliwrdlybuprq1uxma"
-  },
-  {
-   "id": "valley-north-transmission-line-project-has-revised-maps",
-   "d": "2026-10-16T02:27:37Z",
-   "title": "Valley North Transmission Line Project Has Revised Maps",
-   "url": "https://observerwv.com/valley-north-transmission-line-project-has-revised-maps/",
-   "source": "The Observer",
-   "summary": "Earlier this week, Valley Link published a second round of maps for its proposed Valley North 765 kilovolt transmission line. The post Valley North Transmission Line Project Has Revised Maps appeared first on ObserverWV .",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "observer",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "valley-north-transmission-line-project-has-revised-maps"
-  },
-  {
-   "id": "rg44zjbnmunlvzlqrevls1zkyukty2rqq01zaevflwi1d0zrlwv3mlfwt0fr",
-   "d": "2026-10-15T04:38:54Z",
-   "title": "Robert Beanblossom: Wildfires, climate change and data centers (Opinion)",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOc0dqMUplWmNONlVQd0NZYTZSckFZNE4wRHFtaGxPR2M5OWNzMks5dXJ2Z3B0R1kzT2gzYWpDMVVQUElRMWRIbjZzU0VUSDNaR0s3M2d4cDJaaGx0WF9IazBZZlBkOUdOQTRNaVRURXgyRWtuWG9JOXNfMGozZXRJa2FUTmdxLTdJT2xWMU5feG00LThGSXVqc1A4TDZobEd4M3pOWERRcTlMTU1WcXQwZE1HTkpoMDlYaVJWOExhZWpFdDJZVEFCRkFjbFdrSWhJSGQxcVNLbjJTRG44ZjBNMUNLVzlqREVLS1ZkYUktY2RqQ01zaEVFLWI1d0ZRLWV3MlFWT0FR?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-gazette",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "rg44zjbnmunlvzlqrevls1zkyukty2rqq01zaevflwi1d0zrlwv3mlfwt0fr"
-  },
-  {
-   "id": "mfyyz1fsadrzm2ddzvfsss1tatnmq3dgeffsyjj5vxvls1y0ngjizhpmnmxv",
-   "d": "2026-10-14T07:00:00Z",
-   "title": "New permits eyed for Mason Co. data center-tied project after eight-figure WV support",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxORU9qY0VRWEZOa3pRYUdZUjlBVFl5TXhLNUFVRE5DdTFNVmhNNkZiVWFYdERmNGxlZUR3ZTNDOWpTeTNfY3pUbVViZWJpbHBOeUI0S1NFVEtlTDN5bVl4a1dReFpBTjJtQU1IWTJ1TFZySUpMaFNRdWwwVndESmJQckZpcnNIRmlGNWlIaUI2QjZBcllraktpaUl0d3YxNGhJZEhzTzVURVg1alg1VEhmS2ZGN2xIVlN3VnhTY1N1YnJwam0tcFNscnNwY21VOHo4bjRpMFYyZ1FsaDRzM2dDZVFSSS1taTNMQ3dGeFFSYjJ5VXVlS1Y0NGJiZHpMNmxv?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-herald",
-   "seen": "2026-11-08T19:44:40Z",
-   "story": "mfyyz1fsadrzm2ddzvfsss1tatnmq3dgeffsyjj5vxvls1y0ngjizhpmnmxv"
-  },
-  {
-   "id": "xy1vtm9nqvpkx3zcbxnmde1yeuvlejrbmzvrmnpytthpahlfdlptt2d0cjjn",
-   "d": "2026-10-13T07:00:00Z",
-   "title": "Ken SIlverstein: AI boom here, secret data centers shouldn't be (Opinion)",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxQVHVHcVJ4Q3JMejJMVi11WGJ5QXEtczdjSGdJUTFqY05xaVd3TEpHcGNDS21uNnJKTEI5b25MTWpxSXRQemEwMWYtYVpCNEVJYXBCWEhuQkxjR21mNWVkbmxEZWRGVnhWeWdpSm5SdmFXUUE2dHBrbnZlanpqczRyV3RJdGZSbjNGTkVLMnlwejhZdy1yUWdzNGN0VUZ6RE9nRG4xd3ZWNXdIOTNWaTBJd3MyQzFpUUtHV2tMUUNKQXRlelJGNW1QWGxYalFkZXlabE9wRk5WdWdFXy1vTm9nQVpKX3ZCbXNMdE1yeUVLejRBMzVRMnpYTThpaHlfdlpTT2d0cjJn?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-gazette",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "xy1vtm9nqvpkx3zcbxnmde1yeuvlejrbmzvrmnpytthpahlfdlptt2d0cjjn"
-  },
-  {
-   "id": "bur3rhmux0tvu1nmpczvr0rfq0tnc0zxboqwhzrmftcmpprhlsbjhnc3fhdw",
-   "d": "2026-10-13T07:00:00Z",
-   "title": "Brian Abraham: Data centers are an economic opportunity for WV",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOdzZlQzVVTWVqX2t5MXJ6TDRmbUFSbmRoVm83Z1AxalhIcG1wRzB6RExRVlQzYWFVbHpyRXZlQ1hNc0R0cU80Y2pwVk94Q1dCc1g2MnZZbkdMS2F3Tm5yUHBqYy1zcUF3MFV1YXJzYTNsclJFWU5qcHJMSC12VGVXQjBiWEZGdDNDRWZiMFBkS3RzUlNUQ1VKSzkzR2QwYVMzSVl1cFJKYTRQQzFUQnVPSlRsVmhvMmZrYzBUR3RhMUx0TVU1NmpCZVR0RFQ0Tnc0ZXBOQWhZRmFtcmpPRHlsbjhnc3FHdw?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-herald",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "bur3rhmux0tvu1nmpczvr0rfq0tnc0zxboqwhzrmftcmpprhlsbjhnc3fhdw"
-  },
-  {
-   "id": "bhnytlrla1dfwhdlthhbwheydvvnu0fltdvsm1ddajhjneh6sejkqu5tuutu",
-   "d": "2026-10-13T07:00:00Z",
-   "title": "Mason County data centers could generate $231 million in annual tax revenue, report says",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQRTNGTEtXWG8yazhSNmhJMDQybWlEUWZCUUl3Rk9vLTZPTnBlSGg2SVN5dGc4aVE1b1FEcHhvSWFQeW85Uk5mNThiWkNUTi1vY3dtWFBNUDNHQXNWdmJ0SUlLS2p3Y09ET3hzSzlnd204Nk5HZDhyclJZUFBFbDVYOTJONV9od1VPbzBaaEJmaFlZQVNzOUw3dk43ZUFWQ0tzSUswZFVRS0FOcGtsaUZPN0RSMnVFNlNjSVJiZW9MdlYwbWVXN3NYZm1jSW03OHktYWMxbHNyTlRLa1dFWHdLTHhBWHEydVVNU0FlTDVsM1dDajhJNEh6SEJKQU5TUUtu?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [
-    "monarch"
-   ],
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "bhnytlrla1dfwhdlthhbwheydvvnu0fltdvsm1ddajhjneh6sejkqu5tuutu"
   }
  ]
 }
