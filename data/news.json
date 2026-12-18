@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:13:44Z",
+ "updated": "2026-12-18T05:34:08Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,89 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "2026-12-18-google-invests-putnam-county",
+   "d": "2026-12-18T03:45:13Z",
+   "title": "Google invests in Putnam County",
+   "url": "https://www.wsaz.com/2026/12/18/google-invests-putnam-county/",
+   "source": "WSAZ",
+   "summary": "The investments come as Google moves forward with plans for a data center in the Buffalo area.",
+   "projects": [],
+   "via": "wsaz",
+   "seen": "2026-12-18T05:34:08Z",
+   "story": "2026-12-18-google-invests-putnam-county"
+  },
+  {
+   "id": "sey-says-nscale-told-him-data-center-pause-is-temporary-blip",
+   "d": "2026-12-17T23:46:20Z",
+   "title": "WSAZ Investigates | Gov. Morrisey says Nscale told him data center pause is a ‘temporary blip’",
+   "url": "https://www.wsaz.com/2026/12/17/wsaz-investigates-gov-morrisey-says-nscale-told-him-data-center-pause-is-temporary-blip/",
+   "source": "WSAZ",
+   "by": "Kadann Bonecutter",
+   "summary": "Morrisey is standing by the project and the company’s assurances.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wsaz",
+   "seen": "2026-12-18T05:34:08Z",
+   "story": "sey-says-nscale-told-him-data-center-pause-is-temporary-blip"
+  },
+  {
+   "id": "irginia-organization-speaks-out-against-mon-county-gas-plant",
+   "d": "2026-12-17T23:28:24Z",
+   "title": "West Virginia organization speaks out against Mon County gas plant",
+   "url": "https://www.wboy.com/news/monongalia/west-virginia-organization-speaks-out-against-mon-county-gas-plant/",
+   "source": "WBOY 12",
+   "by": "Ethan Gregory",
+   "summary": "West Virginians for Energy Freedom (WVEF) held a press conference at the Monongalia County courthouse to speak out against the construction of a new gas plant.",
+   "projects": [],
+   "energy": true,
+   "via": "wboy",
+   "seen": "2026-12-18T05:34:08Z",
+   "story": "irginia-organization-speaks-out-against-mon-county-gas-plant"
+  },
+  {
+   "id": "jnzw4ysfu3rm1krlznnzlgvervdlroc3zusedhemjix0zhnxplnvz1atdqwq",
+   "d": "2026-12-17T22:40:00Z",
+   "title": "'Our residents face an exhausting balancing act each month': West Virginians push back against proposed gas plant",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObDZkRG9xNEtxTDc5c0xuc3FKZU8xYWNCczhTRUhwUmlWNTFtaXh2ZFQ4bFo0TElsWjEzODd3RWFKVkJxMktaamEyNGx0blFkMURKS3h2WnA2a2hGXzJ6RGdVS3B3ajlfN0d3Y2JvMnNJU1lVc29JUWZUdlFYNE9aVkZhbDRpUlNEa1FCdFloTlRxS1JvY0hHV1FFRlByRmdmcDVtZGxIdUhhMkhnbE0xWUNBc29ETGVRQ0Z2bkJhYmpZb1NxZUxuWUVYSDNScXBTWC1SZTdfUGR6Vno1VnNfN3dxLTBSQnJnZW4ySFU3Rm1kRlZnNzlGVERvdlROc3ZUSEdhemJiX0ZhNXplNVZ1aTdQWQ?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-18T05:34:08Z",
+   "story": "jnzw4ysfu3rm1krlznnzlgvervdlroc3zusedhemjix0zhnxplnvz1atdqwq"
+  },
+  {
+   "id": "er-ratepayer-surcharges-on-fort-martin-power-station-project",
+   "d": "2026-12-17T22:31:47Z",
+   "title": "Appeal filed to state Supreme Court over ratepayer surcharges on Fort Martin Power Station project",
+   "url": "https://wvmetronews.com/2026/12/17/appeal-filed-to-state-supreme-court-over-ratepayer-surcharges-on-fort-martin-power-station-project/",
+   "source": "WV MetroNews",
+   "by": "Jack Carlson",
+   "summary": "The West Virginia Citizen Action Group, Solar United Neighbors, and Energy Efficient West Virginia filed the appeal Thursday. The post Appeal filed to state Supreme Court over ratepayer surcharges on Fort Martin Power Station project appeared first on WV MetroNews .",
+   "projects": [
+    "fortmartin"
+   ],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-18T05:34:08Z",
+   "story": "er-ratepayer-surcharges-on-fort-martin-power-station-project"
+  },
+  {
+   "id": "o-cancel-surcharge-for-maidsville-energy-center-construction",
+   "d": "2026-12-17T22:21:11Z",
+   "title": "Coalition announces lawsuit to cancel surcharge for Maidsville Energy Center construction",
+   "url": "https://www.dominionpost.com/2026/12/17/coalition-announces-lawsuit-to-cancel-surcharge-for-maidsville-energy-center-construction/",
+   "source": "The Dominion Post",
+   "by": "David Beard",
+   "summary": "A small crowd of protesters gathered on the Monongalia County Courthouse Square Thursday afternoon bearing signs saying: “Make data centers pay, not us!” and “Their data. Their power. Their bill.” and “Pay your own way, data centers.” Their protest came as three groups – West Vir",
+   "projects": [],
+   "via": "dompost",
+   "seen": "2026-12-18T05:34:08Z",
+   "story": "o-cancel-surcharge-for-maidsville-energy-center-construction"
+  },
   {
    "id": "multistate-complaint-against-regional-electric-grid-operator",
    "d": "2026-12-17T22:05:26Z",
@@ -66,7 +149,7 @@
    "energy": true,
    "via": "gnews-wvnews",
    "seen": "2026-12-17T22:13:44Z",
-   "story": "ir3nzctlqwvvxtevwuklemi1mytjivlcycnbymufnr2rkzm8ysujirg9love"
+   "story": "irginia-organization-speaks-out-against-mon-county-gas-plant"
   },
   {
    "id": "story-economy-another-coal-mine-set-to-close",
@@ -1445,6 +1528,20 @@
    "via": "bing-nscale",
    "seen": "2026-12-10T09:49:13Z",
    "story": "halts-68b-data-centre-build-as-cash-runs-out-20261210-p61lg5"
+  },
+  {
+   "id": "ta-center-project-will-provide-no-net-job-growth-ar-aa2jefhd",
+   "d": "2026-12-09T17:49:45Z",
+   "title": "Study claims Tucker County data center project will provide 'no net job growth'",
+   "url": "https://www.msn.com/en-us/money/economy/study-claims-tucker-county-data-center-project-will-provide-no-net-job-growth/ar-AA2jeFHd",
+   "source": "WOWK-TV on MSN",
+   "summary": "THOMAS, W.Va. (WBOY) — As local pushback continues against Fundamental Data’s Ridgeline data center project in Tucker County, local advocacy group “Tucker United” has shared an independent study, ...",
+   "projects": [
+    "ridgeline"
+   ],
+   "via": "bing-ridgeline",
+   "seen": "2026-12-18T05:34:08Z",
+   "story": "-result-in-no-jobs-plummeting-home-values-according-to-study"
   },
   {
    "id": "at-west-virginia-ai-campus-over-financing-delays-ar-aa2jefmb",
@@ -5378,98 +5475,6 @@
    "via": "gnews-wvnews",
    "seen": "2026-11-06T15:12:47Z",
    "story": "bhnytlrla1dfwhdlthhbwheydvvnu0fltdvsm1ddajhjneh6sejkqu5tuutu"
-  },
-  {
-   "id": "vnv5sg4xb2oycwtgdnriruczbhy0dzjhzu92nnzxdhfenjzzahvfls10qvqy",
-   "d": "2026-10-13T07:00:00Z",
-   "title": "Valley North transmission line project schedules November open houses in West Virginia",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPV2RfRG5USHp0S3l4RC1rSDFpVTM5TlFBczNTRlAzTTBndVh4ZG9zbHFSbk5IOVFIbEhNUThMUUM1b3RxU1BZd0lSXzlUQXVxSXFXZ0trSmNtalR4ZW8zMjJ5RHBVdEZfenpYb0hFNFEwUTVFUEdaTjZmbE9DQUtsMzRpSjBSTHhMNFBucHdNczlvUVVYYzFjRk8zUnp4OTFSaW5qTVRsS05vODYtQUIwNkszcy1ZVlZKdVF1c2Y0YmxmTENaMlk4MTVnaTVhQmZSODBoVnV5SG4xb2oycWtGdnRiRUczbHY0dzJhZU92NnZXdHFENjZzaHVfLS10QVQy?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [
-    "valleylink"
-   ],
-   "energy": true,
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "valley-north-transmission-line-project-has-revised-maps"
-  },
-  {
-   "id": "rticles-west-virginia-historic-chestnut-trees-174902075-html",
-   "d": "2026-10-11T10:49:00Z",
-   "title": "West Virginia’s Historic Chestnut Trees Threatened By Data Center To Be Relocated, Nscale To Pay Full Cost",
-   "url": "https://www.yahoo.com/news/science/articles/west-virginia-historic-chestnut-trees-174902075.html",
-   "source": "Yahoo",
-   "summary": "Add Yahoo as a preferred source to see more of our stories on Google. Image: American Chestnut Foundation An AI infrastructure company is covering the cost to preserve chestnut and chinquapin trees at ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-12T11:27:32Z",
-   "story": "rticles-west-virginia-historic-chestnut-trees-174902075-html"
-  },
-  {
-   "id": "zghcrgk4mddxwjnybxhsam5qtfvqwnfvrjn0rddganppy0hgeeszrjiymwvb",
-   "d": "2026-10-10T07:00:00Z",
-   "title": "TeraWulf to double size of data center near Ashland; Ky. Power to add unit at Big Sandy",
-   "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQSUdOUnFEeGt4Mi1maUIwRHNzRnlBZ0xYbFVESEhVUkZGSEV2dDJYcjI1N28tUEVIR1BOVThtRnpqWVdxclFkRHRqWWMtbnVIU05kMW5VUVB1Y0VGR2JmN2lkazBwVWRuTGZ3S3Y2QkJqR2E2QThwLUotZ3pna1Q3QVlRUFJfVnpuMURoWk55OXBkYlFWZ29IaUNWS3RVb2tiRWZOajFNX3FRU3NNeVBVMFpNSXNNV2dFU1NBV3MwZGJlb1g5cnBXZTRQSHlpZGhCRGk4MDdXWjNYbXhsam5QTFVQWnFvRjN0RDdGanpPY0hGeEszRjIyMWVB?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-herald",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "zghcrgk4mddxwjnybxhsam5qtfvqwnfvrjn0rddganppy0hgeeszrjiymwvb"
-  },
-  {
-   "id": "ion-line-moving-forward-despite-local-opposition-ar-aa2dvuzm",
-   "d": "2026-10-09T14:23:29Z",
-   "title": "Plans for Valley Link Transmission Line moving forward despite local opposition",
-   "url": "https://www.msn.com/en-us/news/other/plans-for-valley-link-transmission-line-moving-forward-despite-local-opposition/ar-AA2dVuZm",
-   "source": "Roanoke-Lynchburg WDBJ-TV on MSN",
-   "summary": "The companies behind the project say it is needed to meet Virginia’s growing power needs, even though every county the line would cross has passed a resolution opposing it.",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "bing-valleylink",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ion-line-moving-forward-despite-local-opposition-ar-aa2dvuzm"
-  },
-  {
-   "id": "vt3jocf84luptohdmtetcwu5yvvdwsmh6wtrsdxbdawnnymh3te1qzerlzti",
-   "d": "2026-10-09T07:00:00Z",
-   "title": "West Virginia coal miner Travis Price dies in Kanawha County mine accident",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxQaGQzTTIyZ09FRGttZTRZZjAtT0xuOFN6a1pMTTBMU1RkV1NxN09zcm1VcXM1NWRfV3hNVEpIbzRRX1lsSkhxcWpfRzVSeW5vOHI4QXp3d3pHTlBBMG1qRlQ1RXRIdE1WZWNNNXRzUlFuWE9WZkJjNVFjWEZLVnpqLUw1MUdMNDZoa1lwUlllUHEtZXozVXZYWmN0elhXS1lzVEdXUWQxYndNU0NEdUNKWmNOLXV2aEduLTZEbU1LVEdCMENvT3JocF84LUpTOHdmTEtCWU5YVVdwSmh6WTRSdXBDaWNnYmh3TE1QZERlZTI?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "energy": true,
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "vt3jocf84luptohdmtetcwu5yvvdwsmh6wtrsdxbdawnnymh3te1qzerlzti"
-  },
-  {
-   "id": "wr1nnynh3zza1ck9lref1cwzia3zpwvdma1jjvmu1bvvfcnflvmf5uf9acza",
-   "d": "2026-10-09T07:00:00Z",
-   "title": "Opinion/Op-Ed: Data centers are an economic opportunity for West Virginia",
-   "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNWDJsUHRFMXpwQ1RUeGRzVTJGN19tTGpad1MxS182TmdyVnlDcjZ4aC14NmlZYWJBdnY5Z1d0aXB3cDdFcU1kcmQzMGJBX1lmNlN0YmNLYTRVdGtLcUQycUZUd0daQW5iRm1UY3B3ZFB1YjJKeFJiRGpoN01CQjBScTZmWENaeERXMkpDQmJlVzNxWUtLV3pZMXo3WHJHZXVqczZIN2xtZ1JwWXF0LVJ0Q3JTRWZaM1Fvb0Zla0xWTFRSMklWR1NnYnh3ZzA1ck9LREF1cWZia3ZPWVdma1JjVmU1bVVFcnFLVmF5UF9aczA?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "wr1nnynh3zza1ck9lref1cwzia3zpwvdma1jjvmu1bvvfcnflvmf5uf9acza"
-  },
-  {
-   "id": "kddc0shleztfodwzaofzwsurrck93owhgyu9dnvfnbfp4vfdpmutoxzr5a1u",
-   "d": "2026-10-08T07:00:00Z",
-   "title": "Data center regulations and East End renewal plans introduced to City Council",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRUtDVnVld185QmVlYjZxT25HVnhOR1N2MEFKMlNOc0haUDRxYlVPZkRWNHFNTHhxTF9xeDByM1FhTEFpV2JTUzN3M294XzBKbDRxaWVSZ3dJYy1nS3BWNWh2R0VPeFJwWUJtWGFUWnNuRU1PTzhaaDA2MzU2X0ZNZGpLajJPQU1STUxMN0I1el94MzMyaXNDQVZDTjFLWGJUZVZ4WXdLclVwS3JVbHVMdFZtalJkTVVGU3N4UzViM3U4ZjgzUGw4SHAzX0lVV1hRWWI0b2hZbTR0RE5KdDc0SHlEZTFOdWZaOFZwSURRck93OWhGYU9DNVFNbFp4VFdPMUtOXzR5a1U?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-gazette",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "kddc0shleztfodwzaofzwsurrck93owhgyu9dnvfnbfp4vfdpmutoxzr5a1u"
   }
  ]
 }
