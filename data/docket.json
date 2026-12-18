@@ -367,7 +367,7 @@
   "stage": "awaiting",
   "stamp": "Reconsideration pending",
   "tone": "signal",
-  "summary": "Mon Power / Potomac Edison (FirstEnergy). Ten parties filed initial briefs on Aug 28: PSC Staff, the Consumer Advocate, WVEUG, the Sierra Club, Citizen Action Group / Solar United Neighbors / Energy Efficient WV, the WV Coal Association, Gas & Oil Association, WV Manufacturers Association, and the Building & Construction Trades Council. Reply briefs closed Sep 14. On Nov 17 the PSC approved the gas plant and three solar projects ($182M), with a customer surcharge the companies estimate starts at about $1.18 a month for residential customers. The companies must update the PSC on construction and costs starting January 2027. The PSC's Nov 17 notice describes a final order granting the certificate for the 1,200 MW combined cycle plant and 70 MW of solar, authorizing a surcharge, and closing the case. On Nov 19 WV News reported that the United Mine Workers of America and West Virginians for Energy Freedom criticized the approval, and that the final rate structure will be set in a later proceeding. On Nov 30 two petitions for reconsideration of the final order were filed. The WV Coal Association and the United Mine Workers of America, in a joint filing, question whether the plant is needed and ask the PSC to vacate the order or add conditions, reopen the record, and tie the certificate and surcharge to an executed contract with the data center customer, according to the Dominion Post. The WV Energy Users Group supports the plant but asks the PSC to eliminate the construction-period surcharge or change it, including taking out the solar costs; it estimates the surcharge will cost manufacturing and industrial customers at least $165 million before the plants run. The PSC's docket entry said the case remained closed pending a further Commission order. The PSC case page now shows the case as active, last reopened Nov 30, 2026, with a deadline of Mar 20, 2027. On Dec 1 the docket added one protest letter. On Dec 7 the docket added one more protest letter. On Dec 9 counsel for the Gas and Oil Association of West Virginia filed a response opposing the petitions; the Dominion Post reports it was a joint filing with the State Building and Construction Trades Council, arguing the PSC found the plant in the public interest even without new data center load. On Dec 10 Mon Power and Potomac Edison filed responses to both petitions. The Dominion Post reports the companies say the Commission already considered these issues, and point to a planned special contract with the first new large-load customer that would cover a share of the costs and reduce the surcharge. Also on Dec 10, West Virginia Citizen Action Group, Solar United Neighbors and Energy Efficient West Virginia entered an appearance and asked the PSC to cancel the surcharge or delay its effective date while they seek review by the state Supreme Court of Appeals. The Dominion Post reports the surcharge is set to start Mar 1, 2027 and that the groups plan to file their appeal the following week.",
+  "summary": "Mon Power / Potomac Edison (FirstEnergy). Ten parties filed initial briefs on Aug 28: PSC Staff, the Consumer Advocate, WVEUG, the Sierra Club, Citizen Action Group / Solar United Neighbors / Energy Efficient WV, the WV Coal Association, Gas & Oil Association, WV Manufacturers Association, and the Building & Construction Trades Council. Reply briefs closed Sep 14. On Nov 17 the PSC approved the gas plant and three solar projects ($182M), with a customer surcharge the companies estimate starts at about $1.18 a month for residential customers. The companies must update the PSC on construction and costs starting January 2027. The PSC's Nov 17 notice describes a final order granting the certificate for the 1,200 MW combined cycle plant and 70 MW of solar, authorizing a surcharge, and closing the case. On Nov 19 WV News reported that the United Mine Workers of America and West Virginians for Energy Freedom criticized the approval, and that the final rate structure will be set in a later proceeding. On Nov 30 two petitions for reconsideration of the final order were filed. The WV Coal Association and the United Mine Workers of America, in a joint filing, question whether the plant is needed and ask the PSC to vacate the order or add conditions, reopen the record, and tie the certificate and surcharge to an executed contract with the data center customer, according to the Dominion Post. The WV Energy Users Group supports the plant but asks the PSC to eliminate the construction-period surcharge or change it, including taking out the solar costs; it estimates the surcharge will cost manufacturing and industrial customers at least $165 million before the plants run. The PSC's docket entry said the case remained closed pending a further Commission order. The PSC case page now shows the case as active, last reopened Nov 30, 2026, with a deadline of Mar 20, 2027. On Dec 1 the docket added one protest letter. On Dec 7 the docket added one more protest letter. On Dec 9 counsel for the Gas and Oil Association of West Virginia filed a response opposing the petitions; the Dominion Post reports it was a joint filing with the State Building and Construction Trades Council, arguing the PSC found the plant in the public interest even without new data center load. On Dec 10 Mon Power and Potomac Edison filed responses to both petitions. The Dominion Post reports the companies say the Commission already considered these issues, and point to a planned special contract with the first new large-load customer that would cover a share of the costs and reduce the surcharge. Also on Dec 10, West Virginia Citizen Action Group, Solar United Neighbors and Energy Efficient West Virginia entered an appearance and asked the PSC to cancel the surcharge or delay its effective date while they seek review by the state Supreme Court of Appeals. The Dominion Post reports the surcharge is set to start Mar 1, 2027 and that the groups plan to file their appeal the following week. On Dec 17 the three groups filed that appeal with the state Supreme Court of Appeals, WV MetroNews and WV News report. WV News says it challenges the surcharge, not the certificate. The court's docket number and the petition are not online yet. The PSC docket shows no ruling on the reconsideration petitions as of Dec 17.",
   "projects": [
    "fortmartin"
   ],
@@ -472,10 +472,18 @@
    {
     "label": "WVPB (Eric Douglas), Dec 11, 2026 (groups ask to stop the surcharge)",
     "url": "https://wvpublic.org/story/energy-environment/groups-ask-to-stop-energy-surcharge-on-first-energy-customers/"
+   },
+   {
+    "label": "WV MetroNews (Jack Carlson): appeal filed, Dec 17, 2026",
+    "url": "https://wvmetronews.com/2026/12/17/appeal-filed-to-state-supreme-court-over-ratepayer-surcharges-on-fort-martin-power-station-project/"
+   },
+   {
+    "label": "WV News: groups appeal surcharge, Dec 17, 2026",
+    "url": "https://www.wvnews.com/news/wvnews/groups-appeal-surcharge-for-monongalia-county-data-center-power-plant-that-could-add-14-a/article_415ce417-4b09-4ab2-8d7b-f7f38ab42bf5.html"
    }
   ],
   "verify": "The reopening date and the Mar 20, 2027 deadline come from the PSC case page as the editor viewed it in a browser on Dec 2, 2026; the page does not say what the deadline is for. The PSC's Mar 17, 2026 order already stated that date, eight months before the approval (the order's words: \"The statuary deadline is March 20, 2027\"), so it is the case's original deadline, not a new one for the reopened case. We have found no posted deadline for ruling on the petitions. The PSC's Nov 17 notice confirms the certificate, the 1,200 MW plant, 70 MW of solar, and the surcharge. The $182M solar figure, the $1.18 a month estimate, and the January 2027 update come from news reports; we have not opened the order itself. The Coal Association / UMWA petition's contents come from the Dominion Post; the PSC docket lists it as filed by counsel for the WV Coal Association, and we have not opened the filing.",
-  "checked": "2026-12-14"
+  "checked": "2026-12-18"
  },
  {
   "id": "apco-tariff",
@@ -664,7 +672,7 @@
   "stage": "prefiling",
   "stamp": "Pre-filing",
   "tone": "grid",
-  "summary": "On Sep 14, 2026 the PSC opened this file so residents can comment before Valley Link (Dominion / FirstEnergy / Transource) files for a certificate. It is not the official case. The real application will get its own number. Valley Link now says it will pick preferred and alternate routes after its feedback window closes Dec 18, 2026, and expects its state filings in mid-2027. The Barbour, Upshur, Lewis, and Preston County Commissions oppose the line. PJM's latest update puts Valley Link at $5.1 billion, up from $2.9 billion in 2024, and moves in-service past 2029. The PSC file added two more protest letters on Dec 3 and Dec 4. Between Dec 8 and Dec 11 the file added six more protest letters (three in one Dec 8 entry, one on Dec 10, two on Dec 11).",
+  "summary": "On Sep 14, 2026 the PSC opened this file so residents can comment before Valley Link (Dominion / FirstEnergy / Transource) files for a certificate. It is not the official case. The real application will get its own number. Valley Link now says it will pick preferred and alternate routes after its feedback window closes Dec 18, 2026, and expects its state filings in mid-2027. The Barbour, Upshur, Lewis, and Preston County Commissions oppose the line. PJM's latest update puts Valley Link at $5.1 billion, up from $2.9 billion in 2024, and moves in-service past 2029. The PSC file added two more protest letters on Dec 3 and Dec 4. Between Dec 8 and Dec 11 the file added six more protest letters (three in one Dec 8 entry, one on Dec 10, two on Dec 11). It added three more on Dec 14 (two in one entry, one in another) and two more on Dec 16.",
   "projects": [
    "valleylink"
   ],
@@ -721,6 +729,18 @@
    {
     "label": "Valley Link: Valley North project page (read Dec 17, 2026)",
     "url": "https://vltransmission.com/valley-north/"
+   },
+   {
+    "label": "PSC docket activity, Dec 14 (two protest letters)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676053&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 14 (protest letter)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676080&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket activity, Dec 16 (two protest letters)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676173&NotType=WebDocket"
    }
   ],
   "checked": "2026-12-18"
@@ -732,18 +752,18 @@
   "where": "Case 26-0965-E-CN",
   "case": "Case 26-0965-E-CN",
   "pscCaseId": 86892,
-  "status": "Filed Nov 2, 2026; PSC Staff recommended further investigation on Dec 7; no procedural order yet as of Dec 14; case deadline Jul 30, 2027",
+  "status": "Filed Nov 2, 2026; Commission procedural order Dec 17 sets a hearing for Apr 26-27, 2027; case deadline Jul 30, 2027",
   "stage": "open",
-  "stamp": "Staff: investigate further",
+  "stamp": "Hearing set Apr 26-27, 2027",
   "tone": "grid",
-  "summary": "AEP West Virginia Transmission Company and Appalachian Power applied on Nov 2, 2026 for a certificate to rebuild about three miles of 69-kV transmission line between the Darrah and Barnett substations in Huntington, Cabell County. The application also covers rebuilding parts of a 34.5-kV circuit on new double-circuit poles built to 69-kV standards, replacing two circuit breakers at the West Huntington substation, and replacing two miles of 12-kV distribution wire along the route. The companies put the cost at about $24.6 million and estimate a rate impact of $0.00434 a month for a customer using 1,000 kWh. They are not asking for cost recovery in this case. They say the work fixes an overload and other planning violations identified through the regional grid operator PJM, which lists it as a baseline project, and renews aging equipment. Construction would start in the third quarter of 2028 and take about six months. The companies held an open house on Mar 18, 2026. In an initial memo on Dec 7, 2026, PSC Staff said it had reviewed the filings, recommended further investigation, and asked the Commission to enter a procedural order. Staff said its final recommendations will follow on the schedule the Commission sets. The companies could respond to the memo in writing within 10 days. As of Dec 14, 2026, the case's activity list showed no response and no procedural order; the case page lists a deadline of Jul 30, 2027.",
+  "summary": "AEP West Virginia Transmission Company and Appalachian Power applied on Nov 2, 2026 for a certificate to rebuild about three miles of 69-kV transmission line between the Darrah and Barnett substations in Huntington, Cabell County. The application also covers rebuilding parts of a 34.5-kV circuit on new double-circuit poles built to 69-kV standards, replacing two circuit breakers at the West Huntington substation, and replacing two miles of 12-kV distribution wire along the route. The companies put the cost at about $24.6 million and estimate a rate impact of $0.00434 a month for a customer using 1,000 kWh. They are not asking for cost recovery in this case. They say the work fixes an overload and other planning violations identified through the regional grid operator PJM, which lists it as a baseline project, and renews aging equipment. Construction would start in the third quarter of 2028 and take about six months. The companies held an open house on Mar 18, 2026. In an initial memo on Dec 7, 2026, PSC Staff said it had reviewed the filings, recommended further investigation, and asked the Commission to enter a procedural order. Staff said its final recommendations will follow on the schedule the Commission sets. The companies could respond to the memo in writing within 10 days. On Dec 17, 2026 the Commission entered a procedural order. Its docket entry lists this schedule: the companies' direct testimony by Jan 26, 2027; discovery requests by Feb 26 and responses by Mar 19; other parties' direct testimony by Mar 26; rebuttal by Apr 8; an agreed order of witnesses by Apr 15; and a hearing on Apr 26 and 27, 2027. The order also directs the companies to publish a revised notice of filing as a legal advertisement in Cabell County and to file AEP West Virginia Transmission's latest FERC Form 1 financial report. The case page lists a deadline of Jul 30, 2027. We have read the docket entry, not the order itself.",
   "projects": [],
   "counties": [
    "Cabell"
   ],
   "next": {
-   "t": "Commission procedural order setting the schedule (no date set)",
-   "d": ""
+   "t": "Companies' direct testimony due (procedural order, Dec 17)",
+   "d": "2027-01-26"
   },
   "sources": [
    {
@@ -753,9 +773,13 @@
    {
     "label": "PSC activity list for Case 26-0965-E-CN (4 entries as of Dec 14, 2026)",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/tblCaseActivitiesList.cfm?CaseID=86892"
+   },
+   {
+    "label": "PSC docket entry, Dec 17, 2026 (Commission procedural order)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676214&NotType=WebDocket"
    }
   ],
-  "checked": "2026-12-14"
+  "checked": "2026-12-18"
  },
  {
   "id": "parr-run",
@@ -768,7 +792,7 @@
   "stage": "awaiting",
   "stamp": "Staff: no certificate needed",
   "tone": "grid",
-  "summary": "Potomac Edison wants to rebuild about 12.1 miles of its Parr Run to Junction 138 kV line, built in 1962, in Mineral and Hampshire counties. In a final joint memo dated Dec 7, 2026, PSC Staff recommended the Commission treat the work as ordinary course of business with no certificate required, because it stays inside the existing right of way. The memo says 78 percent of the line's wood structures failed inspection this year. The legal memo puts the cost at about $43.4 million, with West Virginia ratepayers carrying roughly $11.7 million; the engineering memo that follows lists $63,167,000. The next step is a Commission order.",
+  "summary": "Potomac Edison wants to rebuild about 12.1 miles of its Parr Run to Junction 138 kV line, built in 1962, in Mineral and Hampshire counties. In a final joint memo dated Dec 7, 2026, PSC Staff recommended the Commission treat the work as ordinary course of business with no certificate required, because it stays inside the existing right of way. The memo says 78 percent of the line's wood structures failed inspection this year. The legal memo puts the cost at about $43.4 million, with West Virginia ratepayers carrying roughly $11.7 million; the engineering memo that follows lists $63,167,000. The next step is a Commission order. On Dec 16 Staff filed a second final joint staff memo; we have its docket title only, not its contents.",
   "projects": [],
   "counties": [
    "Mineral",
@@ -786,6 +810,10 @@
    {
     "label": "PSC docket",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=86679"
+   },
+   {
+    "label": "PSC docket entry, Dec 16, 2026 (Second Final Joint Staff Memo)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676160&NotType=WebDocket"
    }
   ],
   "verify": "Details are from our Dec 9 Read's reading of the Staff memo; the PSC site refused our reads this week, so we did not re-open it. The memo gives two different cost figures.",
