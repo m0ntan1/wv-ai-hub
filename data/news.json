@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T12:57:35Z",
+ "updated": "2026-12-18T19:49:27Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -28,6 +28,86 @@
  ],
  "items": [
   {
+   "id": "wmvanlrgqmp6mgxya3d1luz1ywxmqvnowdu0yujtotlxrkdrcfatcmtlmtf3",
+   "d": "2026-12-18T18:50:00Z",
+   "title": "Coal veteran makes case for keeping West Virginia power plants operating",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPQk5PRUNWd2VjSTEyWGJMamt4ZXZ4ZWdvbGhaZ21fTkZOa1ltdXU1NEE5cjY3Si1LY0ZCWWg4VDNlVy1Ta3NXWG9QVExuaEh4R2Z4OE91ZjVnOGtub2JWUjRuSE0tSUpqSWxlQVNKMWoxN0QwR3pXQzNpaXVWTW5DTXRtaDBtU2hiOWJBMW5ZaDdBVDJCUjhWRWNxVHZkX0RqOFVjUnJxSlZXcUlaSF9vTEdDeDRDaWNyZ2ZxMDBJTnZfWmVaNlRGQmp6MGxYa3d1LUZ1YWxmQVNOWDU0YUJtOTlxRkdrcFAtcmtlMTF3?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-18T19:49:27Z",
+   "story": "wmvanlrgqmp6mgxya3d1luz1ywxmqvnowdu0yujtotlxrkdrcfatcmtlmtf3"
+  },
+  {
+   "id": "west-virginia-supreme-court-appeal-filed-in-gas-plant-charge",
+   "d": "2026-12-18T18:06:51Z",
+   "title": "West Virginia Supreme Court appeal filed in gas plant charge",
+   "url": "https://westvirginiawatch.com/2026/12/18/west-virginia-supreme-court-appeal-filed-in-gas-plant-charge/",
+   "source": "West Virginia Watch",
+   "by": "Henry Culvyhouse",
+   "summary": "A bloc of consumer advocates and environmental groups are asking the West Virginia Supreme Court to block rate increases tied to a new gas plant being built to serve data centers.",
+   "projects": [],
+   "energy": true,
+   "via": "wvwatch",
+   "seen": "2026-12-18T19:49:27Z",
+   "story": "west-virginia-supreme-court-appeal-filed-in-gas-plant-charge"
+  },
+  {
+   "id": "llenging-surcharge-for-maidsville-energy-center-construction",
+   "d": "2026-12-18T17:26:42Z",
+   "title": "A look at the lawsuit challenging surcharge for Maidsville Energy Center construction",
+   "url": "https://www.dominionpost.com/2026/12/18/a-look-at-the-lawsuit-challenging-surcharge-for-maidsville-energy-center-construction/",
+   "source": "The Dominion Post",
+   "by": "David Beard",
+   "summary": "By David Beard dbeard@dominionpost.com MORGANTOWN – Following a Thursday rally at the Monongalia County Courthouse Square with signs and speeches and some cheers and boos, the coalition protesting the Public Service Commission’s OK of the Maidsville Energy Center got down to busi",
+   "projects": [],
+   "energy": true,
+   "via": "dompost",
+   "seen": "2026-12-18T19:49:27Z",
+   "story": "o-cancel-surcharge-for-maidsville-energy-center-construction"
+  },
+  {
+   "id": "jkugpwrld3d1hrm2tdugdjaxhgy1vdyktgzvd0wmvxee1wq0vwsxljm0rbdw",
+   "d": "2026-12-18T16:22:36Z",
+   "title": "Google pledges $1.5M to Putnam County projects as data center pushback continues",
+   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxQMGYtdXJjYVNpV1RtX3E2QnZTZ2RDSmo3VEdCU3BULWkzV1JTYnJFaW1DRUdRcktPalo2dU1kT0RWMWkwbHM3alhRNXdnM3NTcy1YYWFTRDZZblBsX2JET3VnWkR2alotd1BxTUw4b05JN0ZsRG9IOGZmRTBxend1dEJxYnBycVZnZVVIVV9RVkR4bnNxLU1LdmRldWlvT2xTdmpwaHJMUWpycGNZZUJHRUZNaVhTM2xSY296OEoyaEg4SElaeUdEOW9KLWNMU3V1enowR0ozejNzSUZvV3JkUGpWRld3d1hrM2tDUGdjaXhGY1VDYktGZVd0WmVXeE1wQ0VwSXlJM0RBdw?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-herald",
+   "seen": "2026-12-18T19:49:27Z",
+   "story": "ly3bwmwtwshhtc0vsn0xjwgrutmo4ckvub0plotfjtlblekdnbzlkdzrevui"
+  },
+  {
+   "id": "2026-12-18-hearings-scheduled-for-mason-county-data-centers",
+   "d": "2026-12-18T15:45:26Z",
+   "title": "Hearings scheduled for Mason County data centers",
+   "url": "https://westvirginiawatch.com/2026/12/18/hearings-scheduled-for-mason-county-data-centers/",
+   "source": "West Virginia Watch",
+   "by": "Henry Culvyhouse",
+   "summary": "Concerned citizens can soon air their grievances about permits relating to two proposed data centers in Mason County.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wvwatch",
+   "seen": "2026-12-18T19:49:27Z",
+   "story": "2026-12-18-hearings-scheduled-for-mason-county-data-centers"
+  },
+  {
+   "id": "pbddoq0s3b09wqnbtsexhade0burenldzbxpmotdzukrzzuf5ykm4btdwr2c",
+   "d": "2026-12-18T15:18:00Z",
+   "title": "Other states have adopted data center restrictions. What could West Virginia do?",
+   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQV0RQLVVNRmV1R1hvSHpmRTJNQTFrWG93SGNCRXktYThVSXNCS2Y2S3kwZG13VGZZNGF1amlaeVB6Q0x6LVVXcUxOeG1WMWxOQ0hxN1NQZUY0VmphMVAxV1RvWm9ldmtHNWVtNVh6U19sVWE0OENiSGU2cTRuU0RLQmRkQS1ERTF6eFFlSk9CdEZQU1F4VW05Tm9QcnRSQjBIMUx3OUhQblM1S3JGcnktNWFjamVTUnlHdVd0RmlTdmNzeXR4Wl90Y0FPbDdOQ0s3b09wQnBTSExHaDE0bURENldzbXpMOTdzUkRZZUF5YkM4bTdWR2c?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-18T19:49:27Z",
+   "story": "pbddoq0s3b09wqnbtsexhade0burenldzbxpmotdzukrzzuf5ykm4btdwr2c"
+  },
+  {
    "id": "vmstr2wwrvbmmxq0ewqmjivhnywxffrje3zwjra3zvv2vizlo1ztzjmufpna",
    "d": "2026-12-18T11:34:00Z",
    "title": "Groups appeal surcharge for Monongalia County data center power plant that could add $14 a month to bills",
@@ -38,7 +118,7 @@
    "energy": true,
    "via": "gnews-wvnews",
    "seen": "2026-12-18T12:57:35Z",
-   "story": "v3wgtmugu1nhvnuvpwekt0am5tue1idw1pm2vybmhscy12bhc3tg9fwkm2vq"
+   "story": "west-virginia-supreme-court-appeal-filed-in-gas-plant-charge"
   },
   {
    "id": "ly3bwmwtwshhtc0vsn0xjwgrutmo4ckvub0plotfjtlblekdnbzlkdzrevui",
@@ -228,7 +308,7 @@
    "energy": true,
    "via": "gnews-wvnews",
    "seen": "2026-12-17T22:13:44Z",
-   "story": "v3wgtmugu1nhvnuvpwekt0am5tue1idw1pm2vybmhscy12bhc3tg9fwkm2vq"
+   "story": "west-virginia-supreme-court-appeal-filed-in-gas-plant-charge"
   },
   {
    "id": "dwrhpsv0hiwxvgbzvdedytafhwr3dybhjowvdfymjtb3losjf2cm96vwuzqq",
@@ -271,6 +351,20 @@
    "via": "gnews-gazette",
    "seen": "2026-12-17T17:57:46Z",
    "story": "hclyxz2tiwwy3zdhvyjzhtwljsmffwee4mjqycdhwckrwawuws3lwrk1jefc"
+  },
+  {
+   "id": "2026-12-17-monarch-data-center-concerns",
+   "d": "2026-12-17T10:12:00Z",
+   "title": "Rising Concerns About Environmental Damage from Massive WV Data Center",
+   "url": "https://appvoices.org/2026/12/17/monarch-data-center-concerns/",
+   "source": "Appalachian Voices",
+   "summary": "Until this year, Point Pleasant, West Virginia, was a quaint, small town best known as the home of the legendary Mothman. That changed in April 2026, when Nscale broke ground on the Monarch Compute ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-18T19:49:27Z",
+   "story": "2026-12-17-monarch-data-center-concerns"
   },
   {
    "id": "ghs-sale-of-flagship-west-virginia-data-center-report-886217",
@@ -5384,100 +5478,6 @@
    "via": "gnews-wvnews",
    "seen": "2026-11-06T15:12:47Z",
    "story": "sc1mreptetjpbw5lawzwdxb2ni1fzlo2z1bscettzedxau9pvwviek5lnuj0"
-  },
-  {
-   "id": "sbgvstnp3bk9lovbjekrtr1bzrnp4rjfurvcxwdv3tkg5zhbinw1ox3g2v1e",
-   "d": "2026-10-19T07:00:00Z",
-   "title": "West Virginia PSC to begin MARL transmission line hearings Oct. 26",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQVm54Z011N2JyYXp6bDJYaWN4WmROZmNXLUdHcUVzQmU3WTJNNTF6c0ZYQVJvN2tRdDFLN1EtaVFlZ0wyS183YzJ6cHBYUmFwb1VKMS1FbG9WUW9oZFZzZkpCQUJfVU9QYk5ITXZ2WHJYUUM4UlRuaGhvWDZuS05DUVQ2SmZ5eWxEcExCanB3Uk16MjVUT2tZT3ItQ2I3a21UcTh0VjN1MjU3YjN0SHZVWW8yUGVqRkVsbGVSTnp3bk9lOVBJekRtR1BzRnp4RjFuRVcxWDV3Tkg5ZHBiNW1oX3g2V1E?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [
-    "marl"
-   ],
-   "energy": true,
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "sbgvstnp3bk9lovbjekrtr1bzrnp4rjfurvcxwdv3tkg5zhbinw1ox3g2v1e"
-  },
-  {
-   "id": "2mzdybxdvcwvou2nvsu5vtunxu1i1budoy3q4agzdc0llx3dmtkr6wghzdda",
-   "d": "2026-10-19T07:00:00Z",
-   "title": "Morrisey hails state certifications for two Mason County data center projects",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSENQRmxmbVZCZE4wWEdNMGQ3VVNsU2ljTFhpSDRlRXRmbmdoZTE2a0RTRXhkS2Z5ekFRWExwVDI1dXU1MFYwOWR1UnFkdlFFSndUS3JzUUdaY1JTWEV3NVZCek9NMmVDTEhnU3BRY2FvQWYyQjd1bHNBel9xRnhuR2ZiZ3FSUVdpRktqYkVvcjR1NzFrcmZ6b250aVBucE9DQV8zYkkxaGRTUU01d0RQRDEtWllKSGI5alkwSjYwUWMzaFE5ZDJPY1lnbTJFcjB2MzdYbXdVcWVoU2NVSU5vTUNxU1I1bUdoY3Q4aGZDc0lLX3dMTkR6WGhZdDA?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [
-    "monarch"
-   ],
-   "via": "gnews-herald",
-   "seen": "2026-11-13T01:54:31Z",
-   "story": "2mzdybxdvcwvou2nvsu5vtunxu1i1budoy3q4agzdc0llx3dmtkr6wghzdda"
-  },
-  {
-   "id": "2026-10-19-689398",
-   "d": "2026-10-18T17:06:00Z",
-   "title": "Mason Levy Question Brings HB 2014 Into Focus",
-   "url": "https://wvmetronews.com/2026/10/19/689398/",
-   "source": "WV MetroNews",
-   "summary": "State Treasurer Larry Pack last week released a six-page analysis entitled Tax Impact of Data Centers on Local Communities — Mason County. It has people talking. Good. More discussion about how HB ...",
-   "projects": [
-    "hb2014"
-   ],
-   "via": "bing-hb2014",
-   "seen": "2026-12-18T12:57:35Z",
-   "story": "2026-10-19-689398"
-  },
-  {
-   "id": "-be-bulldozed-to-make-room-for-an-ai-data-center-ar-aa2es61w",
-   "d": "2026-10-17T10:08:00Z",
-   "title": "West Virginia's rare chestnut grove could be bulldozed to make room for an AI data center",
-   "url": "https://www.msn.com/en-us/money/general/west-virginia-s-rare-chestnut-grove-could-be-bulldozed-to-make-room-for-an-ai-data-center/ar-AA2es61W",
-   "source": "The Cool Down on MSN",
-   "summary": "The planned campus would span more than 2,250 acres and deliver 8 gigawatts of compute.",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "-be-bulldozed-to-make-room-for-an-ai-data-center-ar-aa2es61w"
-  },
-  {
-   "id": "eklvb29qsxbvsvdxvudzzi1nchlmtnd4mwk0ls1wedyyqkdqetdeclfdsnzl",
-   "d": "2026-10-17T07:00:00Z",
-   "title": "DEP permit bids detail significant Mason County data center environmental impacts",
-   "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPWllBY3B5b05DX3BkazBMb3UxUmJjdWRseGtMR2hBcGFCRXhoUGN1SGhyTDBnNU9nNE5nQnBSVGlaQi1FSkh5REJrbkd0RUhwTjJSUzRldlNHaW40U3JfX2VJUlRva0VMM0FjVTluZDVIaWFnWGliRXFVVGhINkRqbURfRFU4VUUzSHFOb0ZRWjRLRkxJSjZQc1NvUWlSX1E2R25LNUU0VGI5b3ZJanRjT1QyNktsQmh2VDEtcXBXREFlVTZtXzRsNm1CT200aWNqZkVoamtLTllxRXdfcVNwX3E3cTNHS2FGWUIyeklvb29qSXBvSVdXVUdZZi1NcHlmTnd4MWk0LS1weDYyQkdqeTdEclFDSnZL?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [
-    "monarch"
-   ],
-   "via": "gnews-gazette",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "eklvb29qsxbvsvdxvudzzi1nchlmtnd4mwk0ls1wedyyqkdqetdeclfdsnzl"
-  },
-  {
-   "id": "noe1hq1ncajbqn19ddkfev3nmq1jurupqa19slv9oazvqdthxqup1yzjnshk",
-   "d": "2026-10-17T07:00:00Z",
-   "title": "Beshear issues executive order to protect against ‘harmful impacts’ of data centers",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQYzc5RjRDWldhdi14YlRfSW42N1gzQ1JjajlkYXRaN1lEQnFMTGtKak1pV243Y3dYV2ZMX2gxb2V1REdHaTgyeXlOTGRjUFlCZngwVnNpQUZZeER5QzE0R3h0TF9UU3EtS2FMVzdNS09nRkxVaGV6cDlyZ21ocW5HZ3UybUlZY1VDM0RwRUVwR3d4SHJmSXZySmF0SElMZGg3YzZSdkd4R0szU01EWVZLdG83WkRVdEF5M2QycFdQbk9iVWJ4QzI1aEZ2VDlsZ2NnOE1HQ1NCajBqN19DdkFEV3NMQ1JuRUpQa19SLV9OazVQdThxQUp1YzJNSHk?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-herald",
-   "seen": "2026-11-11T17:14:54Z",
-   "story": "noe1hq1ncajbqn19ddkfev3nmq1jurupqa19slv9oazvqdthxqup1yzjnshk"
-  },
-  {
-   "id": "ymvffutqtdxdkmgfjwxuxu2toufptcgzamlplodngumhfvgf1buxtnlzxzlk",
-   "d": "2026-10-16T07:00:00Z",
-   "title": "Appalachian Power Foundation supports EMS training with $50K grant",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOYWRHWDdJTms1cnZPS1pob1Z4aXZMV3lZMl94VmU2bWpLWUFDZFExcG5Ka2oyQ3llUGdsNXJnNUFUS0d5ZFZPWWhCX0s0cVNjUHVoYk9GcERkbDN0TUdwTlJhNVNhdXJUSHE4OFBBdXd4SU5YU0dpc25GWHRmZXROSnNaSUNlNGdLWVVPOVJBbjhzUVBzMUJ3aUQyaVJlTTlYVm94YmpoTU0wM3dHMk5wZS1raUdPM3ZpNk9yMVFFUTQtdXdkMGFjWXUxU2toUFptcGZaMlpLODNGUmhfVGF1bUxTNlZXZlk?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [],
-   "energy": true,
-   "via": "gnews-herald",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "ymvffutqtdxdkmgfjwxuxu2toufptcgzamlplodngumhfvgf1buxtnlzxzlk"
   }
  ]
 }
