@@ -40,8 +40,8 @@
    }
   ],
   "latest": {
-   "d": "Dec 15, 2026",
-   "t": "WV News reports, citing the New York Times, that Nvidia is in talks to back Monarch's financing, reportedly with a guarantee to help Nscale get construction loans. No agreement has been announced. Nscale's pause, announced Dec 9, continues while it seeks financing it expects to close in the first quarter of 2027."
+   "d": "Dec 17, 2026",
+   "t": "Gov. Morrisey tells WSAZ that Nscale calls the pause a \"temporary blip\"; he puts idled workers at 600 to 700 and says the company has not guaranteed its first-quarter 2027 financing timeline. Nscale's pause, announced Dec 9, continues while it seeks financing; WV News reported Dec 15 that Nvidia is in talks to back it, with no agreement announced."
   },
   "history": [
    {
@@ -114,6 +114,12 @@
     "t": "Nscale files for an IPO. Its S-1 discloses Anthropic agreements worth up to approximately $44.6B for GPU capacity at Monarch, and no binding financing commitments for the build yet.",
     "kind": "company",
     "src": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"
+   },
+   {
+    "d": "2026-09-25",
+    "t": "DEP posts a public hearing notice for Monarch Cloud Campus's applications for West Virginia State Waters Permits SWP-26-0002 and SWP-26-0003: Data Center No. 2 and Data Center No. 3 on Airport Road in Point Pleasant, each described as a data center with four associated power nodes. Together they would affect about 4.8 acres of wetlands that DEP calls state-protected and outside direct federal jurisdiction. Comments ran Aug 6 to the Oct 26 hearing at Point Pleasant High School; DEP's final action had not been found as of Dec 18.",
+    "kind": "permit",
+    "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40652"
    },
    {
     "d": "2026-09-29",
@@ -199,6 +205,12 @@
     "t": "WV News reports, citing a New York Times report, that Nvidia is in talks to provide financial backing for Monarch, reportedly a guarantee to help Nscale get construction loans. No agreement has been announced and no terms are public.",
     "kind": "media",
     "src": "https://www.wvnews.com/news/wvnews/nvidia-could-provide-financial-backing-for-nscale-s-mason-county-project/article_9ee4daf5-608c-4fa6-a584-a46b59585e15.html"
+   },
+   {
+    "d": "2026-12-17",
+    "t": "Gov. Patrick Morrisey tells WSAZ that Nscale calls the construction pause a \"temporary blip.\" He puts the idled workers at 600 to 700, says the company has not guaranteed the first-quarter 2027 financing timeline a delegate relayed, and would not speculate on the $90 million in excess school levy revenue Mason voters approved in November.",
+    "kind": "government",
+    "src": "https://www.wsaz.com/2026/12/17/wsaz-investigates-gov-morrisey-says-nscale-told-him-data-center-pause-is-temporary-blip/"
    },
    {
     "t": "Building 2: whether Nscale and Anthropic announce an agreement. By our count the 60-day negotiating window ran out around Nov 28 unless both sides extended it; if it lapsed, Nscale is free to contract Building 2 with someone else.",
@@ -1666,8 +1678,8 @@
    }
   ],
   "latest": {
-   "d": "Dec 14, 2026",
-   "t": "The Sierra Club's West Virginia Chapter argues the case leans on a presumed data center customer with no firm contract in view, leaving ratepayers the risk (its December newsletter). Mon Power and Potomac Edison told the PSC on Dec 10 that the PSC already weighed the no-contract question."
+   "d": "Dec 17, 2026",
+   "t": "Three groups (Citizen Action Group, Solar United Neighbors, Energy Efficient WV) appeal the surcharge, not the certificate, to the WV Supreme Court of Appeals (WV MetroNews, WV News). Reconsideration petitions from the Coal Association and UMWA, and from WVEUG, remain pending at the PSC."
   },
   "history": [
    {
@@ -1742,6 +1754,12 @@
     "t": "The Sierra Club's West Virginia Chapter, in its December newsletter, argues that Mon Power's case relies heavily on a new large-load customer, presumed to be a data center, with no firm contract in view, so ratepayers would carry the cost if that customer is never built. (An advocacy group's view; the coal groups raised the no-contract question Nov 30.)",
     "kind": "community",
     "src": "https://www.sierraclub.org/west-virginia/blog/2026/12/december-currents-2026"
+   },
+   {
+    "d": "2026-12-17",
+    "t": "West Virginia Citizen Action Group, Solar United Neighbors and Energy Efficient West Virginia appeal the Nov 17 order to the WV Supreme Court of Appeals. They challenge the construction surcharge and its six-month review schedule, not the certificate, citing new Federal Power Act Section 229. Their brief, as WV News reports it, puts an average household at $1.18 a month at first, rising to $14.30 by 2031.",
+    "kind": "court",
+    "src": "https://www.wvnews.com/news/wvnews/groups-appeal-surcharge-for-monongalia-county-data-center-power-plant-that-could-add-14-a/article_415ce417-4b09-4ab2-8d7b-f7f38ab42bf5.html"
    },
    {
     "d": "2026-12-31",

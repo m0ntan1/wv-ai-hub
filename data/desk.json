@@ -1,5 +1,17 @@
 [
  {
+  "d": "2026-12-18",
+  "t": "Three groups appealed the Fort Martin construction surcharge to the WV Supreme Court of Appeals on Dec 17, citing new Federal Power Act Section 229; they do not challenge the plant's certificate.",
+  "project": "fortmartin",
+  "src": "https://wvmetronews.com/2026/12/17/appeal-filed-to-state-supreme-court-over-ratepayer-surcharges-on-fort-martin-power-station-project/"
+ },
+ {
+  "d": "2026-12-18",
+  "t": "A Sep 25 DEP notice shows Monarch Cloud Campus applied for State Waters Permits SWP-26-0002 and SWP-26-0003 for Data Centers No. 2 and No. 3 in Point Pleasant; no final DEP action found.",
+  "project": "monarch",
+  "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40652"
+ },
+ {
   "d": "2026-12-17",
   "t": "Tamarack's stormwater application file at DEP (WVR113632) is public. A preliminary geotechnical report in it says the Mason County site is landslide-susceptible, more slides could occur during grading, and old underground mines lie beneath parts of the site.",
   "project": "tamarack",
