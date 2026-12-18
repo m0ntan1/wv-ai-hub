@@ -1335,5 +1335,26 @@
     "url": "https://wvlegals.com/notice-of-public-meeting-20/"
    }
   ]
+ },
+ {
+  "id": "darrah-barnett-hearing",
+  "date": "2027-04-26",
+  "end": "2027-04-27",
+  "type": "psc",
+  "title": "PSC hearing: Darrah-Barnett line rebuild (Huntington)",
+  "desc": "Evidentiary hearing in AEP West Virginia Transmission and Appalachian Power's certificate case for the $24.6M Darrah-Barnett 69-kV rebuild in Cabell County, set by the Commission's Dec 17, 2026 procedural order. Earlier dates: companies' direct testimony Jan 26, other direct testimony Mar 26, rebuttal Apr 8.",
+  "county": "Cabell",
+  "host": "PSC, Case 26-0965-E-CN",
+  "how": "The order points to the PSC's Internet Hearing Information page for location and viewing details.",
+  "sources": [
+   {
+    "label": "PSC docket entry, Dec 17, 2026 (Commission procedural order)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676214&NotType=WebDocket"
+   },
+   {
+    "label": "PSC docket",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=86892"
+   }
+  ]
  }
 ]
