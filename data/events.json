@@ -1247,6 +1247,28 @@
   ]
  },
  {
+  "id": "fm-surcharge-filing",
+  "date": "2027-01-31",
+  "type": "psc",
+  "title": "Fort Martin: first surcharge filing due",
+  "desc": "Under the PSC's Nov 17, 2026 order approving Mon Power and Potomac Edison's Fort Martin gas plant and solar projects, the companies must file their first request under the construction-period surcharge by Jan 31, 2027. Newspaper notice can follow up to seven days later, and comments, petitions to intervene and testimony are due 15 days after the filing, ahead of the Mar 1 start. Three groups appealed the surcharge to the WV Supreme Court of Appeals on Dec 17, 2026 (Case 26-0108-E-CN).",
+  "county": "Statewide",
+  "host": "PSC, Case 26-0108-E-CN",
+  "how": "Filed by the utilities. Read it on the PSC docket for Case 26-0108-E-CN.",
+  "project": "fortmartin",
+  "flag": "The Jan 31 date and the response schedule come from WV News's account of the groups' opening brief, which describes the order; we have not opened the order itself.",
+  "sources": [
+   {
+    "label": "WV News (Staff Reports), Dec 18, 2026",
+    "url": "https://www.wvnews.com/news/wvnews/groups-appeal-surcharge-for-monongalia-county-data-center-power-plant-that-could-add-14-a/article_415ce417-4b09-4ab2-8d7b-f7f38ab42bf5.html"
+   },
+   {
+    "label": "WV MetroNews (Jack Carlson), Dec 17, 2026",
+    "url": "https://wvmetronews.com/2026/12/17/appeal-filed-to-state-supreme-court-over-ratepayer-surcharges-on-fort-martin-power-station-project/"
+   }
+  ]
+ },
+ {
   "id": "fm-surcharge-start",
   "date": "2027-03-01",
   "type": "psc",

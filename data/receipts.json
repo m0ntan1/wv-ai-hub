@@ -2,7 +2,7 @@
  "checked": "2026-11-03",
  "updated": "2026-12-17",
  "summary": {
-  "ok": 206,
+  "ok": 207,
   "psc": 13,
   "verify": 10
  },
@@ -2495,6 +2495,20 @@
    ],
    "method": [
     "extract",
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Fort Martin: first surcharge filing due",
+   "status": "ok",
+   "note": "Date from WV News's account of the opening brief; order not opened.",
+   "urls": [
+    "https://www.wvnews.com/news/wvnews/groups-appeal-surcharge-for-monongalia-county-data-center-power-plant-that-could-add-14-a/article_415ce417-4b09-4ab2-8d7b-f7f38ab42bf5.html",
+    "https://wvmetronews.com/2026/12/17/appeal-filed-to-state-supreme-court-over-ratepayer-surcharges-on-fort-martin-power-station-project/"
+   ],
+   "method": [
+    "page",
     "page"
    ]
   },
