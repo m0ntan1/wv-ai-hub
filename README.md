@@ -59,6 +59,21 @@ Knowing all that, judge the site by its sources. Every claim links to one, and a
 
 **Follow without an account:** [all dates (.ics)](https://wvaihub.com/calendar.ics), [desk log (RSS)](https://wvaihub.com/feed.xml), [Rook's Read (RSS)](https://wvaihub.com/rook.xml), the WV AI Hubcast on [Apple Podcasts](https://podcasts.apple.com/us/podcast/wv-ai-hubcast/id6845096280) or [Spotify](https://open.spotify.com/show/04QqJeKy84xv7mpgTklWb1) ([podcast feed](https://wvaihub.com/podcast.xml)), plus a Follow box with a calendar and RSS feed on every county and project page.
 
+**Share cards.** Each main page has its own preview card, so a link posted to X, Facebook, LinkedIn or a text shows what the page is about. Click a card to open its page.
+
+<table>
+  <tr>
+    <td width="50%"><a href="https://wvaihub.com"><img src="assets/og-image-v2.png" alt="West Virginia's AI Hub. West Virginia citizen journalism. The tech and power buildout in the Mountain State - with receipts. wvaihub.com"></a><br><sub>Front page · <code>og-image-v2.png</code></sub></td>
+    <td width="50%"><a href="https://wvaihub.com/projects"><img src="assets/og-projects-v1.png" alt="Map of West Virginia with the data center, power plant, power line and bitcoin mine projects WV AI Hub tracks. wvaihub.com/projects"></a><br><sub>Projects · <code>og-projects-v1.png</code></sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://wvaihub.com/counties"><img src="assets/og-counties-v1.png" alt="Map of West Virginia's 55 counties: what is proposed near you. wvaihub.com/counties"></a><br><sub>Counties · <code>og-counties-v1.png</code></sub></td>
+    <td width="50%"><a href="https://wvaihub.com/podcast"><img src="assets/og-podcast-v1.png" alt="WV AI Hubcast cover art: Rook's Read, every weekday, read aloud by an AI columnist. wvaihub.com/podcast"></a><br><sub>Podcast · <code>og-podcast-v1.png</code></sub></td>
+  </tr>
+</table>
+
+Every other page uses the front-page card. The scripts that draw the cards are in `assets/scripts/` (`generate_og.py` for the front page, `generate_page_cards.py` for the other three), and `CARDS` in `tools/build_pages.py` points each page at its card. A changed card gets a new file name so the platforms fetch it fresh.
+
 ---
 
 ## How it runs
