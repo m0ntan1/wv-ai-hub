@@ -327,7 +327,9 @@ def check_episode(secs):
         probs.append('the script must say the voices are synthetic')
     if any(n.lower().startswith('disclos') for n in names):
         probs.append('no "disclosure" section: disclosures go to the About page pointer in the outro (editor, Dec 10 2026)')
-    if 'disclos' in intro or 'anthropic' in intro or 'marl' in intro.replace('marlinton', ''):
+    # The episode title may name MARL ("number ten: The MARL counties."); only the rest of the intro is checked.
+    intro_body = re.sub(r'number [a-z -]+:[^.]*\.', '', intro)
+    if 'disclos' in intro_body or 'anthropic' in intro_body or 'marl' in intro_body.replace('marlinton', ''):
         probs.append('the intro must not carry disclosures beyond the one AI line; move them to the outro (editor, Dec 10 2026)')
     outro = secs[-1][1].lower() if secs else ''
     if 'about page' not in outro:

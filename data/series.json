@@ -2247,6 +2247,257 @@
     "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 10 and Dec 15, 2026. Dec 6: every fact was re-checked against the original sources, cold, and 16 items were fixed. Dec 10: the new Belmont section was checked word for word against its source and fixed. Dec 15: a timeliness pass (EmberClear's move to a new site, the county's Dec 18 agenda, Tucker United's new study, Dominion's bid deadline, the Speaker's paragraph and the spoken script); his verdict was pass with fixes, and every fix was made in the text above. Not confirmed, and said so in the episode: the result of Grant County's Dec 8 resolution vote, EmberClear's new site beyond news summaries, Spring Run's size, whether the Ridgeline appeal has been refiled, the text of the county's Nov 17 letter, who Mount Storm's power will serve, the Belmont recording, Commerce's citation and its rescission, and Ridgeline's diesel tanks and final size."
    },
    "approved": "2026-12-15"
+  },
+  {
+   "id": "rsf-10",
+   "n": 10,
+   "d": "2026-12-19",
+   "hour": 11,
+   "title": "The MARL counties",
+   "summary": "NextEra's 500-kilovolt MidAtlantic Resiliency Link would cross about 59 miles of Monongalia, Preston, Mineral and Hampshire counties. PSC Staff recommends denial, all four county commissions oppose it, and the Commission's decision is due by March 6. What's being built, who decides, who's in it, how the other three states stand, and what we're looking into.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "marl"
+   ],
+   "counties": [
+    "Monongalia",
+    "Preston",
+    "Mineral",
+    "Hampshire"
+   ],
+   "companies": [
+    "nextera"
+   ],
+   "audio": "audio/rsf/rsf-10.mp3",
+   "blocks": [
+    {
+     "h": "The place before",
+     "body": [
+      "Start just over the Pennsylvania line, at a substation in Dunkard Township. It runs east about 107.5 miles to a tie-in near Gore, Virginia [1]. About 58.9 of those miles are in West Virginia, through Monongalia, Preston, Mineral and Hampshire counties [5][29]. A stretch also crosses western Maryland [6].",
+      "That is farm and forest country. Hay fields, woodlots, lake communities, family land held for generations. Hampshire County alone protects 7,437 acres of farmland with conservation easements, its farmland board reported in January [17]. Preston County's commission says the route would significantly affect \"long-standing family properties\" [20]."
+     ]
+    },
+    {
+     "h": "What is being built, and how far along",
+     "body": [
+      "- **The project:** the MidAtlantic Resiliency Link, or MARL. A 500-kilovolt line [1].",
+      "- **The builder:** NextEra Energy Transmission MidAtlantic, a NextEra subsidiary [1][3].",
+      "- **Who picked it:** PJM, the regional grid operator, in December 2023, after a competitive solicitation [3].",
+      "- **The case:** PSC Case 26-0075-E-CN, filed Jan. 30, 2026 [14][23].",
+      "- **Cost:** about $1.167 billion, NextEra's estimate [5].",
+      "- **Where it stands:** testimony ended Oct. 30 [26]. The last briefs came in Dec. 4 [27]. No order had posted as of Dec. 14, the latest docket notice we checked [28]. Decision due by Mar. 6, 2027 [29].",
+      "- **PSC Staff:** recommended denial \"in full\" in sworn testimony [30], and repeated it in its final brief [27]. The Commission has not ruled.",
+      "- **The latest change:** a third route revision, filed Nov. 24, worked out with Preston County's Lake O' Woods Club. NextEra says it adds $844,297 and affects six landowners instead of seven [6]. The club still asks the PSC to deny the line [27].",
+      "- **Land:** NextEra's land witness testified it had option agreements on about 85 of 282 parcels, close to 30% [26]."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "The Public Service Commission. West Virginia law says no one may build a new line of 200,000 volts or more without its certificate. To approve, the PSC must find three things. The line meets power needs or is needed for reliability in its \"service area or region.\" It is \"in the best interest of West Virginia customers and its citizens.\" And it strikes an acceptable balance with the environment. The PSC can also attach conditions [4].",
+      "PJM chose the project. The state decides whether it gets built here.",
+      "The March 6 date is 400 days after filing, the limit NextEra asked for. When the Commission set its schedule, it pointed to that limit and to \"the potential implications of federal backstop authority\" [26][29].",
+      "A federal law signed Dec. 3 lets federal regulators at FERC permit an interstate line of 230 kilovolts or more if a state denies it, sets conditions that make it unworkable, or hasn't decided a year after filing. Before, that only applied inside rare federal corridors [22]. MARL filed Jan. 30, so the one-year mark, Jan. 30, 2027, comes five weeks before the PSC's date. Whether NextEra would ever ask FERC, and how FERC treats a case already at a state, nobody has said [22]."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "On one side: NextEra, and PJM's planning case.",
+      "On the other, a crowd. About 170 people and organizations had party status on the PSC's Aug. 10 roll, by our count of it [31]. Sixty-one individuals filed written testimony [26]. Most property owners had no lawyers, MetroNews reported, and the PSC had allowed more intervenors than \"in recent memory\" [12].",
+      "West Virginians Against Transmission Injustice, or WATI, helped organize much of the landowner opposition [14]. Its president, Anthony \"Tony\" Campbell, testified at the hearing [13][14].",
+      "Then the governments. All four county commissions oppose the line, and one Morgantown lawyer, Brad Stephens, represents all four [19]. Monongalia voted unanimously to oppose it in July 2025 [15]. Hampshire's minutes show a February vote to seek intervenor status, $500 in gift cards to draw residents into a county survey on MARL, and a $5,000 retainer [17]. Mineral voted 3-0 on Aug. 25 to join the shared lawyer [18]. Preston adopted a second resolution against the line on Nov. 9 [20]. On Dec. 4 the four filed one joint brief asking for denial. If the line is approved anyway, they want buyouts offered for homes within 400 feet, payment for standing timber, and a guarantee on NextEra's property-tax promise [27].",
+      "The state's own agencies weighed in too. PSC Staff moved Aug. 19 to pause the case or throw it out over late route changes [29]. The Consumer Advocate Division, which speaks for utility customers, backed more time [10][29]. NextEra and Staff then jointly asked for 77 more days. On Sep. 4 the Commission said no: \"The circumstances presented do not justify extending the existing procedural schedule\" [29]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "NextEra's case first. PJM says West Virginia and its neighbors need new lines to \"prevent extensive overloads\" on the grid. Its fact sheet says West Virginia's own summer peak demand is projected to grow 8% to 12% over ten years. PJM says it has no financial stake in which project wins [3]. In the case, NextEra estimated 200 to 300 construction jobs, about $133 million in property taxes over 40 years, and about $65 million to landowners for easements and options [5]. On bills, a NextEra witness projected a cost of up to $1.12 a month in 2032 for a household on Mon Power or Potomac Edison that uses 1,000 kilowatt-hours monthly. That is one model, not an approved rate [26]. In its final brief, NextEra said no party offered a competing study or route, and that Staff concedes the need [27].",
+      "Now the other side. Staff witness Daniel Egnatoff, a PSC technical analyst, testified that \"no evidence has been presented\" that the line gives West Virginia \"a useful, material benefit.\" If MARL isn't built, he said, the likely result is \"the energizing of fewer data centers in Virginia.\" He proposed 15 conditions if the Commission approves it anyway [30]. Staff's final brief added a money point. NextEra's bill estimates use the low end of the return its agreement allows, 7.5% of a range up to 9.8%. Staff wrote that it has \"no idea what the rate impact would be if the return reaches 9.8%.\" It warned that small increases add up, with Valley Link next [27]. A PJM witness said the projected demand growth is mostly outside West Virginia, though the state could still get reliability benefits from the connected grid [26]. A consultant for opponents, Catherine Kunkel, estimated West Virginia customers would pay more than $210 million through construction and the first 15 years [26].",
+      "Monongalia Commissioner Sean Sikora granted in 2025 that the energy needs are real. His objection: \"It's to solve a problem, but somebody else's problem\" [15].",
+      "On the ground, landowners told the PSC about offers and pressure. Hampshire County intervenor Mark Haynes said he was told his offer was good only until the hearing began, and said it sounded like \"a pressure tactic.\" NextEra's Kaitlin McCormick answered that talks with landowners would continue \"following the end of this proceeding and beyond,\" MetroNews reported [12].",
+      "Our editor holds one firm view here: West Virginia ratepayers shouldn't pay for MARL. We say it once so you can weigh the rest."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "- **The PSC order.** Due by Mar. 6, 2027. At the end of the Oct. 29 session, Chair Charlotte Lane said the Commission intended to rule by year-end, but warned the brief dates might not leave time [26].",
+      "- **Jan. 30, 2027.** One year since filing, the federal law's trigger date if the state hasn't decided [22].",
+      "- **Other states.** The same line needs approval in three more states [1][2]. NextEra filed in Maryland the same day it filed here, Jan. 30, for the stretch through Allegany and Garrett counties [34]. Virginia's regulators scheduled a public hearing in Winchester for September and an evidentiary hearing for Dec. 8 [35]. Pennsylvania's held public input hearings in person in November and scheduled more online for Dec. 16 [36]. We found no final order in any of them as of Dec. 19.",
+      "- **Valley Link** is a separate 765-kilovolt line. Staff says it will be filed in West Virginia in the second quarter of 2027 [27]. That is No. 13."
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **An official party count.** None is published yet. WV News reported more than 190 [5][32].",
+      "- **The withdrawal requests.** Rulings on two parties' requests to leave the case [28].",
+      "- **One comment total.** Staff's August memo (5,680, per a county witness), Staff's testimony (7,902 protests, 153 in support) and The Dominion Post (10,898 opposed, 172 in support) were taken at different times, and The Dominion Post doesn't give its basis [30][33]. Whether the order settles on one."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "NextEra Energy Transmission, MidAtlantic Resiliency Link project home page",
+     "url": "https://www.midatlanticresiliencylink.com/"
+    },
+    {
+     "n": 2,
+     "label": "NextEra Energy Transmission, MARL project details page",
+     "url": "https://www.midatlanticresiliencylink.com/project-details"
+    },
+    {
+     "n": 3,
+     "label": "PJM Interconnection, \"Mid-Atlantic Resiliency Link: Modern Infrastructure to Accommodate the Future Growth of the Mountain State,\" fact sheet (PDF dated Dec 2025)",
+     "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/mid-atlantic-resiliency-link-fact-sheet.pdf"
+    },
+    {
+     "n": 4,
+     "label": "West Virginia Code §24-2-11a",
+     "url": "https://code.wvlegislature.gov/24-2-11A/"
+    },
+    {
+     "n": 5,
+     "label": "Charles Young, \"WV PSC wraps up MARL transmission line hearings early; decision expected in March,\" WV News, Nov 2, 2026",
+     "url": "https://www.wvnews.com/news/wvnews/wv-psc-wraps-up-marl-transmission-line-hearings-early-decision-expected-in-march/article_a1fb5fa1-a2f7-4b2f-89d4-cc1670893763.html"
+    },
+    {
+     "n": 6,
+     "label": "Charles Young, \"New MARL route revision would reduce affected landowners, add $844K in costs, according to PSC filing,\" WV News, Nov 25, 2026",
+     "url": "https://www.wvnews.com/news/wvnews/new-marl-route-revision-would-reduce-affected-landowners-add-844k-in-costs-according-to-psc/article_b105dab6-3bfc-4dc9-9f6f-c50b5f2348d7.html"
+    },
+    {
+     "n": 10,
+     "label": "WDTV, \"Second state agency joins push to pause or dismiss NextEra's MARL transmission project,\" Aug 25, 2026",
+     "url": "https://www.wdtv.com/2026/08/25/second-state-agency-joins-push-pause-or-dismiss-nexteras-marl-transmission-project/"
+    },
+    {
+     "n": 12,
+     "label": "Mike Nolting, \"Property owners question NextEra in first day of MARL PSC hearing,\" WV MetroNews, Oct 26, 2026",
+     "url": "https://wvmetronews.com/2026/10/26/property-owners-question-nextera-in-first-day-of-marl-psc-hearing/"
+    },
+    {
+     "n": 13,
+     "label": "Mike Nolting, \"MARL interveners raise more land agent concerns, question need for project,\" WV MetroNews, Oct 29, 2026",
+     "url": "https://wvmetronews.com/2026/10/29/marl-interveners-raise-more-land-agent-concerns-question-need-for-project/"
+    },
+    {
+     "n": 14,
+     "label": "Chris Schulz, \"Regulatory Hearing For Proposed Transmission Line Ends Early,\" West Virginia Public Broadcasting, Nov 2, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/regulatory-hearing-for-proposed-transmission-line-ends-early/"
+    },
+    {
+     "n": 15,
+     "label": "Chris Schulz, \"Monongalia County Commission Joins Neighbors In Opposition To Transmission Line,\" West Virginia Public Broadcasting, Jul 31, 2025",
+     "url": "https://www.wvpublic.org/story/government/monongalia-county-commission-joins-neighbors-in-opposition-to-transmission-line/"
+    },
+    {
+     "n": 17,
+     "label": "Hampshire County Commission, 2026 minutes (PDF, through the Sep 8, 2026 meeting; the county's site serves it without https, so the link is the Internet Archive's copy of Sep 26, 2026)",
+     "url": "https://web.archive.org/web/20260926225053/http://www.hampshirewv.com/images/CommMinutes/minutes2026.pdf"
+    },
+    {
+     "n": 18,
+     "label": "Liz Beavers, \"Mineral County Commissioners vote to get attorney for MARL case,\" Mineral News & Tribune / WV News, Aug 26, 2026",
+     "url": "https://www.wvnews.com/mineralnews/mineral-county-commissioners-vote-to-get-attorney-for-marl-case/article_06b825b7-5f52-45cb-b430-9b9b672bc7ab.html"
+    },
+    {
+     "n": 19,
+     "label": "Jeniffer Graham, \"MARL back on Preston County agenda,\" The Dominion Post, Nov 3, 2026",
+     "url": "https://www.dominionpost.com/2026/11/03/marl-back-on-preston-county-agenda/"
+    },
+    {
+     "n": 20,
+     "label": "Ethan Gregory, \"Preston County Commission adopts second resolution opposing MARL,\" WBOY, Nov 9, 2026, with the resolution as posted",
+     "url": "https://www.wboy.com/news/preston/preston-county-commission-adopts-second-resolution-opposing-marl/",
+     "more": [
+      "https://www.wboy.com/wp-content/uploads/sites/43/2026/11/SKM_4051i26110915520.pdf"
+     ]
+    },
+    {
+     "n": 22,
+     "label": "Bipartisan American Affordability and Jobs Act of 2026, Sec. 2101 (P.L. 119-155), enrolled text, and 16 U.S.C. 824p (2023 ed.), as compared in our federal fact-check, Dec 6, 2026. Enrolled bill on govinfo",
+     "url": "https://www.govinfo.gov/app/details/BILLS-119hr2347enr"
+    },
+    {
+     "n": 23,
+     "label": "Public Service Commission of West Virginia, Case 26-0075-E-CN case page (status, filing date, deadline, brief dates), viewed Dec 6, 2026",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+    },
+    {
+     "n": 26,
+     "label": "Public Service Commission of West Virginia, hearing transcripts and exhibits, Case 26-0075-E-CN, Vol. I-V, Oct 26-30, 2026 (copies in project files, meetings/psc/26-0075-E-CN/; read Dec 7, 2026)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+    },
+    {
+     "n": 27,
+     "label": "Public Service Commission of West Virginia, Case 26-0075-E-CN, reply briefs and letters filed Dec 4, 2026 (read in the original; quotes from Staff's): Staff Reply Brief (CaseActivityID 675537, p. 4 and rate section); NextEra (675569); County Coalition of the Monongalia, Preston, Hampshire and Mineral county commissions (675573); Lake O' Woods Club (675542); WATI (675554); Consumer Advocate Division letter (675565). Case page",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+    },
+    {
+     "n": 28,
+     "label": "Public Service Commission of West Virginia, daily docket notices for Case 26-0075-E-CN, Dec 4-14, 2026 (last MARL entry: Dec 11 clerk's note, 675955; withdrawal filings 674682 and 672828, no ruling seen). Case page",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+    },
+    {
+     "n": 29,
+     "label": "Public Service Commission of West Virginia, Commission Order, Sep 4, 2026, Case 26-0075-E-CN (denies Staff's motion to toll or dismiss, the NextEra-Staff joint motion and NextEra's conditional motion to toll; recounts the Mar 18, 2026 schedule order, the 400-day review period and the Mar 6, 2027 decision date; read pp. 1-8 in the original, Dec 16, 2026). Case page",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+    },
+    {
+     "n": 30,
+     "label": "Daniel W. Egnatoff, Direct Testimony for Commission Staff (DWE-D), filed Sep 8, 2026, Case 26-0075-E-CN, pp. 1, 28, 37-42 (hearing exhibit set, PSC docket); and J. Logan Mantz, Direct Testimony for the Hampshire County Commission (JLM-D), p. 5, citing Staff's August 2026 engineering memorandum. Case page",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+    },
+    {
+     "n": 31,
+     "label": "Public Service Commission of West Virginia, Commission Order, Aug 10, 2026, Case 26-0075-E-CN, Attachment A (party list), counted by WV AI Hub Dec 9, 2026 (about 172 parties in 140 entries; counted only, no names used). Case page",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+    },
+    {
+     "n": 32,
+     "label": "Charles Young, \"PSC staff recommends denying NextEra's $1.17 billion MARL power line project,\" WV News, Dec 11, 2026",
+     "url": "https://www.wvnews.com/news/wvnews/psc-staff-recommends-denying-nextera-s-1-17-billion-marl-power-line-project/article_9fb02612-7bc9-407c-b673-13d94629a39b.html"
+    },
+    {
+     "n": 33,
+     "label": "David Beard, \"NextEra and MARL opponents make final pitches to PSC regarding proposed transmission line,\" The Dominion Post, Dec 9, 2026",
+     "url": "https://www.dominionpost.com/2026/12/09/nextera-and-marl-opponents-make-final-pitches-to-psc-regarding-proposed-transmission-line"
+    },
+    {
+     "n": 34,
+     "label": "Maryland Public Service Commission, Case No. 9857, NextEra Energy Transmission MidAtlantic, 500 kV MARL transmission line project (Allegany/Garrett counties), application filed Jan 30, 2026 (dashboard shows step 1 of 7, Application, complete; no final order), viewed Dec 19, 2026",
+     "url": "https://psc.maryland.gov/proceeding/case-no-9857/"
+    },
+    {
+     "n": 35,
+     "label": "Virginia State Corporation Commission, Case PUR-2026-00018 (NextEra Energy Transmission Virginia, Frederick County), news release \"SCC Schedules Public Hearing on NextEra Transmission Facilities in Frederick County,\" Aug 20, 2026 (schedules the Sep 16, 2026 public hearing at James Wood High School, Winchester; written comments due Dec 1; courtroom evidentiary hearing Dec 8, 2026, Richmond)",
+     "url": "https://www.scc.virginia.gov/about-the-scc/newsreleases/release/2026-public-hearing-on-nextera-transmission-facilities/nextera-transmission-facilities-in-frederick-county.html",
+     "more": [
+      "https://www.scc.virginia.gov/consumers/public-utility/electricity-faqs/transmission-line-projects/",
+      "https://www.scc.virginia.gov/docketsearch#/caseDetails/146788"
+     ]
+    },
+    {
+     "n": 36,
+     "label": "Pennsylvania Public Utility Commission, Dockets A-2026-3060856 (siting) and A-2026-3060921 (certificate), Greene and Fayette counties; Order Modifying Scheduling Order, ALJs Coogan and Gannon, Nov 30, 2026, which records the in-person public input hearings held Nov 17 (Mount Morris, Greene County) and Nov 18 (Point Marion, Fayette County), adds two public input hearings by MS Teams on Dec 16, 2026, and keeps a schedule running to reply briefs Apr 9, 2027 (",
+     "url": "https://www.puc.pa.gov/pcdocs/1961815.pdf).",
+     "more": [
+      "https://www.puc.pa.gov/pcdocs/1941435.pdf"
+     ]
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 11: Ohio County, the Warwood test case.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-19",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 16 and Dec 19, 2026. Dec 6: every fact was checked against the original sources. Dec 16: a freshness pass read the PSC's Sep 4 order, Staff's Dec 4 reply brief and the hearing record in the original; five items were fixed. Dec 19: the new lines on the Maryland, Virginia and Pennsylvania cases were checked against those regulators' own pages, and hearings we could not confirm took place are marked as scheduled. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: an official party count, rulings on two withdrawal requests, and a single comment total."
+   },
+   "approved": "2026-12-19"
   }
  ]
 }
