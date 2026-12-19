@@ -313,7 +313,10 @@ if news_path.exists():
         # A project under projectNeeds (data/news-sources.json) is tagged only when the text also names its place:
         # an Ohio story about a Google data center was tagged to Google's Buffalo, W.Va. project.
         _needs = {}
-        try: _needs = json.loads((ROOT / 'data' / 'news-sources.json').read_text()).get('projectNeeds', {})
+        _block, _block_pats = [], []
+        try:
+            _src = json.loads((ROOT / 'data' / 'news-sources.json').read_text())
+            _needs, _block, _block_pats = _src.get('projectNeeds', {}), _src.get('block', []), _src.get('blockPatterns', [])
         except Exception as ex: err(f'data/news-sources.json: cannot parse ({ex})')
         for i in NEWS.get('items', []):
             w = f"news/{i.get('id')}"
@@ -324,8 +327,10 @@ if news_path.exists():
                 if pid in _needs and not any(n.lower() in (i.get('title', '') + ' ' + i.get('summary', '')).lower() for n in _needs[pid]):
                     warn(f'{w}: tagged {pid!r} but the title and summary name none of {_needs[pid]}; is it about another state? ("{i.get("title", "")[:60]}")')
             # Obituaries matched the energy keywords ("retired coal miner") and reached the News page. Private people, off the beat.
-            if re.search(r'passed away|survived by|funeral home|obituar', (i.get('title', '') + ' ' + i.get('summary', '') + ' ' + i.get('url', '')), re.I):
-                err(f'{w}: looks like an obituary ("{i.get("title", "")[:50]}"); remove it (the block list in data/news-sources.json keeps new ones out)')
+            # Same lists the fetcher uses (data/news-sources.json), so the two cannot drift apart.
+            _blob = i.get('title', '') + ' ' + i.get('summary', '')
+            if any(b.lower() in (i.get('url', '') + ' ' + _blob).lower() for b in _block) or any(re.search(p, i.get('summary', '')) or re.search(p, _blob) for p in _block_pats):
+                err(f'{w}: matches the news block list, likely an obituary or other off-beat item ("{i.get("title", "")[:50]}"); remove it (block, blockSections and blockPatterns in data/news-sources.json keep new ones out)')
             if str(i.get('title', '')).rstrip().endswith(':'): warn(f'{w}: headline is only a label ("{i["title"]}"); fetch_news.py should have joined its subtitle')
         upd = NEWS.get('updated', '')[:10]
         if upd and upd <= TODAY and (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(upd)).days > 7:
