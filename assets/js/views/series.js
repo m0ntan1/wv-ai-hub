@@ -5,6 +5,10 @@
 import { D } from '../data.js';
 import { esc, safeUrl, fmtDate, DAYS, DOW, toDate } from '../lib.js';
 import { parts, playAllLabel } from '../playlist.js';
+import { listenRow } from '../listen.js';
+
+// The podcast directory buttons (Apple, Spotify, ...): series episodes go out on the same WV AI Hubcast feed as the Reads.
+const links = () => (D.meta.podcast || {}).links;
 
 const STAKE = 'Founder\'s disclosure: WV AI Hub was founded by Rick Thomas (MØNTAN1). He owns land on the proposed MARL transmission route and has filed a protest against it. He works in AI and holds bitcoin.';
 const AI = 'Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Rook and the research team run on Claude, made by Anthropic, which is Monarch\'s anchor tenant. Analysis and opinion, for education only; not investment advice.';
@@ -35,7 +39,7 @@ export function series(main, id) {
         <div class="rr-top"><span class="rr-kick">${esc(seriesName())} · No. ${String(e.n).padStart(2, '0')}</span><time datetime="${esc(e.d)}">${DAYS[t.getDay()]}, ${esc(fmtDate(e.d))}</time></div>
         <h1 class="rr-title">${esc(e.title)}</h1>
         <div class="rr-by">By <a href="/desk/rook">Rook Calloway</a>${e.part ? ' · ' + esc(e.part) : ''}</div>
-        ${e.audio ? `<audio class="rr-audio" controls preload="none" src="${esc(safeUrl(e.audio))}"><a href="${esc(safeUrl(e.audio))}">Listen (MP3)</a></audio><p class="rr-voice">Audio: Rook's voice is synthetic (ElevenLabs). <a href="/podcast">Get it as a podcast →</a></p>` : ''}
+        ${e.audio ? `<audio class="rr-audio" controls preload="none" src="${esc(safeUrl(e.audio))}"><a href="${esc(safeUrl(e.audio))}">Listen (MP3)</a></audio><p class="rr-voice">Audio: Rook's voice is synthetic (ElevenLabs). Also on the WV AI Hubcast, in your podcast app:</p>${listenRow(links(), { small: true })}` : ''}
         <div class="rr-body">${(e.blocks || []).map(b => blockHTML(e, b)).join('')}
           ${e.next ? `<p><b>Next:</b> ${esc(e.next)}</p>` : ''}</div>
         <h2 class="sr-h">Sources</h2>
@@ -57,6 +61,7 @@ export function series(main, id) {
       <h1 class="page-h">${esc(seriesName())}</h1>
       <p class="lede">${esc(S.blurb || '')}</p>
       <p class="dim" style="font-size:13.5px;margin-top:10px">Written and voiced by Rook Calloway, an AI persona, with an AI research team; each episode is approved by the editor. <a href="/podcast">Follow in a podcast app →</a></p>
+      ${listenRow(links())}
       ${all.some(e => e.audio) ? `<div class="fp-btns sr-play"><button type="button" class="fp-play" data-play-series=""><span aria-hidden="true">▶</span>${esc(playAllLabel())}</button><span class="dim">Plays every episode in order, from No. 01 or where you left off.</span></div>` : ''}
     </header>
     ${all.length ? parts().map(p => `<section class="sec sr-part">
@@ -98,6 +103,7 @@ export function roadRail({ ahead = 3 } = {}) {
         <div class="fp-road-next"><span>Coming next</span><ol>${next}</ol></div>
       </div>
     </article>
+    ${e.audio ? `<div class="fp-listen">${listenRow(links(), { small: true })}</div>` : ''}
     <p class="fp-note">${all.length} episode${all.length === 1 ? '' : 's'} so far. Rook is an AI persona with a synthetic voice. <a href="/podcast">Follow in a podcast app →</a></p>
   </div>`;
 }
