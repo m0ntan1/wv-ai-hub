@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T09:23:08Z",
+ "updated": "2026-12-19T17:10:45Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "2026-12-19-multiple-agencies-respond-camper-fire",
+   "d": "2026-12-19T15:18:47Z",
+   "title": "Multiple agencies respond to camper fire",
+   "url": "https://www.wsaz.com/2026/12/19/multiple-agencies-respond-camper-fire/",
+   "source": "WSAZ",
+   "by": "Abby Ayes",
+   "summary": "The West Virginia Division of Highways was notified of the incident, and Appalachian Power was requested due to electrical hazards that were identified on scene.",
+   "projects": [],
+   "energy": true,
+   "via": "wsaz",
+   "seen": "2026-12-19T17:10:45Z",
+   "story": "2026-12-19-multiple-agencies-respond-camper-fire"
+  },
   {
    "id": "2026-12-19-tony-garcia",
    "d": "2026-12-19T05:00:09Z",
@@ -5467,19 +5481,6 @@
    "via": "gnews-herald",
    "seen": "2026-11-06T15:12:47Z",
    "story": "tts3rqsthdddjuv3jdawyws015qvjveurfv3ozz3dytek2n3m0r0j3dxvnvq"
-  },
-  {
-   "id": "bzszhwmwfjdmltrmnrrdrtvti3qi1hrwtxz2jpnfzqreq3wmxisg1eymhpuq",
-   "d": "2026-10-20T07:00:00Z",
-   "title": "MSHA report details how West Virginia coal miner Travis Price died at Kanawha County facility",
-   "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPZFZhblNJUkEzRmo2aGt0dVFPMTB5TlAtMGx3b1QzMmlqN0dTLWZyN0hNeGFmdUEwR3VmeHdoSkFITFFNZ0VDQ1ZZTjYxUDVULU5PZHNPMUVRcDJpNURxTHZXRHFiVU96ZnBjampIOG51ZWZRbERrRUZ3VnhpUy02YTBteGp4cjNkbjdsbG9NWjJUYnUxb2JlQnltM2JfWGo4ZFZ6enNySjhubVh3V1ZqLW4zY2k0X1pxVGpEMWFlTkYxb3FXUXIzWGJXTlJiMDBtVnJLUk8xZHo2ZWljdTBZSzhwMWFJdmltRmNrRDRtVTI3Qi1HRWtxZ2JPNFZQREQ3WmxISG1EYmhpUQ?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "energy": true,
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "bzszhwmwfjdmltrmnrrdrtvti3qi1hrwtxz2jpnfzqreq3wmxisg1eymhpuq"
   }
  ]
 }
