@@ -1,0 +1,123 @@
+{
+ "script": "audio/rsf/rsf-10.script.md",
+ "model": "eleven_v4",
+ "voices": {
+  "rook": "u1vKrnJxYEQ6x1XJDwJt"
+ },
+ "characters": 10607,
+ "duration_s": 722.0,
+ "sections": [
+  {
+   "section": "intro",
+   "voice": "rook",
+   "chars": 271,
+   "takes": 1,
+   "match": 0.918,
+   "missed_quotes": []
+  },
+  {
+   "section": "place",
+   "voice": "rook",
+   "chars": 782,
+   "takes": 1,
+   "match": 0.914,
+   "missed_quotes": []
+  },
+  {
+   "section": "card",
+   "voice": "rook",
+   "chars": 1339,
+   "takes": 1,
+   "match": 0.839,
+   "missed_quotes": []
+  },
+  {
+   "section": "decides",
+   "voice": "rook",
+   "chars": 1296,
+   "takes": 1,
+   "match": 0.944,
+   "missed_quotes": []
+  },
+  {
+   "section": "players",
+   "voice": "rook",
+   "chars": 1799,
+   "takes": 1,
+   "match": 0.925,
+   "missed_quotes": []
+  },
+  {
+   "section": "fair",
+   "voice": "rook",
+   "chars": 2762,
+   "takes": 1,
+   "match": 0.923,
+   "missed_quotes": [
+    "no idea what the rate impact would be if the return reaches nine point eight percent."
+   ]
+  },
+  {
+   "section": "next",
+   "voice": "rook",
+   "chars": 964,
+   "takes": 1,
+   "match": 0.89,
+   "missed_quotes": []
+  },
+  {
+   "section": "looking",
+   "voice": "rook",
+   "chars": 741,
+   "takes": 1,
+   "match": 0.82,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "voice": "rook",
+   "chars": 653,
+   "takes": 1,
+   "match": 0.945,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [
+  {
+   "section": "card",
+   "match": 0.839,
+   "missed_quotes": []
+  },
+  {
+   "section": "fair",
+   "match": 0.923,
+   "missed_quotes": [
+    "no idea what the rate impact would be if the return reaches nine point eight percent."
+   ]
+  },
+  {
+   "section": "next",
+   "match": 0.89,
+   "missed_quotes": []
+  },
+  {
+   "section": "looking",
+   "match": 0.82,
+   "missed_quotes": []
+  }
+ ],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 6.39,
+  "intro_bass": 17.39,
+  "song_offset": 0.05,
+  "outro_music_in": 666.97,
+  "outro_bass": 716.75,
+  "outro_loops": 5,
+  "length": 721.95,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "credits_used": 4883,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}
