@@ -2498,6 +2498,380 @@
     "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 16 and Dec 19, 2026. Dec 6: every fact was checked against the original sources. Dec 16: a freshness pass read the PSC's Sep 4 order, Staff's Dec 4 reply brief and the hearing record in the original; five items were fixed. Dec 19: the new lines on the Maryland, Virginia and Pennsylvania cases were checked against those regulators' own pages, and hearings we could not confirm took place are marked as scheduled. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: an official party count, rulings on two withdrawal requests, and a single comment total."
    },
    "approved": "2026-12-19"
+  },
+  {
+   "id": "rsf-11",
+   "n": 11,
+   "d": "2026-12-19",
+   "hour": 12,
+   "title": "Ohio County, the Warwood test case",
+   "summary": "An old iron foundry in Wheeling's Warwood neighborhood, a company that agreed in a binding deal with the city to stay under the state's 90-megawatt line, a new city data center ordinance, and a residents' lawsuit against HB 2014. What's being built, who decides, who's in it, and what we're looking into.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "warwood"
+   ],
+   "counties": [
+    "Ohio"
+   ],
+   "companies": [
+    "silicon-foundation"
+   ],
+   "audio": "audio/rsf/rsf-11.mp3",
+   "blocks": [
+    {
+     "h": "The place before",
+     "body": [
+      "Warwood is a Wheeling neighborhood on the Ohio River, in Ohio County. At its south end, along W.Va. 2, sits the old Centre Foundry & Machine Co. [2]. For over 180 years it poured iron, Civil War cannonballs among its products. It closed in 2023 [5].",
+      "This spring a new company bought the 15-acre site for $1.5 million [6][19]. Property records name the buyer as Silicon Foundry Energy LLC, WTOV reported, with the sale recorded in Ohio County Deed Book 1108, page 107 [7]. In late June, word got out that it planned a data center [5][19].",
+      "Warwood found out the way a lot of places in this series have. Councilman Tony Assaro, whose ward includes the neighborhood, said he learned of it from a social media post, not from the city [7]."
+     ]
+    },
+    {
+     "h": "What is being built, and how far along",
+     "body": [
+      "**The company's stated size kept moving.** - **June:** the company's website laid out three phases: 10 megawatts from the existing grid, then 20 to 30, then a 100-megawatt compute hub for the region [5]. - **Same week:** Andrii Garanin, the company's chief energy and infrastructure officer, told the Herald-Star the plan was modules for the data center industry, \"not build a giant data center.\" He said the site has a 10-megawatt connection today [6]. - **By July 2:** after Del. Shawn Fluharty met with Garanin, WTOV reported the company's new ceiling: 50 megawatts, down from the 100 once posted online [9]. - **July:** Garanin said the existing line can carry 50 megawatts at most, in theory [2]. - **September:** the company agreed to a binding deal with the city to stay under 90 megawatts (below).",
+      "**How far along:** nothing is built. Garanin said in June the company had submitted no plans while it waited on the utility, AEP [6]. We found no public permit application.",
+      "**What it says it would bring:** about 10 permanent data center jobs, 50 to 100 construction jobs, and later a module assembly line with about 30 workers a shift [2]. Stokes Inc., a South Carolina company in battery storage and energy systems, is its partner [6]."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "That 90-megawatt line is everything here. Under House Bill 2014, a data center at 90 megawatts or more can be certified by the state as \"high impact,\" and certified projects skip local zoning and permits. Below the line, the city keeps its say. No. 01 covers the law.",
+      "So on Sept 15, Wheeling City Council voted 6 to 1 for a \"binding Memorandum of Understanding\" with Silicon Foundry Energy [11][13][14]. The company agrees not to seek certification and to keep its critical IT load \"below 90 megawatts.\" The term runs as long as 40 years [11].",
+      "The agreement's stated premise is a tax district. Wheeling plans a tax increment financing district on the site, and HB 2014 bars TIF districts at certified high-impact centers. If the company breaks the deal in a way that hurts the district, it pays the city the lost tax increment, month by month [11]. In return, the city promises its best efforts on the TIF district, cooperation on permits and zoning, and help with utility hookups. It keeps all of its zoning and police powers [11]. City Manager Robert Herron called it \"an agreement that the city requested of Silicon\" [12]. He also said it keeps control local [13].",
+      "Then the city wrote its own rules. Its lawyer, Solicitor Rosemary Humway-Warmuth, told a council committee on Oct 20 that she had no West Virginia model to copy, so she built the draft on the city's cell tower code [15]. Council passed Article 1365 on Dec 1, 5 to 0, with members Ben Seidler and Assaro absent, the city's minutes show. Barks and McWhorter spoke for it before the vote [21].",
+      "Its purpose section starts with a plain line: the state \"has limited the City of Wheeling's authority concerning a Data Center\" [16]. In the posted text: - Data centers go only in the I-1 and I-2 industrial zones [16]. - One needs a special use permit, after a Planning Commission hearing. The application must list landowners within 1,500 feet so the city can notify them [16]. - The applicant pays for city-hired experts and posts a bond [16]. - Water-cooled sites must use closed-loop cooling or water reuse \"to the maximum extent practicable\" [16].",
+      "That last phrase matters. Some coverage described closed-loop cooling as a flat requirement [19]. The posted text hedges it.",
+      "And the court case. The case first captioned *Barks v. Silicon Foundry Energy LLC*, filed July 22 by 12 Warwood residents, claims HB 2014 is unconstitutional and that a data center isn't an allowed use in the site's I-2 zoning [1][2]. City officials have said the site is properly zoned [18]. On Nov 23 the residents filed an amended complaint; the docket now lists the City of Wheeling as a defendant and is captioned *Albert Hannah v. City of Wheeling, et al.* [1]. December brought a motion to strike, an answer denying the complaint and a response to a motion; the docket lists the filings by title, not by who filed them [1]. No. 02 covers the case's first months."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "**The company.** Silicon Foundry Energy LLC formed in West Virginia on Dec 4, 2025. Its manager on the state record is Valentyn Holovach [10]. It does business as Silicon Foundation, the residents' suit says, as two papers described it [2][3]. The Intelligencer reports a second defendant, Silicon Foundation Holdings Inc. [4]. Its lawyer is David Croft [2][4].",
+      "**The residents.** Twelve plaintiffs, represented by J. Anthony Edmond Jr. of Edmond & Baum [2]. Polly Barks, whose name the case carried, has spoken often at council [18][20]. Amanda McWhorter sits on the West Virginia Data Center Accountability Project, a statewide coalition [20].",
+      "**The state.** Attorney General J.B. McCuskey's office intervened to defend HB 2014. It says it takes no side on the project itself [3]. Judge David J. Sims presides [1].",
+      "**The city.** Mayor Denny Magruder, Herron, and council. Assaro cast the lone no on the agreement [13].",
+      "**Lawmakers.** Del. Fluharty, D-Ohio, held a town hall in Warwood in June [5][8]. State Sen. Laura Wakim-Chapman said she wanted answers too [7]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The builders' case: an empty foundry, closed three years, getting new use. The company says it is small and staying small. Croft said the agreement \"will confer meaningful benefits on both parties\" [12]. Herron called it \"a beneficial agreement for the city\" [12]. Magruder said of the ordinance, \"The ordinance does not preclude the development of data centers\" [17]. Council and the city's lawyers have said they can't legally pass a moratorium or block a business on a properly zoned site [3][18].",
+      "HB 2014 had its defenders here too. Wakim-Chapman, before the June town hall, said one goal of the law was \"so that we can have answers\" [7]. Fluharty said the opposite: \"House Bill 2014 took away all local control\" [8].",
+      "The neighbors' case: noise, water, power bills, property values, and trust. At the MOU vote, one resident told council \"90 megawatts is not a magic number,\" WTOV reported [14]. Natalie Miniard, a plaintiff, told council in August, \"At bare minimum, this is the wrong location\" [3]. Councilman Ty Thorngate said the MOU \"is for creating a TIF district,\" not for their concerns [14]. Assaro said the deal added some guardrails, called it \"damage control,\" then voted no [13].",
+      "The ordinance changed the mood, a little. Barks said it wasn't a moratorium, but it was \"a stop-gap\" against those who would \"exploit us\" [18]. McWhorter told council, \"Please remember that this is a generational decision\" [19]. Magruder said the rules would be \"viewed very strictly\" [20].",
+      "Is a city ordinance a fair middle path? It keeps a hearing and a vote local. It doesn't say no. Both of those are on purpose."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "- **Court:** no ruling on dismissal has been reported. The company argued there's no ripe dispute; in October the judge refused the residents' request for discovery first [4]. No hearing date is public.",
+      "- **City:** if Silicon applies, a Planning Commission hearing with published notice [16]. None is scheduled that we found.",
+      "- **State:** the 2027 session opens Jan 13. Councilman Dave Palmer said the West Virginia Municipal League is pushing to restore local control, and aims to finish its work before the session [13]."
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **The enacted text of Article 1365,** once the city posts it. The posted text is marked as a working draft [16]; the enacted version would carry the final wording, fees and ordinance number.",
+      "- **The court's filings in the Warwood case.** The amended complaint, the Nov 4 order and the December motions as they reach public records, and the court's ruling on dismissal [1].",
+      "- **A signed, dated MOU.** The copy the city posted is unsigned and undated [11].",
+      "- **Silicon Foundation Holdings Inc.** What it is, and how it ties to Silicon Foundry Energy LLC, as business or court records show [4].",
+      "- **Whether Article 1365 reaches this project.** MetroNews said it applies to Silicon [19]; opponents asked how [20]. A permit application or a court filing would test it."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "Ohio County Circuit Court docket, CC-35-2026-C-125, filed Jul 22, 2026, Judge David J. Sims, now captioned *Albert Hannah v. City of Wheeling, et al.* (Trellis free case page, last refreshed Dec 19, 2026; read Dec 19)",
+     "url": "https://trellis.law/case/54069/cc-35-2026-c-125/polly-barks-v-silicon-foundry-energy-llc"
+    },
+    {
+     "n": 2,
+     "label": "Eric Ayres, \"Warwood residents file civil suit to stop data center development,\" The Herald-Star, Jul 24, 2026",
+     "url": "https://www.heraldstaronline.com/news/community/2026/07/warwood-residents-file-civil-suit-to-stop-data-center-development/",
+     "more": [
+      "https://www.timesleaderonline.com/news/local-news/2026/07/warwood-residents-file-civil-suit-to-stop-data-center-development/)"
+     ]
+    },
+    {
+     "n": 3,
+     "label": "\"Attorney General Intervenes in Suit Against Warwood Data Center Project,\" The Intelligencer, Aug 20, 2026",
+     "url": "https://www.theintelligencer.net/news/top-headlines/2026/08/attorney-general-intervenes-in-suit-against-warwood-data-center-project/"
+    },
+    {
+     "n": 4,
+     "label": "\"Silicon Foundation Moves to Dismiss Lawsuit Over Data Center Project,\" The Intelligencer, Oct 15, 2026",
+     "url": "https://www.theintelligencer.net/news/top-headlines/2026/10/silicon-foundation-moves-to-dismiss-lawsuit-over-data-center-project/"
+    },
+    {
+     "n": 5,
+     "label": "Chris Schulz, \"State's Sixth Data Center Announced Near Wheeling,\" West Virginia Public Broadcasting, Jun 24, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/states-sixth-data-center-announced-near-wheeling/"
+    },
+    {
+     "n": 6,
+     "label": "Eric Ayres, \"Company official: Warwood facility will build modules for data centers,\" The Herald-Star, Jun 26, 2026",
+     "url": "https://www.heraldstaronline.com/news/local-news/2026/06/company-official-warwood-facility-will-build-modules-for-data-centers/"
+    },
+    {
+     "n": 7,
+     "label": "Emma Brannare, \"Warwood town hall set as proposed data center site draws scrutiny,\" WTOV9, Jun 23, 2026",
+     "url": "https://wtov9.com/news/local/warwood-town-hall-set-as-proposed-data-center-site-draws-scrutiny-warwood-data-center-silicon-foundry-energy-town-hall-ohio-county-property-records-laura-wakim-chapman-house-bill-2014"
+    },
+    {
+     "n": 8,
+     "label": "Sullivan Beach, \"Warwood residents, state delegate raise concerns over proposed data center at town hall,\" WTOV9, Jun 23, 2026",
+     "url": "https://wtov9.com/news/local/warwood-residents-state-delegate-raise-concerns-over-proposed-data-center-at-town-hall-warwood-data-center-local-control-house-bill-2014-shawn-fluharty-health-concerns-environmental-impact-wheeling"
+    },
+    {
+     "n": 9,
+     "label": "Emma Brannare, \"Warwood data center plans shrink to 50MW; company says river-water system will be closed-loop,\" WTOV9, Jul 2, 2026",
+     "url": "https://wtov9.com/news/local/officials-say-revised-warwood-data-center-would-draw-river-water-no-discharge-or-rate-hikes-warwood-data-center-silicon-foundation-closed-loop-river-water-no-discharge-utility-rates-shawn-fluharty"
+    },
+    {
+     "n": 10,
+     "label": "WV Secretary of State, Business Organization Detail, Silicon Foundry Energy, LLC (org 610123; read Dec 6, 2026)",
+     "url": "https://apps.sos.wv.gov/business/corporations/organization.aspx?org=610123"
+    },
+    {
+     "n": 11,
+     "label": "City of Wheeling, Resolution and Binding Memorandum of Understanding with Silicon Foundry Energy, LLC regarding non-certification as a high impact data center (adopted Sept 15, 2026; posted copy unsigned)",
+     "url": "https://www.wheelingwv.gov/media/City%20Clerk/Agenda%20Links/2026/9-15-26/MOU%20Silicon%20Resolution.pdf"
+    },
+    {
+     "n": 12,
+     "label": "\"Agreement Set to Keep Warwood Data Center Below 90MW,\" The Intelligencer, Sep 12, 2026",
+     "url": "https://www.theintelligencer.net/news/top-headlines/2026/09/agreement-set-to-keep-warwood-data-center-below-90mw/"
+    },
+    {
+     "n": 13,
+     "label": "Eric Ayres for The Intelligencer, \"Data Center Opponents Say MOU Is Not Enough,\" via West Virginia Press Association, Sep 16, 2026",
+     "url": "https://wvpress.org/breaking-news/data-center-opponents-say-mou-is-not-enough/"
+    },
+    {
+     "n": 14,
+     "label": "Michael McKenzie, \"Wheeling Council approves MOU for Silicon Foundry data center, bars high-impact status,\" WTOV9, Sep 15, 2026",
+     "url": "https://wtov9.com/news/local/wheeling-council-data-centers-wheeling-silicon-foundry-data-center-memorandum-power-cap-tif-district-high-impact-environmental-concerns"
+    },
+    {
+     "n": 15,
+     "label": "City of Wheeling, Rules Committee Report, Oct 20, 2026",
+     "url": "https://www.wheelingwv.gov/media/City%20Clerk/Agenda%20Links/2026/11-4-26/Rules%20Committee%20Minutes10-20-26.pdf"
+    },
+    {
+     "n": 16,
+     "label": "City of Wheeling, Article 1365, \"Data Centers and Facilities Regulatory Authority\" (posted text, marked \"WORKING DRAFT\"; §§1365.01, 1365.06(d)-(e), 1365.07, 1365.08, 1365.09, 1365.13)",
+     "url": "https://www.wheelingwv.gov/meetingfiles/102004/ordinances/2fa76465db794aeb9cc1676e5a10af59.pdf"
+    },
+    {
+     "n": 17,
+     "label": "Sullivan Beach, \"Wheeling advances data center rules, adding guardrails after Centre Foundry concerns,\" WTOV9, Nov 17, 2026",
+     "url": "https://wtov9.com/news/local/wheeling-advances-data-center-rules-adding-guardrails-after-centre-foundry-concerns-wheelingdata-centersordinancecentre-foundrysilicon-foundationnoisewater-consumptionelectrical-demand"
+    },
+    {
+     "n": 18,
+     "label": "\"Gratitude Expressed for Wheeling's Proposed Data Center Regulations,\" The Intelligencer, Nov 18, 2026",
+     "url": "https://www.theintelligencer.net/news/top-headlines/2026/11/gratitude-expressed-for-wheelings-proposed-data-center-regulations/"
+    },
+    {
+     "n": 19,
+     "label": "Jack Carlson, \"Wheeling City Council approves ordinance on data center developments,\" WV MetroNews, Dec 1, 2026",
+     "url": "https://wvmetronews.com/2026/12/01/wheeling-city-council-approves-ordinance-on-data-center-developments/"
+    },
+    {
+     "n": 20,
+     "label": "Eric Ayres, \"Wheeling passes regulations on development of data centers,\" News and Sentinel, Dec 4, 2026",
+     "url": "https://www.newsandsentinel.com/news/business/2026/12/wheeling-passes-regulations-on-development-of-data-centers/"
+    },
+    {
+     "n": 21,
+     "label": "City of Wheeling, Council minutes, Dec 1, 2026 (posted with the Dec 15 agenda; read Dec 19)",
+     "url": "https://www.wheelingwv.gov/media/City%20Clerk/Agenda%20Links/2026/12-15-26/Council%20Minutes%2012-1-26.pdf"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 12: Mingo and Logan, Adams Fork.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-19",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 19, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass took the Dec 1 ordinance vote from the city's own minutes and added the court docket's December entries, and a second pass checked the episode's new closing section and wording. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: the enacted ordinance text, the court filings and a ruling on dismissal, and a signed copy of the city's agreement."
+   },
+   "approved": "2026-12-19"
+  },
+  {
+   "id": "rsf-12",
+   "n": 12,
+   "d": "2026-12-19",
+   "hour": 13,
+   "title": "Mingo and Logan, Adams Fork",
+   "summary": "On old mine land in Mingo and Logan counties, TransGas holds state air permits for two big gas plants. Residents sued in federal court, and the judge dismissed the case without prejudice. What's being built, who decides, who's in it, and what we're looking into.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "adams-tg",
+    "adams-h"
+   ],
+   "counties": [
+    "Mingo",
+    "Logan"
+   ],
+   "companies": [
+    "transgas"
+   ],
+   "audio": "audio/rsf/rsf-12.mp3",
+   "blocks": [
+    {
+     "h": "The place before",
+     "body": [
+      "Wharncliffe is a Mingo County community on Route 10. Near it, for years, was the Twisted Gun Golf Course. The residents' lawsuit calls the project ground \"the former mine site\" [5].",
+      "This is not the first big plan for the area. The Ohio River Valley Institute says a 150-acre tract just north of Wharncliffe was meant for a coal-to-gas plant around 2010. Work had hardly started when the project died in 2011, the group says [11]. EPA's facility registry still lists a \"TransGas Coal to Gasoline Plant\" on Route 10 in Wharncliffe [12].",
+      "The second site is the Harless Industrial Park at Holden, near the Mingo-Logan line [1][3]. The state's air regulators took comment on both plants at an online meeting in August 2025 [4]. In September they held an in-person hearing at the Larry Joe Harless Community Center in Gilbert [3]."
+     ]
+    },
+    {
+     "h": "What is being built, and how far along",
+     "body": [
+      "- **Developer:** TransGas Development Systems LLC, of New York City. President and CEO: Adam Victor [1].",
+      "- **Two gas plants,** each with 117 engines that burn natural gas or diesel. Each is rated at about 2,457 megawatts [1]. The applications say 114 engines would run full-time, with diesel kept in 40 tanks on each site [2].",
+      "- **What they serve:** each plant would run as a \"microgrid\" for a data center, one at Twisted Gun and one at Harless [2].",
+      "- **Permits:** DEP's air division put out draft permit R13-3714 for Harless and R13-3715 for Twisted Gun [4]. It issued both on Oct. 2, 2025, according to the residents' complaint, which cites the permits by date [5].",
+      "- **Air:** the complaint, citing the Harless permit, lists about 194 tons of nitrogen oxides and about 206 tons of carbon monoxide a year [5].",
+      "- **Water:** mine pools under the golf course would cool the plants [1][2].",
+      "- **The older plan:** TransGas also holds a permit for an ammonia plant near Wharncliffe that would run on natural gas [11]. The company's site says it was issued March 26, 2024 [10].",
+      "- **How far along:** we found no report of construction starting. Global Energy Monitor lists the Twisted Gun plant as \"pre-construction\" [13]."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "The state Department of Environmental Protection decided the air permits. At the September hearing, Joe Kessler of DEP's air division told residents what his office does and doesn't do. \"We're not the scientists, we're not the epidemiologists,\" he said, as WV Watch reported. His office checks plans against the rules [3].",
+      "Then the residents went to federal court. On Dec. 3, 2025, ten of them sued TransGas, the Army Corps of Engineers, the Fish and Wildlife Service, and the Federal Energy Regulatory Commission. The case went to the U.S. District Court for the Southern District of West Virginia, in Huntington [5][7].",
+      "Their claim was about missing federal steps. They said no one had started an endangered species review, a Clean Water Act permit, an environmental impact review, or a pipeline approval. They said going ahead would cause \"the precise procedural and environmental harm\" those laws exist to stop [5].",
+      "Judge Robert C. Chambers ruled against them three times. On Dec. 23, he turned down their requests for an emergency order and an injunction. They hadn't shown the defendants were given notice, that they were likely to win, or that they faced irreparable harm, he wrote [14]. On March 18, he threw out the claims against TransGas. The residents lacked standing, he found: they hadn't plausibly alleged the company or the agencies were likely to break the endangered species or clean water laws [15]. On June 22, he threw out the claims against the three agencies on the same standing ground. He added that the agencies were immune here, since the residents conceded they weren't challenging a final agency action [16]. Both dismissals were without prejudice, which means the residents may sue again [15][16]."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "**TransGas** wants to build. Its CEO did not respond to the Gazette-Mail, and its representatives did not respond to WV Watch [1][9].",
+      "**The residents who sued** are represented by Stephen New of Stephen P. New & Associates in Beckley [5][9]. In late June, New told the Gazette-Mail he planned more lawsuits, this time for neighbors who live right beside the sites. He said those claims would rest partly on the federal Emergency Planning and Community Right-to-Know Act [1].",
+      "**Neighbors who spoke up.** Dozens came to the Gilbert hearing, which ran almost four hours [3]. Pam Surber of Gilbert told regulators, \"We were here first\" [3].",
+      "**One named supporter.** Ernie Sammons owns the Twisted Gun land and is selling it to TransGas, WV Watch reported [2][9]. At a residents' meeting he said the area needs jobs and the environmental worries are overblown. He named his own stake. \"But even if I didn't stand to benefit financially here,\" he said, \"I would support this\" [2].",
+      "**The organizers.** West Virginia Citizen Action Group ran an early community meeting [2]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The case for building is jobs and a tax base where coal used to be. TransGas says the project would bring about 5,000 jobs while it is built and 300 that would last, WV Watch reported [2]. Its ammonia pitch calls Adams Fork a \"world-scale project producing clean ammonia\" [10]. Sammons, a Mingo County resident, backs it in his own words [2][9].",
+      "The case against is air and water, in a place that already has trouble with both. Residents point to black lung and other lung disease among older miners [1][2]. They describe water outages and failed wells [2]. Tyler Cannon of Citizen Action Group said the company would have \"no cap\" on the mine-pool water it could pump [2]. Demone Morgan said he'd heard big promises before. \"Not for internet. Not for water. Not for jobs\" [3].",
+      "One thing is plain on the record: much is not public. Parts of the permit applications were redacted as proprietary [2]. The company did not answer the two outlets that asked [1][9]."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "- **A refiled suit.** The June dismissal leaves the door open [16]. We found no new filing as of Dec. 17.",
+      "- **EPCRA suits.** Promised by the residents' lawyer in June [1]. Not found yet.",
+      "- **Federal permits.** The complaint said that, as far as the residents could tell, no federal agency had an application for this project [5]. Any Army Corps permit or FERC pipeline approval would be a new public record, and a new chance to sue.",
+      "- **Construction start.** None reported."
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **DEP's own copies of the final permits,** R13-3714 and R13-3715, once posted. They carry the issue date, the emission limits and any deadline to start construction.",
+      "- **The ammonia plant.** Whether it is still planned. Sammons told residents it was off, WV Watch reported [9]; the company's site still advertises it [10].",
+      "- **An HB 2014 certification.** Whether TransGas seeks one, which would shut out county land-use rules. State certification records will show it.",
+      "- **Permit appeals.** Any appeal of the air permits to the state Air Quality Board."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "Mike Tony, \"WV data center project pushback from state and citizens runs into legal obstacles,\" Charleston Gazette-Mail, Jun 30, 2026",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-data-center-project-pushback-from-state-and-citizens-runs-into-legal-obstacles/article_b7a4f8f7-4fae-4dab-b808-cb8d0b0c1c94.html"
+    },
+    {
+     "n": 2,
+     "label": "Caity Coyne, \"'Enough devastation:' Mingo, Logan residents worry about proposed power plants, data centers in WV,\" West Virginia Watch, Sep 2, 2025",
+     "url": "https://westvirginiawatch.com/2025/09/02/enough-devastation-mingo-logan-residents-worry-about-proposed-power-plants-data-centers-in-wv/"
+    },
+    {
+     "n": 3,
+     "label": "Caity Coyne, \"'We didn't choose this:' Mingo locals voice frustration, worry to WV DEP over proposed power plants,\" West Virginia Watch, Sep 22, 2025",
+     "url": "https://westvirginiawatch.com/2025/09/22/we-didnt-choose-this-mingo-locals-voice-frustration-worry-to-wv-dep-over-proposed-power-plants/"
+    },
+    {
+     "n": 4,
+     "label": "WV DEP, event notice, \"Virtual Public Meeting: Division of Air Quality Permit Application for TransGas Development System, LLC's Adams Fork and Harless Data Center Energy Campuses,\" Aug 18, 2025",
+     "url": "https://dep.wv.gov/events/Pages/event.aspx?eventid=264"
+    },
+    {
+     "n": 5,
+     "label": "Complaint for declaratory and injunctive relief, Mingo County residents v. TransGas Development Systems, LLC et al., No. 3:25-cv-00714 (S.D. W.Va., Huntington Div.), Document 1, filed Dec 3, 2025 (copy posted by West Virginia Watch)",
+     "url": "https://westvirginiawatch.com/wp-content/uploads/2025/12/TransGas-Suit.pdf"
+    },
+    {
+     "n": 7,
+     "label": "Staff report, \"Lawsuit seeks to halt progress of TransGas project in Mingo pending federal review,\" Mingo Messenger, Dec 5, 2025",
+     "url": "https://www.mingomessenger.com/news/article_f9a98d5d-cb71-4787-994f-f50a0416b215.html"
+    },
+    {
+     "n": 9,
+     "label": "Caity Coyne, \"Mingo County residents file federal lawsuit against company building power plants, data center in WV,\" West Virginia Watch, Dec 5, 2025",
+     "url": "https://westvirginiawatch.com/2025/12/05/mingo-county-residents-file-federal-lawsuit-against-company-building-power-plants-data-center-in-wv/"
+    },
+    {
+     "n": 10,
+     "label": "Adams Fork Energy (TransGas project site), home page",
+     "url": "https://adamsforkenergy.com/"
+    },
+    {
+     "n": 11,
+     "label": "Ohio River Valley Institute, \"Adams Fork is a Giant Waste of Energy,\" Mar 13, 2026",
+     "url": "https://ohiorivervalleyinstitute.org/adams-fork-is-a-giant-waste-of-energy/"
+    },
+    {
+     "n": 12,
+     "label": "U.S. EPA ECHO, facility \"TransGas Coal to Gasoline Plant,\" WV Rt 10, Wharncliffe (registry ID 110064854965)",
+     "url": "https://echo.epa.gov/detailed-facility-report?fid=110064854965"
+    },
+    {
+     "n": 13,
+     "label": "Global Energy Monitor, \"Adams Fork Data Center Energy Campus\"",
+     "url": "https://www.gem.wiki/Adams_Fork_Data_Center_Energy_Campus"
+    },
+    {
+     "n": 14,
+     "label": "Memorandum Opinion and Order denying motions for a preliminary injunction and temporary restraining order, Mingo County residents v. TransGas Development Systems, LLC et al., No. 3:25-cv-00714 (S.D. W.Va.), Doc. 8, Dec 23, 2025 (Justia copy, read Dec 19, 2026)",
+     "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/8/"
+    },
+    {
+     "n": 15,
+     "label": "Memorandum Opinion and Order granting in part TransGas's motion to dismiss, same case, Doc. 21, Mar 18, 2026",
+     "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/21/"
+    },
+    {
+     "n": 16,
+     "label": "Memorandum Opinion and Order granting the federal defendants' motion to dismiss; complaint dismissed without prejudice, same case, Doc. 33, Jun 22, 2026",
+     "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/33/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 13: The Valley Link corridor and Jefferson County.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-19",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 19, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass read the federal court's three rulings in the original and re-checked the state's public notices, and a second pass checked the episode's new closing section and wording. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: the state's posted final permits, the ammonia plant's status, any state certification filing, and any appeal of the air permits."
+   },
+   "approved": "2026-12-19"
   }
  ]
 }
