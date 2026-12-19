@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T17:10:45Z",
+ "updated": "2026-12-19T21:27:20Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "governors-ask-for-changes-to-pjm-interconnection-governance",
+   "d": "2026-12-19T20:24:04Z",
+   "title": "Governors Ask For Changes To PJM Interconnection Governance",
+   "url": "https://observerwv.com/governors-ask-for-changes-to-pjm-interconnection-governance/",
+   "source": "The Observer",
+   "by": "Steve Pearson",
+   "summary": "Thirteen states and the District of Columbia have filed a complaint asking for changes to PJM Interconnection governance. The post Governors Ask For Changes To PJM Interconnection Governance appeared first on ObserverWV .",
+   "projects": [],
+   "energy": true,
+   "via": "observer",
+   "seen": "2026-12-19T21:27:20Z",
+   "story": "governors-ask-for-changes-to-pjm-interconnection-governance"
+  },
   {
    "id": "2026-12-19-multiple-agencies-respond-camper-fire",
    "d": "2026-12-19T15:18:47Z",
@@ -5469,18 +5483,6 @@
    "via": "gnews-gazette",
    "seen": "2026-11-06T15:12:47Z",
    "story": "dm5aaljnoevfwhl0ugdkzugzb0rnajhns1oynkd5zggyrtdwofnktu1qt21n"
-  },
-  {
-   "id": "tts3rqsthdddjuv3jdawyws015qvjveurfv3ozz3dytek2n3m0r0j3dxvnvq",
-   "d": "2026-10-20T07:00:00Z",
-   "title": "Data center developer to host job fair on June 30",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdEtQbmhUdC1jVlkwOVYybGp4YTZ1LTVuRWZWSEw3LWZvd193S3pGMmhUa2FLOWFJTHdvR29RQmZEQnpFOG8wVkdaN0d4aTBQVkdTblE2b2l5WENJdV80SkVhMjVkS1VhM21xWUpXdGJjcHNWTWtQRVM2d1VuY2RacE82TGhTTjJXUHdMOGZGdkxpcFZZanFYc0xteEZDSEI4ajdGSFUwc3R6R0tTS3RqSThDdDJUV3JDaWYwS015QVJveURFV3ozZ3dYTEk2N3M0R0J3dXVNVQ?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-herald",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "tts3rqsthdddjuv3jdawyws015qvjveurfv3ozz3dytek2n3m0r0j3dxvnvq"
   }
  ]
 }
