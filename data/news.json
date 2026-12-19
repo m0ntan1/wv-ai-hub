@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:38:44Z",
+ "updated": "2026-12-19T09:23:08Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,49 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "2026-12-19-tony-garcia",
+   "d": "2026-12-19T05:00:09Z",
+   "title": "Tony Garcia",
+   "url": "https://www.dominionpost.com/2026/12/19/tony-garcia/",
+   "source": "The Dominion Post",
+   "summary": "Tony Garcia, 91, a longtime resident of Point Marion, Pa., died Thursday, December 17, 2026, at his home, following a lengthy illness. He was born September 14, 1935, in Jere, W.Va., a son of the late Selso and Virginia Battencourt Garcia. A retired coal miner, he last worked at ",
+   "projects": [],
+   "energy": true,
+   "via": "dompost",
+   "seen": "2026-12-19T09:23:08Z",
+   "story": "2026-12-19-tony-garcia"
+  },
+  {
+   "id": "operations-hub-for-mason-county-government-staff-after-fire",
+   "d": "2026-12-19T02:38:03Z",
+   "title": "Appalachian Power provides temporary operations hub for Mason County government staff after fire",
+   "url": "https://wvmetronews.com/2026/12/18/appalachian-power-provides-temporary-operations-hub-for-mason-county-government-staff-after-fire/",
+   "source": "WV MetroNews",
+   "by": "Jack Carlson",
+   "summary": "ApCo's former Point Pleasant Service Center will now house the county's administrative services in the interim while damage is assessed at the county courthouse. The post Appalachian Power provides temporary operations hub for Mason County government staff after fire appeared fir",
+   "projects": [
+    "monarch"
+   ],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-19T09:23:08Z",
+   "story": "r-offers-space-for-mason-county-government-after-office-fire"
+  },
+  {
+   "id": "r-offers-space-for-mason-county-government-after-office-fire",
+   "d": "2026-12-19T02:20:24Z",
+   "title": "Appalachian Power offers space for Mason County government after office fire",
+   "url": "https://www.wowktv.com/news/west-virginia/mason-county-wv/appalachian-power-offers-space-for-mason-county-government-after-office-fire/",
+   "source": "WOWK 13",
+   "by": "Christian Meffert",
+   "summary": "Previous Video Coverage: Mason County figuring out next steps after courthouse fire CHARLESTON, W.Va. (WOWK) — The Appalachian Power Company (APCo) is offering the Mason County government a new office space to operate out of after a Thursday fire damaged the county courthouse bui",
+   "projects": [],
+   "energy": true,
+   "via": "wowk",
+   "seen": "2026-12-19T09:23:08Z",
+   "story": "r-offers-space-for-mason-county-government-after-office-fire"
+  },
   {
    "id": "al-to-the-state-supreme-court-to-stop-utility-bill-surcharge",
    "d": "2026-12-18T21:39:24Z",
@@ -5359,7 +5402,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "cale-and-anthropic-reportedly-in-talks-over-second-45bn-deal"
+   "story": "-45-billion-ai-deal-nvidia-could-be-a-big-winner-ar-aa2fgcva"
   },
   {
    "id": "tlljthlnefh5ck1juwpxn2fpmhj0ymjuexz1r0nhxzjyovrobmpks28tq2zn",
@@ -5385,7 +5428,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-05T11:07:12Z",
-   "story": "cale-and-anthropic-reportedly-in-talks-over-second-45bn-deal"
+   "story": "econd-multibillion-dollar-deal-source-tells-cnbc-ar-aa2fersu"
   },
   {
    "id": "technology-anthropic-45b-nscale-expansion-microsoft-site",
@@ -5437,49 +5480,6 @@
    "via": "gnews-wvnews",
    "seen": "2026-11-06T15:12:47Z",
    "story": "bzszhwmwfjdmltrmnrrdrtvti3qi1hrwtxz2jpnfzqreq3wmxisg1eymhpuq"
-  },
-  {
-   "id": "avfxymh2a2y2cvuwbjb2vjfgy3hkcexrwfzqcnfad0tnceo3wlv1akphwfvh",
-   "d": "2026-10-20T07:00:00Z",
-   "title": "West Virginia to hear public comments on Mason County data center power plant",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdS1RNlhudUxiNkZOTG5XcnVmM3BkUXEtUWFmRGdfcTg1TGpJWTVobEptUnJzQjVUYVVFVEtoeUk5dEp2Vi1hVGV5TklSNEE5bTFYNGtnV2Vwc25CSEQ0QWF6OWRtTkFQb0tGdE81OERmTTRpUEhiQTlRRklfVHltdDFZRW5GMmw2Ui1wS3BWWE5VZjhCOU1EZnZldW5sbUR6REQwZ1ZpY09Mb3VZakpKVjFza1JpSDZvM0JuS0tIdUZUTG5hQmdaaVFxYmh2a2Y2cVUwbjB2VjFGY3hKcExrWFZQcnFad0tNcEo3WlV1akpHWFVh?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [
-    "monarch"
-   ],
-   "energy": true,
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "avfxymh2a2y2cvuwbjb2vjfgy3hkcexrwfzqcnfad0tnceo3wlv1akphwfvh"
-  },
-  {
-   "id": "cale-and-anthropic-reportedly-in-talks-over-second-45bn-deal",
-   "d": "2026-10-20T02:45:00Z",
-   "title": "Nscale and Anthropic reportedly in talks over second $45bn deal",
-   "url": "https://thenextweb.com/news/nscale-and-anthropic-reportedly-in-talks-over-second-45bn-deal",
-   "source": "The Next Web",
-   "summary": "Nscale is in talks to sell Anthropic a second $45bn block of AI computing capacity at its West Virginia campus, Bloomberg reported.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-03T16:16:37Z",
-   "story": "cale-and-anthropic-reportedly-in-talks-over-second-45bn-deal"
-  },
-  {
-   "id": "gy-articles-nscale-anthropic-talks-45-billion-192406047-html",
-   "d": "2026-10-20T02:06:00Z",
-   "title": "Nscale, Anthropic in Talks for $45 Billion Cloud Computing Deal",
-   "url": "https://finance.yahoo.com/technology/articles/nscale-anthropic-talks-45-billion-192406047.html",
-   "source": "Yahoo Finance",
-   "summary": "The above button links to Coinbase. Yahoo Finance is not a broker-dealer or investment adviser and does not offer securities or cryptocurrencies for sale or facilitate trading. Coinbase pays us for ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-13T01:54:31Z",
-   "story": "cale-and-anthropic-reportedly-in-talks-over-second-45bn-deal"
   }
  ]
 }
