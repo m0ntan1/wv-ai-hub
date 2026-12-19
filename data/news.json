@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T19:49:27Z",
+ "updated": "2026-12-19T00:38:44Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,33 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "al-to-the-state-supreme-court-to-stop-utility-bill-surcharge",
+   "d": "2026-12-18T21:39:24Z",
+   "title": "Ratepayers Rally, Appeal To The State Supreme Court To Stop Utility Bill Surcharge",
+   "url": "https://wvpublic.org/story/energy-environment/ratepayers-rally-appeal-to-the-state-supreme-court-to-stop-utility-bill-surcharge/",
+   "source": "WV Public Broadcasting",
+   "by": "Chris Schulz",
+   "summary": "Nonprofits Solar United Neighbors, the West Virginia Citizen Action Group, and Energy Efficient West Virginia collectively filed an appeal with the West Virginia Supreme Court Thursday to cancel a surcharge that is meant to pay for construction of a gas power plant in Monongalia ",
+   "projects": [],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-19T00:38:44Z",
+   "story": "west-virginia-supreme-court-appeal-filed-in-gas-plant-charge"
+  },
+  {
+   "id": "vx2rzne8zow5mwddjdkrwn09wdnzjqtrpdlr5suy4unbpzgvdumnznndyx3y",
+   "d": "2026-12-18T19:48:00Z",
+   "title": "Good news for most natural gas users in the winter fuels outlook, less so for oil and electricity",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaUJkM3RKNldJLUpsRnBWNTNpemFNMlBYZEI0ajJXTzdfbUtSb0ktVU1TTnFWTjU5RnRXMTNkb2NoMklvOUktd2ZmRnIwZDlldFYzZXlmTjlKOUgxaUVlNDdyUndseHdscXdHVkhDUWpQM3RmR1R4c0RiYmI5WGRHTGc0Q3B1empnTzBGMUNBbXdYMXdJUHl6a0h1NlhEUHBxaXdOb1ZOcWtZZHdUSFRWand5SnJJNWdVWFVuZEN2aERZVjZLb2ZTM2xkalFTV1BVX2RzNE8zOW5MWDdJdkRWN09wdnZJQTRPdlR5SUY4UnBpZGVDUmNZNndYX3Y?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-gazette",
+   "seen": "2026-12-19T00:38:44Z",
+   "story": "vx2rzne8zow5mwddjdkrwn09wdnzjqtrpdlr5suy4unbpzgvdumnznndyx3y"
+  },
   {
    "id": "wmvanlrgqmp6mgxya3d1luz1ywxmqvnowdu0yujtotlxrkdrcfatcmtlmtf3",
    "d": "2026-12-18T18:50:00Z",
@@ -106,6 +133,32 @@
    "via": "gnews-wvnews",
    "seen": "2026-12-18T19:49:27Z",
    "story": "pbddoq0s3b09wqnbtsexhade0burenldzbxpmotdzukrzzuf5ykm4btdwr2c"
+  },
+  {
+   "id": "p-still-in-search-of-a-normal-news",
+   "d": "2026-12-18T12:30:42Z",
+   "title": "Still in Search of a ‘Normal’ News Year: Editor’s Note",
+   "url": "https://countryroads.substack.com/p/still-in-search-of-a-normal-news",
+   "source": "Country Roads News",
+   "by": "Dan Parks",
+   "summary": "After spending much of 2025 doing investigative reporting about a West Virginia data center, I'd hoped for a more “normal” news year in 2026. No such luck.",
+   "projects": [],
+   "via": "countryroads",
+   "seen": "2026-12-19T00:38:44Z",
+   "story": "p-still-in-search-of-a-normal-news"
+  },
+  {
+   "id": "firstenergys-2-48-billion-vaporware-data-center-power-plant",
+   "d": "2026-12-18T11:53:00Z",
+   "title": "West Virginia Locals Up In Arms Over $515 Million In Surcharges To Fund FirstEnergy’s $2.48 Billion “Vaporware” Data Center Power Plant",
+   "url": "https://wccftech.com/west-virginia-locals-up-in-arms-over-515-million-in-surcharges-to-fund-firstenergys-2-48-billion-vaporware-data-center-power-plant/",
+   "source": "Wccftech",
+   "summary": "The surcharge for West Virginia residents starts March 1, 2027 at $1.18 a month, but the 1.2GW data center power plant isn't slated to go online until 2031.",
+   "projects": [],
+   "energy": true,
+   "via": "bing-dc",
+   "seen": "2026-12-19T00:38:44Z",
+   "story": "firstenergys-2-48-billion-vaporware-data-center-power-plant"
   },
   {
    "id": "vmstr2wwrvbmmxq0ewqmjivhnywxffrje3zwjra3zvv2vizlo1ztzjmufpna",
@@ -4645,6 +4698,21 @@
    "story": "94qllmnkxoujczdhgyvnpvykvfrth0vtlqotjjm0d0lvj5bdljlw5fmzkteq"
   },
   {
+   "id": "ident-says-article-a89f4539-3e97-41ca-bc7e-161beece0719-html",
+   "d": "2026-11-02T12:51:00Z",
+   "title": "Landowners emerge as strongest voices in PSC MARL hearings, WATI president says",
+   "url": "https://www.wvnews.com/news/wvnews/landowners-emerge-as-strongest-voices-in-psc-marl-hearings-wati-president-says/article_a89f4539-3e97-41ca-bc7e-161beece0719.html",
+   "source": "WV News",
+   "summary": "CHARLESTON, W.Va. — West Virginia landowners who challenged NextEra Energy’s proposed Mid-Atlantic Resiliency Link transmission line brought some of the most pointed questions and testimony to the Pub ...",
+   "projects": [
+    "marl"
+   ],
+   "energy": true,
+   "via": "bing-marl",
+   "seen": "2026-12-19T00:38:44Z",
+   "story": "ident-says-article-a89f4539-3e97-41ca-bc7e-161beece0719-html"
+  },
+  {
    "id": "-nscales-monarch-compute-campus-project-for-anthropic-report",
    "d": "2026-11-01T16:01:00Z",
    "title": "Nvidia in talks to backstop Nscale's Monarch Compute Campus project for Anthropic - report",
@@ -4847,6 +4915,21 @@
    "via": "bing-nscale",
    "seen": "2026-11-03T13:03:33Z",
    "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
+  },
+  {
+   "id": "ers-raise-more-land-agent-concerns-question-need-for-project",
+   "d": "2026-10-29T17:16:00Z",
+   "title": "MARL interveners raise more land agent concerns, question need for project",
+   "url": "https://wvmetronews.com/2026/10/29/marl-interveners-raise-more-land-agent-concerns-question-need-for-project/",
+   "source": "WV MetroNews",
+   "summary": "CHARLESTON, W.Va. — Thursday testimony at state Public Service Commission’s evidentiary hearing for the Mid Atlantic Resiliency Link (MARL) focused on the Group West Virginians Against Transmission ...",
+   "projects": [
+    "marl"
+   ],
+   "energy": true,
+   "via": "bing-marl",
+   "seen": "2026-12-19T00:38:44Z",
+   "story": "ers-raise-more-land-agent-concerns-question-need-for-project"
   },
   {
    "id": "nvidia-credit-support-nscale-anthropic-deal",
@@ -5188,6 +5271,20 @@
    "story": "video-west-virginia-gov-highlights-key-175742696-html"
   },
   {
+   "id": "see1uunb3qlzavlrnnllvdey0dfltx1njm3qxznlmv2h0d284neficw5undi",
+   "d": "2026-10-21T09:04:03Z",
+   "title": "DEP permit bids detail significant Mason County data center environmental impacts",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPb0hNR3MzUHlJdlVwM1d4ZHo5LXRNNlRhQ2hCSk9xbG5qbW9vbGhJRzNIVnE2bWwtNnU1Wk5hZUVpcWJIVUJsdF9sRmJwU01QTGZubkMyOFF1YWtKSnd3MlE5Y0FncTFqalh0TmNRWExiMUpkdzRrQTNPd3VROFpaSzZhd0tTcEZRWEhnNEFfaF9uWkkzbUtILVZEaVlhUmtUbTdBNjY2Z04wRF9SMDJ2bkZ0X3NSRXJqdjhOZHJiOFh3WUZCNk5ZZEY5QlJWVDhSeE1UUnB3QlZaVlRnNllvdEY0dFltX1NJM3QxZnlMV2h0d284NEFIcW5uNDI?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-herald",
+   "seen": "2026-12-19T00:38:44Z",
+   "story": "see1uunb3qlzavlrnnllvdey0dfltx1njm3qxznlmv2h0d284neficw5undi"
+  },
+  {
    "id": "dkqkw3ddlesfzmdmc2al9nv2n0wthksgx2rxmyuun1rmlmy25mnhzmtflvqq",
    "d": "2026-10-21T07:00:00Z",
    "title": "PSC OKs utility suggestions, scaled-back rules prioritizing coal-fired plant use",
@@ -5234,7 +5331,7 @@
    "projects": [],
    "via": "wvwatch",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "-commission-releases-proposed-rules-for-power-plant-capacity"
+   "story": "lic-service-commission-makes-power-rule-a-goal-not-a-mandate"
   },
   {
    "id": "erns-surrounding-proposed-mason-county-microgrid-ar-aa2fhby6",
@@ -5262,7 +5359,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report"
+   "story": "cale-and-anthropic-reportedly-in-talks-over-second-45bn-deal"
   },
   {
    "id": "tlljthlnefh5ck1juwpxn2fpmhj0ymjuexz1r0nhxzjyovrobmpks28tq2zn",
@@ -5288,7 +5385,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-05T11:07:12Z",
-   "story": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report"
+   "story": "cale-and-anthropic-reportedly-in-talks-over-second-45bn-deal"
   },
   {
    "id": "technology-anthropic-45b-nscale-expansion-microsoft-site",
@@ -5354,7 +5451,7 @@
    "energy": true,
    "via": "gnews-wvnews",
    "seen": "2026-11-06T15:12:47Z",
-   "story": "-commission-releases-proposed-rules-for-power-plant-capacity"
+   "story": "avfxymh2a2y2cvuwbjb2vjfgy3hkcexrwfzqcnfad0tnceo3wlv1akphwfvh"
   },
   {
    "id": "cale-and-anthropic-reportedly-in-talks-over-second-45bn-deal",
@@ -5368,7 +5465,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-03T16:16:37Z",
-   "story": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report"
+   "story": "cale-and-anthropic-reportedly-in-talks-over-second-45bn-deal"
   },
   {
    "id": "gy-articles-nscale-anthropic-talks-45-billion-192406047-html",
@@ -5382,102 +5479,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-13T01:54:31Z",
-   "story": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report"
-  },
-  {
-   "id": "s-for-45-billion-cloud-computing-deal-bloomberg-news-reports",
-   "d": "2026-10-20T00:35:00Z",
-   "title": "Nvidia-backed Nscale, Anthropic in talks for new $45 billion AI cloud deal, source says",
-   "url": "https://www.thestar.com.my/tech/tech-news/2026/10/20/nscale-anthropic-in-talks-for-45-billion-cloud-computing-deal-bloomberg-news-reports",
-   "source": "The Star",
-   "summary": "FILE PHOTO: Anthropic's logo is seen in this illustration created on May 20, 2024. REUTERS/Dado Ruvic/Illustration/File Photo Oct 19 (Reuters) - Nscale is in ⁠talks to sell AI computing power to ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-28T17:37:53Z",
-   "story": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report"
-  },
-  {
-   "id": "news-other-psc-modifies-coal-fired-plant-mandate-ar-aa2fcusk",
-   "d": "2026-10-19T19:32:03Z",
-   "title": "PSC modifies coal-fired plant mandate",
-   "url": "https://www.msn.com/en-us/news/other/psc-modifies-coal-fired-plant-mandate/ar-AA2fCuSK",
-   "source": "WOWK-TV on MSN",
-   "summary": "CHARLESTON, W.Va. (WOWK) — The West Virginia Public Service Commission (PSC) modified a lesser-known provision of HB 2014 mandating coal-fired plants remain operational 69% of the year. “HB 2014 was ...",
-   "projects": [
-    "hb2014"
-   ],
-   "via": "bing-hb2014",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "news-other-psc-modifies-coal-fired-plant-mandate-ar-aa2fcusk"
-  },
-  {
-   "id": "-commission-releases-proposed-rules-for-power-plant-capacity",
-   "d": "2026-10-19T17:00:00Z",
-   "title": "Public Service Commission Releases Proposed Rules For Power Plant Capacity",
-   "url": "https://www.theintelligencer.net/news/top-headlines/2026/10/west-virginia-public-service-commission-releases-proposed-rules-for-power-plant-capacity/",
-   "source": "The Intelligencer",
-   "summary": "CHARLESTON - Reaction to new proposed rules by utility regulators in West Virginia required by the state's data center law determining how coal-fired power plants operate received both praise and ...",
-   "projects": [],
-   "energy": true,
-   "via": "bing-coalplant",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "-commission-releases-proposed-rules-for-power-plant-capacity"
-  },
-  {
-   "id": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report",
-   "d": "2026-10-19T17:00:00Z",
-   "title": "Anthropic and Nscale in talks for second $45bn deal - report",
-   "url": "https://www.datacenterdynamics.com/en/news/anthropic-and-nscale-in-talks-for-second-45bn-deal-report/",
-   "source": "Datacenter Dynamics",
-   "summary": "Anthropic is reportedly in talks to lease more compute capacity from Nscale's Monach data center campus. As reported by Bloomberg, citing a person familiar with the matter, the contract could be ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-07T17:46:01Z",
-   "story": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report"
-  },
-  {
-   "id": "n-ai-cloud-computing-deal-bloomberg-news-reports-ar-aa2faxyk",
-   "d": "2026-10-19T13:45:00Z",
-   "title": "Anthropic, Nscale in talks for new $45 billion AI cloud computing deal, Bloomberg News reports",
-   "url": "https://www.msn.com/en-us/technology/tech-companies/anthropic-nscale-in-talks-for-new-45-billion-ai-cloud-computing-deal-bloomberg-news-reports/ar-AA2fAXyK",
-   "source": "MSN",
-   "summary": "Oct 19 (Reuters) - Nvidia-backed Nscale is in talks to sell computing power to Claude maker Anthropic in a new deal that could be worth about $45 billion, Bloomberg News reported on Monday, citing ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-07T17:46:01Z",
-   "story": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report"
-  },
-  {
-   "id": "n-ai-cloud-computing-deal-bloomberg-news-reports-ar-aa2fbqp9",
-   "d": "2026-10-19T13:19:55Z",
-   "title": "Nscale, Anthropic in talks for $45 billion AI cloud computing deal, Bloomberg News reports",
-   "url": "https://www.msn.com/en-us/money/general/nscale-anthropic-in-talks-for-45-billion-ai-cloud-computing-deal-bloomberg-news-reports/ar-AA2fBQp9",
-   "source": "Reuters on MSN",
-   "summary": "Oct 19 (Reuters) - Nscale is in talks to sell computing power to AI lab Anthropic in a deal that could be worth about $45 billion, Bloomberg News reported on Monday, citing people familiar with the ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-04T11:06:45Z",
-   "story": "ws-anthropic-and-nscale-in-talks-for-second-45bn-deal-report"
-  },
-  {
-   "id": "sc1mreptetjpbw5lawzwdxb2ni1fzlo2z1bscettzedxau9pvwviek5lnuj0",
-   "d": "2026-10-19T07:00:00Z",
-   "title": "Officials say Mason County school levy renewal could unlock millions in data center tax revenue",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxPV1lRQTR3bnczandkc0s4OHdXRk9IYkdCa0h5ak5qcV81OEpaLXFuN0tseUFDOXhUYUNZYzg2SllTOHNBOGs4VDk4QmVOcEZqanlQX0d5QXBvMHllcmxCMmh1UTNFOXVpNTNCVUdOVk5iV05iNFBGN2pLWDYzZS1RZDNrV0RTM1VsbUZweTJLUGhncERHak5EMEpLSWEyb3R4cUl2X2JTaWlaaF90c0NRY3VIUlN0R1ZFa2hURG5xdFlTaFlNd1VGb2Z6dmVmb001NG1WemNyQXhaak9QQmZCSC1mREpTeTJpbW5laWZWdXB2Ni1fZlo2Z1BScEttZEdxaU9pVWViek5lNUJ0?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "sc1mreptetjpbw5lawzwdxb2ni1fzlo2z1bscettzedxau9pvwviek5lnuj0"
+   "story": "cale-and-anthropic-reportedly-in-talks-over-second-45bn-deal"
   }
  ]
 }
