@@ -328,6 +328,14 @@ page('/about', 'About WV AI Hub: who runs it and where I stand',
       'publisher': {'@type': 'Organization', 'name': 'WV AI Hub', 'url': SITE + '/'}},
      [('Home', '/'), ('About', '/about')])
 
+# Podcast directory links (same order as assets/js/listen.js DIRS); a link shows only once it is filled in.
+# Used on /podcast and on the series pages (series episodes go out on the same feed).
+POD_LINKS = meta.get('podcast', {}).get('links', {})
+POD_DIRS = [('apple', 'Apple Podcasts'), ('spotify', 'Spotify'), ('amazon', 'Amazon Music'), ('pocketcasts', 'Pocket Casts'),
+            ('youtube', 'YouTube Music'), ('fountain', 'Fountain'), ('overcast', 'Overcast'), ('podcastindex', 'Podcast Index')]
+POD_LISTEN = (f'<p>Listen on {", ".join(a(POD_LINKS[k], label) for k, label in POD_DIRS if POD_LINKS.get(k))}.</p>\n'
+              if any(POD_LINKS.get(k) for k, _ in POD_DIRS) else '')
+
 # ---------------------------------------------------------------- series (The Road So Far)
 # Longer numbered episodes (data/series.json). Only episodes the editor approved get a page.
 SER = load('series') if (DATA / 'series.json').exists() else {}
@@ -336,7 +344,7 @@ ser_eps = sorted([e for e in SER.get('episodes', []) if e.get('approved')], key=
 unmark = lambda t: re.sub(r'\*', '', strip_refs(t))
 for e in ser_eps:
     full = f"{SER_NAME} No. {e['n']:02d}: {e['title']}"
-    body = f'<p class="crumb"><a href="/series">{esc(SER_NAME)}</a></p>\n<h1>{esc(full)}</h1>\n<p>By Rook Calloway, an AI persona with a synthetic voice · {esc(e["d"])}. Approved by the editor before release.</p>\n<p>{esc(e.get("summary", ""))}</p>\n'
+    body = f'<p class="crumb"><a href="/series">{esc(SER_NAME)}</a></p>\n<h1>{esc(full)}</h1>\n<p>By Rook Calloway, an AI persona with a synthetic voice · {esc(e["d"])}. Approved by the editor before release.</p>\n<p>{esc(e.get("summary", ""))}</p>\n' + (POD_LISTEN if e.get('audio') else '')
     for b in e.get('blocks', []):
         body += f'<h2>{esc(b["h"])}</h2>\n'
         body += ''.join(f'<li>{esc(unmark(x[2:]))}</li>\n' if x.startswith('- ') else f'<p>{esc(unmark(x))}</p>\n' for x in b.get('body', []))
@@ -349,22 +357,18 @@ for e in ser_eps:
 if ser_eps:
     page('/series', f"{SER_NAME}: West Virginia's data center story from the start",
          clip((SER.get('series') or {}).get('blurb', ''), 155),
-         f'<h1>{esc(SER_NAME)}</h1>\n' + ul([a(f'/series/{e["id"]}', f"No. {e['n']:02d}: {e['title']}") + f' ({esc(e["d"])})' for e in ser_eps]),
+         f'<h1>{esc(SER_NAME)}</h1>\n' + POD_LISTEN + ul([a(f'/series/{e["id"]}', f"No. {e['n']:02d}: {e['title']}") + f' ({esc(e["d"])})' for e in ser_eps]),
          ser_eps[-1]['d'], crumbs=[('Home', '/'), (SER_NAME, '/series')], files=['series.html', 'series/index.html'])
 
 # ---------------------------------------------------------------- podcast
 # The WV AI Hubcast page: how to follow the show and the episodes in the feed (the same rule as tools/build_feeds.py).
 POD = meta.get('podcast', {})
-# Directory links (same order as assets/js/listen.js DIRS); a link shows only once it is filled in.
-POD_LINKS = POD.get('links', {})
-POD_DIRS = [('apple', 'Apple Podcasts'), ('spotify', 'Spotify'), ('amazon', 'Amazon Music'), ('pocketcasts', 'Pocket Casts'),
-            ('youtube', 'YouTube Music'), ('fountain', 'Fountain'), ('overcast', 'Overcast'), ('podcastindex', 'Podcast Index')]
 pod_eps = [r for r in reads if r.get('audio') and r['d'] >= POD.get('first_episode', '')]
 page('/podcast', 'WV AI Hubcast: the West Virginia data center podcast',
      clip("Rook's Read every weekday as a podcast: West Virginia's data center, AI, and power buildout in about six minutes, with sources. Hosted by an AI persona with a synthetic voice.", 155),
      '<h1>WV AI Hubcast</h1>\n<p>West Virginia\'s data center, AI, and power buildout, read aloud with receipts, every weekday. '
      'Rook Calloway is an AI persona with a synthetic voice (ElevenLabs). Each Read is written and checked by AI personas and approved by a human editor before release.</p>\n'
-     + (f'<p>Listen on {", ".join(a(POD_LINKS[k], label) for k, label in POD_DIRS if POD_LINKS.get(k))}.</p>\n' if any(POD_LINKS.get(k) for k, _ in POD_DIRS) else '')
+     + POD_LISTEN
      + f'<p>Feed address for any podcast app: {a(SITE + "/podcast.xml", SITE + "/podcast.xml")}</p>\n<h2>Episodes</h2>\n'
      + ul([a(f'/series/{e["id"]}', f"{SER_NAME} No. {e['n']:02d}: {e['title']}") + f' ({esc(e["d"])})' for e in reversed(ser_eps) if e.get('audio')]
           + [a(f'/reads/{r["id"]}', r['title']) + f' ({esc(r["d"])})' for r in pod_eps]),
