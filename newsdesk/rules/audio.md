@@ -9,7 +9,7 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 |---|---|---|
 | A-01 | Say it is synthetic | Voicing tool and checker refuse a script without it |
 | A-02 | Don't open with disclosures | Script frame in the voicing tool |
-| A-03 | Measure three times, cut once | Dry-run estimate in the voicing tool; credit limit (to build) |
+| A-03 | Measure three times, cut once | Voicing tool: dry-run estimate, 7,000-credit limit on the Read, sign-off gate on longer audio |
 | A-04 | Say local names the local way | Voicing tool |
 | A-05 | Spoken means the same as written | Transcript check; flagged sections go to the editor's ear |
 | A-06 | Every paid run leaves a report | Receipt from the voicing tool; report check (to build) |
@@ -41,7 +41,7 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 | **Rule** | Voice nothing until the script is final: audit done, every editor call settled, length decided. **The daily Read** may be voiced automatically, within 7,000 credits per job, retakes included. Past that the run stops and asks, with a description of what failed. **Longer audio** (series, specials) is never voiced automatically and has no fixed limit: a full estimate is posted and the editor signs off before production. |
 | **Why** | "We need to measure 3x and cut once." Editor, Dec 10, 2026. Limit and sign-off set Dec 20, 2026: "A full estimate should be signed off on before production." |
 | **Applies** | Every voiced run |
-| **Enforced** | Dry-run estimate in the voicing tool; credit limit for the Read and a sign-off gate for longer audio (to build) |
+| **Enforced** | Voicing tool: the dry run prints the estimate; a Read job stops taking retakes at the limit and prints what failed; longer audio will not run without the sign-off, which is written to the receipt |
 | **Decision** | L-023, L-035 |
 
 ### A-04  Say local names the local way

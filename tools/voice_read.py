@@ -32,6 +32,11 @@ Usage:
   python3 -I tools/voice_read.py [id]             # voice one Read (default: newest cleared Read with no audio)
   python3 -I tools/voice_read.py --test           # voice one short line to /tmp; touches nothing in the repo
   python3 -I tools/voice_read.py --episode SCRIPT.md OUT.mp3 [--dry-run]
+  python3 -I tools/voice_read.py --episode SCRIPT.md OUT.mp3 --signoff "Editor, Dec 20 1:36 PM ET, about 5,600 credits"
+
+Credits (rulebook A-03): a daily Read job stops taking retakes at 7,000 credits (newsdesk/checks.json) and prints what failed,
+so the editor can be asked with a failure description (--limit N for that one run). Longer audio has no limit and is never
+voiced without --signoff, which is written to the receipt beside the estimate and the credits used.
                                                    # voice a standalone Hubcast script (any path), e.g. a Road So Far
                                                    # piece; writes OUT.mp3 and OUT.voice.json, touches no Read.
                                                    # Rook reads every section unless a header names another voice
@@ -69,7 +74,11 @@ API = 'https://api.elevenlabs.io/v1'
 MIN_MATCH = 0.90          # word-level similarity a section's transcript must reach
 MAX_RETAKES = int(os.environ.get('ROOK_RETAKES', '0'))   # extra takes per failing section. Default 0 (editor, Dec 10 2026:
                           # one take per section; mismatches go to the ear check). --retakes N or ROOK_RETAKES=N overrides.
-CREDITS_PER_CHAR = 0.45   # what eleven_v4 actually billed on this account, Dec 10 2026 (first takes); for the estimate only
+RULES = json.loads((ROOT / 'newsdesk' / 'checks.json').read_text())   # numbers and word lists shared with tools/check.py
+CREDITS_PER_CHAR = RULES['audio']['creditsPerChar']   # what eleven_v4 billed on this account, Dec 10 2026 (first takes); for the estimate
+CREDIT_LIMIT = RULES['audio']['creditLimitDailyRead']   # rulebook A-03: one daily Read job, retakes included. --limit N raises it
+                          # for one run, only after the editor has seen what failed and said yes. Longer audio (--episode) has
+                          # no limit; it needs the editor's sign-off on the estimate instead (--signoff).
 PAUSE_AFTER_INTRO, PAUSE = 0.9, 0.8
 MUSIC = ROOT / 'assets' / 'audio' / 'music' / 'rook-bed.flac'
 DROP, BAR = 11.05, 2.75   # where the bass drops in the bed, and one bar, in seconds
@@ -118,6 +127,21 @@ def words(t):
 def squash(t):
     return ''.join(words(t))
 
+def wording(text, where='the script'):
+    """Rulebook E-07 and E-08: no spoken quote markers, and gaps are "what we're looking into"."""
+    probs = []
+    for key, fix in (('quoteMarkers', 'attribute it the way people talk ("she said", "the outlet reported"); never drop the quote'),
+                     ('gapWording', 'say what we are looking into instead')):
+        rule = RULES[key]
+        for pat in rule['patterns']:
+            for m in re.finditer(pat, text, re.I):
+                around = ' '.join(text[max(0, m.start() - 40):m.end() + 40].split())
+                probs.append(f'{rule["rule"]}: {where} says "{m.group(0).strip()}" (…{around}…); {fix}')
+    return probs
+
+def cost(text):
+    return len(text) * CREDITS_PER_CHAR
+
 def check_script(r, secs):
     """Problems that stop a run before any credits are spent."""
     probs = []
@@ -137,6 +161,7 @@ def check_script(r, secs):
         if squash(q) not in squash(spoken): probs.append(f'quotation from the page is not verbatim in the script: "{q}"')
     for n, b in secs:
         if len(b) > 4500: probs.append(f'section {n} is {len(b)} characters; split it (limit 4,500)')
+        probs += wording(b, f'section {n}')
     return probs
 
 
@@ -317,6 +342,7 @@ def check_episode(secs):
     for n, b, who in secs:
         if who not in VOICES: probs.append(f'section {n} names an unknown voice [{who}]; use one of {", ".join(VOICES)}')
         if len(b) > 4500: probs.append(f'section {n} is {len(b)} characters; split it (limit 4,500)')
+        probs += wording(b, f'section {n}')
     intro = secs[0][1].lower() if secs else ''
     if 'rook calloway' not in intro or 'synthetic voice' not in intro:
         probs.append('the intro must say "I\'m Rook Calloway, an AI persona with a synthetic voice." (Apple AI disclosure; the music cues on his name)')
@@ -338,7 +364,7 @@ def check_episode(secs):
         probs.append('the outro must say the research team are AI personas')
     return probs
 
-def episode(path, out, model, dry, music):
+def episode(path, out, model, dry, music, signoff=None):
     """Voice a standalone multi-voice script to OUT, with a receipt beside it. Touches no Read."""
     log = lambda *m: print(*m, file=sys.stderr)
     secs = parse_script(Path(path), with_voice=True)
@@ -353,6 +379,11 @@ def episode(path, out, model, dry, music):
         log(f'  Estimate: about {round(chars * CREDITS_PER_CHAR):,} credits for one take of every section ({CREDITS_PER_CHAR}/char); '
             f'retakes allowed: {MAX_RETAKES}. Post this to the editor and wait for the go.')
         return
+    estimate = round(chars * CREDITS_PER_CHAR)
+    if not signoff:
+        sys.exit(f'Longer audio is never voiced without the editor\'s sign-off on the estimate (rulebook A-03). Estimate: about '
+                 f'{estimate:,} credits. Post it, wait for the go, then run again with --signoff "who said yes, when, to what number". '
+                 'No credits spent.')
     before = credits_used()
     work = Path(tempfile.mkdtemp(prefix='hubcast-voice-'))
     clips, receipt, ear, heard_words = [], [], [], []
@@ -378,28 +409,34 @@ def episode(path, out, model, dry, music):
     after = credits_used()
     rec = {'script': str(path), 'model': model, 'voices': {w: voice_id(w) for w in sorted({w for _, _, w in secs})},
            'characters': chars, 'duration_s': dur, 'sections': receipt, 'needs_ear_check': ear, 'music': music_rec,
+           'estimate': estimate, 'signoff': signoff, 'retakes_allowed': MAX_RETAKES,
            'credits_used': (after - before) if before is not None and after is not None else None,
            'note': 'credits_used is the account counter before and after; it can lag by a minute.'}
     out.with_suffix('.voice.json').write_text(json.dumps(rec, indent=1) + '\n')
     m, s = divmod(int(dur), 60)
     log(f'Wrote {out} ({m}:{s:02d}, {out.stat().st_size // 1024} KB) and its receipt. Credits used: {rec["credits_used"]}.')
     if ear:
-        log('NEEDS EAR CHECK: ' + '; '.join(f'{e["section"]} (match {e["match"]}, missed {e["missed_quotes"]})' for e in ear))
+        log('NEEDS EAR CHECK (a missed quote is a failed attribution: put it in the run report, rulebook E-07): ' + '; '.join(f'{e["section"]} (match {e["match"]}, missed {e["missed_quotes"]})' for e in ear))
         sys.exit(3)
 
 def main():
     global MAX_RETAKES
     if '--retakes' in sys.argv:
         i = sys.argv.index('--retakes'); MAX_RETAKES = int(sys.argv[i + 1]); del sys.argv[i:i + 2]
+    limit, signoff = CREDIT_LIMIT, None
+    if '--limit' in sys.argv:
+        i = sys.argv.index('--limit'); limit = int(sys.argv[i + 1]); del sys.argv[i:i + 2]
+    if '--signoff' in sys.argv:
+        i = sys.argv.index('--signoff'); signoff = sys.argv[i + 1].strip(); del sys.argv[i:i + 2]
     args = [a for a in sys.argv[1:] if not a.startswith('--')]
     dry = '--dry-run' in sys.argv
     model = os.environ.get('ELEVENLABS_MODEL', 'eleven_v4')
     log = lambda *m: print(*m, file=sys.stderr)
 
     if '--episode' in sys.argv:
-        if len(args) != 2: sys.exit('Usage: voice_read.py --episode SCRIPT.md OUT.mp3 [--dry-run] [--no-music]')
+        if len(args) != 2: sys.exit('Usage: voice_read.py --episode SCRIPT.md OUT.mp3 [--dry-run] [--no-music] [--signoff "who, when, estimate"]')
         music = '--no-music' not in sys.argv and os.environ.get('ROOK_MUSIC', 'on').lower() != 'off'
-        return episode(args[0], args[1], model, dry, music)
+        return episode(args[0], args[1], model, dry, music, signoff)
 
     if '--test' in sys.argv:
         out = Path(tempfile.gettempdir()) / 'rook-voice-test.mp3'
@@ -424,18 +461,30 @@ def main():
         sys.exit('Fix the spoken script before voicing it. No credits spent.')
     if dry:
         for n, b in secs: log(f'  {n:8} {len(b):5} chars  {len(quotes(b))} quote(s)')
-        log(f'  Estimate: about {round(chars * CREDITS_PER_CHAR):,} credits ({CREDITS_PER_CHAR}/char); retakes allowed: {MAX_RETAKES}.')
-        return
+        log(f'  Estimate: about {round(chars * CREDITS_PER_CHAR):,} credits ({CREDITS_PER_CHAR}/char); retakes allowed: {MAX_RETAKES}; '
+            f'limit for this job: {limit:,}.')
+    estimate = round(chars * CREDITS_PER_CHAR)
+    if estimate > limit:
+        sys.exit(f'One take of this script is about {estimate:,} credits, over the {limit:,} limit for a daily Read job (rulebook A-03). '
+                 'Shorten the script, or ask the editor with this message and run again with --limit N. No credits spent.')
+    if dry: return
 
     before = credits_used()
+    spent, stops = 0.0, []
     work = Path(tempfile.mkdtemp(prefix='rook-voice-'))
     clips, receipt, ear, heard_words = [], [], [], []
     for i, (n, b) in enumerate(secs):
         prev = secs[i - 1][1] if i else None
         nxt = secs[i + 1][1] if i + 1 < len(secs) else None
         takes = []
+        later = sum(cost(x) for _, x in secs[i + 1:])   # first takes still owed; a retake may never eat into them
         for t in range(1 + MAX_RETAKES):
-            mp3 = tts(b, model, prev, nxt)
+            if t and spent + cost(b) + later > limit:
+                stops.append({'section': n, 'match': round(takes[-1][0], 3), 'missed_quotes': takes[-1][1],
+                              'why': f'a retake would pass the {limit:,}-credit limit (about {round(spent + later):,} already committed)'})
+                log(f'  {n:8} NO RETAKE: {stops[-1]["why"]}')
+                break
+            mp3 = tts(b, model, prev, nxt); spent += cost(b)
             heard, ws = stt(mp3)
             ratio, missed = score(b, heard)
             takes.append((ratio, missed, mp3, ws))
@@ -456,14 +505,18 @@ def main():
     READS.write_text(json.dumps(data, indent=1, ensure_ascii=False) + '\n')
     rec = {'id': r['id'], 'model': model, 'voice_id': os.environ['ROOK_VOICE_ID'], 'script': f'audio/rook/{r["id"]}.script.md',
            'characters': chars, 'duration_s': dur, 'sections': receipt, 'needs_ear_check': ear, 'music': music_rec,
+           'estimate': estimate, 'credit_limit': limit, 'retakes_allowed': MAX_RETAKES, 'limit_stops': stops,
            'credits_used': (after - before) if before is not None and after is not None else None,
            'note': 'credits_used is the account counter before and after; it can lag by a minute.'}
     (AUDIO / f'{r["id"]}.voice.json').write_text(json.dumps(rec, indent=1) + '\n')
     m, s = divmod(int(dur), 60)
     log(f'Wrote {out.relative_to(ROOT)} ({m}:{s:02d}, {out.stat().st_size // 1024} KB), set the Read\'s audio field, '
-        f'and wrote the receipt. Credits used: {rec["credits_used"]}.')
+        f'and wrote the receipt. Credits used: {rec["credits_used"]} (estimate {estimate:,}, limit {limit:,}).')
+    if stops:
+        log('CREDIT LIMIT REACHED (rulebook A-03). To go past it, send the editor this: ' +
+            '; '.join(f'{x["section"]}: match {x["match"]}, missed {x["missed_quotes"]}, {x["why"]}' for x in stops))
     if ear:
-        log('NEEDS EAR CHECK: ' + '; '.join(f'{e["section"]} (match {e["match"]}, missed {e["missed_quotes"]})' for e in ear))
+        log('NEEDS EAR CHECK (a missed quote is a failed attribution: put it in the run report, rulebook E-07): ' + '; '.join(f'{e["section"]} (match {e["match"]}, missed {e["missed_quotes"]})' for e in ear))
         sys.exit(3)
 
 if __name__ == '__main__':

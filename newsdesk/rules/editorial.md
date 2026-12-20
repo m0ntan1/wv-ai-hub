@@ -13,8 +13,8 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 | E-04 | Corrections are public | Corrections file on the site; habit |
 | E-05 | Quotes are exact | Voicing tool checks that each page quote is spoken verbatim; audit |
 | E-06 | Never drop content for delivery | Audit compares script with page |
-| E-07 | Attribute the way people talk | Voicing tool to flag markers (to build); run report |
-| E-08 | "What we're looking into" | Checker to flag the old wording (to build); audit |
+| E-07 | Attribute the way people talk | Voicing tool and site checker refuse spoken markers; run report |
+| E-08 | "What we're looking into" | Voicing tool and site checker refuse the old wording; audit |
 
 ### E-01  Report the weather, don't make it rain
 
@@ -83,7 +83,7 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 | **Rule** | Carry every quote with natural attribution: "The outlet reported that...", "Asked about the route, she said...", or simply "he said". That includes accusations, disputed numbers and legal claims: name who said it and to whom, and the listener knows whose words they are. The spoken words "quote" and "end quote" are not used. If natural attribution cannot make clear whose words they are, do not fall back on the markers and do not cut the quote: flag the line, say why it failed, and it goes to the editor and into the run report so the method improves. |
 | **Why** | "Quote/endquote is too mechanical and an AI tell." Editor, Dec 20, 2026. |
 | **Applies** | Every voiced script |
-| **Enforced** | Voicing tool to flag any spoken "quote" marker (to build); failed attributions listed in the run report |
+| **Enforced** | Voicing tool and site checker refuse a spoken "quote" marker (scripts dated Dec 20, 2026 on); a quote the transcript misses is listed as a failed attribution for the run report |
 | **Decision** | L-028, L-032, L-038, L-042 |
 
 ### E-08  "What we're looking into"
@@ -93,5 +93,5 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 | **Rule** | No "what we can't confirm" sections and no "we didn't read". Open questions are framed as lines of reporting. They stay accurate: never imply we read what we did not. One exception, for attribution only: when running another outlet's report, a piece may say "we haven't confirmed that independently". |
 | **Why** | "When we say we didn't read something it looks lazy and sloppy not editorial consistent." Editor, Dec 19, 2026. |
 | **Applies** | Read, series, long reads |
-| **Enforced** | Checker to flag the old wording (to build); audit |
+| **Enforced** | Voicing tool and site checker refuse the old wording (pages and scripts dated Dec 19, 2026 on); audit |
 | **Decision** | L-034, L-037 |
