@@ -82,6 +82,7 @@ Every other page uses the front-page card. The scripts that draw the cards are i
 - **At deploy, Netlify runs five small Python scripts** (`netlify.toml`): `tools/stamp.py` (the "Data updated" time), `tools/changes.py` (the date each case card last changed), `tools/build_pages.py` (one real HTML page per route, so search engines and share previews see real pages), `tools/build_follow.py` (a calendar and RSS feed per county and project), and `tools/build_feeds.py` (the site-wide calendar, RSS feeds and the podcast feed, so a new Read reaches podcast apps on deploy). The per-page HTML and per-county feeds aren't committed.
 - **GitHub Actions** pull news headlines a few times a day (`.github/workflows/news.yml`) and check the data on every push and pull request (`check.yml`).
 - **The AI desk.** Weekdays, Rook drafts a Read from the day's news, filings and case files; Mercer audits it for sourcing and fairness; it arrives as a pull request, and the editor reviews every word before it merges. The instructions are in `.claude/skills/`.
+- **The rules.** Every editorial rule, the workflow and the decision log live in one place, the [Newsdesk Rulebook](newsdesk/README.md). It also shows which rules are enforced by code and which are not.
 
 ---
 
@@ -114,6 +115,7 @@ data/               The content: projects, docket, events, standing, people, net
 tools/              check.py, build_feeds.py, and the deploy scripts above; fetch_news.py and fetch_filings.py collect
 assets/scripts/     Image scripts for the share card, favicons, README banner and state map, and GitHub card
 docs/  research/    How the site is kept current; sourced dossier and verification logs
+newsdesk/           The Newsdesk Rulebook: rules, workflow, decision log, checks, and a model of the private annex
 .claude/skills/     The rooks-read, makenomistakes and content-suggestions skills used by the scheduled runs
 ```
 
@@ -123,7 +125,7 @@ Images: `pip install Pillow`, then `python3 assets/scripts/generate_og.py` (shar
 
 ## Fork it for your state, county or town
 
-The point of releasing the source is so anyone can stand up the same kind of public record for their own region.
+The point of releasing the source is so anyone can stand up the same kind of public record for their own region. Start with the [Newsdesk Rulebook](newsdesk/README.md): the rules and workflow are written to be copied.
 
 1. **Fork and clone:** `gh repo fork m0ntan1/wv-ai-hub --clone`
 2. **Replace the map.** Get county boundaries for your state from the U.S. Census cartographic boundary files, change the state FIPS code in `tools/build_geo.py`, and run it to write `data/geo.json`. Update `data/wv-outline.json` for the image scripts.

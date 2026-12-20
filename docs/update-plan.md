@@ -154,6 +154,9 @@ All data lives in `data/*.json`. The schema for each file is in `DOCS.md`. Times
 ---
 
 ## 4. Verification rules (the line we don't cross)
+
+> **The rules now live in the [Newsdesk Rulebook](../newsdesk/README.md)** (Dec 20, 2026). Where this section and the rulebook differ, the rulebook wins. This section stays for its history and its links.
+
 1. **No claim without a source the reader can open.** The checker enforces this for projects, docket cards, connections, the desk log, and hub stories.
 2. **The source must actually say it.** Numbers, names, and dates have to appear in the linked source. The Nov 2026 pass checked 202 items this way. Repeat that pass every quarter.
 3. **One weak source means ⚠ Verify,** with the reason written out. The flag stays visible until a better source confirms it.

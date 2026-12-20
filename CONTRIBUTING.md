@@ -27,4 +27,4 @@ Try to stay calm. Facts first, opinion labelled. No accusations without an offic
 
 ## About the editor
 
-The editor, Rick Thomas, works in AI, is a bitcoiner, and owns land on the proposed MARL power line route, where he has filed a protest. That stake is disclosed on every page it touches. Judge the work by its sources.
+The editor, Rick Thomas, works in AI, is a bitcoiner, and owns land on the proposed MARL power line route, where he has filed a protest. That stake is disclosed once on every piece it touches (rulebook P-05). Judge the work by its sources.
