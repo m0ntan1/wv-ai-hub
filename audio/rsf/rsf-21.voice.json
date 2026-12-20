@@ -1,0 +1,112 @@
+{
+ "script": "audio/rsf/rsf-21.script.md",
+ "model": "eleven_v4",
+ "voices": {
+  "rook": "u1vKrnJxYEQ6x1XJDwJt"
+ },
+ "characters": 10956,
+ "duration_s": 738.2,
+ "sections": [
+  {
+   "section": "intro",
+   "voice": "rook",
+   "chars": 234,
+   "takes": 1,
+   "match": 0.966,
+   "missed_quotes": []
+  },
+  {
+   "section": "place",
+   "voice": "rook",
+   "chars": 2214,
+   "takes": 1,
+   "match": 0.883,
+   "missed_quotes": []
+  },
+  {
+   "section": "thread",
+   "voice": "rook",
+   "chars": 1418,
+   "takes": 1,
+   "match": 0.939,
+   "missed_quotes": []
+  },
+  {
+   "section": "words",
+   "voice": "rook",
+   "chars": 1582,
+   "takes": 1,
+   "match": 0.972,
+   "missed_quotes": []
+  },
+  {
+   "section": "fair",
+   "voice": "rook",
+   "chars": 2211,
+   "takes": 1,
+   "match": 0.977,
+   "missed_quotes": []
+  },
+  {
+   "section": "next",
+   "voice": "rook",
+   "chars": 613,
+   "takes": 1,
+   "match": 0.882,
+   "missed_quotes": []
+  },
+  {
+   "section": "players",
+   "voice": "rook",
+   "chars": 1030,
+   "takes": 1,
+   "match": 0.903,
+   "missed_quotes": []
+  },
+  {
+   "section": "looking",
+   "voice": "rook",
+   "chars": 770,
+   "takes": 1,
+   "match": 0.984,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "voice": "rook",
+   "chars": 884,
+   "takes": 1,
+   "match": 0.966,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [
+  {
+   "section": "place",
+   "match": 0.883,
+   "missed_quotes": []
+  },
+  {
+   "section": "next",
+   "match": 0.882,
+   "missed_quotes": []
+  }
+ ],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 3.17,
+  "intro_bass": 14.17,
+  "song_offset": 0.05,
+  "outro_music_in": 668.65,
+  "outro_bass": 732.93,
+  "outro_loops": 7,
+  "length": 738.13,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "estimate": 4930,
+ "signoff": "Editor Rick Thomas, Dec 20 2026 11:40 AM ET: 'Go ahead and run it' on the Nos. 16-21 sheet (29,820 credits total; No. 21 about 4,930); No. 21 hold cleared 2:31 PM ET by his hand pull",
+ "retakes_allowed": 0,
+ "credits_used": 5043,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}
