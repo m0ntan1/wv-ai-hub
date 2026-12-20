@@ -3549,6 +3549,659 @@
     "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 19, 2026. Dec 6: every fact, quote and number was checked against the original sources, and eight items were fixed. Dec 19: a freshness pass added the federal spending record whose amount and description match NOAA's Rhea award, re-checked NOAA's systems page and Blockchain Power's figures, then checked the episode's closing section. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: Rhea's installation, the IRS roof funding, and Blockchain Power's new sites."
    },
    "approved": "2026-12-19"
+  },
+  {
+   "id": "rsf-16",
+   "n": 16,
+   "d": "2026-12-20",
+   "hour": 13,
+   "title": "The battlefield",
+   "summary": "Where the fights stand: five of them, who decides each one, who gains and who pays, and what the 2027 session can and can't undo. The certification file stays secret by rule, and a new federal law says no ratepayer subsidy for data centers.",
+   "part": "Part III, The Battlefield",
+   "projects": [
+    "monarch",
+    "fortmartin",
+    "ridgeline",
+    "marl"
+   ],
+   "counties": [
+    "Mason",
+    "Grant",
+    "Tucker",
+    "Monongalia",
+    "Ohio"
+   ],
+   "companies": [
+    "nscale",
+    "nextera",
+    "firstenergy",
+    "fundamental"
+   ],
+   "audio": "audio/rsf/rsf-16.mp3",
+   "blocks": [
+    {
+     "h": "What the places showed",
+     "body": [
+      "Thirteen place pieces. At least 31 of West Virginia's 55 counties. Three patterns kept coming back.",
+      "**People learn late, and can't see the file.** In Boone County, Commerce certified Project Country Roads by a Sept. 30 letter, with no announcement. The public learned of it from the Charleston Gazette-Mail in November [1]. In Putnam, a Gazette-Mail records request found months of standing meetings between Google's affiliate and state staff before the March announcement [2]. The papers that start these projects are closed by rule. Every letter of intent and every certification petition \"shall be deemed confidential\" [3].",
+      "**The county has a voice, not a vote.** Putnam's commission president, Andy Skidmore, said developers should follow county rules as though HB 2014 had never passed, MetroNews reported. The resolution is a stated position, not an ordinance [4]. Berkeley County asked the Attorney General what it may still do at a certified site. His office declined, citing pending and expected lawsuits, MetroNews reported [5]. Grant County's Dec. 8 agenda carried a resolution against EmberClear's Spring Run gas plant. That day, commissioners read the company's letter moving the plant elsewhere in the county, the Grant County Press reported [6][7]. Across the line in Virginia, Clarke County set aside $500,000 for a legal fight against Valley Link, The River 95.3 reported [8].",
+      "**The power is the fight.** Monarch in Mason County would run on 864 gas engines of its own [9]. Wolf Summit in Harrison County sells its whole output to a Virginia-based co-op [10][29]. Valley Link would move power west to east, PJM says, and MARL would cross four West Virginia counties between Pennsylvania and Virginia [12][24]. In place after place, the argument was less about servers than about who makes power, who carries it, and who pays."
+     ]
+    },
+    {
+     "h": "The five fights",
+     "body": [
+      "- **Wires.** MARL, NextEra's 500-kilovolt line through Monongalia, Preston, Mineral and Hampshire [12][26]. Valley Link's 765-kilovolt Valley North line, with potential routes in 19 West Virginia counties and state filings it expects in mid-2027 [13]. Appalachian Power's Manilla Ridge: a substation and two four-mile 765-kilovolt lines for Google's Putnam campus, to be filed in early 2027, MetroNews reported [11]. Decider: the Public Service Commission.",
+      "- **Plants.** Fort Martin's 1,200-megawatt gas addition, approved Nov. 17, its surcharge now appealed [17][18]. Wolf Summit, under construction, its gas line before federal regulators [10][19]. CPV Shay, Mt. Storm and Spring Run on paper [7][14][20]. Ridgeline in Tucker and TransGas's two near the Mingo-Logan line, permitted and fought in court [21][22]. Deciders: the PSC for utility plants, the DEP for air permits, then courts.",
+      "- **Campuses.** Five certified that we know of: Penzance in Berkeley, Google in Putnam, Monarch and Tamarack in Mason, Country Roads in Boone [1][23][27][28]. Warwood in Wheeling, under the law's line. A study, a stalled plan, a tabled rezoning and a rumor in Marion, Pleasants, Raleigh and Monroe. Decider: Commerce certifies; the DEP permits.",
+      "- **The law.** HB 2014 takes certified projects out of county zoning, building permits and licensing [31]. A suit in Ohio County circuit court says that's unconstitutional. Amended Nov. 23, it now names the City of Wheeling; no ruling on dismissal is reported [32]. Deciders: the Legislature and the courts.",
+      "- **The bills.** PJM's capacity price, a cost of keeping enough power on call, went from $28.92 per megawatt-day in 2024-25 to $329.17 in 2026-27, the cap. The next two also hit their caps, $325 for 2028-29. The yearly total went from $2.2 billion to $16.4 billion [25][33]. Deciders: PJM, federal regulators, the PSC."
+     ]
+    },
+    {
+     "h": "The map of deciders",
+     "body": [
+      "- **PSC:** MARL, where Staff recommends denial; decision due by Mar. 6, 2027 [26][34]. Fort Martin, with two reconsideration petitions pending [18][34]. Manilla Ridge and Valley Link once filed.",
+      "- **DEP:** pending air permits for Google, CPV Shay and Mt. Storm. Monarch's was issued Dec. 4 [14][15].",
+      "- **Commerce:** certification, behind confidential petitions [3]. Spokesperson Andy Malinoski told the Gazette-Mail that the law keeps prospective projects confidential until final approval [1].",
+      "- **Courts:** Ohio County (HB 2014) [32]; the state Supreme Court, with the Fort Martin surcharge appeal and, if refiled, Ridgeline's [18][21]; federal court in Huntington, which dismissed the Mingo residents' suit without prejudice in June [22].",
+      "- **PJM:** chose MARL and Valley Link, and runs the capacity auction [24][25].",
+      "- **Legislature:** session Jan. 13 to Mar. 13. In 2026 it approved the rule that keeps petitions confidential [3][35].",
+      "- **Federal:** a law signed Dec. 3 lets FERC permit an interstate line of 230 kilovolts or more if a state denies it or hasn't decided a year after filing. MARL's year runs out Jan. 30, five weeks before the PSC's date [26][30]. It also says \"no portion\" of a utility's added cost of serving a data center may land on other customers' rates [30].",
+      "We looked for a county or city with a binding vote on any of these. We found three. Wheeling, whose Warwood developer is bound to stay under 90 megawatts, so its new ordinance applies; council passed it Dec. 1, 5 to 0 [36]. Berkeley's planning commission, which approved QTS's concept plan in March 2025, before the law [38]. And Raleigh, which tabled the Shady Spring rezoning in 2024 [39]. Two of the three came before HB 2014."
+     ]
+    },
+    {
+     "h": "Who gains, who pays, who decides",
+     "body": [
+      "| Fight | Who gains | Who pays | Who decides | |---|---|---|---| | Wires | Counties and landowners: about $133 million in property taxes over 40 years and $65 million, NextEra estimates [26] | Opponents' consultant: West Virginia customers, over $210 million in 15 years; a NextEra witness's model, up to $1.12 a month in 2032 [26] | PSC; FERC as backstop [30] | | Plants | Mon Power and Potomac Edison: 1,200 megawatts of new gas power [17]; Wolf Summit: 500 construction jobs, the Governor says [10] | Mon Power and Potomac Edison customers: a construction surcharge from Mar. 1, 2027, amount set after a Jan. 31 filing [41]; about $515 million, the appealing groups say [18] | PSC, DEP, courts | | Campuses | Mason County: about $47.5 million a year to the commission and $90.3 million to schools, the Treasurer estimates [42] | Neighbors: nearest home 499 feet from Monarch's stacks [9]; the companies say they pay their own grid costs [11][23][28] | Commerce, DEP | | The law | Host county: 30% of the tax growth; a state income tax fund: 50% [31] | Counties and cities: zoning, permits, licenses at certified sites [31] | Legislature, courts | | The bills | Plants that clear PJM's auction: $325 per megawatt-day for 2028-29 [25] | The region's power buyers; the auction total isn't their bill, PJM notes [33] | PJM, FERC, PSC |",
+      "Most of those numbers are estimates. The builders' case is serious. Commerce says that before HB 2014, more than 50 counties had no process to rule on or regulate projects this big [43]. The Governor says Google will cover its upgrades, so home customers won't carry those costs [23]. State Treasurer Larry Pack said Mason's local revenue would rise sharply once built [42].",
+      "The other side is just as specific. Daniel Egnatoff, a PSC technical analyst, testified that without MARL, the likely result is that fewer data centers in Virginia get power, WDTV reported [44]. United Mine Workers president Brian Sanson said regulators, the Governor and HB 2014's backers \"just handed utilities a blank check,\" West Virginia Public Broadcasting reported [45]. Del. Kayla Young, D-Kanawha, said of the confidential filings, there's \"no way for them to appeal something that they don't know exists,\" the Gazette-Mail reported [1]."
+     ]
+    },
+    {
+     "h": "What the session can and can't undo",
+     "body": [
+      "Republicans kept supermajorities on Nov. 3, but by our count of the unofficial results the House goes from 91-9 to 79-21 and the Senate from 32-2 to 30-4 [46]. Two 2026 bills to restore local control died in committee [47]. The 2027 bill list showed no data center bill as of Dec. 19 [37]. The PSC's rule on keeping coal plants able to run at 69% goes to the full Legislature in January, West Virginia Watch reported [48].",
+      "Some things are already in motion. Wolf Summit broke ground Apr. 22 [10]. Monarch's earth-moving started before its Dec. 4 air permit [9][15]. On Dec. 9 Nscale began pausing work to seek financing; the Governor puts the idled workers at 600 to 700, WSAZ reported [16]. Five certifications are issued [1][23][27][28]. Fort Martin is approved, under reconsideration and appeal [17][18]. Ridgeline's and TransGas's air permits were issued [21][22]. And a state session can't change the new federal law [30]. What a new state law would do to projects already certified, nobody has said."
+     ]
+    },
+    {
+     "h": "Holding ourselves to account",
+     "body": [
+      "Nos. 01 to 15 were each checked independently before they ran; each episode's review note lists the fixes. Three fixes matter here. MARL's applicant is NextEra, not Valley Link. Warwood's developer is Silicon Foundry Energy LLC. Valley Link's route enters Loudoun County, Virginia, before Maryland. Our site's public corrections list has 10 entries, including that company name [40]."
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **The PSC's MARL order,** due by Mar. 6, and whether NextEra turns to FERC after Jan. 30 [26][30].",
+      "- **Fort Martin:** the PSC's ruling on reconsideration, the Supreme Court's docket for the surcharge appeal, and the companies' first surcharge filing, due Jan. 31 [18][41].",
+      "- **Grant County's Dec. 8 minutes,** for the resolution vote, and Spring Run's first permit filing at its new site [6][7].",
+      "- **Monarch's restart date** and Nscale's financing [16].",
+      "- **How much of PJM's capacity price reaches West Virginia bills,** as the utilities' rate filings show [25].",
+      "- **Any 2027 bill on HB 2014,** and its reach to certified projects [37].",
+      "- **A refiled Ridgeline appeal** at the Supreme Court of Appeals [21]."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "Mike Tony, \"WV certified Boone County data center campus project without public announcement,\" Charleston Gazette-Mail, Nov 7, 2026",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-certified-boone-county-data-center-campus-project-without-public-announcement/article_71b7db6a-652f-44fb-a6ba-b3cd7f17babf.html"
+    },
+    {
+     "n": 2,
+     "label": "Mike Tony, Charleston Gazette-Mail, May 2, 2026 (Herridge letter, standing meetings; as used in No. 06)",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/1-year-post-hb-2014-data-center-environmental-protection-transparency-limits-loom/article_e166f9fb-6ec8-4d1e-945a-5ec010e661bd.html"
+    },
+    {
+     "n": 3,
+     "label": "WV Secretary of State, 145 CSR 20, §145-20-15 Confidentiality, effective Apr 1, 2026",
+     "url": "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=58817&Format=PDF"
+    },
+    {
+     "n": 4,
+     "label": "Jack Carlson, \"Putnam County Commission approves data center resolution; developers must comply with county rules going forward,\" WV MetroNews, Sep 29, 2026",
+     "url": "https://wvmetronews.com/2026/09/29/putnam-county-commission-approves-data-center-resolution-developers-must-comply-with-county-rules-going-forward/"
+    },
+    {
+     "n": 5,
+     "label": "Brad McElhinny, \"County wants more specifics on local control of high-impact data centers, but AG declines,\" WV MetroNews, Oct 26, 2026",
+     "url": "https://wvmetronews.com/2026/10/26/county-wants-more-specifics-on-local-control-of-high-impact-data-centers-but-ag-declines/"
+    },
+    {
+     "n": 6,
+     "label": "Grant County Commission, agenda, Dec 8, 2026, item \"Resolution Opposing the Spring Run Energy Project\"; Dec 18 agenda and the commission's minutes page checked Dec 19 (latest posted minutes predate Dec 8)",
+     "url": "https://www.grantcountywv.org/agencies/agendas/26-12-8GCCMtgAgenda.pdf",
+     "more": [
+      "https://www.grantcountywv.org/agencies/minutes/CommissionMinutes.php"
+     ]
+    },
+    {
+     "n": 7,
+     "label": "Madison Rose, \"EmberClear announces new location for proposed Grant County power plant,\" Grant County Press, Dec 15, 2026, free front-page summary (as used in No. 09)",
+     "url": "https://grantcountypress.com/index.php?option=com_content&view=featured&Itemid=101&limitstart=0"
+    },
+    {
+     "n": 8,
+     "label": "The River 95.3, \"CC Board of Supervisors votes to oppose transmission line,\" Aug 3, 2026 (as used in No. 13)",
+     "url": "https://theriver953.com/cc-board-of-supervisors-votes-to-oppose-transmission-line/"
+    },
+    {
+     "n": 9,
+     "label": "WVDEP Division of Air Quality, Preliminary Determination / Fact Sheet, Permit R14-0042, Monarch Cloud Campus LLC (864 engines; nearest home 499 ft; as used in No. 03)",
+     "url": "https://dep.wv.gov/news/SiteAssets/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus/Preliminary%20Determination%20R14-0042.pdf"
+    },
+    {
+     "n": 10,
+     "label": "Office of the Governor, \"Governor Morrisey Breaks Ground on Historic Wolf Summit Energy Project,\" Apr 22, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west"
+    },
+    {
+     "n": 11,
+     "label": "\"Appalachian Power holds open house in Putnam County on Manilla Ridge Transmission Project,\" WV MetroNews, Dec 9, 2026 (read Dec 19)",
+     "url": "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/"
+    },
+    {
+     "n": 12,
+     "label": "NextEra Energy Transmission MidAtlantic, MidAtlantic Resiliency Link home page",
+     "url": "https://www.midatlanticresiliencylink.com/"
+    },
+    {
+     "n": 13,
+     "label": "Valley Link Transmission Co., \"Valley North\" page (filings \"expected in mid-2027\"; 19 West Virginia county maps listed; as re-read for No. 13 Dec 19)",
+     "url": "https://vltransmission.com/valley-north/"
+    },
+    {
+     "n": 14,
+     "label": "WVDEP Division of Air Quality, NSR Permit Applications page, read Dec 19, 2026 (R14-0042 Monarch now lists a final permit, final determination and response to comments; R13-3782 Cumulus/Google, R14-0041 CPV Shay and R14-0043 Mt. Storm list application papers only)",
+     "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
+    },
+    {
+     "n": 15,
+     "label": "WVDEP Division of Air Quality, Permit R14-0042, Monarch Cloud Campus, LLC, signed, \"Issued: December 4, 2026\" (read Dec 19)",
+     "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/053-00136_PERM_14-0042_Signed.pdf"
+    },
+    {
+     "n": 16,
+     "label": "\"WSAZ Investigates: Gov. Morrisey says Nscale told him data center pause is a 'temporary blip',\" WSAZ, Dec 17, 2026 (read Dec 19; the Dec 9 start of the pause as reported in No. 03)",
+     "url": "https://www.wsaz.com/2026/12/17/wsaz-investigates-gov-morrisey-says-nscale-told-him-data-center-pause-is-temporary-blip/"
+    },
+    {
+     "n": 17,
+     "label": "Jack Carlson, \"State Public Service Commission approves $2.48 billion natural gas plant project at Fort Martin in Monongalia County,\" WV MetroNews, Nov 17, 2026",
+     "url": "https://wvmetronews.com/2026/11/17/state-public-service-commission-approves-2-48-billion-natural-gas-plant-project-at-fort-martin-in-monongalia-county/"
+    },
+    {
+     "n": 18,
+     "label": "Staff Reports, \"Groups appeal surcharge for Monongalia County data center power plant that could add $14 a month to bills,\" WV News, Dec 18, 2026 (read Dec 19; appeal filed \"on Thursday,\" Dec 17; reconsideration petitions \"remain pending\")",
+     "url": "https://www.wvnews.com/news/wvnews/groups-appeal-surcharge-for-monongalia-county-data-center-power-plant-that-could-add-14-a/article_415ce417-4b09-4ab2-8d7b-f7f38ab42bf5.html"
+    },
+    {
+     "n": 19,
+     "label": "Charles Young, \"Equitrans seeks FERC approval for $46.7M Harrison County gas pipeline,\" WV News, Nov 12, 2026 (as used in No. 04)",
+     "url": "https://www.wvnews.com/news/wvnews/equitrans-seeks-ferc-approval-for-46-7m-harrison-county-gas-pipeline/article_cf2006e8-a490-45b6-a424-e272ad487abc.html"
+    },
+    {
+     "n": 20,
+     "label": "Office of the Governor, \"Governor Morrisey Announces 2.6 GW Natural Gas Power Plant in Grant County,\" Jul 28, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-26-gw-natural-gas-power-plant-grant-county-existing-coal"
+    },
+    {
+     "n": 21,
+     "label": "West Virginia Highlands Conservancy, Tucker United and Sierra Club, \"Groups seek a hearing after procedural dismissals in Fundamental Data permit appeals,\" Aug 28, 2026",
+     "url": "https://www.wvhighlands.org/2026/08/28/groups-seek-a-hearing-after-procedural-dismissals-in-fundamental-data-permit-appeals/"
+    },
+    {
+     "n": 22,
+     "label": "U.S. District Court, S.D. W.Va., No. 3:25-cv-00714, Memorandum Opinion and Order dismissing the complaint without prejudice, Doc. 33, Jun 22, 2026 (as used in No. 12)",
+     "url": "https://law.justia.com/cases/federal/district-courts/west-virginia/wvsdce/3:2025cv00714/242696/33/"
+    },
+    {
+     "n": 23,
+     "label": "Office of the Governor, \"Governor Morrisey Announces Google Data Center Project in Putnam County,\" Mar 27, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-google-data-center-project-putnam-county"
+    },
+    {
+     "n": 24,
+     "label": "PJM Inside Lines, \"PJM Board Approves Transmission Project Changes to Support Grid Reliability,\" Nov 2026",
+     "url": "https://insidelines.pjm.com/pjm-board-approves-transmission-project-changes-to-support-grid-reliability-2/",
+     "more": [
+      "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/mid-atlantic-resiliency-link-fact-sheet.pdf"
+     ]
+    },
+    {
+     "n": 25,
+     "label": "PJM, 2028/2029 Base Residual Auction Report, Jul 14, 2026 (all prices at the $325.00 cap; 2027/2028 at the $333.44 cap; $16.4 billion both years; read Dec 19)",
+     "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+    },
+    {
+     "n": 26,
+     "label": "The Road So Far No. 10, \"The MARL counties\" (Staff's denial recommendation, Dec 4 briefs, Mar 6 deadline, federal one-year mark, NextEra's and opponents' estimates), with its sources: PSC Case 26-0075-E-CN case page",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745",
+     "more": [
+      "https://www.wdtv.com/2026/11/09/marl-hearings-end-landowners-state-staff-question-transmission-project/"
+     ]
+    },
+    {
+     "n": 27,
+     "label": "Office of the Governor, Penzance announcement (\"first High Impact Intelligence Center\"), Feb 26, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-4-billion-private-investment-west-virginias-first-high-impact"
+    },
+    {
+     "n": 28,
+     "label": "Office of the Governor, \"Governor Morrisey Announces More Than $81 Billion in New Investment at West Virginia Business Summit,\" Sep 3, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-more-81-billion-new-investment-west-virginia-business-summit"
+    },
+    {
+     "n": 29,
+     "label": "Old Dominion Electric Cooperative, Wolf Summit power purchase release, Jul 22, 2025 (as used in No. 04)",
+     "url": "https://www.odec.com/wp-content/uploads/Wolf-Summit-Press-Release-Final-7-22-25.pdf"
+    },
+    {
+     "n": 30,
+     "label": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347, P.L. 119-155), enrolled text, Sec. 2101 (transmission permitting) and new Federal Power Act Sec. 229(b)(1), \"No subsidy of data centers\" (read Dec 19)",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    },
+    {
+     "n": 31,
+     "label": "WV Legislature, Enrolled Committee Substitute for HB 2014 (2025), §5B-2-21b(d) and §11-6N",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20sub1%20enr.htm&billtype=B&houseorig=H&i=2014&sesstype=RS&yr=2025"
+    },
+    {
+     "n": 32,
+     "label": "Ohio County Circuit Court docket, CC-35-2026-C-125, now captioned *Albert Hannah v. City of Wheeling, et al.* (Trellis free case page, as read for No. 11 Dec 19)",
+     "url": "https://trellis.law/case/54069/cc-35-2026-c-125/polly-barks-v-silicon-foundry-energy-llc"
+    },
+    {
+     "n": 33,
+     "label": "PJM, 2026/2027 Base Residual Auction Report (2024/25 $28.92 and $2.2 billion; 2026/27 $329.17, the cap, and $16.1 billion)",
+     "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf"
+    },
+    {
+     "n": 34,
+     "label": "PSC of West Virginia, Case 26-0108-E-CN (Fort Martin) case page (reopened Nov 30, 2026; statutory deadline Mar 20, 2027), as cited in No. 05",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85785"
+    },
+    {
+     "n": 35,
+     "label": "WV Legislature, HB 4983 (2026) bill history (approved by the Governor Mar 27, 2026)",
+     "url": "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=4983&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+     "n": 36,
+     "label": "City of Wheeling, Council minutes, Dec 1, 2026 (Article 1365 adopted, 5 to 0; as used in No. 11)",
+     "url": "https://www.wheelingwv.gov/media/City%20Clerk/Agenda%20Links/2026/12-15-26/Council%20Minutes%2012-1-26.pdf"
+    },
+    {
+     "n": 37,
+     "label": "WV Legislature, Bill Status, 2027 Regular Session, all bills (no bills listed when rechecked Dec 19; HB 5070 \"does not exist for the 2027 Regular Session\" on its history page)",
+     "url": "https://www.wvlegislature.gov/Bill_Status/Bills_all_bills.cfm?year=2027&sessiontype=RS&btype=bill&orig=H"
+    },
+    {
+     "n": 38,
+     "label": "Steve Pearson, \"Plan For Data Center Complex Near Kearneysville Approved,\" The Observer, Apr 7, 2025 (as used in No. 13)",
+     "url": "https://observerwv.com/plan-for-data-center-complex-near-kearneysville-approved"
+    },
+    {
+     "n": 39,
+     "label": "Gailyn Markham, WVVA, Jan 9, 2024 (as used in No. 14)",
+     "url": "https://www.wvva.com/2024/01/09/residents-say-they-are-filled-with-relief-after-raleigh-county-commission-officially-tables-shady-spring-rezoning/"
+    },
+    {
+     "n": 40,
+     "label": "WV AI Hub, Receipts page, public corrections list (10 entries as of Dec 19)",
+     "url": "https://wvaihub.com/receipts#corrections"
+    },
+    {
+     "n": 41,
+     "label": "PSC of West Virginia, Commission Order, Case 26-0108-E-CN (Fort Martin), Nov 17, 2026 (the PSC \"will not calculate the GP Surcharge at this time\"; first increments Mar 1, 2027, on a filing due Jan 31, 2027)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307"
+    },
+    {
+     "n": 42,
+     "label": "WV State Treasurer, \"Treasurer Pack Releases Data Center Impact Report for Two Mason County Projects,\" Oct 13, 2026",
+     "url": "https://wvtreasury.gov/About/Press-Releases/details/treasurer-pack-releases-data-center-impact-report-for-two-mason-county-projects"
+    },
+    {
+     "n": 43,
+     "label": "WV Department of Commerce, \"West Virginia Responsible Data Center Development Plan,\" Aug 11, 2026",
+     "url": "https://westvirginia.gov/wp-content/uploads/2026/08/Data-Center-Principles-August-2026-FINAL-8-26.pdf"
+    },
+    {
+     "n": 44,
+     "label": "WDTV News Staff, \"State utility engineer recommends PSC deny NextEra's MARL transmission line in full,\" Sep 10, 2026",
+     "url": "https://www.wdtv.com/2026/09/10/state-utility-engineer-recommends-psc-deny-nexteras-marl-transmission-line-full/"
+    },
+    {
+     "n": 45,
+     "label": "\"2 Groups Protest PSC's Fort Martin Decision,\" West Virginia Public Broadcasting, Nov 19, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/2-groups-protest-pscs-fort-martin-decision/"
+    },
+    {
+     "n": 46,
+     "label": "WV Secretary of State, 2026 General Election results (unofficial; as counted in No. 02)",
+     "url": "https://results.enr.clarityelections.com/WV/127496/web.345435/#/summary",
+     "more": [
+      "https://www.wvlegislature.gov/House/roster.cfm"
+     ]
+    },
+    {
+     "n": 47,
+     "label": "WV Legislature, HB 5620 and SB 658 (2026) bill histories (as used in No. 02)",
+     "url": "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=5620&year=2026&sessiontype=RS&btype=bill",
+     "more": [
+      "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=658&year=2026&sessiontype=RS&btype=bill"
+     ]
+    },
+    {
+     "n": 48,
+     "label": "Henry Culvyhouse, \"West Virginia lawmakers approve 69% capacity rule for coal-fired power plants,\" West Virginia Watch, Nov 11, 2026 (as used in No. 01)",
+     "url": "https://westvirginiawatch.com/2026/11/11/west-virginia-lawmakers-approve-69-capacity-rule-for-coal-fired-power-plants/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 17: Landowners and neighbors.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-20",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 19 and Dec 20, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass added Monarch's air permit and construction pause, the Fort Martin appeal, the new federal data center cost rule and PJM's latest capacity prices. Dec 20: a quote pass put most quotes into our own words, still credited, and he checked each one against its source for meaning and credit; two were tightened. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: the PSC's MARL order, Fort Martin's next rulings, Grant County's Dec. 8 minutes and Monarch's restart."
+   },
+   "approved": "2026-12-20"
+  },
+  {
+   "id": "rsf-17",
+   "n": 17,
+   "d": "2026-12-20",
+   "hour": 14,
+   "title": "Landowners and neighbors",
+   "summary": "The people living next to the lines and campuses: who they are, what ties their fights together across counties, whether they talk to each other, and what they want. Part IV opens with the players.",
+   "part": "Part IV, The Players",
+   "projects": [
+    "marl",
+    "monarch",
+    "ridgeline"
+   ],
+   "counties": [
+    "Mason",
+    "Tucker",
+    "Grant",
+    "Jefferson",
+    "Berkeley"
+   ],
+   "companies": [
+    "nextera",
+    "nscale",
+    "fundamental"
+   ],
+   "audio": "audio/rsf/rsf-17.mp3",
+   "blocks": [
+    {
+     "h": "Who they are",
+     "body": [
+      "In many places this series has visited, somebody who lives there stood up at a meeting and asked a version of the same question: why didn't anybody tell us?",
+      "These are the people who asked. They come in two kinds.",
+      "The first kind fights the wires. West Virginians Against Transmission Injustice, or WATI, is a 501(c)(4) that says it speaks for people in Hampshire and Mineral, two counties on NextEra's MARL route [1]. Its president, Anthony (Tony) Campbell, testified at the Public Service Commission in October [2][3]. On Valley Link, the Valley North Opposition Alliance fights a line it says crosses 19 counties, with Andrew Ekberg as spokesman [4]. In Jefferson County there is Jefferson County VOLT [22], and a volunteer group of farmers and neighbors led by landowner Dan McGinn [6][18]. Bass Pro Shops founder Johnny Morris opposes Valley North too, citing farms that go back centuries [33].",
+      "The second kind fights the campuses. Mason County United at Monarch. Putnam United at Google's Buffalo site. Tucker United at Ridgeline. The Spring Run Defense Alliance in Grant County. No Data Centers in the Eastern Panhandle. Residents in Warwood and in Mingo County who went to court [7][8][9][10] (No. 11).",
+      "Then there are the ones with no group at all. About 170 people and organizations had party status in the MARL case by Aug. 10, No. 10 counted. Most had no lawyer, MetroNews reported [11] (No. 10)."
+     ]
+    },
+    {
+     "h": "The thread across places",
+     "body": [
+      "In No. 01, the early objections to House Bill 2014 came from officials and an environmental group, mostly about money (No. 01). The neighbors came later.",
+      "In Mason County, Monarch's neighbors have a group, Mason County United, and a campus planning 864 gas engines next door [17] (No. 03). By Aug. 14, owners of 24 of the 53 Meadowlands Estates homes had sold to Nscale. On Dec. 9 Nscale began pausing work to line up financing (No. 03). In Putnam, talk of Google's plans took up more than an hour of an April commission meeting [21]. In Boone, a Danville meeting filled the community center Dec. 3 (No. 07). In Tucker, the first anyone heard of Ridgeline was a newspaper notice, the Davis mayor told NPR [13]. In Grant, the commission signed a letter against Spring Run on Nov. 17; on Dec. 8 it read EmberClear's letter moving the plant south of Petersburg [8] (No. 09). In Warwood, 12 residents sued, and the city wrote its own rules, passed Dec. 1, 5 to 0 (No. 11). In Mingo, residents sued in federal court (No. 12).",
+      "On the lines, MARL's crowd went to the PSC. Over the whole case, letters to the PSC ran 10,898 opposed and 172 in support, The Dominion Post reported after the last briefs [28]. Valley Link hasn't filed; its Ranson open house drew hundreds [5]. At the line's Maryland end, Frederick County's council voted Dec. 15 to oppose it [32]."
+     ]
+    },
+    {
+     "h": "Do they talk to each other?",
+     "body": [
+      "The campus groups do, on paper. On Sept. 8, a WV Citizen Action Group release announced the WV Data Center Accountability Project, with voices from five places plus the Sierra Club and the Highlands Conservancy. Its first demand is local control and community consent [7]. Rupok Bhuiyan of the Eastern Panhandle group said that what one county learns gets passed to every other county [7]. A Warwood resident who spoke for the city's new rules sits on it (No. 11).",
+      "The line groups are looser. WATI's charter covers lines anywhere in the state [1]. By April, Campbell was warning about Valley North too, the Mineral News & Tribune reported [15].",
+      "We found no formal tie between the two kinds: no shared coalition, lawyer or venue. The nearest overlap is cost. On Dec. 17, Citizen Action Group, Energy Efficient West Virginia and Solar United Neighbors asked the state Supreme Court to cancel a surcharge on Mon Power and Potomac Edison bills for a new gas plant at Fort Martin [29][30]. That's No. 05. Co-counsel Emmett Pepper said making families and small businesses cover data center costs is a bad idea, and \"we believe it is also unlawful,\" MetroNews reported [29]."
+     ]
+    },
+    {
+     "h": "What they want",
+     "body": [
+      "Notice first. Campbell told the PSC that some people are still surprised the line would run near their homes [3]. In Mingo in 2025, Pam Surber said a great many people had heard nothing at all about the proposal, West Virginia Watch reported [10].",
+      "A say. Elaine Matheny said Mason County residents had no say in it [7]. Tucker United's Amy Margolies said the group backs economic growth, but on the community's own terms [7]. Now she names the target, HB 2014 itself, West Virginia Watch reported [26].",
+      "Fair cost. Campbell's version, to WVPB in April: \"everybody in West Virginia is gonna end up paying for it\" [16]. McGinn likened the line to an extension cord, West Virginia Watch reported [6]. WATI's final MARL brief, as The Dominion Post quoted it, said NextEra \"never addresses\" why West Virginians object by such wide margins [28].",
+      "And standing. Ekberg fears the new federal permitting law will give the community less of a voice [4]. Spring Run organizer Christine Scott told supporters that a letter against the plant would not stop it from being built [8].",
+      "Some neighbors want the projects. In Mingo, Ernie Sammons, who said he was selling the Twisted Gun land to TransGas, was the only supporter to speak at an August 2025 meeting. He said he would support the project even if he had nothing to gain financially, West Virginia Watch reported [10]. In Mason, Sandra Kapp said growth is what West Columbia needs [17]. Sandy Dunn, who developed Meadowlands and handled Nscale's buyouts there, told WSAZ in June the disruption is part of the cost of progress [12]. Grant County's paper says residents are still split [8]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The builders have a case, and they make it. Valley Link says Valley North isn't being built for any one customer, data center, county or industry, and projects nearly $14 million a year in property tax, West Virginia Watch reported [6]. NextEra told the PSC the line would fix reliability problems that reach West Virginia, wherever the demand is [28]. And the public is not one camp. A WMOV radio poll found 62% of voters opposed data centers; after arguments on jobs and security, about 50%, The Inter-Mountain reported [31].",
+      "Where the record has backed the neighbors: PSC Staff witness Daniel Egnatoff found no evidence of a material benefit to West Virginia, and testified that landowners felt cornered [14] (No. 10). Staff repeated it in its final brief; the order is due by Mar. 6 (No. 10). In Mason, the DEP found muddy water from the site had run onto neighbors' land in July and ordered repairs (No. 03).",
+      "Where their case has lost or needs context: the Air Quality Board rejected 16 of the Tucker groups' 17 objections, agreeing on one (No. 09). A federal judge ruled against the Mingo residents three times, though the last dismissal leaves room to sue again (No. 12). McGinn said \"they're going to send us the bill for $5 billion,\" MetroNews reported [5]. PJM's $5.1 billion covers the whole Valley Link package, Virginia line included, and Valley Link says millions of customers share it (No. 13). WATI's bylaws describe the lines as meant only for Virginia data centers [1]; a PJM witness said West Virginia could still gain reliability from the grid (No. 10). The poll McGinn cites, 70% against, was one his group ran with a research firm [18]. Tucker United paid for its own study, whose author could not measure tourism effects; Fundamental Data did not comment [26][35].",
+      "These are fights over costs and benefits, argued in the open."
+     ]
+    },
+    {
+     "h": "Naming check",
+     "body": [
+      "Private people named here, each first named by a newsroom in this fight: Dan McGinn, coalition leader (MetroNews [5]; West Virginia Watch [6]); Pam Surber and Ernie Sammons, speakers at a public meeting (West Virginia Watch [10]); Sandra Kapp, a resident quoted on camera (WSAZ [17]); Sandy Dunn, Nscale's buyout realtor (WSAZ [12]). Group leaders and members named by news or their group's release: Campbell [1][2], Ekberg [4], Matheny, Margolies, Ransom, Bhuiyan [7], Scott [8]; also Kotcon [7], Young [20] and Pepper [29]. Johnny Morris is a public figure, named by the press [33]. No addresses or comment letters. After Nov. 3: Olivia Miller of the Highlands Conservancy won House District 80, and her term began Dec. 1 [19][23][24]."
+     ]
+    },
+    {
+     "h": "Baseline, one line per party",
+     "body": [
+      "- **WV Data Center Accountability Project:** campus coalition, launched Sept. 8. Against HB 2014 as written [7].",
+      "- **WV Citizen Action Group:** issued its release; Fort Martin appellant [7][29].",
+      "- **Tucker United:** Amy Margolies. Against Ridgeline; commissioned the Hicks study [7][26].",
+      "- **Putnam United:** Heather Ransom. Wants consent [7].",
+      "- **Mason County United:** Elaine Matheny. Opposed [7][25].",
+      "- **No Data Centers in the Eastern Panhandle:** Rupok Bhuiyan. Against [7].",
+      "- **Spring Run Defense Alliance:** Christine Scott. Against Spring Run, which is moving [8].",
+      "- **WV Highlands Conservancy:** Olivia Miller, now a delegate. Against Ridgeline's permit [7][23].",
+      "- **Sierra Club WV:** Jim Kotcon. Against [7].",
+      "- **WV NAACP:** Loretta Young. Wants a moratorium [20].",
+      "- **Energy Efficient WV:** Emmett Pepper. Fort Martin appeal [29].",
+      "- **WATI:** Anthony Campbell. Against MARL and Valley North [1][15][28].",
+      "- **MARL parties:** about 170. Mostly against (No. 10).",
+      "- **Valley North Opposition Alliance:** Andrew Ekberg. Against [4].",
+      "- **Jefferson County VOLT and McGinn's coalition:** Against Valley North [6][18][22].",
+      "- **Counsel:** Appalachian Mountain Advocates."
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **Grant County's Spring Run resolution,** on the Dec. 8 agenda. The commission's minutes would show the vote (No. 09).",
+      "- **The Spring Run Defense Alliance's next step,** now that the plant is moving out of the Spring Run area [8].",
+      "- **A tie between line and campus groups:** a shared filing, lawyer or event on the record.",
+      "- **The MARL order,** due by Mar. 6, 2027, and how it weighs the landowners' testimony (No. 10).",
+      "- **Valley Link's filing,** expected mid-2027, and who intervenes (No. 13)."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "West Virginians Against Transmission Injustice (WATI), \"About WATI\" and bylaws, read Dec 6 and Dec 19, 2026",
+     "url": "https://www.wvatli.org/about-wati"
+    },
+    {
+     "n": 2,
+     "label": "Chris Schulz, \"Regulatory Hearing For Proposed Transmission Line Ends Early,\" West Virginia Public Broadcasting, Nov 2, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/regulatory-hearing-for-proposed-transmission-line-ends-early/"
+    },
+    {
+     "n": 3,
+     "label": "Mike Nolting, \"MARL interveners raise more land agent concerns, question need for project,\" WV MetroNews, Oct 29, 2026",
+     "url": "https://wvmetronews.com/2026/10/29/marl-interveners-raise-more-land-agent-concerns-question-need-for-project/"
+    },
+    {
+     "n": 4,
+     "label": "Maria Young, \"Trump Signs 'Monumental' But Controversial BAAJA,\" West Virginia Public Broadcasting, Dec 3, 2026",
+     "url": "https://wvpublic.org/story/government/trump-signs-monumental-but-controversial-baaja/"
+    },
+    {
+     "n": 5,
+     "label": "Marsha Chwalik, \"Hundreds attend Valley Link project meeting in Ranson under shadow of tower-sized banner,\" WV MetroNews, Nov 19, 2026",
+     "url": "https://wvmetronews.com/2026/11/19/hundreds-attend-valley-link-project-meeting-in-ranson-under-shadow-of-tower-sized-banner/"
+    },
+    {
+     "n": 6,
+     "label": "Mike Chalmers, \"Valley North's proposed transmission line has sparked a familiar debate over land, resources, power,\" West Virginia Watch, Oct 26, 2026",
+     "url": "https://westvirginiawatch.com/2026/10/26/valley-norths-proposed-transmission-line-has-sparked-a-familiar-debate-over-land-resources-power/"
+    },
+    {
+     "n": 7,
+     "label": "WV Citizen Action Group, \"Communities Unite to Form WV Data Center Accountability Project,\" release dated Sep 8, 2026 (posted Sep 10)",
+     "url": "https://wvcag.org/communities-unite-to-form-wv-data-center-accountability-project/"
+    },
+    {
+     "n": 8,
+     "label": "Grant County Press, front-page summaries: Tiffany Hess, \"Spring Run Power Plant: Commission takes a stand, but the fight is far from over\" (Nov 20, 2026) and \"Spring Run Alliance plans next steps as county opposes power plant\" (Nov 24, 2026); \"Dominion confirms Mt. Storm plans, says it is not involved in Spring Run proposal\" (Dec 1, 2026); Madison Rose, \"EmberClear announces new location for proposed Grant County power plant\" (Dec 15, 2026)",
+     "url": "https://grantcountypress.com/index.php?option=com_content&view=featured&Itemid=101&limitstart=5",
+     "more": [
+      "https://grantcountypress.com/index.php?option=com_content&view=featured&Itemid=101&limitstart=0"
+     ]
+    },
+    {
+     "n": 9,
+     "label": "Scott Neuman, \"Plans for a data center threaten scenic wilderness and dark skies in West Virginia,\" NPR, Oct 31, 2026 (Tucker United)",
+     "url": "https://www.npr.org/2026/10/31/nx-s1-5992790/data-centers-west-virginia-skiing-dark-skies"
+    },
+    {
+     "n": 10,
+     "label": "Caity Coyne, \"'Enough devastation:' Mingo, Logan residents worry about proposed power plants, data centers in WV,\" West Virginia Watch, Sep 2, 2025",
+     "url": "https://westvirginiawatch.com/2025/09/02/enough-devastation-mingo-logan-residents-worry-about-proposed-power-plants-data-centers-in-wv/"
+    },
+    {
+     "n": 11,
+     "label": "Mike Nolting, \"Property owners question NextEra in first day of MARL PSC hearing,\" WV MetroNews, Oct 26, 2026",
+     "url": "https://wvmetronews.com/2026/10/26/property-owners-question-nextera-in-first-day-of-marl-psc-hearing/"
+    },
+    {
+     "n": 12,
+     "label": "Charlie Roth, \"Mason County data center developer, Nscale, offering to buy neighboring homes,\" WSAZ, Jun 10, 2026",
+     "url": "https://www.wsaz.com/2026/06/10/mason-county-data-center-developer-nscale-offering-buy-neighboring-homes/"
+    },
+    {
+     "n": 13,
+     "label": "Same NPR story as [9] (legal notice; Tucker United's spokesperson)",
+     "url": "https://www.npr.org/2026/10/31/nx-s1-5992790/data-centers-west-virginia-skiing-dark-skies"
+    },
+    {
+     "n": 14,
+     "label": "WDTV News Staff, \"State utility engineer recommends PSC deny NextEra's MARL transmission line in full,\" Sep 10, 2026",
+     "url": "https://www.wdtv.com/2026/09/10/state-utility-engineer-recommends-psc-deny-nexteras-marl-transmission-line-full/"
+    },
+    {
+     "n": 15,
+     "label": "\"Transmission project draws mounting opposition,\" Mineral News & Tribune / WV News (\"For the News & Tribune\"), Apr 19, 2026",
+     "url": "https://www.wvnews.com/mineralnews/transmission-project-draws-mounting-opposition/article_c0f2db9c-f14b-4cb0-8d3d-d4af34defbc2.html"
+    },
+    {
+     "n": 16,
+     "label": "Same WVPB story as [2] (Campbell's April quote, as WVPB re-reported it)",
+     "url": "https://wvpublic.org/story/energy-environment/regulatory-hearing-for-proposed-transmission-line-ends-early/"
+    },
+    {
+     "n": 17,
+     "label": "Charlie Roth, \"'Total shocker': Residents react to second data center coming to Mason County,\" WSAZ, Sep 4, 2026",
+     "url": "https://www.wsaz.com/2026/09/04/total-shocker-residents-react-second-data-center-coming-mason-county/"
+    },
+    {
+     "n": 18,
+     "label": "Jeff Jenkins, \"Valley Link opposition group now armed with poll results,\" WV MetroNews, Oct 4, 2026",
+     "url": "https://wvmetronews.com/2026/10/04/valley-link-opposition-group-now-armed-with-poll-results/"
+    },
+    {
+     "n": 19,
+     "label": "Chase Hughart, \"Democrats, Republicans split Monongalia County House of Delegates victories,\" WV News, Nov 3, 2026 (election-night results)",
+     "url": "https://www.wvnews.com/morgantownnews/news/local/democrats-republicans-split-monongalia-county-house-of-delegates-victories/article_94b430ce-09ab-443c-8db0-44fc24d772a1.html"
+    },
+    {
+     "n": 20,
+     "label": "\"WV NAACP Demands Moratorium on Data Centers...,\" Black By God (blackbygod.org), Sep 4, 2026",
+     "url": "https://blackbygod.org/articles/news/wv-naacp-demands-moratorium-on-data-centers-microgrids-opposes-hb-2014/"
+    },
+    {
+     "n": 21,
+     "label": "Jack Carlson, \"Putnam County residents speak out about proposed Google data center near Buffalo,\" WV MetroNews, Apr 14, 2026",
+     "url": "https://wvmetronews.com/2026/04/14/putnam-county-residents-speak-out-about-proposed-google-data-center-near-buffalo/"
+    },
+    {
+     "n": 22,
+     "label": "Jefferson County Voices Opposing Line Transmission (VOLT), \"Protect our community\" page, read Dec 6, 2026",
+     "url": "https://landing.jeffcovoltwv.org/protect-our-community"
+    },
+    {
+     "n": 23,
+     "label": "West Virginia Watch, 2026 Voter Guide, House of Delegates District 80 (Olivia Miller, interim executive director of the WV Highlands Conservancy)",
+     "url": "https://westvirginiawatch.com/voter-guides/contests/2026-west-virginia-house-of-delegates-district-80/"
+    },
+    {
+     "n": 24,
+     "label": "Constitution of West Virginia, Article IV, Section 7 (legislators' terms begin \"on the first day of December next succeeding their election\")",
+     "url": "https://code.wvlegislature.gov/west-virginia-constitution"
+    },
+    {
+     "n": 25,
+     "label": "Chris Schulz, \"Community Group Reacts To Data Center Work Stoppage,\" West Virginia Public Broadcasting, Dec 11, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/community-group-reacts-to-data-center-work-stoppage/"
+    },
+    {
+     "n": 26,
+     "label": "Henry Culvyhouse, \"Tucker County data center could result in no jobs, plummeting home values, according to study,\" West Virginia Watch, Dec 8, 2026",
+     "url": "https://westvirginiawatch.com/2026/12/08/tucker-county-data-center-could-result-in-no-jobs-plummeting-home-values-according-to-study/"
+    },
+    {
+     "n": 28,
+     "label": "David Beard, \"NextEra and MARL opponents make final pitches to PSC regarding proposed transmission line,\" The Dominion Post, Dec 9, 2026",
+     "url": "https://www.dominionpost.com/2026/12/09/nextera-and-marl-opponents-make-final-pitches-to-psc-regarding-proposed-transmission-line/"
+    },
+    {
+     "n": 29,
+     "label": "Jack Carlson, \"Appeal filed to state Supreme Court over ratepayer surcharges on Fort Martin Power Station project,\" WV MetroNews, Dec 17, 2026",
+     "url": "https://wvmetronews.com/2026/12/17/appeal-filed-to-state-supreme-court-over-ratepayer-surcharges-on-fort-martin-power-station-project/"
+    },
+    {
+     "n": 30,
+     "label": "Chris Schulz, \"Ratepayers Rally, Appeal To The State Supreme Court To Stop Utility Bill Surcharge,\" West Virginia Public Broadcasting, Dec 18, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/ratepayers-rally-appeal-to-the-state-supreme-court-to-stop-utility-bill-surcharge/"
+    },
+    {
+     "n": 31,
+     "label": "Anthony Gaynor, \"Poll: Majority opposes data centers, though numbers shift when new info is presented,\" The Inter-Mountain, Dec 11, 2026",
+     "url": "https://www.theintermountain.com/news/local-news/2026/12/poll-majority-opposes-data-centers-though-numbers-shift-when-new-info-is-presented/"
+    },
+    {
+     "n": 32,
+     "label": "Erik Anderson, \"County Council approves letter opposing planned transmission line,\" The Frederick News-Post (Md.), as carried by Yahoo News, Dec 16, 2026",
+     "url": "https://www.yahoo.com/news/articles/county-council-approves-letter-opposing-045900579.html"
+    },
+    {
+     "n": 33,
+     "label": "\"Johnny Morris opposes Valley Link power line,\" Springfield Business Journal, Sep 22, 2026",
+     "url": "https://sbj.net/stories/johnny-morris-opposes-valley-link-power-line,105837",
+     "more": [
+      "https://www.wboy.com/video/bass-pro-shops-founder-opposes-valley-link-project/12466382/"
+     ]
+    },
+    {
+     "n": 35,
+     "label": "Joey Rather, \"Tucker County data center project will provide 'no net job growth,' study says,\" WBOY 12 News, Dec 9, 2026",
+     "url": "https://www.wboy.com/news/tucker/tucker-county-data-center-project-will-provide-no-net-job-growth-study-says/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 18: The counties.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-20",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 19 and Dec 20, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass added the Monarch pause reaction, the Tucker United study, the MARL record from the final briefs, the Fort Martin appeal and Frederick County, Maryland's vote, and re-read each private resident's naming at source. Dec 20: a quote pass put most quotes into our own words, still credited, and he checked each one against its source for meaning and credit; six were tightened. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: Grant County's Spring Run vote, the MARL order and Valley Link's filing."
+   },
+   "approved": "2026-12-20"
   }
  ]
 }

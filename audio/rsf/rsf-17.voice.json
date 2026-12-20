@@ -1,0 +1,108 @@
+{
+ "script": "audio/rsf/rsf-17.script.md",
+ "model": "eleven_v4",
+ "voices": {
+  "rook": "u1vKrnJxYEQ6x1XJDwJt"
+ },
+ "characters": 10633,
+ "duration_s": 739.3,
+ "sections": [
+  {
+   "section": "intro",
+   "voice": "rook",
+   "chars": 282,
+   "takes": 1,
+   "match": 0.98,
+   "missed_quotes": []
+  },
+  {
+   "section": "place",
+   "voice": "rook",
+   "chars": 1281,
+   "takes": 1,
+   "match": 0.95,
+   "missed_quotes": []
+  },
+  {
+   "section": "thread",
+   "voice": "rook",
+   "chars": 1470,
+   "takes": 1,
+   "match": 0.908,
+   "missed_quotes": []
+  },
+  {
+   "section": "talk",
+   "voice": "rook",
+   "chars": 1209,
+   "takes": 1,
+   "match": 0.973,
+   "missed_quotes": []
+  },
+  {
+   "section": "words",
+   "voice": "rook",
+   "chars": 1670,
+   "takes": 1,
+   "match": 0.964,
+   "missed_quotes": [
+    "everybody in West Virginia is gonna end up paying for it."
+   ]
+  },
+  {
+   "section": "fair",
+   "voice": "rook",
+   "chars": 1848,
+   "takes": 1,
+   "match": 0.944,
+   "missed_quotes": []
+  },
+  {
+   "section": "players",
+   "voice": "rook",
+   "chars": 1431,
+   "takes": 1,
+   "match": 0.947,
+   "missed_quotes": []
+  },
+  {
+   "section": "looking",
+   "voice": "rook",
+   "chars": 588,
+   "takes": 1,
+   "match": 0.927,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "voice": "rook",
+   "chars": 854,
+   "takes": 1,
+   "match": 0.958,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [
+  {
+   "section": "words",
+   "match": 0.964,
+   "missed_quotes": [
+    "everybody in West Virginia is gonna end up paying for it."
+   ]
+  }
+ ],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 5.97,
+  "intro_bass": 16.97,
+  "song_offset": 0.05,
+  "outro_music_in": 671.26,
+  "outro_bass": 734.06,
+  "outro_loops": 7,
+  "length": 739.26,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "credits_used": 4923,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}
