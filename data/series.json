@@ -4202,6 +4202,1235 @@
     "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 19 and Dec 20, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass added the Monarch pause reaction, the Tucker United study, the MARL record from the final briefs, the Fort Martin appeal and Frederick County, Maryland's vote, and re-read each private resident's naming at source. Dec 20: a quote pass put most quotes into our own words, still credited, and he checked each one against its source for meaning and credit; six were tightened. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: Grant County's Spring Run vote, the MARL order and Valley Link's filing."
    },
    "approved": "2026-12-20"
+  },
+  {
+   "id": "rsf-18",
+   "n": 18,
+   "d": "2026-12-20",
+   "hour": 15,
+   "title": "The counties",
+   "summary": "West Virginia's county commissions lost zoning power over certified data centers in 2025 and kept a share of the tax money. What the counties along the lines and campuses want, how they've pushed back at the PSC, and what they get.",
+   "part": "Part IV, The Players",
+   "projects": [
+    "marl",
+    "monarch",
+    "ridgeline",
+    "penzance",
+    "qts"
+   ],
+   "counties": [
+    "Hampshire",
+    "Berkeley",
+    "Jefferson",
+    "Mason",
+    "Grant",
+    "Tucker",
+    "Morgan"
+   ],
+   "companies": [
+    "nextera"
+   ],
+   "audio": "audio/rsf/rsf-18.mp3",
+   "blocks": [
+    {
+     "h": "Who they are",
+     "body": [
+      "West Virginia's 55 counties are run by county commissions. The state constitution's default is three elected commissioners, each serving six years, staggered so one seat is up every two years [4]. It allows other forms; Berkeley's and Jefferson's commissions each seat five [4][16][17].",
+      "They handle the county's fiscal affairs and lay its levies [4]. On data centers, the state took away their main tool. A data center or microgrid district the state certifies is not subject to county zoning, noise, lighting or land-use rules, or to local building permits [1].",
+      "What the law left them is money. When a certified high-impact data center's regular property tax grows past its starting value, 30% of that growth goes to the host county. Another 10% is shared by all counties, by population. Half goes to a state income tax fund [1]. Counties can't cut their own deals on that property: no payments in lieu of taxes, no tax increment financing [1].",
+      "So a commission can hold a hearing, pass a resolution, write a letter, hire a lawyer to argue in a state case, or ask the Attorney General a question. That's the toolbox."
+     ]
+    },
+    {
+     "h": "The thread across places",
+     "body": [
+      "In April 2025, the House-passed version of HB 2014 sent none of that tax growth directly to counties [2]. Officials from Berkeley, Jefferson, Putnam and Greenbrier objected at a Senate committee, and the committee wrote in the 30% share, West Virginia Public Broadcasting reported [3]. It was their first win.",
+      "Since then, in the places Nos. 03 to 15 covered:",
+      "- **Mason:** in July, commissioners told residents HB 2014 limits their authority, WSAZ reported [7]. They later wrote lawmakers asking for changes [8]. This month a citizens' group, Mason United, asked for a ballot question on a two-year pause. The county development authority urged a resolution setting local guidelines. All three commissioners backed a favorability scale, WV News reported [34].",
+      "- **Boone:** Commerce certified Project Country Roads on Sept. 30 without announcing it. The public learned of it from the Charleston Gazette-Mail in November [36]. That's No. 07.",
+      "- **Monongalia, Preston, Hampshire, Mineral:** all four oppose NextEra's MARL line and share one Morgantown lawyer, Bradley Stephens [12][30]. Hampshire adopted a resolution on the line's tax impact Nov. 5 [13]; Preston, its second against the line Nov. 9, 3-0 [14]. On Dec. 4, Stephens filed one joint brief for all four asking the PSC to deny it [31]. PSC Staff recommends denial too. A decision is due by March 6, 2027. That's No. 10.",
+      "- **Putnam:** a September resolution, adopted unanimously [18].",
+      "- **Berkeley:** in July it agreed to send developers a best-practices letter and draft its own criteria, which its minutes say \"will not have regulatory authority under HB 2014\" [15]. When it asked the Attorney General how far the law reaches, the AG declined, pointing to lawsuits already underway and others expected, MetroNews reported [20].",
+      "- **Grant:** a Nov. 17 letter telling EmberClear it would not back the Spring Run gas plant [23]. A formal resolution was on the Dec. 8 agenda [24]. At that meeting, commissioners read EmberClear's letter moving the plant to a site about 10 miles south of Petersburg, the Grant County Press reported [32]. The county's posted minutes run through Oct. 13 [33]. That's No. 09.",
+      "- **Jefferson and Berkeley:** both passed resolutions against Valley Link, the 765-kilovolt line, on Aug. 6 [16][17]. Jefferson's Oct. 1 letter to the PSC asks it to deny MARL as well [38]. Upshur, Lewis, Barbour and Preston are on record against Valley Link [21][22], which expects to file in mid-2027 [40]. That's No. 13.",
+      "- **Raleigh, before HB 2014:** in January 2024 the commission tabled a rezoning of over 700 acres for a data center [26]. A certified project would now skip that vote [1]."
+     ]
+    },
+    {
+     "h": "What they want",
+     "body": [
+      "Most of the record is opposition. Not all of it.",
+      "Berkeley's Eddie Gochenour told the 2025 Senate committee that counties like his wanted to be partners in West Virginia's growth, WVPB reported [3]. Of Penzance, he said he had high hopes for the project [5]. Harrison Commissioner David Hinkle told WV News the Wolf Summit plant would bring a lot of new money into the community while it is being built [10]. State Treasurer Larry Pack said local revenue in Mason would rise sharply once the projects are built [6].",
+      "Pack now wants more of that money kept local. For the 2027 session, he proposes sending more of it to county commissions and school boards instead of the state. HB 2014, he said, costs county commissions money. State Sen. Eric Tarr, R-Putnam, told WSAZ he backs the change and said the money could transform a county [35].",
+      "The other side. Monongalia's Sean Sikora told The Dominion Post that HB 2014 cost the county much of its local control. He'd hear out a data center, he said, but no pitch so far would help the county [11]. On MARL, he told WVPB the line would fix a problem that belongs to someone else [9]. Putnam Commission President Andy Skidmore said developers should follow county rules as though HB 2014 had never passed [19]. Jefferson's resolution urges people to unite against \"land seizures in West Virginia to serve data centers in Loudoun County, Virginia\" [17].",
+      "Hampshire's November resolution puts numbers on it. In a June 2025 letter, NextEra told the county MARL would bring it $100 million to $125 million over the line's life. At the PSC, NextEra's witnesses put all the affected counties combined at about $116 million to $133 million. Even the best case, the commission says, \"would not offset the lasting local costs\" [13]. If the line is approved, the four counties ask that NextEra's own property tax figure be made enforceable [31]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "Where they've been right, on the record: the 30% was written in after counties objected [3]. On MARL, Preston's lawyer was in the hearing room questioning the need for the line, its second resolution says [14]. PSC Staff, on its own analysis, recommended denial.",
+      "Where it's thinner: a resolution states a position. It doesn't bind anyone. In Grant, the residents' own organizer said it plainly. A letter against the plant would not stop it from being built, Christine Scott told an alliance meeting, the Grant County Press reported [23]. And Boone's new county website posts no agendas yet, as No. 07 found.",
+      "The builders' case about counties deserves its hearing. Commerce says that before HB 2014, more than 50 counties \"had no mechanism to approve, deny, or regulate hyperscale data center projects\" [27]. On that view, the state filled a gap rather than taking a power. Berkeley, which says it reviewed big projects itself before the law, sees it the other way, as No. 08 covered.",
+      "Across the Potomac, counties kept that power. Maryland's local governments still regulate data center siting through zoning. By October, Harford County had banned data centers, and more than half the other counties had passed moratoriums, the Maryland legislature's analysts report. Washington County, across the river from Berkeley, has a 12-month pause. Allegany and Garrett, the Maryland counties MARL would cross, have none [37][39].",
+      "None of this is a story about motives. It's a story about tools."
+     ]
+    },
+    {
+     "h": "Naming check",
+     "body": [
+      "Everyone named here is a public official, a candidate, a lawyer of record, or an organizer named in the press [23]. Residents who spoke at meetings are in the minutes by name; we don't use them.",
+      "Roles after Nov. 3, from the Secretary of State's county results, last updated Dec. 14 [28]: Gochenour finished third in Berkeley's two-seat race, 240 votes behind Democrat Z. Lansdowne. He remains president until January. In Jefferson, commissioners Pasha Majdi and Steve Stolipher lost. In Monongalia, Julie Knight won Jeff Arnett's seat [29]. Sikora, Skidmore and Keys were not on the ballot. Hampshire's Brian Brill and Grant's Tyson Riggleman were re-elected."
+     ]
+    },
+    {
+     "h": "Baseline for each party",
+     "body": [
+      "- **Andy Skidmore**, Putnam Commission President. Wants developers to follow county rules and pay for upgrades. Checked Dec. 19.",
+      "- **Eddie Gochenour**, Berkeley Commission President. Backed Penzance; fought the 2025 tax split. Term ends in January. Checked Dec. 19.",
+      "- **Cara Keys**, Jefferson Commission Vice President. Moved the Aug. 6 resolution against Valley North. Checked Dec. 19.",
+      "- **Sean Sikora**, Monongalia Commissioner. Against MARL; open to a data center that benefits the area. Checked Dec. 19.",
+      "- **The MARL commissions**: Monongalia, Preston, Hampshire and Mineral. All opposed, one lawyer, one joint brief. Checked Dec. 19."
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **Grant's Dec. 8 resolution.** The minutes of that meeting will record the vote [24][33].",
+      "- **Mineral's Dec. 9 MARL update.** On the agenda [25]; the minutes will show the outcome.",
+      "- **Mason's answer** to the development authority's resolution and Mason United's requests [34].",
+      "- **What the 30% share has paid.** The State Auditor sends the counties' shares [1]; the first payments would show the amounts.",
+      "- **The 2027 session.** Whether a bill moves more of the money to counties, as Pack proposes [35].",
+      "- **Development authorities.** Grant's Dec. 18 agenda listed naming the Seneca Rocks Regional Development Authority its official economic development entity [33]. These boards' records would show who is pitching what."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "WV Legislature, Enrolled Committee Substitute for HB 2014 (2025), §5B-2-21b(d) (local rules) and §11-6N-4(c)(4)-(5) (tax split on the regular-levy increment: 50% income tax fund, 30% host county, 10% all counties per capita; State Auditor remits; no PILOT or TIF)",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20sub1%20enr.htm&billtype=B&houseorig=H&i=2014&sesstype=RS&yr=2025"
+    },
+    {
+     "n": 2,
+     "label": "WV Legislature, Engrossed Committee Substitute for HB 2014 (as passed by the House), §11-6N-4(b)(4)",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20sub1%20eng.htm&billtype=B&houseorig=H&i=2014&sesstype=RS&yr=2025"
+    },
+    {
+     "n": 3,
+     "label": "Curtis Tate, \"Senate Committee Carves Out Microgrid Tax Revenue For Counties,\" West Virginia Public Broadcasting, Apr 9, 2025",
+     "url": "https://www.wvpublic.org/story/energy-environment/senate-committee-carves-out-microgrid-tax-revenue-for-counties"
+    },
+    {
+     "n": 4,
+     "label": "WV Constitution, Article IX, §§9-10 and 13",
+     "url": "https://www.wvlegislature.gov/WVCODE/WV_CON.cfm#articleIX",
+     "more": [
+      "https://code.wvlegislature.gov/7-1-1/"
+     ]
+    },
+    {
+     "n": 5,
+     "label": "Office of the Governor, \"Governor Morrisey Announces $4 Billion Private Investment in West Virginia's First High Impact Intelligence Center,\" Feb 26, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-4-billion-private-investment-west-virginias-first-high-impact"
+    },
+    {
+     "n": 6,
+     "label": "WV State Treasurer, \"Treasurer Pack Releases Data Center Impact Report for Two Mason County Projects,\" Oct 13, 2026",
+     "url": "https://wvtreasury.gov/About/Press-Releases/details/treasurer-pack-releases-data-center-impact-report-for-two-mason-county-projects"
+    },
+    {
+     "n": 7,
+     "label": "Kadann Bonecutter, \"Mason County residents press commissioners on new data center,\" WSAZ, Jul 29, 2026",
+     "url": "https://www.wsaz.com/2026/07/29/mason-county-residents-press-commissioners-new-data-center/"
+    },
+    {
+     "n": 8,
+     "label": "Charlie Roth, \"'Total shocker': Residents react to second data center coming to Mason County,\" WSAZ, Sep 4, 2026",
+     "url": "https://www.wsaz.com/2026/09/04/total-shocker-residents-react-second-data-center-coming-mason-county/"
+    },
+    {
+     "n": 9,
+     "label": "Chris Schulz, \"Monongalia County Commission Joins Neighbors In Opposition To Transmission Line,\" West Virginia Public Broadcasting, Jul 31, 2025",
+     "url": "https://www.wvpublic.org/story/government/monongalia-county-commission-joins-neighbors-in-opposition-to-transmission-line/"
+    },
+    {
+     "n": 10,
+     "label": "Damian Phillips, WV News, \"Officials excited for opportunities presented by Wolf Summit power plant project in Harrison County,\" as republished by the WV Press Association, Oct 1, 2025",
+     "url": "https://wvpress.org/breaking-news/officials-excited-for-opportunities-presented-by-wolf-summit-power-plant-project-in-harrison-county-west-virginia/"
+    },
+    {
+     "n": 11,
+     "label": "Payton Mandell, \"Data centers in Monongalia County unlikely,\" The Dominion Post, Aug 17, 2026",
+     "url": "https://www.dominionpost.com/2026/08/17/data-centers-in-monongalia-county-unlikely/"
+    },
+    {
+     "n": 12,
+     "label": "Hampshire County Commission, 2026 minutes (PDF through Sep 8, 2026: Feb 10, Aug 20 special, Aug 25, Sep 8; the county's site serves it without https, so the link is the Internet Archive's copy of Sep 26, 2026)",
+     "url": "https://web.archive.org/web/20260926225053/http://www.hampshirewv.com/images/CommMinutes/minutes2026.pdf"
+    },
+    {
+     "n": 13,
+     "label": "Hampshire County Commission, \"Resolution of the Hampshire County Commission On the Anticipated Tax Impact of the MidAtlantic Resiliency Link,\" adopted Nov 5, 2026, filed as a public comment in PSC Case 26-0075-E-CN, Nov 10, 2026 (CaseActivityID 673965)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=673965&NotType=WebDocket"
+    },
+    {
+     "n": 14,
+     "label": "Preston County Commission, minutes of Nov 9, 2026 (item C, MARL Project Resolution, roll call 3-0, with the signed resolution attached)",
+     "url": "https://www.prestoncountywv.gov/AgendaCenter/ViewFile/Minutes/_11092026-143",
+     "more": [
+      "https://www.wboy.com/wp-content/uploads/sites/43/2026/11/SKM_4051i26110915520.pdf"
+     ]
+    },
+    {
+     "n": 15,
+     "label": "Berkeley County Commission, minutes of Jul 9, 2026",
+     "url": "https://www.berkeleywv.org/AgendaCenter/ViewFile/Minutes/_07092026-1670"
+    },
+    {
+     "n": 16,
+     "label": "Berkeley County Commission, minutes of Aug 6, 2026",
+     "url": "https://www.berkeleywv.org/AgendaCenter/ViewFile/Minutes/_08062026-1695"
+    },
+    {
+     "n": 17,
+     "label": "Jefferson County Commission, minutes of Aug 6, 2026",
+     "url": "https://www.jeffersoncountywv.org/home/showpublisheddocument/30452/639235286356630000"
+    },
+    {
+     "n": 18,
+     "label": "Putnam County Commission, minutes of the regular session, Sep 29, 2026",
+     "url": "https://putnamcountywv.gov/commission/wp-content/uploads/sites/2/2026/07/2026-9-29-3.pdf"
+    },
+    {
+     "n": 19,
+     "label": "Jack Carlson, \"Putnam County Commission approves data center resolution; developers must comply with county rules going forward,\" WV MetroNews, Sep 29, 2026",
+     "url": "https://wvmetronews.com/2026/09/29/putnam-county-commission-approves-data-center-resolution-developers-must-comply-with-county-rules-going-forward/"
+    },
+    {
+     "n": 20,
+     "label": "Brad McElhinny, \"County wants more specifics on local control of high-impact data centers, but AG declines,\" WV MetroNews, Oct 26, 2026",
+     "url": "https://wvmetronews.com/2026/10/26/county-wants-more-specifics-on-local-control-of-high-impact-data-centers-but-ag-declines/"
+    },
+    {
+     "n": 21,
+     "label": "WDTV News Staff, \"Upshur County Commission opposes the Valley North Transmission Project,\" WDTV, Jul 17, 2026",
+     "url": "https://www.wdtv.com/2026/07/17/upshur-county-commission-opposes-valley-north-transmission-project/"
+    },
+    {
+     "n": 22,
+     "label": "Anjoleigh Schindler, \"The growing county government opposition to Valley Link,\" WMRA, Aug 25, 2026",
+     "url": "https://www.wmra.org/2026-08-25/the-growing-county-government-opposition-to-valley-link"
+    },
+    {
+     "n": 23,
+     "label": "Tiffany Hess, \"Spring Run Power Plant: Commission takes a stand, but the fight is far from over\" (Nov 20, 2026) and \"Spring Run Alliance plans next steps as county opposes power plant\" (Nov 24, 2026); Madison Rose, \"Grant County Commission signs letter of non-support to EmberClear\" (Nov 24, 2026), Grant County Press, free front-page summaries (listing page as paged Dec 19, 2026)",
+     "url": "https://grantcountypress.com/index.php?option=com_content&view=featured&Itemid=101&limitstart=10"
+    },
+    {
+     "n": 24,
+     "label": "Grant County Commission, agenda, Dec 8, 2026",
+     "url": "https://www.grantcountywv.org/agencies/agendas/26-12-8GCCMtgAgenda.pdf"
+    },
+    {
+     "n": 25,
+     "label": "Mineral County Commission, agenda, Dec 9, 2026 (updated Dec 3)",
+     "url": "https://www.mineralwv.gov/wp-content/uploads/2026/12/Agenda-12-09-2026.pdf"
+    },
+    {
+     "n": 26,
+     "label": "Gailyn Markham, \"Residents say they are filled with relief after Raleigh County Commission officially tables Shady Spring rezoning,\" WVVA, Jan 9, 2024",
+     "url": "https://www.wvva.com/2024/01/09/residents-say-they-are-filled-with-relief-after-raleigh-county-commission-officially-tables-shady-spring-rezoning/"
+    },
+    {
+     "n": 27,
+     "label": "WV Department of Commerce, \"West Virginia Responsible Data Center Development Plan,\" Aug 2026",
+     "url": "https://westvirginia.gov/wp-content/uploads/2026/08/Data-Center-Principles-August-2026-FINAL-8-26.pdf"
+    },
+    {
+     "n": 28,
+     "label": "WV Secretary of State, 2026 General Election, county results feeds (Berkeley 127498, Jefferson 127515, Monongalia 127527, Hampshire 127510, Grant 127508; last updated Dec 14, 2026; read Dec 19)",
+     "url": "https://results.enr.clarityelections.com/WV/Berkeley/127498/web.345435/"
+    },
+    {
+     "n": 29,
+     "label": "Ben Conley, \"Democrat Julie Knight wins Monongalia County Commission seat,\" The Dominion Post, Nov 3, 2026",
+     "url": "https://www.dominionpost.com/2026/11/03/democrat-julie-knight-wins-monongalia-county-commission-seat/"
+    },
+    {
+     "n": 30,
+     "label": "Liz Beavers, \"Mineral County Commissioners vote to get attorney for MARL case,\" Mineral News & Tribune (WV News), Aug 26, 2026",
+     "url": "https://www.wvnews.com/mineralnews/mineral-county-commissioners-vote-to-get-attorney-for-marl-case/article_06b825b7-5f52-45cb-b430-9b9b672bc7ab.html"
+    },
+    {
+     "n": 31,
+     "label": "Public Service Commission of West Virginia, Case 26-0075-E-CN, \"Joint Reply Brief of Intervenors Monongalia County Commission, Preston County Commission, Hampshire County Commission, and Mineral County Commission,\" Dec 4, 2026, signed by Bradley W. Stephens (CaseActivityID 675573; Section G and Conclusion)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675573&NotType=WebDocket"
+    },
+    {
+     "n": 32,
+     "label": "Madison Rose, \"EmberClear announces new location for proposed Grant County power plant,\" and Tiffany Hess, \"EmberClear CEO visits Grant County, discusses proposed power plant and change in location,\" Grant County Press, Dec 15, 2026, free front-page summaries",
+     "url": "https://grantcountypress.com/index.php?option=com_content&view=featured&Itemid=101"
+    },
+    {
+     "n": 33,
+     "label": "Grant County Commission, agenda, Dec 18, 2026 (item 9a, Seneca Rocks Regional Development Authority), and minutes index (posted through Oct 13, 2026; read Dec 19)",
+     "url": "https://www.grantcountywv.org/agencies/agendas/26-12-18GCCMtgAgenda.pdf",
+     "more": [
+      "https://www.grantcountywv.org/agencies/minutes/CommissionMinutes.php"
+     ]
+    },
+    {
+     "n": 34,
+     "label": "Chad Vaughn, \"Mason County Commission considers calls for greater oversight of data center development,\" WV News (River Cities), Dec 7, 2026",
+     "url": "https://www.wvnews.com/rivercities/mason-county-commission-considers-calls-for-greater-oversight-of-data-center-development/article_bf043da6-2723-4191-bde6-c1966473f920.html"
+    },
+    {
+     "n": 35,
+     "label": "Charlie Roth, \"W.Va. Treasurer prioritizing teacher pay, data center tax distribution for legislative session,\" WSAZ, Nov 18, 2026",
+     "url": "https://www.wsaz.com/2026/11/19/wva-treasurer-prioritizing-teacher-pay-data-center-tax-distribution-legislative-session/"
+    },
+    {
+     "n": 36,
+     "label": "Mike Tony, \"WV certified Boone County data center campus project without public announcement,\" Charleston Gazette-Mail, Nov 7, 2026 (updated Nov 18)",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-certified-boone-county-data-center-campus-project-without-public-announcement/article_71b7db6a-652f-44fb-a6ba-b3cd7f17babf.html"
+    },
+    {
+     "n": 37,
+     "label": "Maryland Department of Legislative Services, \"Issue Papers: 2027 Legislative Session,\" Business Regulation, \"Local Government Authority and Actions on Data Center Development,\" Exhibit 1 (as of October 2026)",
+     "url": "https://dls.maryland.gov/pubs/prod/RecurRpt/Issue_papers_2027_Legislative_Session.pdf"
+    },
+    {
+     "n": 38,
+     "label": "Jefferson County Commission, minutes of Oct 1, 2026",
+     "url": "https://www.jeffersoncountywv.org/home/showpublisheddocument/30713/639292163975870000",
+     "more": [
+      "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=671649&NotType=WebDocket"
+     ]
+    },
+    {
+     "n": 39,
+     "label": "Maryland Public Service Commission, Case No. 9857, NextEra Energy Transmission MidAtlantic, MARL (Allegany and Garrett counties), application filed Jan 30, 2026 (case dashboard, as cited in No. 10)",
+     "url": "https://psc.maryland.gov/proceeding/case-no-9857/"
+    },
+    {
+     "n": 40,
+     "label": "Valley Link Transmission Co., \"Valley North\" project page (state filings \"expected in mid-2027\"), checked Dec 19, 2026",
+     "url": "https://vltransmission.com/valley-north/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 19: Those who build and supply.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-20",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 19 and Dec 20, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass brought it up to date. Dec 20: a quote pass put most quotes into our own words, still credited, and he checked each one against its source for meaning and credit, plus a pre-publication legal screen; Hampshire County's resolution was read in the original from the PSC docket. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: Grant County's Spring Run vote, the MARL order and any county action in the 2027 session."
+   },
+   "approved": "2026-12-20"
+  },
+  {
+   "id": "rsf-19",
+   "n": 19,
+   "d": "2026-12-20",
+   "hour": 15,
+   "title": "Those who build and supply",
+   "summary": "The utilities, gas companies, campus developers, tenants and building trades who want the buildout: where they agree, where they split on who pays and who makes the power, and what Monarch's pause means.",
+   "part": "Part IV, The Players",
+   "projects": [
+    "monarch",
+    "google",
+    "penzance",
+    "ridgeline",
+    "qts",
+    "warwood",
+    "adams-tg",
+    "hoglick",
+    "fortmartin"
+   ],
+   "counties": [
+    "Mason",
+    "Putnam",
+    "Berkeley",
+    "Tucker",
+    "Jefferson",
+    "Ohio",
+    "Mingo",
+    "Marion",
+    "Monongalia"
+   ],
+   "companies": [
+    "nscale",
+    "anthropic",
+    "alphabet",
+    "penzance",
+    "fundamental",
+    "qts",
+    "transgas",
+    "silicon-foundation",
+    "hoglick",
+    "aep",
+    "firstenergy",
+    "nextera",
+    "eqt"
+   ],
+   "audio": "audio/rsf/rsf-19.mp3",
+   "blocks": [
+    {
+     "h": "Who they are",
+     "body": [
+      "Five kinds of people want the buildout. Utilities: Appalachian Power, FirstEnergy's Mon Power and Potomac Edison, NextEra [1], and Valley Link, a joint company of Dominion, FirstEnergy and Transource [2]. Gas: EQT, Hope Gas, and plant developers like CPV, Kindle Energy and EmberClear [3][4][5][6]. Campus developers: Nscale, Starwood, Google, Penzance, Fundamental Data and smaller players [7][8]. Tenants: the biggest named one is Anthropic, whose deals at Monarch are worth up to about $44.6 billion, Nscale's filing says [9]. And the workers: building trades unions and contractors [10].",
+      "They split on who pays, and on whether data centers should make their own power. They share one goal: build."
+     ]
+    },
+    {
+     "h": "The thread across places",
+     "body": [
+      "Nos. 01 through 15 are out now, and this camp is at nearly every stop. The Governor's bill (01, 02). Nscale, Starwood and Hope Gas in Mason (03). Kindle and CPV in Harrison and Doddridge (04). FirstEnergy and AEP in Monongalia (05). Google and Appalachian Power in Putnam (06). LM Core in Boone (07). Penzance in Berkeley (08). Fundamental Data, EmberClear and Dominion (09). NextEra (10). Silicon Foundry Energy (11). TransGas (12). Valley Link (13). A quarry company and a bitcoin host (14). Blockchain Power's mines (15) [11]."
+     ]
+    },
+    {
+     "h": "What they want",
+     "body": [
+      "**They say the power is needed.** PJM, the grid operator, says new lines will head off widespread overloads on the grid [12]. Chris Beam, FirstEnergy's president for West Virginia and Maryland, said demand is in fact growing exponentially, WV MetroNews reported [13]. Valley Link's president, Isaac Rhoades, says his line tackles a critical weak point in the grid [2].",
+      "**They say they'll pay their own way.** Google's project site says it pays for all the electricity it uses and will pay for substations and transmission upgrades [14]. At a Dec. 9 open house on the Manilla Ridge lines that would serve that campus, Appalachian Power's George Porter said Google is covering the whole cost, MetroNews reported [15]. Starwood's Tamarack site says it signed the White House's Ratepayer Protection Pledge [16]. Fundamental Data says Ridgeline doesn't lean on taxpayer money [17]. Its Casey Chapman put it plainly in POWER magazine: if the project creates a cost, the company should carry it [18].",
+      "**They count jobs.** Appalachian Power's $17 billion gas plan: about 2,050 construction jobs and 100 permanent ones, the Governor's office says [19]. Monarch's first phase: about 4,375 and 645 [20]. Fort Martin's new gas plant: nearly 2,000 construction jobs, then 20 to 30 full-time [13].",
+      "**The trades want the work, with conditions.** Justin Williams of Affiliated Construction Trades told West Virginia Executive that growth done right has to open doors for residents. Jason Pizatella of the Contractors Association of West Virginia backs the projects, but said current ratepayers shouldn't have to subsidize them [10]. Beam said FirstEnergy plans to build with the union trades [13]. On Dec. 9 the State Building and Construction Trades Council and the Gas and Oil Association of West Virginia asked the PSC to let its Fort Martin approval stand. Tying need to a signed contract, they argued, doesn't square with how electric generation actually works, The Dominion Post reported [21].",
+      "**They like the faster rules.** Chris Morris of the state's Data Economy Office said one statewide standard lets developers plan and move faster [10].",
+      "**Some locals want it too.** Jim Rossi, who chairs the Mason County Development Authority, said Hope Gas's pipeline will transform the county [4]. In Putnam, Google pledged $1.5 million to ten projects picked with the county development authority, WCHS reported. The authority's director, Morganne Tenney, praised Google for asking the community what it needed rather than just writing checks [22]."
+     ]
+    },
+    {
+     "h": "The pause at Monarch",
+     "body": [
+      "On Dec. 9 Nscale began a gradual wind-down of work at Monarch. Its statement says it has not yet locked in full financing for Monarch. It expects financing in the first quarter of 2027, with work to resume and speed up after that [23][24]. It denied reports of a sale [25]. Gov. Morrisey told WSAZ the pause has idled an estimated 600 to 700 workers, and that the company calls it temporary. He said Nscale has not guaranteed its timeline [26]. WV News, citing The New York Times, reported Nvidia is in talks about a loan guarantee. No deal is announced [27]. Hope Gas, the site's gas partner, said it is still upbeat about what lies ahead for Mason County [25]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "Cutting red tape isn't a bad thing. Clear rules let a company plan, hire and borrow. And the builders put pay-our-own-way promises in writing, on their own sites, where anyone can hold them to it [14][17][16]. Since Dec. 3, federal law backs them wherever a utility serves the data center. A new Federal Power Act section bars recovering the added cost from other customers, and requires financial assurances before the utility builds [28]. Valley Link's booklet rules out stealing land and calls eminent domain a last resort [29]. After Monarch's stormwater controls failed in July, the company told the DEP it was repairing neighbors' properties without charging them [30]. Nscale's filing is frank: it acknowledges local opposition at some sites [9].",
+      "Now the other side, also on the record.",
+      "That Monarch failure brought a state enforcement order [30]. A Sierra Club report lists Monarch among the nation's biggest potential polluters; the state energy office says those figures are permit ceilings, West Virginia Watch reported [31]. At the MARL hearing, landowner Mark Haynes said a deadline on his right-of-way offer \"sounded like a pressure tactic.\" NextEra's Kaitlin McCormick said talks would continue after the PSC case ends, and beyond, MetroNews reported [32].",
+      "Ted McGavran, who said he was a Fundamental Data engineer, told a North Carolina city council, \"We were the guys who basically wrote (HB 2014).\" The company says it played no role and he doesn't speak for it. Morrisey wrote that McGavran \"is fabricating this story,\" West Virginia Watch reported [33]. No. 09 has the full exchange.",
+      "Some demand is unsigned. Most of Fort Martin's output is meant for a customer called Data Center A, which has signed no service contract, WV News reported [34]. Beam says he isn't allowed to say who they are [13].",
+      "The protest side doesn't buy the need case whole. A PSC Staff witness testified that without MARL, fewer data centers would likely be powered up in Virginia, WDTV reported [35]. Staff recommends denial; the PSC decides by March 6 [36]. That's No. 10. The Coal Association and the miners' union call Fort Martin \"a speculative venture for data center customers,\" The Dominion Post reported [37]. On Dec. 17 three groups asked the state Supreme Court of Appeals to throw out the plant's construction surcharge, citing the new federal law. Their brief puts the average household's charge at $14.30 a month by 2031 [34]. And many neighbors aren't against building at all. Tucker United's Amy Margolies said her group supports economic growth, but on the community's own terms [38].",
+      "The builders say the promises will hold. The neighbors want them in a contract or a law they can enforce. Congress wrote part of that law this month. The rest goes to the Legislature on Jan. 13."
+     ]
+    },
+    {
+     "h": "Naming check",
+     "body": [
+      "Everyone named holds a public role or speaks for an organization, except one private resident: Mark Haynes, a MARL intervenor named by WV MetroNews [32]. No addresses. Roles are as each source dates them."
+     ]
+    },
+    {
+     "h": "Baseline for each party",
+     "body": [
+      "One line per People entry, with the date a source was last re-opened.",
+      "| Entry | Role | Stance | Checked | |---|---|---|---| | Nscale | Monarch developer | Paused since Dec 9 pending financing; not selling, it says | Dec 19 [V] | | Anthropic | Monarch tenant, up to about $44.6B | Tenant | Dec 19 [V] | | Nvidia | Reported in talks on a loan guarantee | No deal announced | Dec 19 [V] | | Fidelis / AIPCorp / 8090 | Original Monarch developers | Sold to Nscale, Mar 2026 | Dec 19 [V] | | Starwood Digital Ventures | Tamarack, Mason | Signed ratepayer pledge | Dec 19 [V] | | Google / Cumulus Group LLC | Buffalo, Putnam | Paying for Manilla Ridge, ApCo says | Dec 19 [V] | | Penzance | Bedington, Berkeley | Permitting (No. 08) | Dec 6 [V] | | Fundamental Data | Ridgeline, Tucker | Permitted; appeal path open (No. 09) | Dec 19 [V] | | TransGas | Adams Fork, Mingo | Permitted; suit dismissed without prejudice (No. 12) | Dec 6 [V] | | Silicon Foundry Energy | Warwood, Wheeling | Under city MOU and ordinance (No. 11) | Dec 6 [V] | | Hog Lick Aggregates | Marion | Studying (No. 14) | | | QTS | Jefferson, Berkeley | Proposed (No. 13) | | | Bowles Rice | Counsel in several cases | Not a builder | | | Fort Martin parties | Trades, gas for; coal, miners, industry against | Split; surcharge appealed | Dec 19 [V] | | Utilities | ApCo, Mon Power, Potomac Edison, NextEra, Valley Link | Building | Dec 19 [V] |"
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **Monarch's financing.** Whether it closes in the first quarter and crews return. A financing announcement or SEC filing would show it [9][26].",
+      "- **Fort Martin's customer.** Who Data Center A is. A signed service contract filed with the PSC would name it [34].",
+      "- **The trades at Monarch.** Whether the building trades hold a signed labor agreement with Nscale, and what the pause means for it. The agreement itself would settle it.",
+      "- **The federal floor here.** Which projects buy utility power and fall under the new section, and how the PSC applies it. The Fort Martin appeal is a first test [28][34].",
+      "- **The PSC's next rulings.** MARL, due by March 6 [36], and the Fort Martin reconsideration petitions, still pending [34]."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "NextEra Energy Transmission, MidAtlantic Resiliency Link home page (read Dec 6, 2026)",
+     "url": "https://www.midatlanticresiliencylink.com/"
+    },
+    {
+     "n": 2,
+     "label": "Valley Link, \"Communities Invited to Help Shape the Valley North Project,\" release, Jun 9, 2026",
+     "url": "https://vltransmission.com/blobvizvalleyl121523113d/wp-content/uploads/2026/06/2026.06.09-Communities-Invited-to-Help-Shape-the-Valley-North-Project.pdf"
+    },
+    {
+     "n": 3,
+     "label": "CPV, \"CPV Secures 10-Year Gas Netback with EQT to Supply 2+ GW CPV Shay Energy Center,\" Aug 12, 2026",
+     "url": "https://cpv.com/2026/08/12/cpv-secures-10-year-gas-netback-with-eqt-to-supply-2-gw-cpv-shay-energy-center/"
+    },
+    {
+     "n": 4,
+     "label": "Eric Douglas, \"Hope Gas Announces $250M Pipeline Expansion,\" West Virginia Public Broadcasting, Mar 3, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/hope-gas-announces-250m-pipeline-expansion/"
+    },
+    {
+     "n": 5,
+     "label": "EmberClear, \"Spring Run Energy\" project page (read Dec 6, 2026)",
+     "url": "https://emberclear.com/spring-run-energy/"
+    },
+    {
+     "n": 6,
+     "label": "Office of the Governor, \"Governor Morrisey Breaks Ground on Historic Wolf Summit Energy Project…,\" Apr 22, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-breaks-ground-historic-wolf-summit-energy-project-declaring-new-era-west"
+    },
+    {
+     "n": 7,
+     "label": "Mike Tony, \"Morrisey hails state certifications for two Mason County data center projects,\" The Herald-Dispatch, Sep 3, 2026",
+     "url": "https://www.herald-dispatch.com/business/morrisey-hails-state-certifications-for-two-mason-county-data-center-projects/article_924875e0-77b4-45ab-9115-2ff4b193a6ae.html"
+    },
+    {
+     "n": 8,
+     "label": "Office of the Governor, Penzance announcement, Feb 26, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-4-billion-private-investment-west-virginias-first-high-impact"
+    },
+    {
+     "n": 9,
+     "label": "Nscale plc, Amendment No. 1 to Form S-1, SEC, Nov 12, 2026 (still its latest filing on the SEC filing list, Dec 19, 2026)",
+     "url": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526458722/ck0002110365-20261112.htm"
+    },
+    {
+     "n": 10,
+     "label": "Sierra Worden, \"A New Era of Construction,\" West Virginia Executive, Nov 18, 2026",
+     "url": "https://wvexecutive.com/a-new-era-of-construction/"
+    },
+    {
+     "n": 11,
+     "label": "Blockchain Power Corp., home page (read Dec 6, 2026)",
+     "url": "https://www.blockchain-power.com/"
+    },
+    {
+     "n": 12,
+     "label": "PJM Interconnection, \"Mid-Atlantic Resiliency Link: Modern Infrastructure to Accommodate the Future Growth of the Mountain State,\" fact sheet",
+     "url": "https://www.pjm.com/-/media/DotCom/about-pjm/newsroom/fact-sheets/mid-atlantic-resiliency-link-fact-sheet.pdf"
+    },
+    {
+     "n": 13,
+     "label": "Daniel Woods, \"FirstEnergy expects to build more facilities after Monongalia County plant is approved,\" WV MetroNews, Nov 29, 2026",
+     "url": "https://wvmetronews.com/2026/11/29/firstenergy-expects-to-build-more-facilities-after-monongalia-county-plant-is-approved/"
+    },
+    {
+     "n": 14,
+     "label": "Google, Buffalo, West Virginia data center project site (read Dec 6 and Dec 19, 2026)",
+     "url": "https://www.buffalowvdatacenter.com/"
+    },
+    {
+     "n": 15,
+     "label": "Jack Carlson, WV MetroNews, \"Appalachian Power holds open house in Putnam County on Manilla Ridge Transmission Project,\" Dec 9, 2026",
+     "url": "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/"
+    },
+    {
+     "n": 16,
+     "label": "Project Tamarack (Starwood Digital Ventures) project site (read Dec 6 and Dec 19, 2026)",
+     "url": "https://projecttamarack.com/"
+    },
+    {
+     "n": 17,
+     "label": "Fundamental Data, \"About Ridgeline\" (read Dec 6 and Dec 19, 2026)",
+     "url": "https://fundamentaldata.com/ridgeline/"
+    },
+    {
+     "n": 18,
+     "label": "Sonal C. Patel, \"Contested 5-GW Ridgeline Gas, Solar, and Data-Center Complex in West Virginia Clears Site-Control Question,\" POWER, Aug 18, 2026",
+     "url": "https://www.powermag.com/contested-5-gw-ridgeline-gas-solar-and-data-center-complex-in-west-virginia-clears-site-control-question/"
+    },
+    {
+     "n": 19,
+     "label": "Office of the Governor, \"Governor Morrisey Announces Historic $17 Billion Energy Investment, $7.5 Billion Commitment to Coal Plants,\" Nov 12, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-historic-17-billion-energy-investment-75-billion-commitment"
+    },
+    {
+     "n": 20,
+     "label": "Office of the Governor, \"Governor Morrisey Announces More Than $81 Billion in New Investment at West Virginia Business Summit,\" Sep 3, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-more-81-billion-new-investment-west-virginia-business-summit"
+    },
+    {
+     "n": 21,
+     "label": "The Dominion Post, \"PSC hears from Maidsville Energy Center supporters, and three groups planning lawsuit over planned surcharge,\" Dec 10, 2026",
+     "url": "https://www.dominionpost.com/2026/12/10/psc-hears-from-maidsville-energy-center-supporters-and-three-groups-planning-lawsuit-over-planned-surcharge/"
+    },
+    {
+     "n": 22,
+     "label": "WCHS Network, \"Google pledges $1.5 million toward 10 projects in Putnam County as it develops data center campus,\" Dec 17, 2026",
+     "url": "https://wchsnetwork.com/2026/12/17/google-pledges-1-5-million-toward-10-projects-in-putnam-county-as-it-develops-data-center-campus/"
+    },
+    {
+     "n": 23,
+     "label": "WSAZ, \"Work temporarily pausing in stages at data center site,\" Dec 9, 2026 (carries Nscale's statement)",
+     "url": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/"
+    },
+    {
+     "n": 24,
+     "label": "WV MetroNews, \"Nscale temporarily pausing construction at sprawling Monarch Compute Campus as company seeks to finalize financing for data centers,\" Dec 9, 2026",
+     "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
+    },
+    {
+     "n": 25,
+     "label": "WV MetroNews, \"Nscale says it's not selling Monarch Compute Campus site,\" Dec 10, 2026",
+     "url": "https://wvmetronews.com/2026/12/10/nscales-construction-pause-has-impact-from-mason-county-to-wall-street/"
+    },
+    {
+     "n": 26,
+     "label": "WSAZ, \"WSAZ Investigates | Gov. Morrisey says Nscale told him data center pause is a 'temporary blip',\" Dec 17, 2026",
+     "url": "https://www.wsaz.com/2026/12/17/wsaz-investigates-gov-morrisey-says-nscale-told-him-data-center-pause-is-temporary-blip/"
+    },
+    {
+     "n": 27,
+     "label": "Charles Young, \"Nvidia could provide financial backing for Nscale's Mason County project,\" WV News, Dec 15, 2026 (citing The New York Times)",
+     "url": "https://www.wvnews.com/news/wvnews/nvidia-could-provide-financial-backing-for-nscale-s-mason-county-project/article_9ee4daf5-608c-4fa6-a584-a46b59585e15.html"
+    },
+    {
+     "n": 28,
+     "label": "U.S. Congress, H.R. 2347, Bipartisan American Affordability and Jobs Act of 2026, enrolled bill (Public Law 119-155, signed Dec 3, 2026), new Federal Power Act Section 229, \"Ratepayer Protection With Respect to Data Centers,\" subsections (b)(1) and (b)(4)",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    },
+    {
+     "n": 29,
+     "label": "Valley Link, Valley North open-house booklet (November 2026)",
+     "url": "https://vltransmission.com/blobvizvalleyl121523113d/wp-content/uploads/2026/11/Valley-North_OH_Booklet.pdf"
+    },
+    {
+     "n": 30,
+     "label": "WV Department of Environmental Protection, \"WVDEP Issues Enforcement Order Following Stormwater Violations at Monarch Cloud Campus Construction Site,\" Jul 14, 2026",
+     "url": "https://dep.wv.gov/news/Pages/WVDEP-Issues-Enforcement-Order-Following-Stormwater-Violations-at-Monarch-Cloud-Campus-Construction-Site.aspx"
+    },
+    {
+     "n": 31,
+     "label": "Henry Culvyhouse, \"Mason County data center named one of biggest potential polluters in the US,\" West Virginia Watch, Nov 27, 2026 (updated Nov 28)",
+     "url": "https://westvirginiawatch.com/2026/11/27/mason-county-data-center-named-one-of-biggest-potential-polluters-in-the-us/"
+    },
+    {
+     "n": 32,
+     "label": "Mike Nolting, \"Property owners question NextEra in first day of MARL PSC hearing,\" WV MetroNews, Oct 26, 2026",
+     "url": "https://wvmetronews.com/2026/10/26/property-owners-question-nextera-in-first-day-of-marl-psc-hearing/"
+    },
+    {
+     "n": 33,
+     "label": "Caity Coyne, West Virginia Watch, Jul 22, 2026, \"Fundamental Data worker says company wrote WV data center law, urges project guardrails in own town\" (updated Jul 23)",
+     "url": "https://westvirginiawatch.com/2026/07/22/fundamental-data-rep-says-company-wrote-wv-data-center-law-urges-project-guardrails-in-his-own-town/"
+    },
+    {
+     "n": 34,
+     "label": "WV News, \"Groups appeal surcharge for Monongalia County data center power plant that could add $14 a month to bills,\" Dec 18, 2026",
+     "url": "https://www.wvnews.com/news/wvnews/groups-appeal-surcharge-for-monongalia-county-data-center-power-plant-that-could-add-14-a/article_415ce417-4b09-4ab2-8d7b-f7f38ab42bf5.html"
+    },
+    {
+     "n": 35,
+     "label": "WDTV, \"State utility engineer recommends PSC deny NextEra's MARL transmission line in full,\" Sep 10, 2026",
+     "url": "https://www.wdtv.com/2026/09/10/state-utility-engineer-recommends-psc-deny-nexteras-marl-transmission-line-full/"
+    },
+    {
+     "n": 36,
+     "label": "Public Service Commission of West Virginia, Case 26-0075-E-CN (MARL) case page: active, with the Commission, deadline Mar 6, 2027, no final order (read Dec 19, 2026)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+    },
+    {
+     "n": 37,
+     "label": "David Beard, \"PSC asked to reconsider OK for gas-fired plant at Fort Martin,\" The Dominion Post, Dec 1, 2026",
+     "url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
+    },
+    {
+     "n": 38,
+     "label": "WV Citizen Action Group, \"Communities Unite to Form WV Data Center Accountability Project,\" release dated Sep 8, 2026 (posted Sep 10)",
+     "url": "https://wvcag.org/communities-unite-to-form-wv-data-center-accountability-project/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 20: Those who argue about the bill.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-20",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 19 and Dec 20, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass brought it up to date. Dec 20: a quote pass put most quotes into our own words, still credited, and he checked each one against its source for meaning and credit, plus a pre-publication legal screen; two near-verbatim paraphrases were rewritten. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: Monarch's financing and restart, and the next filings at the PSC."
+   },
+   "approved": "2026-12-20"
+  },
+  {
+   "id": "rsf-20",
+   "n": 20,
+   "d": "2026-12-20",
+   "hour": 15,
+   "title": "Those who argue about the bill",
+   "summary": "The Consumer Advocate, big industrial users, manufacturers, coal and the miners' union all fight over who pays the power bill, and they don't line up with the builders or the protesters. Where the bill fight stands going into 2027.",
+   "part": "Part IV, The Players",
+   "projects": [
+    "fortmartin",
+    "marl"
+   ],
+   "counties": [
+    "Monongalia"
+   ],
+   "companies": [
+    "firstenergy",
+    "nextera"
+   ],
+   "audio": "audio/rsf/rsf-20.mp3",
+   "blocks": [
+    {
+     "h": "Who they are",
+     "body": [
+      "Every fight in this series ends at the same place: a monthly power bill. This camp argues about who pays it. They don't agree with each other, and they don't line up with the builders or the protesters either.",
+      "- **The Consumer Advocate Division.** A unit of the Public Service Commission that speaks for utility customers. Director: Robert Williams [19][37].",
+      "- **The West Virginia Energy Users Group.** Large industrial power customers. Executive Director Derrick Williamson [28][37].",
+      "- **The West Virginia Manufacturers Association**, led by Bill Bissett [28].",
+      "- **The West Virginia Coal Association**, President Chris Hamilton [17].",
+      "- **The United Mine Workers of America**, International President Brian Sanson [15][21].",
+      "- **Ratepayer groups.** West Virginians for Energy Freedom, a coalition; Energy Efficient West Virginia; West Virginia Citizen Action Group; Solar United Neighbors [17][19][21][22][30]."
+     ]
+    },
+    {
+     "h": "The thread across places",
+     "body": [
+      "**No. 01, the law.** HB 2014 promised utility customers would not pay for power serving the new microgrid districts. The final law says customers \"shall not bear any costs\" of any generation, transmission or distribution serving a district [1]. The same law told utilities to keep coal and other baseload plants able to run at 69% of capacity, unless that would raise rates [1].",
+      "**The 2026 session.** The coal side tried to go further. Sen. Brian Helton, R-Fayette, sponsored SB 420, the West Virginia First Energy Act [10]. As introduced, it required coal plants to hold that 69% level; it also limited plant retirements and barred new wind or solar from rate base [11]. The Senate committee softened the requirement into a target plants would work toward and tied cost recovery to how close a utility got [11]. The Senate passed it 22 to 11 on March 4 [12]. It stalled in a House committee [10][15].",
+      "The Senate also put the same text into HB 4026, a House bill about utility planning reports, and passed that 32 to 2 on Feb 27 [6][7][8][9]. On March 10 the House refused to agree, 87 to 7 [9]. The session ended without a deal [15].",
+      "**The 69% rule.** In October the PSC made HB 2014's line a goal for plants to aim at, not a requirement. The Coal Association and the UMWA had asked for a mandate, West Virginia Watch reported [33]. A legislative committee approved it Nov 10; the full Legislature takes it up in the session that opens Jan 13 [34][42].",
+      "**No. 05, Fort Martin.** Every group above but the West Virginians for Energy Freedom coalition was a party to the gas plant case [19]. After the PSC approved it Nov 17, two petitions asked it to reconsider: the Coal Association and the UMWA together, and the Energy Users Group alone [20][32]. As of Dec 19 the PSC's case page shows it still open, with no ruling posted [35]. On Dec 17, Citizen Action Group, Solar United Neighbors and Energy Efficient West Virginia went to the state Supreme Court of Appeals. They want the construction surcharge thrown out, not the plant. Their brief cites a new federal law that bars passing data-center costs to other customers, WV News reported [38].",
+      "**No. 10, MARL.** In August, PSC staff asked to pause or dismiss the transmission case. The Consumer Advocate and the Energy Users Group backed that [24][25]. The Commission said no (No. 10). In its Dec 4 final brief, Staff recommended denying the line [39]. The same day the Consumer Advocate told the PSC it stands by its brief and, where disputes remain, backs the conditions Staff has argued for [36]. A decision is due by March 6, 2027 [43].",
+      "**The PJM auction.** In November, West Virginia's Consumer Advocate joined advocates from other grid states in asking PJM to put off its December capacity auction over doubts about data-center forecasts [27]. PJM declined [26]. Five state advocates then filed a complaint with federal regulators; West Virginia's is not among them [40]. The auction ran Dec 9 to 15 after FERC let it go ahead. Results are due Dec 22 [26][41]. In December, West Virginia joined 12 other states and D.C. in a separate complaint seeking more say over PJM's board [44]."
+     ]
+    },
+    {
+     "h": "What they want",
+     "body": [
+      "**The Consumer Advocate** says growth must not cost the people already here. At Fort Martin, the CAD took no firm side on the plant itself. It called the projected demand speculative, resting on new data-center load, and asked for a conditional certificate, with a credit to customers if the gas plant ran below 65% of capacity [19]. On Dec 8 Williams told lawmakers that data centers drawn here should be willing to make a firm commitment, and that they can do without a subsidy from the rest of us, West Virginia Watch reported [37].",
+      "**Big industry** can live with the plants and fears the bill. Williamson said industrial rates went from among the nation's lowest to somewhere in the middle [23]. The Energy Users Group does not oppose the Fort Martin plant. It says the construction surcharge will cost industrial customers at least $165 million before the plant makes power, $72 million of that from its own members [20]. On Dec 8 it asked lawmakers for a bill letting big users buy straight from the regional market [37].",
+      "**Coal and the miners** want the existing plants run harder. Hamilton welcomed the 69% rule as an important start and wrote that coal plants had not been used to ratepayers' full benefit, The Parkersburg News and Sentinel reported [17]. After both bills died, Sanson said \"killing this bill was a choice,\" WCHS reported [15].",
+      "**Ratepayer groups** want data centers to carry their own costs. Caity Coyne of West Virginians for Energy Freedom said West Virginians already carry energy burdens among the heaviest in the country, WV News reported [21]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The builders' answer first. The Governor's office says the new Appalachian Power plants move forward under a pledge that their costs \"are not shifted onto existing residential and business customers\" [29]. Senate Energy Chairman Chris Rose, R-Monongalia, said in February the coal plan would put West Virginia's coal-fired plants on equal footing [13][16].",
+      "Where this camp has a point: before the Fort Martin order, the Consumer Advocate and the Energy Users Group told the PSC the need rested on data-center demand that might not come [19]. The PSC approved the plant anyway and told the companies to protect existing customers in contracts with large users, without setting terms. The companies say a special contract with their first big new customer will cut the surcharge (No. 05).",
+      "Where it's harder: each part of this camp says the other's plan is the one that raises your bill. Coal's backers say running West Virginia plants at 69% would steady or lower bills [16][17]. Some lawmakers doubted it. Sen. Eric Tarr, R-Putnam, argued in February that lawmakers can't manufacture a market; the market itself has to lead. Sen. Mike Woelfel, D-Cabell, said residents \"will bear the brunt and coal producers will reap the benefit\" [13].",
+      "The newest split runs between industry and households. Del. Tristan Leavitt, R-Kanawha, who has sponsored the bill before, says new demand would offset the big users who buy elsewhere. Emmett Pepper of Energy Efficient West Virginia told the same committee the bill would give the biggest users a way out. Williams said he doesn't necessarily oppose looking at better options for industry, but warned that homeowners have no one else to pass the charge on to, West Virginia Watch reported [37].",
+      "Every group here says plainly whose bill it is protecting."
+     ]
+    },
+    {
+     "h": "Where we stand",
+     "body": [
+      "Our editor holds one firm view in this camp's territory: West Virginia ratepayers shouldn't pay for MARL. We say it once so you can weigh the rest."
+     ]
+    },
+    {
+     "h": "Naming check",
+     "body": [
+      "Everyone named is a public official, an organization's officer, or an organizer named in a news report we cite [21][37]. No private residents. Lawmakers carry the roles they held when they spoke [31]."
+     ]
+    },
+    {
+     "h": "Baseline for each party",
+     "body": [
+      "All checked Dec 19, 2026.",
+      "- **Consumer Advocate Division** (Robert Williams). Not against Fort Martin; wants conditions and customer credits; backed pausing MARL; stands by its MARL brief (Dec 4); asked PJM to delay its auction; told lawmakers data centers should pay their own way [19][23][24][27][36][37].",
+      "- **WV Energy Users Group** (Derrick Williamson). Not against the Fort Martin plant; against its surcharge; backed pausing MARL; wants an open-market option for big users [20][25][37].",
+      "- **WV Manufacturers Association** (Bill Bissett). Fort Martin party; on the Dec 8 committee agenda [19][28].",
+      "- **WV Coal Association** (Chris Hamilton). For a 69% mandate and new coal; against Fort Martin as approved [17][18][19][33].",
+      "- **UMWA** (Brian Sanson). Same as coal; backed SB 420 [15][17][21][33].",
+      "- **Ratepayer groups** (WV4EF, EEWV, CAG, SUN). Data centers should pay; against favoring coal; against the Fort Martin surcharge, now at the Supreme Court of Appeals [17][19][21][22][38]."
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **The PSC's answer to the two Fort Martin petitions.** The case page will show the order [35].",
+      "- **PJM's auction results, due Dec 22,** and FERC's ruling on the five advocates' complaint [40][41].",
+      "- **The Manufacturers Association's position,** in its Fort Martin filings and Dec 8 remarks [19][28].",
+      "- **The Supreme Court of Appeals docket** for the surcharge appeal, and the brief itself [38].",
+      "- **Who is seated in January,** once the Legislature posts its new rosters [31]."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "WV Legislature, Enrolled Committee Substitute for HB 2014 (2025), §5B-2-21(f) and §24-2-1d(f)",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20sub1%20enr.htm&billtype=B&houseorig=H&i=2014&sesstype=RS&yr=2025"
+    },
+    {
+     "n": 6,
+     "label": "WV Legislature, HB 4026 (2026) bill history",
+     "url": "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=4026&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+     "n": 7,
+     "label": "WV Legislature, HB 4026 introduced, committee substitute and engrossed texts",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb4026%20intr.htm&yr=2026&sesstype=RS&i=4026"
+    },
+    {
+     "n": 8,
+     "label": "WV Legislature, Senate Energy, Industry and Mining committee amendment to HB 4026, adopted (Feb 24 version)",
+     "url": "https://www.wvlegislature.gov/legisdocs/chamber/2026/RS/com_amends/hb4026%20s%20eim%20am%202-24%20adopted.htm"
+    },
+    {
+     "n": 9,
+     "label": "HB 4026 roll calls: House 52 (Feb 6, 2026, passage 86-6), Senate 267 (Feb 27, passage 32-2), House 384 and 385 (Mar 10; refused to concur 87-7)",
+     "url": "https://www.wvlegislature.gov/legisdocs/2026/RS/votes/house/00052.pdf",
+     "more": [
+      "https://www.wvlegislature.gov/legisdocs/2026/RS/votes/senate/02-27-0267.pdf",
+      "https://www.wvlegislature.gov/legisdocs/2026/RS/votes/house/00384.pdf",
+      "https://www.wvlegislature.gov/legisdocs/2026/RS/votes/house/00385.pdf"
+     ]
+    },
+    {
+     "n": 10,
+     "label": "WV Legislature, SB 420 (2026) bill history",
+     "url": "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=420&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+     "n": 11,
+     "label": "WV Legislature, SB 420 introduced and committee substitute texts",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb420%20intr.htm&yr=2026&sesstype=RS&i=420",
+     "more": [
+      "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=sb420%20sub1.htm&yr=2026&sesstype=RS&i=420"
+     ]
+    },
+    {
+     "n": 12,
+     "label": "SB 420 roll call 323, Mar 4, 2026 (22-11, 1 absent)",
+     "url": "https://www.wvlegislature.gov/legisdocs/2026/RS/votes/senate/03-04-0323.pdf"
+    },
+    {
+     "n": 13,
+     "label": "Brad McElhinny, \"Senators debate bill about coal-fired power plant capacity and then pass it overwhelmingly,\" WV MetroNews, Feb 27, 2026",
+     "url": "https://wvmetronews.com/2026/02/27/senators-debate-bill-about-coal-fired-power-plant-capacity-and-then-pass-it-overwhelmingly/"
+    },
+    {
+     "n": 15,
+     "label": "Shannon Stowers and Bailee Tucker, \"Miners' union expresses frustration over failed W.Va. bills aimed at boosting industry,\" WCHS, Mar 25, 2026",
+     "url": "https://wchstv.com/news/instagram/miners-union-expresses-frustration-over-failed-wva-bills-aimed-at-boosting-industry"
+    },
+    {
+     "n": 16,
+     "label": "WV Legislature blog, \"First Half of West Virginia First Energy Act Clears Senate,\" Feb 27, 2026",
+     "url": "https://blog.wvlegislature.gov/senate-floor-session/2026/02/27/first-half-of-west-virginia-first-energy-act-clears-senate/"
+    },
+    {
+     "n": 17,
+     "label": "Steven Allen Adams, \"Reliability vs. Affordability: Regulators hear opposing visions for West Virginia's energy future,\" The Parkersburg News and Sentinel, via West Virginia Press Association, Sep 29, 2026",
+     "url": "https://wvpress.org/breaking-news/reliability-vs-affordability-regulators-hear-opposing-visions-for-west-virginias-energy-future/"
+    },
+    {
+     "n": 18,
+     "label": "West Virginia Coal Association, \"Statement from WV Coal Association President Chris Hamilton Regarding Governor Morrisey's Plan to Build New WV Generation Capacity,\" Aug 29, 2025",
+     "url": "https://www.wvcoal.com/news-media/latest-news/100-latest/4609-statement-from-wv-coal-association-president-chris-hamilton-regarding-governor-morriseys-plan-to-build-new-wv-generation-capacity"
+    },
+    {
+     "n": 19,
+     "label": "Public Service Commission of West Virginia, Commission Order, Case 26-0108-E-CN, Nov 17, 2026 (copy saved by our main desk Dec 6)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307"
+    },
+    {
+     "n": 20,
+     "label": "West Virginia Energy Users Group, Petition for Reconsideration and/or Clarification, Case 26-0108-E-CN, Nov 30, 2026 (copy posted by WV MetroNews)",
+     "url": "https://wvmetronews.com/wp-content/uploads/2026/12/26-0108-E-CN-WVEUG-Petition-for-Reconsideration-and-or-Clarification.pdf"
+    },
+    {
+     "n": 21,
+     "label": "Charles Young, \"UMWA, energy advocates blast approval of $2.48 billion West Virginia gas plant,\" WV News, Nov 19, 2026",
+     "url": "https://www.wvnews.com/news/wvnews/coal-miners-warn-of-job-losses-after-west-virginia-approves-fort-martin-gas-plant/article_adff36ab-c268-4edc-9c21-ec766f3f4910.html"
+    },
+    {
+     "n": 22,
+     "label": "Eric Douglas, \"2 Groups Protest PSC's Fort Martin Decision,\" West Virginia Public Broadcasting, Nov 19, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/2-groups-protest-pscs-fort-martin-decision/"
+    },
+    {
+     "n": 23,
+     "label": "Chase Hughart, \"Balancing the grid and the budget: West Virginia's energy dilemma,\" WV News (State Journal), Jan 9, 2026",
+     "url": "https://www.wvnews.com/statejournal/balancing-the-grid-and-the-budget-west-virginia-s-energy-dilemma/article_50eb19d3-6374-42f5-bfd8-f9fbea5b1a6f.html"
+    },
+    {
+     "n": 24,
+     "label": "David Beard, \"NextEra asks PSC to extend MARL decision date for 77 days,\" The Dominion Post, Sep 1, 2026",
+     "url": "https://www.dominionpost.com/2026/09/01/nextera-asks-psc-to-extend-marl-decision-date-for-77-days/"
+    },
+    {
+     "n": 25,
+     "label": "Brad McElhinny, \"Big industrial energy users agree that transmission line consideration should be delayed,\" WV MetroNews, Aug 24, 2026",
+     "url": "https://wvmetronews.com/2026/08/24/big-industrial-energy-users-agree-that-transmission-line-consideration-should-be-delayed/"
+    },
+    {
+     "n": 26,
+     "label": "Kim Riley, \"Consumer advocates ask FERC to delay PJM capacity auction over data center demand concerns,\" Daily Energy Insider, Dec 1, 2026 (PJM's Nov 25 reply declining a delay; Dec 9-15 auction window)",
+     "url": "https://dailyenergyinsider.com/news/54608-consumer-advocates-ask-ferc-to-delay-pjm-capacity-auction-over-data-center-demand-concerns-2/"
+    },
+    {
+     "n": 27,
+     "label": "Office of the Ohio Consumers' Counsel, \"OCC and Other State Advocates Urge PJM to Postpone December Capacity Auction to Protect Consumers\" (signers list; read Dec 6, 2026)",
+     "url": "https://www.occ.ohio.gov/factsheet/pjm-capacity-auction"
+    },
+    {
+     "n": 28,
+     "label": "WV Legislature, interim meeting agendas, Dec 6-8, 2026 (Joint Committee on Energy and Public Works, Tue Dec 8, 2-4 p.m.)",
+     "url": "https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.cfm?day1=12/06/2026"
+    },
+    {
+     "n": 29,
+     "label": "Office of the Governor, \"Governor Morrisey Announces Historic $17 Billion Energy Investment, $7.5 Billion Commitment to Coal Plants,\" Nov 12, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-historic-17-billion-energy-investment-75-billion-commitment"
+    },
+    {
+     "n": 30,
+     "label": "West Virginians for Energy Freedom, About page (read Dec 6, 2026)",
+     "url": "https://energyfreedomwv.org/about"
+    },
+    {
+     "n": 31,
+     "label": "WV Legislature, Senate and House rosters (read Dec 6 and Dec 19, 2026; the membership seated before the new terms)",
+     "url": "https://www.wvlegislature.gov/Senate1/roster.cfm",
+     "more": [
+      "https://www.wvlegislature.gov/House/roster.cfm"
+     ]
+    },
+    {
+     "n": 32,
+     "label": "West Virginia Coal Association and United Mine Workers of America, Joint Petition for Reconsideration, Case 26-0108-E-CN, Nov 30, 2026 (copy saved by our main desk Dec 6; the PSC's activity list files it under the Coal Association, the petition's own cover letter and caption name both)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675225"
+    },
+    {
+     "n": 33,
+     "label": "Henry Culvyhouse, \"West Virginia Public Service Commission makes power rule a goal, not a mandate,\" West Virginia Watch, Oct 20, 2026",
+     "url": "https://westvirginiawatch.com/2026/10/20/west-virginia-public-service-commission-makes-power-rule-a-goal-not-a-mandate/"
+    },
+    {
+     "n": 34,
+     "label": "Henry Culvyhouse, \"West Virginia lawmakers approve 69% capacity rule for coal-fired power plants,\" West Virginia Watch, Nov 11, 2026 (read by our main desk Dec 6; also No. 01)",
+     "url": "https://westvirginiawatch.com/2026/11/11/west-virginia-lawmakers-approve-69-capacity-rule-for-coal-fired-power-plants/"
+    },
+    {
+     "n": 35,
+     "label": "Public Service Commission of West Virginia, case page, Case 26-0108-E-CN (Fort Martin; active, last reopened Nov 30, 2026; deadline Mar 20, 2027), read Dec 6 and Dec 19, 2026",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85785"
+    },
+    {
+     "n": 36,
+     "label": "Consumer Advocate Division, letter in lieu of reply brief, Case 26-0075-E-CN (MARL), Dec 4, 2026 (read by our main desk Dec 6)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675565&NotType=WebDocket"
+    },
+    {
+     "n": 37,
+     "label": "Henry Culvyhouse, \"As electricity charges continue to rise in West Virginia, industry wants out,\" West Virginia Watch, Dec 10, 2026 (Joint Committee on Energy and Public Works, Dec 8)",
+     "url": "https://westvirginiawatch.com/2026/12/10/as-electricity-charges-continue-to-rise-in-west-virginia-industry-wants-out/"
+    },
+    {
+     "n": 38,
+     "label": "Staff Reports, \"Groups appeal surcharge for Monongalia County data center power plant that could add $14 a month to bills,\" WV News, Dec 18, 2026",
+     "url": "https://www.wvnews.com/news/wvnews/groups-appeal-surcharge-for-monongalia-county-data-center-power-plant-that-could-add-14-a/article_415ce417-4b09-4ab2-8d7b-f7f38ab42bf5.html"
+    },
+    {
+     "n": 39,
+     "label": "Henry Culvyhouse, \"West Virginia Public Service Commission staff recommends denying MARL power line project,\" West Virginia Watch, Dec 11, 2026",
+     "url": "https://westvirginiawatch.com/2026/12/11/west-virginia-public-service-commission-staff-recommends-denying-marl-power-line-project/"
+    },
+    {
+     "n": 40,
+     "label": "Office of the Ohio Consumers' Counsel, Maryland Office of People's Counsel, Pennsylvania Office of Consumer Advocate, Delaware Division of the Public Advocate and Illinois Citizens Utility Board, \"Complaint of Joint Consumer Advocates and Urgent Requests for Shortened Response Time and Fast-Track Processing,\" FERC, Nov 27, 2026 (copy posted by the Pennsylvania Office of Consumer Advocate; caption and counsel pages)",
+     "url": "https://www.oca.pa.gov/wp-content/uploads/11-27-2026-Joint-Consumer-Advocates-Complaint-Pursuant-to-Section-206-of-the-Federal-Power-Act.pdf"
+    },
+    {
+     "n": 41,
+     "label": "Peter Hall, \"Competing interests at play in decision to let PJM power auction proceed,\" Pennsylvania Capital-Star, via The Express (Lock Haven), Dec 15, 2026",
+     "url": "https://www.lockhaven.com/news/local-news/2026/12/competing-interests-at-play-in-decision-to-let-pjm-power-auction-proceed/"
+    },
+    {
+     "n": 42,
+     "label": "WV AI Hub, The Road So Far No. 02 (2027 regular session opens Jan 13, 2027)",
+     "url": "https://wvaihub.com/series/rsf-02"
+    },
+    {
+     "n": 43,
+     "label": "WV AI Hub, The Road So Far No. 10, The MARL counties (PSC decision due by Mar 6, 2027)",
+     "url": "https://wvaihub.com/series/rsf-10"
+    },
+    {
+     "n": 44,
+     "label": "Henry Culvyhouse, \"West Virginia joins other states in complaint against PJM,\" West Virginia Watch, Dec 17, 2026",
+     "url": "https://westvirginiawatch.com/2026/12/17/west-virginia-joins-other-states-in-complaint-against-pjm/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 21: Those who wrote the rules.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-20",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 19 and Dec 20, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass brought it up to date. Dec 20: a quote pass put most quotes into our own words, still credited, and he checked each one against its source for meaning and credit, plus a pre-publication legal screen; one paraphrase of a Senate bill was corrected. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: the Fort Martin rulings and appeal, the MARL order, and the 2027 session's bills on who pays."
+   },
+   "approved": "2026-12-20"
+  },
+  {
+   "id": "rsf-21",
+   "n": 21,
+   "d": "2026-12-20",
+   "hour": 15,
+   "title": "Those who wrote the rules",
+   "summary": "The Legislature, the Commerce Department, the PSC, the Governor and Congress wrote the rules every place in this series lives under. Who they are, where they pull apart, and what the 2027 session may rewrite. The series finale.",
+   "part": "Part IV, The Players",
+   "projects": [
+    "fortmartin",
+    "marl"
+   ],
+   "counties": [
+    "Monongalia"
+   ],
+   "companies": [
+    "firstenergy"
+   ],
+   "audio": "audio/rsf/rsf-21.mp3",
+   "blocks": [
+    {
+     "h": "Who they are",
+     "body": [
+      "Most of this series has been about places. This one is about who writes the rules those places live under. They don't all pull the same way.",
+      "**The Legislature** writes the laws. HB 2014, the 2025 data center law, was the Governor's bill, with House Speaker Roger Hanshaw as lead sponsor [17]. In 2026, lawmakers approved the rule that runs it, in HB 4983 [2].",
+      "**The Department of Commerce** runs certification. Its rule took effect April 1 and ends August 1, 2031 [1]. The Commerce Secretary, Matthew Herridge, decides. The rule gives him 14 days to answer a data center petition and two months for a microgrid district. He approves when it would be \"unreasonable to withhold approval\" [1]. On Nov. 10 the Governor named Chris Morris, who had run Commerce's Data Economy Office, to chair a new advisory council. Deputy Secretary Nick Preservati runs the data office for now. The council only advises [5].",
+      "**The Public Service Commission** decides whether utilities can build plants and lines, and what customers pay. Chairman Charlotte Lane leads it, with Commissioners Renee Larrick and Bill Raney [11][25]. Lane's last term ended in mid-2025. On Dec. 1 the Governor reappointed her, to a term ending in 2031, and the state Senate must confirm her, the Gazette-Mail reported [28]. The same report says she served on the PSC from 1985 to 1989 and from 1997 to 2003, served three terms in the House of Delegates, and sat on the U.S. International Trade Commission from 2003 to 2011 [28]. From 2013 to 2016 she was a lobbyist, and FirstEnergy was one of her clients [28]. Raney once headed the West Virginia Coal Association [9][25]. The PSC also wrote the rule on the law's 69% coal-plant line [8].",
+      "**The Department of Environmental Protection** writes air and water permits [13].",
+      "**Attorney General J.B. McCuskey** defends HB 2014 in court [14].",
+      "**In Washington**, FERC regulates interstate transmission rates and wholesale power markets. The Energy Department runs federal energy programs. A federal law signed Dec. 3, the Bipartisan American Affordability and Jobs Act, gave both new jobs [15][16]."
+     ]
+    },
+    {
+     "h": "The thread across places",
+     "body": [
+      "Every place piece met at least one of them.",
+      "- **Mason (No. 03):** DEP issued Monarch's air permit Dec. 4 [12][13].",
+      "- **Monongalia (No. 05):** the PSC approved FirstEnergy's Fort Martin gas plant on Nov. 17. Two petitions to reconsider are pending. Three groups took the surcharge to the state Supreme Court on Dec. 17 [10][26][27][29].",
+      "- **Putnam (No. 06):** Commerce certified Google's campus in March after months of meetings the public didn't know about, the Gazette-Mail later found [18].",
+      "- **Boone (No. 07):** Commerce certified Project Country Roads by a Sept. 30 letter. The public learned of it from a Gazette-Mail report in November [19].",
+      "- **Berkeley (No. 08):** the county asked the Attorney General what it may still do. He declined to say [14].",
+      "- **Tucker (No. 09):** Ridgeline's DEP air permit went to the Air Quality Board, then to an appeals court that dismissed on jurisdiction [20].",
+      "- **MARL (No. 10):** PSC Staff recommended denying the line entirely, and said so again in its Dec. 4 final brief. A decision is due by March 6, 2027 [21][24][32].",
+      "- **Ohio County (No. 11):** the Attorney General stepped in to defend the law in *Barks v. Silicon Foundation*. Wheeling's council passed its own data center ordinance Dec. 1, 5 to 0 [14][30].",
+      "- **Valley Link (No. 13):** the company expects to file in mid-2027 [31]."
+     ]
+    },
+    {
+     "h": "What they want",
+     "body": [
+      "The officials' case is clear. Morris told West Virginia Executive that one statewide standard gives developers certainty and a faster path to market [6]. Commerce's August plan says that before HB 2014, more than 50 counties had no process for approving, denying or regulating these projects [4]. Gov. Patrick Morrisey, naming the new council, said West Virginia won't repeat the mistakes other states have made [5].",
+      "The PSC, approving Fort Martin, said denying the need for power would ignore the reality of new large loads [10]. Lane told lawmakers a year ago that the Commission is determined to keep the state's coal plants open, the Gazette-Mail reported [28]. Raney told lawmakers that protecting ratepayers comes first in every case, MetroNews reported [9]. Preservati, answering a Sierra Club report on Monarch's possible pollution, said a data center gets no pass on environmental permits, state or federal, West Virginia Watch reported [22].",
+      "Sen. Shelley Moore Capito said the federal law is about getting to yes, and getting there faster, West Virginia Public Broadcasting reported [16].",
+      "The other side talks back to the rule writers too. Emmett Pepper of Energy Efficient WV said the state should make utilities adopt large-load tariffs that shield ratepayers [7]. The Valley North Opposition Alliance's spokesman said the federal law would give the community less of a say [16]. The Energy Users Group, for big industrial users, told the PSC the Fort Martin surcharge shifts risk from FirstEnergy's shareholders to \"captive ratepayers\" [23]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "Start with where the rule writers listened. The PSC took comments and held a hearing on its 69% rule, then rewrote it: no utility has to run a plant that hard if it would raise charges [8][9]. PSC Staff told the Commission to turn MARL down [21]. On Monarch, DEP logged 208 entries in its public comment record, gave more time when asked, and revised several permit terms because of the comments before it issued the permit [13]. Commerce's plan concedes there are fair questions about both the costs and the benefits and says certification doesn't excuse a project from environmental law [4].",
+      "Washington wrote a rule many critics here wanted. Congress made it federal policy that data centers bear \"the full cost\" of the power and lines they need. FERC must revise its pricing policy and propose a rule within 90 days [15]. DOE must set up a program, within 180 days, that gives local governments facts on a project's power, water and costs, including who is expected to pay them [15].",
+      "Now the questions left open. Berkeley County still has no answer. The Attorney General's office said it generally won't weigh in on questions that are before the courts or likely to end up there [14]. At Fort Martin, the Commission said the data center load was uncertain but still showed a need, and approved the plant. It told the companies to protect other customers in their contracts, but declined to lock in a fixed requirement [10].",
+      "And here's where we aren't neutral, because it's about public records. The PSC and DEP decide in the open, in public files. Commerce's rule has no public notice or comment step for a certification. It says every letter of intent and every petition \"shall be deemed confidential\" [1]. Commerce's own page says the letter of intent is exempt from the Freedom of Information Act [3]. In January, Del. Kayla Young, a Kanawha Democrat, asked the rule-making committee to make redacted filings public. Republicans on the committee voted it down, the Gazette-Mail reported [19]. Those filings decide whether a county loses its say over a project. Our view is that they should be public.",
+      "None of this tells you anyone's motives. We don't guess at them."
+     ]
+    },
+    {
+     "h": "The session that may rewrite them",
+     "body": [
+      "Lawmakers take up the PSC's 69% rule when they return Jan. 13 [9]. The Senate takes up Lane's reappointment then too [28]. The House that votes on all of it will be 79 Republicans and 21 Democrats, and the Senate 30 to 4, by No. 02's count. Federal deadlines follow: FERC's pricing proposal by about March 3, DOE's program by about June 1 [15]. And on Jan. 30, MARL reaches one year since filing, when the federal law lets FERC step in on a line a state hasn't decided. No. 10 has the details [15][24]."
+     ]
+    },
+    {
+     "h": "Naming check",
+     "body": [
+      "Everyone named is a public official or a group leader. Titles were checked against sources from after the Nov. 3 election [5][9][25][28]. No private residents are named. The alliance spokesman isn't; our source spells his name two ways."
+     ]
+    },
+    {
+     "h": "Baseline for each party",
+     "body": [
+      "Checked Dec. 6; updated Dec. 19.",
+      "- **Gov. Patrick Morrisey:** requested HB 2014; created the council; reappointed Lane. For the buildout [5][17][28].",
+      "- **Speaker Roger Hanshaw:** lead sponsor of HB 2014 [17].",
+      "- **Secretary Matthew Herridge:** decides certifications [1].",
+      "- **Chris Morris:** advisory council chair; left the data office. For one state standard [5][6].",
+      "- **Nick Preservati:** Deputy Commerce Secretary; Office of Energy director; interim data office lead [5].",
+      "- **PSC (Lane, Larrick, Raney):** Fort Martin reconsideration pending; MARL ruling due Mar. 6. Neutral by law [10][24][26].",
+      "- **DEP Division of Air Quality:** Monarch permit R14-0042 issued Dec. 4 [13].",
+      "- **AG J.B. McCuskey:** defends HB 2014; declined Berkeley's request [14].",
+      "- **FERC and DOE:** new duties under the Dec. 3 law [15]."
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **The advisory council's other members and first meeting,** promised before year's end [5].",
+      "- **The PSC's ruling on the Fort Martin petitions,** and the Supreme Court's docket number and schedule for the surcharge appeal [26][29].",
+      "- **The Senate's vote on Lane's reappointment,** in the session that opens Jan. 13 [28].",
+      "- **How FERC and DOE meet their deadlines,** and how FERC would treat a line already before a state, like MARL. FERC's pricing proposal, due about March 3, is the first public record [15].",
+      "- **Campaign finance and lobbying records** for the officials here, at the Secretary of State and Ethics Commission. Routine for this piece; it implies nothing."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "WV Secretary of State, 145 CSR 20, \"Rule to Petition the Department of Commerce for Certification of a Microgrid District or Certification as a High Impact Data Center,\" notice of final filing (Department of Economic Development; effective Apr 1, 2026; terminates Aug 1, 2031; §145-20-5, -11, -14, -15)",
+     "url": "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=58817&Format=PDF"
+    },
+    {
+     "n": 2,
+     "label": "WV Legislature, HB 4983 (2026) bill history",
+     "url": "https://www.wvlegislature.gov/bill_status/bills_history.cfm?input=4983&year=2026&sessiontype=RS&btype=bill"
+    },
+    {
+     "n": 3,
+     "label": "WV Department of Commerce (Division of Economic Development site), \"West Virginia Certified Microgrid Development Program,\" read Dec 6 and Dec 19, 2026",
+     "url": "https://westvirginia.gov/datacenters/certified-microgrid-development-program/"
+    },
+    {
+     "n": 4,
+     "label": "WV Department of Commerce, \"West Virginia Responsible Data Center Development Plan,\" Aug 11, 2026",
+     "url": "https://westvirginia.gov/wp-content/uploads/2026/08/Data-Center-Principles-August-2026-FINAL-8-26.pdf"
+    },
+    {
+     "n": 5,
+     "label": "Office of the Governor, \"Governor Morrisey Names Chris Morris to Lead Advisory Council on Responsible Digital Manufacturing Development,\" Nov 10, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-names-chris-morris-lead-advisory-council-responsible-digital"
+    },
+    {
+     "n": 6,
+     "label": "Sierra Worden, \"A New Era of Construction,\" West Virginia Executive, Nov 18, 2026",
+     "url": "https://wvexecutive.com/a-new-era-of-construction/"
+    },
+    {
+     "n": 7,
+     "label": "Maria Young, \"State Leaders Unveil Data Center Development Plan; Some Skeptical,\" West Virginia Public Broadcasting, Aug 11, 2026",
+     "url": "https://wvpublic.org/story/government/state-leaders-unveil-data-center-development-plan-some-skeptical/"
+    },
+    {
+     "n": 8,
+     "label": "WV Secretary of State, PSC rule 150-41, \"Rules for Electric Generating Capacity Utilization,\" notice of agency approval and filing with the Legislative Rule-Making Review Committee, Oct 15, 2026 (§150-41-5.3)",
+     "url": "https://apps.sos.wv.gov/adlaw/csr/readfile.aspx?DocId=59697&Format=PDF"
+    },
+    {
+     "n": 9,
+     "label": "Brad McElhinny, \"Committee approves utility rule, emphasizing ratepayer protections and generation reporting,\" WV MetroNews, Nov 10, 2026",
+     "url": "https://wvmetronews.com/2026/11/10/committee-approves-utility-rule-emphasizing-ratepayer-protections-and-generation-reporting/"
+    },
+    {
+     "n": 10,
+     "label": "Public Service Commission of West Virginia, Commission Order, Case No. 26-0108-E-CN (Monongahela Power Co. and The Potomac Edison Co.), Nov 17, 2026",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307"
+    },
+    {
+     "n": 11,
+     "label": "WDTV, \"MARL hearings end as landowners, state staff question transmission project,\" Nov 9, 2026",
+     "url": "https://www.wdtv.com/2026/11/09/marl-hearings-end-landowners-state-staff-question-transmission-project/"
+    },
+    {
+     "n": 12,
+     "label": "WVDEP, \"Public Comment Period and Public Participation Opportunities for Monarch Cloud Campus\" (Permit Application R14-0042)",
+     "url": "https://dep.wv.gov/news/Pages/Public-Comment-Period-and-Public-Participation-Opportunities-for-Monarch-Cloud-Campus.aspx"
+    },
+    {
+     "n": 13,
+     "label": "WVDEP Division of Air Quality, Final Determination, Permit R14-0042, Monarch Cloud Campus, LLC, Point Pleasant Campus (submittal date Apr 20, 2026; comment period extended to Nov 13, 2026; 208 commenter-ledger entries; substantive revisions after comments), with the signed Major Source Construction Permit issued Dec 4, 2026 and the Response to Comments dated Dec 4, 2026, in the same DEP folder",
+     "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/053-00136_Final_Determination_R14-0042.pdf"
+    },
+    {
+     "n": 14,
+     "label": "Brad McElhinny, \"County wants more specifics on local control of high-impact data centers, but AG declines,\" WV MetroNews, Oct 26, 2026",
+     "url": "https://wvmetronews.com/2026/10/26/county-wants-more-specifics-on-local-control-of-high-impact-data-centers-but-ag-declines/"
+    },
+    {
+     "n": 15,
+     "label": "Bipartisan American Affordability and Jobs Act of 2026 (H.R. 2347, P.L. 119-155), enrolled bill, Secs. 2101, 2107 and 2117",
+     "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347enr/html/BILLS-119hr2347enr.htm"
+    },
+    {
+     "n": 16,
+     "label": "Maria Young, \"Trump Signs 'Monumental' But Controversial BAAJA,\" West Virginia Public Broadcasting, Dec 3, 2026",
+     "url": "https://wvpublic.org/story/government/trump-signs-monumental-but-controversial-baaja/"
+    },
+    {
+     "n": 17,
+     "label": "WV Legislature, Enrolled Committee Substitute for HB 2014 (2025)",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20sub1%20enr.htm&billtype=B&houseorig=H&i=2014&sesstype=RS&yr=2025"
+    },
+    {
+     "n": 18,
+     "label": "Mike Tony, Charleston Gazette-Mail, on state approvals one year after HB 2014 (the Herridge letter on Google's certification), May 2, 2026",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/1-year-post-hb-2014-data-center-environmental-protection-transparency-limits-loom/article_e166f9fb-6ec8-4d1e-945a-5ec010e661bd.html"
+    },
+    {
+     "n": 19,
+     "label": "Mike Tony, \"WV certified Boone County data center campus project without public announcement,\" Charleston Gazette-Mail, Nov 7, 2026 (updated Nov 18)",
+     "url": "https://www.wvgazettemail.com/news/energy_and_environment/wv-certified-boone-county-data-center-campus-project-without-public-announcement/article_71b7db6a-652f-44fb-a6ba-b3cd7f17babf.html"
+    },
+    {
+     "n": 20,
+     "label": "WV Air Quality Board, Final Order, Appeal No. 25-02-AQB, Feb 5, 2026, and Intermediate Court of Appeals Order, No. 26-ICA-92, Aug 26, 2026",
+     "url": "https://aqb.wv.gov/AppealsDocuments/2026.02.05.%2025-02-AQB.%20Memorandum%20of%20Decision%20and%20Final%20Order.pdf"
+    },
+    {
+     "n": 21,
+     "label": "WDTV News Staff, \"State utility engineer recommends PSC deny NextEra's MARL transmission line in full,\" Sep 10, 2026",
+     "url": "https://www.wdtv.com/2026/09/10/state-utility-engineer-recommends-psc-deny-nexteras-marl-transmission-line-full/"
+    },
+    {
+     "n": 22,
+     "label": "Henry Culvyhouse, \"Mason County data center named one of biggest potential polluters in the US,\" West Virginia Watch, Nov 27, 2026 (updated Nov 28)",
+     "url": "https://westvirginiawatch.com/2026/11/27/mason-county-data-center-named-one-of-biggest-potential-polluters-in-the-us/"
+    },
+    {
+     "n": 23,
+     "label": "West Virginia Energy Users Group, Petition for Reconsideration and/or Clarification, PSC Case No. 26-0108-E-CN, Nov 30, 2026",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675235"
+    },
+    {
+     "n": 24,
+     "label": "Public Service Commission of West Virginia, case page, Case No. 26-0075-E-CN (MARL; filed Jan 30, 2026; deadline 03/06/2027), viewed Dec 6, 2026",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
+    },
+    {
+     "n": 25,
+     "label": "Public Service Commission of West Virginia, \"Meet Our Chairman and Commissioners\" (Chairman Charlotte R. Lane; Commissioner Renee A. Larrick, term to June 30, 2029; Commissioner William B. Raney, term to June 30, 2027, retired WV Coal Association president), read Dec 6, 2026",
+     "url": "https://www.psc.state.wv.us/bios/default.htm"
+    },
+    {
+     "n": 26,
+     "label": "Public Service Commission of West Virginia, activity list, Case No. 26-0108-E-CN (Fort Martin; petitions for reconsideration by WVEUG, 675235, and by the WV Coal Association, 675225, Nov 30, 2026; responses by the Gas and Oil Association, 675826, Dec 9, and by Mon Power and Potomac Edison, 675939 and 675940, Dec 10; no ruling posted as of Dec 17, 2026)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/tblCaseActivitiesList.cfm?CaseID=85785"
+    },
+    {
+     "n": 27,
+     "label": "Joint Petition of the West Virginia Coal Association, Inc. and the United Mine Workers of America for Reconsideration of the November 17, 2026 Commission Order, PSC Case No. 26-0108-E-CN, Nov 30, 2026",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675225"
+    },
+    {
+     "n": 28,
+     "label": "Mike Tony, \"Morrisey reappoints PSC chair after Gazette-Mail probe, 16 months after term expired,\" Charleston Gazette-Mail, Dec 3, 2026 (republished by the West Virginia Press Association)",
+     "url": "https://wvpress.org/breaking-news/morrisey-reappoints-psc-chair-after-gazette-mail-probe-16-months-after-term-expired/"
+    },
+    {
+     "n": 29,
+     "label": "Jack Carlson, \"Appeal filed to state Supreme Court over ratepayer surcharges on Fort Martin Power Station project,\" WV MetroNews, Dec 17, 2026",
+     "url": "https://wvmetronews.com/2026/12/17/appeal-filed-to-state-supreme-court-over-ratepayer-surcharges-on-fort-martin-power-station-project/"
+    },
+    {
+     "n": 30,
+     "label": "City of Wheeling, Council minutes, Dec 1, 2026 (Article 1365, \"Data Centers and Facilities Regulatory Authority,\" adopted 5-0; posted with the Dec 15 agenda)",
+     "url": "https://www.wheelingwv.gov/media/City%20Clerk/Agenda%20Links/2026/12-15-26/Council%20Minutes%2012-1-26.pdf"
+    },
+    {
+     "n": 31,
+     "label": "Valley Link Transmission Co., \"Valley North\" project page (state regulatory filings \"expected in mid-2027\"), checked Dec 19, 2026",
+     "url": "https://vltransmission.com/valley-north/"
+    },
+    {
+     "n": 32,
+     "label": "Public Service Commission of West Virginia, Case 26-0075-E-CN, Staff Reply Brief, Dec 4, 2026 (CaseActivityID 675537)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675537&NotType=WebDocket"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-20",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6, Dec 19 and Dec 20, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass brought it up to date. Dec 20: a quote pass put most quotes into our own words, still credited, and he checked each one against its source for meaning and credit, plus a pre-publication legal screen; three near-verbatim paraphrases were rewritten, and the Energy Users Group petition was read in the original from the PSC docket. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: the Fort Martin rulings, the MARL order and the 2027 session."
+   },
+   "approved": "2026-12-20"
   }
  ]
 }
