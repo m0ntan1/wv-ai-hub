@@ -7,10 +7,10 @@ Which rules are enforced by code, which by the audit, and which only by habit. V
 
 | Enforced by | Count |
 |---|---|
-| Code, today | 15 rules |
+| Code, today | 17 rules, and the book itself |
 | Audit only | 16 rules |
 | Habit only | 5 rules |
-| To build | 3 checks |
+| To build | 0 checks |
 
 Rules enforced by code have not slipped. Rules held by habit are where every repeat problem came from.
 
@@ -33,23 +33,22 @@ Rules enforced by code have not slipped. Rules held by habit are where every rep
 | E-08 "What we're looking into" | "We can't confirm" and "we didn't read" wording in pages and scripts (dated Dec 19, 2026 on) | Voicing tool and site checker | Refuses to voice; fails |
 | A-04 Local names | Say-list applied before voicing | Voicing tool | n/a |
 | A-05, E-05 Spoken matches written | Each take is transcribed and compared; every page quote must be heard | Voicing tool | Flags for the editor's ear |
+| A-06 Every paid run leaves a report | A release with audio (dated Dec 21, 2026 on) needs a receipt with the estimate and credits used; longer audio also needs the recorded sign-off | Site checker | Fails |
+| E-06 Never drop content | A quote on a series page that is not in its spoken script (dated Dec 20, 2026 on) | Site checker | Warns: the editor may have made the call |
+| The book itself | Every rule has its five lines; every decision a rule cites is in the log; every rule number cited in the book, skills, tools and guides exists; no rule copied word for word outside the book | Site checker | Fails; warns on copies |
 | P-05 Disclose once | Disclosure added to every episode's show notes | Feed builder | Automatic |
 | S-02 Originality | Overlap with source text | Originality tool | Reports to the audit |
 | Workflow gate | A Read needs an audit record | Site checker | Fails |
 
 ## To build
 
-Built Dec 20, 2026: B1, B2, B4, B5 (now in the table above). The limit and the word lists live in [`checks.json`](checks.json), which both tools read.
+Nothing is waiting. B1 to B7 were built Dec 20, 2026. The limits, dates and word lists live in [`checks.json`](checks.json), which both tools read.
 
-| # | Rule | Check | Where |
-|---|---|---|---|
-| B3 | A-06 | A release with audio needs an after-action report with estimate against actual | Site checker |
-| B6 | E-06 | Every quote on the page is in the script: nothing dropped | Voicing tool (already checks spoken against page; extend to script against draft) |
-| B7 | The book itself | Every rule has all five lines; every rule number cited anywhere exists; no rule text duplicated outside the book | Site checker |
+One step in the automated run still needs work: the "published files are up to date" step reports but never fails.
 
 ## Held by the audit
 
-E-01, E-02 (outside the feed), E-03, E-06, S-01, S-03, S-04, S-05, S-06, P-01, P-02, P-03, P-04, P-06, D-02, D-05. The audit lists the rule numbers it checked in every report.
+E-01, E-02 (outside the feed), E-03, E-06 (claims; quotes are checked by code), S-01, S-03, S-04, S-05, S-06, P-01, P-02, P-03, P-04, P-06, D-02, D-05. The audit lists the rule numbers it checked in every report.
 
 ## Held by habit
 

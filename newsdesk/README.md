@@ -64,7 +64,7 @@ Three gates stand between a record and a reader: the source grade, the audit, an
 | Gathering | [sourcing](rules/sourcing.md), [people](rules/people.md) |
 | Editing site data | [data](rules/data.md) |
 | Auditing the desk | [decisions.md](decisions.md) and [checks.md](checks.md) |
-| Starting a desk elsewhere | This page, [workflow.md](workflow.md) and [annex-template.md](annex-template.md); a porting guide is in progress |
+| Starting a desk elsewhere | This page, [workflow.md](workflow.md) and [annex-template.md](annex-template.md); then [porting.md](porting.md) |
 
 ## What is in the book
 
@@ -72,12 +72,12 @@ Three gates stand between a record and a reader: the source grade, the audit, an
 |---|---|
 | [rules/](rules/) | Five chapters: editorial, sourcing, people, audio, data |
 | [workflow.md](workflow.md) | Who does what and when, the gates, what needs the editor |
-| products/ (in progress) | One page per product: what it is, its steps, its template |
-| templates/ (in progress) | Scripts, briefs, reports, decision cards |
+| [products/](products/) | One page per product: what it is, its steps, its template |
+| [templates/](templates/) | Scripts, briefs, reports, decision cards |
 | [decisions.md](decisions.md) | Every editorial decision, dated, in the editor's words |
 | [checks.md](checks.md) | Which rules are enforced by code, by audit, or by habit |
-| desk-wv.md (in progress) | Everything specific to this desk |
-| porting.md (in progress) | How to stand up a desk for another state or issue |
+| [desk-wv.md](desk-wv.md) | Everything specific to this desk |
+| [porting.md](porting.md) | How to stand up a desk for another state or issue |
 
 A private annex holds what a public book should not: the access method, outreach plans and run mechanics. It follows the same format. A model of it, with placeholder content, is in [annex-template.md](annex-template.md).
 

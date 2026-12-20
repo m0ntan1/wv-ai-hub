@@ -12,7 +12,7 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 | E-03 | Both sides of the ledger | Audit; habit |
 | E-04 | Corrections are public | Corrections file on the site; habit |
 | E-05 | Quotes are exact | Voicing tool checks that each page quote is spoken verbatim; audit |
-| E-06 | Never drop content for delivery | Audit compares script with page |
+| E-06 | Never drop content for delivery | Site checker warns on a page quote missing from the script; audit |
 | E-07 | Attribute the way people talk | Voicing tool and site checker refuse spoken markers; run report |
 | E-08 | "What we're looking into" | Voicing tool and site checker refuse the old wording; audit |
 
@@ -73,7 +73,7 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 | **Rule** | The quote rules change how words are delivered, never what is reported. No quote, fact or voice is cut to satisfy E-07. One or two direct quotes per daily Read and about four per episode is a guide for pacing, not a limit. |
 | **Why** | "We should never drop content for this rule." Editor, Dec 20, 2026. |
 | **Applies** | Read, series |
-| **Enforced** | Audit compares the script with the page: same quotes, same claims |
+| **Enforced** | Site checker warns when a page quote is missing from the spoken script; the audit compares claims |
 | **Decision** | L-028, L-039, L-042 |
 
 ### E-07  Attribute the way people talk

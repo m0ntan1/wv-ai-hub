@@ -13,16 +13,24 @@
    "\\bclose[ -]quote\\b",
    "\\bquote\\s*[,:]",
    "[,:]\\s*quote\\b",
-   "\\bquote\\s+[\"\u201c]"
+   "\\bquote\\s+[\"“]"
   ]
  },
  "gapWording": {
   "rule": "E-08",
   "from": "2026-12-19",
   "patterns": [
-   "\\bwhat we (can[\u2019']?t|cannot) confirm\\b",
-   "\\b(we|i) (can[\u2019']?t|cannot|could not|couldn[\u2019']?t) confirm\\b",
-   "\\b(we|i) (didn[\u2019']?t|did not|haven[\u2019']?t|have not) (read|open|opened)\\b"
+   "\\bwhat we (can[’']?t|cannot) confirm\\b",
+   "\\b(we|i) (can[’']?t|cannot|could not|couldn[’']?t) confirm\\b",
+   "\\b(we|i) (didn[’']?t|did not|haven[’']?t|have not) (read|open|opened)\\b"
   ]
+ },
+ "audioReceipt": {
+  "rule": "A-06",
+  "from": "2026-12-21"
+ },
+ "quotesKept": {
+  "rule": "E-06",
+  "from": "2026-12-20"
  }
 }
