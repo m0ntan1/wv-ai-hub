@@ -12,7 +12,7 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 | A-03 | Measure three times, cut once | Voicing tool: dry-run estimate, 7,000-credit limit on the Read, sign-off gate on longer audio |
 | A-04 | Say local names the local way | Voicing tool |
 | A-05 | Spoken means the same as written | Transcript check; flagged sections go to the editor's ear |
-| A-06 | Every paid run leaves a report | Receipt from the voicing tool; report check (to build) |
+| A-06 | Every paid run leaves a report | Receipt from the voicing tool; site checker fails a release without it |
 
 ### A-01  Say it is synthetic
 
@@ -71,5 +71,5 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 | **Rule** | Any step that spends money, audio above all, ends with an after-action report: what was made, estimate against actual cost, takes and retakes, what failed, and the lesson. Noor reads these for trends. |
 | **Why** | "I also want to make sure we are doing an AAR for these steps, especially the ones that cost money." Editor, Dec 20, 2026. |
 | **Applies** | Voicing, paid reads, any metered tool, in scheduled runs and in threads alike |
-| **Enforced** | Voicing tool writes a receipt; report check on release (to build); Friday report |
+| **Enforced** | Voicing tool writes a receipt with estimate, sign-off and credits used; the site checker fails a release without it; Friday report |
 | **Decision** | L-036 |

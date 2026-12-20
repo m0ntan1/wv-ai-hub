@@ -422,6 +422,27 @@ def wording(w, d, page, script_path):
                 for m in re.finditer(pat, text, re.I):
                     err(f'{w}: {where} says "{m.group(0).strip()}" (rulebook {rule["rule"]}): …{" ".join(text[max(0, m.start() - 40):m.end() + 40].split())}…')
 
+def receipt(w, d, audio, longer):
+    """A-06: every paid run leaves a record of estimate against actual; longer audio also records the editor's sign-off (A-03)."""
+    rule = RULES.get('audioReceipt')
+    if not rule or not audio or not d or d < rule['from']: return
+    rp_ = ROOT / audio.replace('.mp3', '.voice.json')
+    if not rp_.exists(): err(f'{w}: audio has no receipt beside it ({rp_.name}); rulebook {rule["rule"]} needs estimate against actual'); return
+    try: rec = json.loads(rp_.read_text())
+    except Exception as ex: err(f'{w}: receipt {rp_.name} cannot be read ({ex})'); return
+    if rec.get('estimate') is None: err(f'{w}: receipt has no estimate (rulebook {rule["rule"]}); voice with the current tool')
+    if rec.get('credits_used') is None: warn(f'{w}: receipt has no credits used (the account counter was not readable); add the number to the run report')
+    if longer and not rec.get('signoff'): err(f'{w}: receipt has no editor sign-off on the estimate (rulebook A-03)')
+
+def quotes_kept(w, d, page, script_path):
+    """E-06: a quote on the page is not dropped from the spoken script. A warning: the editor may have made the call (for example L-041)."""
+    rule = RULES.get('quotesKept')
+    if not rule or not d or d < rule['from'] or not script_path or not script_path.exists(): return
+    sq = lambda t: ''.join(re.sub(r'[^a-z0-9 ]', ' ', t.lower().replace('-', ' ').replace('\u2019', "'").replace("'", '')).split())
+    script = sq(re.split(r'^---\s*$', script_path.read_text(), maxsplit=1, flags=re.M)[0])
+    for q in re.findall(r'["\u201c]([^"\u201d]{3,})["\u201d]', page):
+        if sq(q) and sq(q) not in script: warn(f'{w}: page quote is not in the spoken script (rulebook {rule["rule"]}; fine only if the editor made that call): "{q.strip()[:80]}"')
+
 rp = ROOT / 'data' / 'reads.json'
 if rp.exists():
     try:
@@ -458,6 +479,7 @@ if rp.exists():
                 if cn not in COUNTIES: err(f'{w}: unknown county {cn!r}')
             if r.get('audio') and not (ROOT / r['audio']).exists(): err(f'{w}: audio file {r["audio"]} is missing')
             wording(w, r.get('d'), text, ROOT / 'audio' / 'rook' / f'{r.get("id")}.script.md')
+            receipt(w, r.get('d'), r.get('audio'), False)
     except Exception as ex:
         err(f'data/reads.json: cannot parse ({ex})')
 
@@ -485,6 +507,8 @@ if sp_.exists():
                 elif 'synthetic voice' not in sc.read_text().split('\n## ', 2)[1]: err(f'{w}: the first spoken section must say "synthetic voice" (Apple 1.11)')
             wording(w, x.get('d'), ' '.join([text] + [str(b.get('title', '')) for b in x.get('blocks', [])]),
                     ROOT / x['audio'].replace('.mp3', '.script.md') if x.get('audio') else None)
+            receipt(w, x.get('d'), x.get('audio'), True)
+            quotes_kept(w, x.get('d'), text, ROOT / x['audio'].replace('.mp3', '.script.md') if x.get('audio') else None)
             for pid in x.get('projects', []):
                 if pid not in PIDS | EXTRA: err(f'{w}: unknown project {pid!r}')
             for cn in x.get('counties', []):
@@ -784,6 +808,34 @@ for f in sorted((ROOT / 'data').glob('*.json')):
     except Exception: continue  # parse errors are reported where each file is loaded
     for path, v in walk_strings(doc, f.name):
         if PLACEHOLDER.match(v.strip()): err(f'{path}: unfilled placeholder {v!r}')
+
+# ---------------------------------------------------------------- the rulebook checks itself (newsdesk/)
+ND = ROOT / 'newsdesk'
+if (ND / 'rules').is_dir():
+    RULE_IDS, RULE_TEXT = set(), {}
+    for f in sorted((ND / 'rules').glob('*.md')):
+        for rid, title, body in re.findall(r'^### ([A-Z]-\d\d)  ([^\n]+)\n(.*?)(?=^### |\Z)', f.read_text(), re.S | re.M):
+            if rid in RULE_IDS: err(f'newsdesk/rules/{f.name}: rule {rid} appears twice')
+            RULE_IDS.add(rid)
+            for line in ('Rule', 'Why', 'Applies', 'Enforced', 'Decision'):
+                m = re.search(rf'^\| \*\*{line}\*\* \| (.*?) \|\s*$', body, re.M)
+                if not m or not m.group(1).strip(): err(f'newsdesk/rules/{f.name}: {rid} has no "{line}" line')
+                elif line == 'Rule': RULE_TEXT[rid] = m.group(1).strip()
+                elif line == 'Decision':
+                    for lid in re.findall(r'\bL-\d{3}\b', m.group(1)):
+                        if not re.search(rf'^\| ~*{lid}~* \|', (ND / 'decisions.md').read_text(), re.M): err(f'newsdesk/rules/{f.name}: {rid} cites {lid}, which is not in the decision log')
+    HOMES = [ROOT / 'CLAUDE.md', ROOT / 'README.md', ROOT / 'CONTRIBUTING.md', ROOT / 'docs' / 'update-plan.md']
+    HOMES += sorted(ND.rglob('*.md')) + sorted((ROOT / '.claude' / 'skills').rglob('*.md')) + sorted((ROOT / 'tools').glob('*.py'))
+    for f in HOMES:
+        if not f.exists(): continue
+        t, rel = f.read_text(), f.relative_to(ROOT)
+        for rid in sorted(set(re.findall(r'(?<![\w-])([ESPADW]-\d\d)(?![\w-])', t)) - RULE_IDS):
+            if rid == 'W-01' or (ND / 'annex-template.md') == f: continue   # W-01 is a chat habit listed in checks.md; the annex model uses sample numbers
+            err(f'{rel}: cites rule {rid}, which is not in the rulebook')
+        if ND not in f.parents:
+            flat = ' '.join(t.split())
+            for rid, text in RULE_TEXT.items():
+                if len(text) >= 60 and ' '.join(text.split()) in flat: warn(f'{rel}: restates rule {rid} word for word; cite the number instead')
 
 for w in warnings: print('WARN ', w)
 for e in errors: print('ERROR', e)

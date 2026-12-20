@@ -5,6 +5,8 @@ description: The daily content-suggestions check for WV AI Hub. Finds events in 
 
 # Content suggestions: the daily check
 
+> **Rules:** the [Newsdesk Rulebook](../../../newsdesk/README.md) holds the rules and wins over this skill. For this job read `newsdesk/rules/sourcing.md`, `people.md` and `editorial.md`, cite rules by number in cards and reports, and list any place this skill disagrees with the book in your summary.
+
 The editor (Rick Thomas) decided on Dec 2, 2026: no fixed cadence for county rundowns. Claude suggests, the editor chooses. This check runs every morning, reads the calendar, and puts suggestions on the Review desk. **It never posts to social media, never merges, and never publishes.** Social posts are the editor's, by hand.
 
 Spec: the "Content suggestions tied to dates and events" draft (project files, `wvaihub/backlog/content-suggestions-workflow.md`). The editor chose all the recommended options on Dec 2, 2026: suggestions on the Review desk, a small daily task, windows of 10, 3 to 5, and 1 day before plus up to 7 days after, and catch-up articles as news-feed items that also show on the county page.
