@@ -99,6 +99,7 @@ def items_of(xml_bytes):
             'date': parse_date((get('pubDate') if get('pubDate') is not None else get('published') if get('published') is not None else get('updated')).text if (get('pubDate') is not None or get('published') is not None or get('updated') is not None) else None),
             'outlet': text(src.text) if src is not None else None,
             'by': byline(it),
+            'sections': [text(c.text or c.get('term') or '').lower() for c in it if c.tag.split('}')[-1] == 'category'],  # the outlet's own section labels ("Obituaries")
         })
     return out
 
@@ -108,6 +109,14 @@ ENERGY = [m.lower() for m in CFG.get('energyMatch', [])]  # the coal, gas, utili
 COUNTY_NAMES = [c['name'].lower() + ' county' for c in json.loads((ROOT / 'data' / 'geo.json').read_text())['counties']]
 WV = [w.lower() for w in CFG['wv']] + COUNTY_NAMES
 BLOCK = [b.lower() for b in CFG.get('block', [])]
+BLOCK_SECTIONS = {b.lower() for b in CFG.get('blockSections', [])}  # skip whole sections by the outlet's own label, whatever the words in the item
+BLOCK_PATTERNS = [re.compile(p) for p in CFG.get('blockPatterns', [])]  # the shape of a death notice, for feeds that carry no section label
+def blocked(url, title, summary, sections=()):
+    """Off the beat by rule: a blocked phrase, a blocked section, or text shaped like a death notice.
+    tools/check.py reads the same three lists, so the fetcher and the checker cannot drift apart."""
+    blob = title + ' ' + summary
+    return (any(b in (url + ' ' + blob).lower() for b in BLOCK) or any(s in BLOCK_SECTIONS for s in sections)
+            or any(p.search(summary) or p.search(blob) for p in BLOCK_PATTERNS))
 def relevant(t, wv_outlet=False):
     """On the beat (a match or energy term) and in West Virginia (a WV term, a county, a tracked project,
     or a search limited to a West Virginia outlet)."""
@@ -164,7 +173,7 @@ for src_list, search in ((CFG['feeds'], False), (CFG['searches'], True)):
             if not relevant(blob, f.get('wvOutlet', False)): continue
             url = clean_url(it['url'])
             if not url: continue
-            if any(b in (url + ' ' + blob).lower() for b in BLOCK): continue
+            if blocked(url, it['title'], it['summary'], it.get('sections', ())): continue
             d = it['date'] or now
             if (now - d).days > KEEP_DAYS or d > now + dt.timedelta(days=1): continue
             nt = norm_title(it['title'])
@@ -199,7 +208,7 @@ def cluster(items):
     return items
 
 cutoff = now - dt.timedelta(days=KEEP_DAYS)
-items = [i for i in by_url.values() if dt.datetime.fromisoformat(i['d'].replace('Z', '+00:00')) >= cutoff and not any(b in (i['url'] + ' ' + i['title'] + ' ' + i.get('summary', '')).lower() for b in BLOCK)]
+items = [i for i in by_url.values() if dt.datetime.fromisoformat(i['d'].replace('Z', '+00:00')) >= cutoff and not blocked(i['url'], i['title'], i.get('summary', ''))]
 items.sort(key=lambda i: i['d'], reverse=True)
 items = cluster(items[:MAX_ITEMS])
 print('\n'.join(report))
