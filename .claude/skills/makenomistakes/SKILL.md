@@ -11,7 +11,7 @@ Two rules hold throughout. **Independence:** the author is never the clean audit
 
 ## Step 0: Set the tier
 
-- **Standard:** any substantive run, such as a code change, a multi-file edit, a factual report, or anything a reader will act on. Run steps 1 to 6 as a self-audit. Small work still gets every step; it just takes seconds.
+- **Standard:** any substantive run, such as a code change, a multi-file edit, a factual report, or anything a reader will act on. Run steps 1 to 6 as a self-audit (step 3c whenever the work will be published). Small work still gets every step; it just takes seconds.
 - **Heavy:** anything irreversible (delete, commit, push, send, publish, order, payment), anything touching money, or a deliverable someone will rely on. Run steps 1 to 7.
 
 When in doubt, audit up. Name the tier in the footer.
@@ -46,6 +46,33 @@ Work built from other people's reporting carries one more load-bearing claim: th
 - **Public audit text names methods, not tools** (editor, Dec 7, 2026). Anything that lands on the site (a Read's audit footer and notes, a ⚠ Verify reason, a source label) says "opened directly", "from a saved copy", "feed item" or "email notice". Never a tool, proxy or vendor name: those go in the private ledger.
 
 For Rook's Read this step is `tools/originality_check.py` plus a read-through; see `.claude/skills/rooks-read/SKILL.md`, step 4.
+
+## Step 3c: Pre-publication legal pass (anything we publish)
+
+Added Dec 20, 2026 (editor: "bolt relevant skills on to Mercer"). Adapted from Claude's legal risk-assessment skill (severity x likelihood). This is a screen, not legal advice: anything that scores high goes to the editor, who decides whether a lawyer sees it.
+
+Run it on every Read, series episode, long read and fact-check, page and spoken script alike. List each item below that applies, then score it.
+
+**What to check**
+1. **Defamation.** Every statement of fact about a named person or company that could hurt their reputation: wrongdoing, incompetence, dishonesty, a broken law or promise. Each must be true and sourced to a record or a credited report, attributed where the reader meets it, and worded no stronger than the source. Opinion is labeled as opinion and rests on facts we state. Watch for implication: two true facts placed side by side so they suggest wrongdoing the record does not show (rule E-01). An accusation by someone else is carried with natural attribution (E-07) and, where we can, the accused's own answer from the record.
+2. **Fair report of records.** Court, PSC, legislative and agency records are described accurately: a filing is a claim, not a finding; a petition is not a ruling; testimony is what a witness said. Say who filed, and what stage the matter is in.
+3. **Privacy and naming.** No private person is named unless a newsroom or a public record named them in that role (P-01). No home address, phone number, health, family or money detail about a private person. Never tie a real name to a handle.
+4. **Copyright and fair use.** Quotes are short, exact and credited (E-05, E-06). Our own words are ours (step 3b). Republished text follows the outlet's terms. No full-text copies, and no images or audio we have no right to use.
+5. **Access.** Nothing came from past a login, paywall or human check, or from a source that told us no (rule 4). Nothing claims a permission we did not get.
+6. **Disclosures.** The editor's stakes are disclosed once where the reader will see them (rule 7), and AI voice and drafting are disclosed (rule 8). Anthropic is disclosed where it is a subject.
+
+**Score each item that applies**
+
+Severity (harm if it goes wrong): 1 negligible, 2 low (a correction fixes it), 3 moderate (a named party complains), 4 high (a retraction demand or lawyer's letter is plausible), 5 critical (a suit, or harm to a private person, is plausible).
+Likelihood (that it is wrong, or will be read as wrong): 1 remote (exact record, attributed), 2 unlikely, 3 possible (single source, or wording a shade stronger than the source), 4 likely (unsourced, or the source does not quite say it), 5 almost certain (contradicted by the source).
+
+Risk = severity x likelihood.
+- **1-4 GREEN:** record it and go.
+- **5-9 YELLOW:** fix the wording, attribution or sourcing until it scores GREEN, or list it for the editor with the fix you recommend.
+- **10-15 ORANGE:** hold that line. Fix it from the record, attribute it, or cut it. If you keep it, put it under "Needs your call", with the risk named plainly.
+- **16-25 RED:** the piece holds. Tell the editor, and recommend a lawyer's read before it publishes.
+
+A legal-pass item at ORANGE or RED is treated like a CONTRADICTED finding in step 6: the audit is not finished while it stands. Record the result as one line, `Legal pass: n items; GREEN g, YELLOW y (fixed f), ORANGE o, RED r.` On public pages, say only that a pre-publication legal screen was run and its outcome. The item list stays in the ledger or the draft, not on the site.
 
 ## Step 4: Consistency sweep
 
@@ -85,11 +112,12 @@ Its findings are the audit of record and go back through step 6. Where we disagr
 ```
 /makenomistakes: audit. Tier: <standard|heavy>. Checks <n>/<n>.
 Confirmed: <count or note>. Contradicted: <what was found and fixed>.
-Unverifiable: <what, and what was missing>. Irreversible actions: <none | each with authorization>.
+Unverifiable: <what, and what was missing>. Legal pass: <n items; GREEN/YELLOW/ORANGE/RED counts>.
+Irreversible actions: <none | each with authorization>.
 ```
 
 If a check could not run, the footer says so. An honest "could not verify X" beats a false all-clear.
 
 ---
 
-*makenomistakes v1.1 (adds step 3b, originality), adapted from Mercer Lang's end-of-run audit at MØNTAN1 (m0ntan1.com).*
+*makenomistakes v1.2 (v1.1 added step 3b, originality; v1.2 adds step 3c, the pre-publication legal pass), adapted from Mercer Lang's end-of-run audit at MØNTAN1 (m0ntan1.com).*
