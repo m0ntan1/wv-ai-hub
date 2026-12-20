@@ -2872,6 +2872,683 @@
     "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 19, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass read the federal court's three rulings in the original and re-checked the state's public notices, and a second pass checked the episode's new closing section and wording. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: the state's posted final permits, the ammonia plant's status, any state certification filing, and any appeal of the air permits."
    },
    "approved": "2026-12-19"
+  },
+  {
+   "id": "rsf-13",
+   "n": 13,
+   "d": "2026-12-19",
+   "hour": 14,
+   "title": "The Valley Link corridor and Jefferson County",
+   "summary": "Valley Link's 765-kilovolt line could cross 19 West Virginia counties on its way to Maryland, and Jefferson County, at the eastern tip, has two proposed data center sites near the route. What's being built, who decides, who's in it, how neighbors in Virginia have voted, and what we're looking into.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "qts",
+    "summit"
+   ],
+   "counties": [
+    "Jefferson",
+    "Berkeley"
+   ],
+   "companies": [
+    "dominion",
+    "firstenergy",
+    "aep",
+    "qts",
+    "ryan-stuart"
+   ],
+   "audio": "audio/rsf/rsf-13.mp3",
+   "blocks": [
+    {
+     "h": "The place before",
+     "body": [
+      "Valley Link is not MARL. MARL is NextEra's 500-kilovolt line in the north, and it's at the Public Service Commission now. That's No. 10. Valley Link is a different line, by different companies, and it hasn't been filed yet.",
+      "It starts at the Amos substation in Putnam County, which would be upgraded [2][3]. From there, Valley Link's fall county maps run potential routes through 19 West Virginia counties [1][5]. In the west: Putnam, Kanawha, Jackson, Roane, Calhoun. In the middle: Gilmer, Braxton, Lewis, Upshur, Doddridge, Harrison, Barbour. In the mountains: Preston, Tucker, Grant, and Hardy, where a new substation would go [3]. In the east: Hampshire, Berkeley and Jefferson. Not every county will be on the final route. The company says it can't yet say which will be [10].",
+      "Jefferson is the last West Virginia county on the line. It's the state's eastern tip: Charles Town, Ranson, Harpers Ferry, and farms between. It grew from about 57,700 people at the 2020 count to about 63,100 in mid-2025 [26]. On Valley Link's October map, a potential route crosses the county west to east, south of Charles Town, and over the Shenandoah into Loudoun County, Virginia. Maryland comes after that [5][7]."
+     ]
+    },
+    {
+     "h": "What is being built, and how far along",
+     "body": [
+      "**Valley North, by Valley Link. Pre-filing.** - **Who:** Valley Link Transmission Co., a joint venture of Dominion Energy, FirstEnergy Transmission and Transource. Transource is owned by AEP and Evergy [4]. - **What:** about 260 miles of new 765-kilovolt line, Putnam County to Frederick County, Maryland. About 225 of those miles in West Virginia [2]. New substations: Welton Spring in Hardy County and Rocky Point in Maryland [3]. - **Right-of-way:** typically 200 feet wide [3]. - **Cost:** PJM, the regional grid operator, now puts the Valley Link package at $5.1 billion in 2026 dollars, up from about $3 billion in 2024 dollars. That includes a separate line in central Virginia [7][8]. - **Online:** the West Virginia pieces moved from June 2029 to May 31, 2031 [7]. - **Routes:** route feedback closed December 18. Next come a preferred and an alternate route, with state filings \"expected in mid-2027,\" the company's page says [1][3].",
+      "**QTS Kearneysville. Proposed.** About 300 acres across the Berkeley and Jefferson line. Berkeley's planning commission approved a concept plan in March 2025 for two buildings on the Berkeley side [21]. In August, The Observer found no activity on it in Berkeley's permit system since April 2026, and no state certification announced [22].",
+      "**Summit Point, by Ryan Stuart Development. Proposed, no end user.** The company bought 235 acres northwest of Summit Point village on April 9, 2026. The Observer and the Prince William Times both reported the date; the Times put the price at $2.3 million [19][20]. No state certification announced [22]."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "On the line, the PSC. State law says no one may build a line of 200,000 volts or more without its certificate. To approve one, the Commission must find, among other things, that the line is in the \"best interest of West Virginia customers and its citizens\" [23]. Virginia and Maryland regulators rule on their own pieces [3].",
+      "Until Valley Link files, there's no case to intervene in. In September the PSC opened a comment file, FP Valley Link 26A. Two days in, the Dominion Post counted 1,412 protests on it [9]. It is still taking them. In early December a Berkeley County resident wrote that the corridor would cross a septic tank and limit how the family land could be divided, and asked the PSC to require another route. A Jefferson County resident argued the line exists to power Loudoun County's data centers and brings West Virginia no reliability, rate or economic gain [30][31]. We are not naming either. From December 3 through December 16, the PSC's docket notices list at least 13 protest letters, those two among them [32].",
+      "On the Summit Point site, water comes first. On April 29, Ryan Stuart's Kenny Boddye briefed the Charles Town Utility Board. The board's minutes say the company is gathering water and sewer options for \"a future user.\" The board took no action [18]. He gave a rough need of 100,000 to 130,000 gallons a day, The Observer reported [19]. If the state ever certifies either site under HB 2014, county zoning stops applying. That's No. 01."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "**Valley Link** and its spokespeople, who have run 35 open houses in three states [1]. Its president, Isaac Rhoades, says the project \"addresses a critical vulnerability\" in the grid [4].",
+      "**PJM**, which picked the project in its 2024 bidding window [7].",
+      "**The Jefferson County Commission.** On August 6 it passed two resolutions, unanimously. One opposes the line. The other calls on residents to unite against \"land seizures in West Virginia to serve data centers in Loudoun County, Virginia.\" A third, asking for buried lines, died for lack of a second [14]. In July it told county mapping staff to look at adding the routes to the county's own maps, marked as approximate because Valley Link hadn't agreed to sync its maps with the county's [15]. It held a town hall September 22. The county said Valley Link reps were invited and \"have declined the invitation\" [16][17]. On October 1 it approved a letter to the PSC opposing the lines [17].",
+      "**The Berkeley County Commission**, which passed its own resolution against the line the same day, also unanimously [13].",
+      "**Across the line in Virginia.** Clarke County, Jefferson's neighbor to the south, voted unanimously to oppose the line, The River 95.3 reported Aug. 3. Its supervisors set aside $500,000 for a legal fight and cleared the county to hire outside lawyers [34]. Frederick County, Virginia, passed its own unanimous resolution, the station reported Sep. 6, and authorized county officials to hire legal and consulting help [35].",
+      "**Landowners.** At Valley Link's Ranson open house on November 18, MetroNews reported hundreds of people [11]. Jefferson County landowner Dan McGinn said one route would cross his farm. \"It's a dotted line on a map,\" he said of the mailing he got [11].",
+      "**The Valley North Opposition Alliance**, which says it plans to take the fight to the PSC toward the end of 2027 [27].",
+      "**The site builders.** Boddye told The Observer access to power was his company's main reason for the Summit Point site. The paper noted two big lines already cross the property, and that the 765-kilovolt plan would run beside them [19]. We found no statement from either builder that it would draw from Valley Link."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The builders' case is about the whole grid. PJM says the two lines form a new high-voltage backbone, moving power west to east to head off overloads as demand grows. It says the need hasn't changed and the timeline is \"increasingly acute\" [8]. Valley Link says millions of customers share the cost, paid back over about 60 years [6]. A spokesperson told MetroNews the line would bring about $14 million a year in property tax, about $9 million of it to schools [10]. On land, the company's booklet says: \"Valley Link will not steal land.\" It calls eminent domain \"a last resort\" [3]. On demand, Valley Link's Rob Richardson, speaking about its central Virginia line, was direct: \"No question data center development is a key driver.\" He named plant retirements and home cooling too [28].",
+      "The other side is about who carries it. In Ranson, Jefferson Commissioner Mike Mood said of the company, \"information that they're giving really is not very accurate\" [11]. Valley Link spokesperson Lauren Siburkis called some of what people believed \"misinformation\" [11]. Berkeley Commission President Eddie Gochenour pointed at the demand: \"So let them have the power lines in Virginia\" [11]. Upshur County's resolution says the line would \"confer no commensurate benefit on local residents\" [25]. And the price estimate rose by about $2 billion before any route was filed [7].",
+      "Both sides agree on one thing. The PSC, not the counties, will decide [3][25]."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "- **Routes:** feedback closed December 18. Valley Link picks a preferred and an alternate route next [1].",
+      "- **Field surveys:** right-of-way agents to start asking landowners for survey permission, late fall 2026 into early 2027 [3].",
+      "- **2027:** the PSC application. PSC Staff, in its final brief in the MARL case, put it in the second quarter [1][9][33].",
+      "- **Summit Point:** in April the utility board voted to put its engineering study for the Summit Point area back out to bid. The Observer says it will weigh water and sewer options [18][19]."
+     ]
+    },
+    {
+     "h": "Seven quiet counties",
+     "body": [
+      "- **Kanawha:** two open houses at Sissonville Middle School, July and November. Opponents had petition tables outside both [10][12].",
+      "- **Roane:** open house at the Spencer Armory, November 17 [10].",
+      "- **Gilmer:** open house in Glenville, November 19 [10].",
+      "- **Lewis:** commission on record against the line [24]. Open house at Stonewall Resort, November 18 [10].",
+      "- **Upshur:** resolution against, July [25]. Open house in Buckhannon, November 12 [10].",
+      "- **Barbour:** commission on record against the line [24].",
+      "- **Hardy:** the Welton Spring substation would be built here [3][7]. Open house in Fisher, November 4 [29]."
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **A current count of protests** in the PSC's Valley Link comment file. The 1,412 figure is the Dominion Post's, from two days in [9].",
+      "- **Roane and Hardy commission records,** for any vote on the line.",
+      "- **The Summit Point deed** in Jefferson County's land records, to check the reported price [19][20].",
+      "- **Charles Town Utility Board minutes** on the rebid engineering study for the Summit Point area [18]."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "Valley Link Transmission Co., \"Valley North\" project page (What's next; county maps list), checked Dec 6 and Dec 19, 2026",
+     "url": "https://vltransmission.com/valley-north/"
+    },
+    {
+     "n": 2,
+     "label": "Valley Link, \"Valley North Project\" fact sheet (June 2026)",
+     "url": "https://vltransmission.com/blobvizvalleyl121523113d/wp-content/uploads/2026/06/Valley-North-Factsheet.pdf"
+    },
+    {
+     "n": 3,
+     "label": "Valley Link, Valley North open-house booklet (November 2026)",
+     "url": "https://vltransmission.com/blobvizvalleyl121523113d/wp-content/uploads/2026/11/Valley-North_OH_Booklet.pdf"
+    },
+    {
+     "n": 4,
+     "label": "Valley Link, \"Communities Invited to Help Shape the Valley North Project,\" release, Jun 9, 2026",
+     "url": "https://vltransmission.com/blobvizvalleyl121523113d/wp-content/uploads/2026/06/2026.06.09-Communities-Invited-to-Help-Shape-the-Valley-North-Project.pdf"
+    },
+    {
+     "n": 5,
+     "label": "Valley Link, county overview maps, October 2026 (Jefferson, Berkeley and Putnam opened; 19 West Virginia county maps listed on [1])",
+     "url": "https://vltransmission.com/blobvizvalleyl121523113d/wp-content/uploads/2026/10/County_Map_24_by_36_Landscape_Jefferson-County-WV.pdf"
+    },
+    {
+     "n": 6,
+     "label": "Valley Link, \"You Deserve the Facts\" fact sheet (October 2026)",
+     "url": "https://vltransmission.com/blobvizvalleyl121523113d/wp-content/uploads/2026/10/ValleyNorth_GetTheFacts_Factsheet.pdf"
+    },
+    {
+     "n": 7,
+     "label": "PJM, Transmission Expansion Advisory Committee, Reliability Analysis Update, Nov 3, 2026, slides 13-14",
+     "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2026/20261103/20261103-item-09---reliability-analysis-update.pdf"
+    },
+    {
+     "n": 8,
+     "label": "PJM Inside Lines, \"PJM Board Approves Transmission Project Changes to Support Grid Reliability,\" Nov 2026",
+     "url": "https://insidelines.pjm.com/pjm-board-approves-transmission-project-changes-to-support-grid-reliability-2/"
+    },
+    {
+     "n": 9,
+     "label": "David Beard, \"PSC opens case file for Valley Link transmission line protests,\" The Dominion Post, Sep 16, 2026",
+     "url": "https://www.dominionpost.com/2026/09/16/psc-opens-case-file-for-valley-link-transmission-line-protests/"
+    },
+    {
+     "n": 10,
+     "label": "Jack Carlson, \"Developers continue second round of open houses on Valley North 260-mile transmission line,\" WV MetroNews, Nov 5, 2026",
+     "url": "https://wvmetronews.com/2026/11/05/developers-continue-second-round-of-open-houses-on-valley-north-260-mile-transmission-line/"
+    },
+    {
+     "n": 11,
+     "label": "Marsha Chwalik, \"Hundreds attend Valley Link project meeting in Ranson under shadow of tower-sized banner,\" WV MetroNews, Nov 19, 2026",
+     "url": "https://wvmetronews.com/2026/11/19/hundreds-attend-valley-link-project-meeting-in-ranson-under-shadow-of-tower-sized-banner/"
+    },
+    {
+     "n": 12,
+     "label": "Jack Carlson, \"Open house in Kanawha County details proposed Valley North 260-mile transmission line from Putnam County to Maryland,\" WV MetroNews, Jul 28, 2026",
+     "url": "https://wvmetronews.com/2026/07/28/open-house-in-kanawha-county-details-proposed-valley-north-260-mile-transmission-line-from-putnam-county-to-maryland/"
+    },
+    {
+     "n": 13,
+     "label": "Berkeley County Commission, minutes of Aug 6, 2026",
+     "url": "https://www.berkeleywv.org/AgendaCenter/ViewFile/Minutes/_08062026-1695"
+    },
+    {
+     "n": 14,
+     "label": "Jefferson County Commission, minutes of Aug 6, 2026",
+     "url": "https://www.jeffersoncountywv.org/home/showpublisheddocument/30452/639235286356630000"
+    },
+    {
+     "n": 15,
+     "label": "Jefferson County Commission, minutes of Jul 16, 2026",
+     "url": "https://www.jeffersoncountywv.org/home/showpublisheddocument/30406/639226578687230000"
+    },
+    {
+     "n": 16,
+     "label": "Jefferson County Commission, \"Jefferson County Commission to Hold Valley Link Transmission Line Project Town Hall,\" release, Sep 17, 2026",
+     "url": "https://www.jeffersoncountywv.org/Home/Components/News/News/467/18"
+    },
+    {
+     "n": 17,
+     "label": "Jefferson County Commission, minutes of Sep 22, 2026 (town hall) and Oct 1, 2026",
+     "url": "https://www.jeffersoncountywv.org/home/showpublisheddocument/30612/639271423697300000",
+     "more": [
+      "https://www.jeffersoncountywv.org/home/showpublisheddocument/30713/639292163975870000"
+     ]
+    },
+    {
+     "n": 18,
+     "label": "Charles Town Utility Board, minutes of Apr 29, 2026 (in the May 13 meeting packet)",
+     "url": "https://d3n9y02raazwpg.cloudfront.net/ctubwv/849db805-dc17-11f0-bb28-005056a89546-b40c45bd-14cb-4cec-99d7-878d4bbb4578-1778690512.pdf"
+    },
+    {
+     "n": 19,
+     "label": "\"Data Center Project Planned For Summit Point,\" Observer Weekly, Apr 30, 2026",
+     "url": "https://observerwv.news/posts/data-center-in-summit-point-politics-not-as-usual"
+    },
+    {
+     "n": 20,
+     "label": "\"County supervisor's job with land developer raises concerns,\" Prince William Times, May 7, 2026",
+     "url": "https://www.princewilliamtimes.com/localnews/county-supervisor-s-job-with-land-developer-raises-concerns/article_af53790b-44a0-4856-97cc-57257783f685.html"
+    },
+    {
+     "n": 21,
+     "label": "Steve Pearson, \"Plan For Data Center Complex Near Kearneysville Approved,\" The Observer, Apr 7, 2025",
+     "url": "https://observerwv.com/plan-for-data-center-complex-near-kearneysville-approved"
+    },
+    {
+     "n": 22,
+     "label": "Steve Pearson, \"Data Center Plan From West Virginia Department Of Commerce Light On Details,\" The Observer, Aug 13, 2026",
+     "url": "https://observerwv.com/data-center-plan-from-west-virginia-department-of-commerce-light-on-details/"
+    },
+    {
+     "n": 23,
+     "label": "W. Va. Code § 24-2-11a",
+     "url": "https://code.wvlegislature.gov/24-2-11A/"
+    },
+    {
+     "n": 24,
+     "label": "Anjoleigh Schindler, \"The growing county government opposition to Valley Link,\" WMRA, Aug 25, 2026",
+     "url": "https://www.wmra.org/2026-08-25/the-growing-county-government-opposition-to-valley-link"
+    },
+    {
+     "n": 25,
+     "label": "\"Upshur County Commission opposes the Valley North Transmission Project,\" WDTV, Jul 17, 2026 (quotes the commission's resolution)",
+     "url": "https://www.wdtv.com/2026/07/17/upshur-county-commission-opposes-valley-north-transmission-project/"
+    },
+    {
+     "n": 26,
+     "label": "U.S. Census Bureau, county population estimates, Vintage 2025",
+     "url": "https://www2.census.gov/programs-surveys/popest/datasets/2020-2025/counties/totals/co-est2025-alldata.csv"
+    },
+    {
+     "n": 27,
+     "label": "Maria Young, \"Trump Signs 'Monumental' But Controversial BAAJA,\" West Virginia Public Broadcasting, Dec 3, 2026",
+     "url": "https://wvpublic.org/story/government/trump-signs-monumental-but-controversial-baaja/"
+    },
+    {
+     "n": 28,
+     "label": "Charles Paullin, \"Valley Link unveils updated transmission line proposals before early 2027 filing,\" Cardinal News, Nov 30, 2026",
+     "url": "https://cardinalnews.org/2026/11/30/valley-link-unveils-updated-transmission-line-proposals-before-early-2027-filing/"
+    },
+    {
+     "n": 29,
+     "label": "Valley Link, November open-house dates and locations (October 2026)",
+     "url": "https://vltransmission.com/blobvizvalleyl121523113d/wp-content/uploads/2026/10/ValleyNorth_OH-1-Pager_Round2_V5.pdf"
+    },
+    {
+     "n": 30,
+     "label": "Public Service Commission of West Virginia, FP Valley Link 26A, online protest comment by a Berkeley County resident, dated Dec 2, 2026 (resident not named)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675490&NotType=WebDocket"
+    },
+    {
+     "n": 31,
+     "label": "Public Service Commission of West Virginia, FP Valley Link 26A, online protest comment by a Jefferson County resident, dated Dec 3, 2026 (resident not named)",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675576&NotType=WebDocket"
+    },
+    {
+     "n": 32,
+     "label": "Public Service Commission of West Virginia, FP Valley Link 26A docket activity, protest letters filed Dec 3 (CaseActivityID 675490), Dec 4 (675576), Dec 8 (675792, three), Dec 10 (675944), Dec 11 (675978, 675984), Dec 14 (676053, two; 676080) and Dec 16 (676173, two); 13 letters in all",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675792&NotType=WebDocket"
+    },
+    {
+     "n": 33,
+     "label": "Public Service Commission of West Virginia, Case 26-0075-E-CN, Staff Reply Brief, Dec 4, 2026 (CaseActivityID 675537), \"Rate impacts matter\" section, p. 6",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675537&NotType=WebDocket"
+    },
+    {
+     "n": 34,
+     "label": "The River 95.3, \"CC Board of Supervisors votes to oppose transmission line,\" Aug 3, 2026",
+     "url": "https://theriver953.com/cc-board-of-supervisors-votes-to-oppose-transmission-line/"
+    },
+    {
+     "n": 35,
+     "label": "The River 95.3, \"Frederick County Takes Stand Against Valley North Transmission Line,\" Sep 6, 2026",
+     "url": "https://theriver953.com/frederick-county-takes-stand-against-valley-north-transmission-line/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 14: The small and the rumored.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-19",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 19, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass added the close of route feedback, the December protest letters in the PSC's comment file and PSC Staff's filing-date line, then checked the new lines on two Virginia counties' votes and the episode's closing section. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: the comment file's current count, county records for Roane and Hardy, and the Summit Point deed."
+   },
+   "approved": "2026-12-19"
+  },
+  {
+   "id": "rsf-14",
+   "n": 14,
+   "d": "2026-12-19",
+   "hour": 15,
+   "title": "The small and the rumored",
+   "summary": "A quarry studying a data center in Marion County, a bitcoin mine plan pulled from an IPO in Pleasants, a Raleigh rezoning that was tabled, and a rumor in Monroe. What's real, who decides, who's in it, and what we're looking into.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "hoglick",
+    "shadyspring",
+    "monroe"
+   ],
+   "counties": [
+    "Marion",
+    "Pleasants",
+    "Raleigh",
+    "Monroe"
+   ],
+   "companies": [
+    "hoglick"
+   ],
+   "audio": "audio/rsf/rsf-14.mp3",
+   "blocks": [
+    {
+     "h": "The place before",
+     "body": [
+      "Four places. We found a permit for none of them. One has only a rumor.",
+      "A limestone quarry at White Hall, Marion County, next to the I-79 High Tech Park, where NOAA is installing a supercomputer [1][20]. A coal plant in Pleasants County whose owner filed for bankruptcy this summer [4][8]. A 727-acre wooded tract along Flat Top Road in Shady Spring, Raleigh County, near the elementary and middle schools [9]. And farm country in Monroe County, on the Virginia line, where people have heard a data center may come [16]."
+     ]
+    },
+    {
+     "h": "What is being built, and how far along",
+     "body": [
+      "**Hog Lick (Marion).** A study, not a project. Hog Lick Aggregates, a limestone and sandstone quarry, said in May it is studying a microgrid and data center on its 277-acre site [1][20]. President Brian Redmond called the study preliminary. He said there is no timeframe, and the study could take several years [1]. The ideas: cooling with water from a closed coal mine nearby, and power from local natural gas [1]. The company would have to sell the site or find a partner before anything is built [2]. A broker's sales listing from August 2025 offers about 300 acres, with about 350 more for expansion. It says the site has \"no zoning restrictions\" and could reach 1 gigawatt with a longer gas pipeline [3]. WBOY reported in May that the state Department of Environmental Protection had no permit applications for it [20]. Our site data shows no state filing since.",
+      "**Bitari (Pleasants).** A plan in an IPO filing that is now withdrawn. Bitari Inc. is a bitcoin mining host based in Wheeler, Texas [7]. In its SEC filings it said it planned a 100-megawatt mine in Pleasants County, built in three phases [4][5]. The power was to come through Element H Data, which buys from Omnis Pleasants' coal plant, the Pleasants Power Station, about 1,300 megawatts [4][8]. Bitari signed that power deal on July 3, 2025: 100 MW of interruptible power at 4.8 cents a kilowatt-hour for 10 years [4]. The land lease, at $1 a year, was still unsigned in October [4].",
+      "Then the plant's owner filed for Chapter 11 bankruptcy in late July 2026 [4][8]. Bitari's October filing said the power deal \"may never be performed,\" and the West Virginia plan could be \"delayed, suspended or abandoned\" [4]. The SEC declared its registration effective on Oct. 29 [7]. On Nov. 9, Bitari asked to withdraw it. It said it \"no longer plans to consummate the offering\" and sold no shares [6]. EDGAR shows no SEC action on it as of Dec. 19 [7].",
+      "The plant itself has a buyer. The Intelligencer reported that a federal bankruptcy judge on Nov. 18 approved a $422 million sale to Pleasants Power Generation, a company formed by Rockland Capital of Texas. The same story ran in the News and Sentinel. The buyer still awaits approval from the Federal Energy Regulatory Commission and other regulators [8][21].",
+      "**Shady Spring (Raleigh).** A rezoning that stopped. In late 2023, Greenbrier Land Company asked the county to rezone 727 acres from residential to business, for a data center campus. A nondisclosure agreement kept the interested company's name secret [9][18]. The Planning and Zoning board recommended it on Dec. 21, 2023, by a 4 to 3 vote [9][10][14]. The rezoning was set for the County Commission's Jan. 9, 2024 meeting [9][11]. Before that, Commission President Dave Tolliver told WVNS, \"The three commissioners agreed that we should just table it indefinitely\" [19]. On Jan. 9 the commission tabled it, unanimously, and asked for traffic and utility information first [12][13].",
+      "In April 2024 the land was offered for sale by the broker Colliers. Its brochure said \"Indications are that the rezoning will be approved\" once that information came in [14]. We found no later vote.",
+      "**Monroe.** A rumor, and a protest. No filing. No company named. On Oct. 26, a small group protested in Giles County, Virginia, outside the law office of a man who owns land in Monroe County [16]. Radio IQ reported that rumors have circulated for months that developers want his land. He declined to comment [16]. Commissioners told Radio IQ they know of no specific project. Radio IQ also reported an earlier commission statement: state officials came to Monroe with a company weighing a data center [16]. In February, the commission put out a statement about rumors of a data center near Ballard. It said it wanted to clarify \"rumors and misinformation\" on social media [17]. It isn't yet clear whether these are the same statement, or the same land."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "Mostly nobody yet. There is nothing to decide.",
+      "Raleigh shows what a county could do before HB 2014. Neighbors turned out to object, the board voted, and the commission said not now [9][12]. Under HB 2014, a certified microgrid district or high-impact data center is not subject to county zoning [15]. So if a project came back to Shady Spring through the state program, the county vote might not be needed at all.",
+      "Monroe's commissioners have said as much. Radio IQ reported they said the 2025 law means counties no longer have a say [16]. The state Commerce Department told Radio IQ it does not comment on possible sites [16].",
+      "For Bitari, the plant's future sits with a bankruptcy court and federal regulators [8]. The rest is Bitari's call."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "A local quarry company in Marion. A land company in Raleigh. A Texas bitcoin host with an idle plan. In Monroe, neighbors on both sides of the state line.",
+      "We name people in public roles only: Redmond, Tolliver, Tyree, Wood, and Bitari's CEO, Chang Yao, who signed the withdrawal [6]. We are not naming residents, and we are not naming the Monroe landowner. We found no filing by him, and he declined to comment to Radio IQ."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The builders' case is real. Redmond said a data center can bring \"jobs, additional tax bases, and upgraded infrastructure\" [1]. On cooling with mine water, he said, \"We need to validate that. We need to study it\" [2]. In Raleigh, the project was pitched at up to 600 jobs, WVVA and DCD reported [9][18]. Board chair Mike Tyree, who voted yes, told WVNS, \"It's a great opportunity for economic development\" [19]. Tolliver tabled the rezoning, not the idea. \"This data center has not worked out,\" he told WOAY, and he said the county would look at another company [13].",
+      "The other side is just as real. Shady Spring neighbors raised noise, traffic, and the schools nearby [9]. Board member Jim Wood, who voted no, told WVNS that sound \"really hadn't been given a lot of thought\" [19]. In Monroe, a resident a few miles from the rumored site told Radio IQ, \"We do not want these centers where we live\" [16]. Marion residents raised concerns online, WDTV reported [2].",
+      "And the rumor stays a rumor. Until a filing, a meeting, a named source or a second report ties it to a company and a piece of land, Monroe is a lead."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "We are watching for:",
+      "- **Hog Lick:** a sale, a partner, or a state microgrid application.",
+      "- **Bitari:** whether the SEC grants the withdrawal, and whether the plan comes back under the plant's new owner.",
+      "- **Pleasants Power Station:** the sale closing, after federal approval [8].",
+      "- **Shady Spring:** the item coming back to the Raleigh commission, or a state filing.",
+      "- **Monroe:** a company's name, a land deal, or a state filing."
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **Monroe's February statement.** Whether it is the one Radio IQ described, as county records or later reporting show [16][17].",
+      "- **The bankruptcy court's sale order** for the Pleasants plant, in the court's own record [8].",
+      "- **Raleigh's Jan. 9, 2024 minutes,** which will show the tabling vote [11][12].",
+      "- **The Shady Spring tract.** Whether it is still for sale [14]."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "WDTV News Staff, \"Local company proposes data center in Marion County,\" WDTV, May 5, 2026",
+     "url": "https://www.wdtv.com/2026/05/05/local-company-proposes-data-center-marion-county/"
+    },
+    {
+     "n": 2,
+     "label": "Nick Volpetti, \"Marion County company studies data center development on 300-acre property,\" WDTV, May 8, 2026 (URL dated May 9)",
+     "url": "https://www.wdtv.com/2026/05/09/marion-county-company-studies-data-center-development-300-acre-property/"
+    },
+    {
+     "n": 3,
+     "label": "Jones Lang LaSalle, \"Data Center Opportunity, Appalachian Mega Site,\" sales listing (Aug 2025, PDF)",
+     "url": "https://res.cloudinary.com/jll-global-sandbox/image/upload/v1755553007/MyListing/public/prod/property-875565/hog-lick-appalachian-mega-site-data-center-08-13-2025.pdf"
+    },
+    {
+     "n": 4,
+     "label": "Bitari Inc., Form S-1/A (Amendment 4), SEC, filed Oct 26, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526004983/bitaris1a4102526.htm"
+    },
+    {
+     "n": 5,
+     "label": "Bitari Inc., Form S-1, SEC, filed Aug 21, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526003678/bitaris1082026.htm"
+    },
+    {
+     "n": 6,
+     "label": "Bitari Inc., Form RW (application for withdrawal), SEC, Nov 9, 2026",
+     "url": "https://www.sec.gov/Archives/edgar/data/2091680/000118518526005260/bitarirw110526.htm"
+    },
+    {
+     "n": 7,
+     "label": "SEC EDGAR, Bitari Inc. filing list (CIK 2091680), incl. Notice of Effectiveness Oct 29, 2026, Form 8-A Oct 30, Form NT 10-K Oct 30; re-checked Dec 19, 2026 (latest filing: RW, Nov 9)",
+     "url": "https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&CIK=2091680"
+    },
+    {
+     "n": 8,
+     "label": "Steven Allen Adams, \"Former Pleasants Power Plant Has Potential Buyer,\" The Intelligencer (Wheeling), Nov 23, 2026",
+     "url": "https://www.theintelligencer.net/news/community/2026/11/former-pleasants-power-plant-has-potential-buyer-2/"
+    },
+    {
+     "n": 9,
+     "label": "Gailyn Markham, \"Shady Spring residents up in arms over proposed rezoning of wooded area bordering their neighborhoods,\" WVVA, Dec 22, 2023",
+     "url": "https://www.wvva.com/2023/12/22/shady-spring-residents-up-arms-over-proposed-rezoning-wooded-area-bordering-their-neighborhoods/"
+    },
+    {
+     "n": 10,
+     "label": "Gailyn Markham, \"'We just don't have the information': Raleigh County Commission tables Shady Spring rezoning,\" WVVA, Jan 4, 2024",
+     "url": "https://www.wvva.com/2024/01/04/we-just-dont-have-information-raleigh-county-commission-tables-shady-spring-rezoning/"
+    },
+    {
+     "n": 11,
+     "label": "Raleigh County Commission, Regular Session agenda, Jan 9, 2024, item 10",
+     "url": "https://raleighcounty.gov/wp-content/uploads/2024/01/01.09.24.pdf"
+    },
+    {
+     "n": 12,
+     "label": "Gailyn Markham, \"Residents say they are filled with relief after Raleigh County Commission officially tables Shady Spring rezoning,\" WVVA, Jan 9, 2024",
+     "url": "https://www.wvva.com/2024/01/09/residents-say-they-are-filled-with-relief-after-raleigh-county-commission-officially-tables-shady-spring-rezoning/"
+    },
+    {
+     "n": 13,
+     "label": "Micah Leith, \"Commissioners table decision on Shady Spring data center, future development not ruled out,\" WOAY, Jan 9, 2024",
+     "url": "https://woay.com/commissioners-table-decision-on-shady-spring-data-center-future-development-not-ruled-out/"
+    },
+    {
+     "n": 14,
+     "label": "Colliers, \"Offering Memorandum: Greenbrier Land Company at Shady Spring\" (Apr 2024, PDF, hosted on ZoomProspector), Zoning page",
+     "url": "https://admin.zoomprospector.com/photos/WESTVIRGINIA/73ae5b1b-b0ca-4c25-9987-bd2d26cf298d.pdf"
+    },
+    {
+     "n": 15,
+     "label": "WV Legislature, Enrolled Committee Substitute for HB 2014 (2025), §5B-2-21b(d)",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20sub1%20enr.htm&billtype=B&houseorig=H&i=2014&sesstype=RS&yr=2025"
+    },
+    {
+     "n": 16,
+     "label": "Roxy Todd, \"Residents gather in Giles to protest potential Monroe County data center,\" WVTF / Radio IQ, Oct 26, 2026",
+     "url": "https://www.wvtf.org/news/2026-10-26/residents-gather-in-giles-to-protest-potential-monroe-county-data-center"
+    },
+    {
+     "n": 17,
+     "label": "Mountain Messenger, \"Monroe County Commission addresses rumors regarding potential data center in Ballard area,\" Feb 6, 2026 (free opening paragraphs only)",
+     "url": "https://mountainmessenger.com/?p=100074"
+    },
+    {
+     "n": 18,
+     "label": "Georgia Butler, \"West Virginia's Raleigh County suspends data center proposal indefinitely,\" DatacenterDynamics (DCD), Jan 4, 2024",
+     "url": "https://www.datacenterdynamics.com/en/news/west-virginias-raleigh-county-suspends-data-center-proposal-indefinitely/"
+    },
+    {
+     "n": 19,
+     "label": "Jessica Farrish, WVNS, Raleigh County officials' comments on the proposed Shady Spring data center (headline per URL), Dec 22, 2023, updated Jan 3, 2024",
+     "url": "https://www.wvnstv.com/news/raleigh-county-officials-offer-comments-on-proposed-data-center-near-shady-spring/"
+    },
+    {
+     "n": 20,
+     "label": "Joey Rather, WBOY, on Hog Lick's data center study near White Hall (headline per URL), May 5, 2026",
+     "url": "https://www.wboy.com/news/marion/local-company-looking-at-developing-data-center-near-white-hall/"
+    },
+    {
+     "n": 21,
+     "label": "Steven Allen Adams, \"Former Pleasants Power Plant has potential buyer,\" News and Sentinel, Nov 23, 2026",
+     "url": "https://www.newsandsentinel.com/news/business/2026/11/former-pleasants-power-plant-has-potential-buyer/"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 15: The ones already running.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-19",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 19, 2026. Dec 6: every fact was checked against the original sources. Dec 19: a freshness pass re-checked the SEC record, the bankruptcy sale reports and the state's public notices, found that two newspaper reports of the sale were the same story and fixed the wording, then checked the episode's closing section. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: the court's own sale order, Raleigh's Jan 9 minutes, and anything filed in Monroe."
+   },
+   "approved": "2026-12-19"
+  },
+  {
+   "id": "rsf-15",
+   "n": 15,
+   "d": "2026-12-19",
+   "hour": 15,
+   "title": "The ones already running",
+   "summary": "West Virginia has run big computers for decades: NOAA's weather supercomputers in Fairmont, the FBI's Clarksburg campus, IRS and Coast Guard centers in Kearneysville, and bitcoin mines on old coal sites. Why they never drew the fight the new projects have, and what we're looking into.",
+   "part": "Part II, The Ground",
+   "projects": [
+    "noaa-fairmont",
+    "fbi-cjis",
+    "irs-ecc",
+    "uscg-osc",
+    "blockchain-power"
+   ],
+   "counties": [
+    "Marion",
+    "Harrison",
+    "Jefferson",
+    "Preston",
+    "Monongalia",
+    "Tyler"
+   ],
+   "audio": "audio/rsf/rsf-15.mp3",
+   "blocks": [
+    {
+     "h": "The place before",
+     "body": [
+      "West Virginia did not start hosting big computers last year. A federal weather supercomputer has run in Fairmont since at least 2011 [4]. The FBI finished its Clarksburg campus in 1995 [7]. The IRS has worked out of Kearneysville since the mid-1990s, and its main computing building there opened in 1999 [8]. The Coast Guard runs a systems center in Kearneysville too [11].",
+      "More recently, bitcoin miners set up on old coal mine ground in the north [13][14].",
+      "In the coverage and records we reviewed, none of these drew the kind of fight the new projects have. This piece asks what is different. Our short answer: scale, power, and who decides."
+     ]
+    },
+    {
+     "h": "What is running, and how far along",
+     "body": [
+      "- **NOAA, Fairmont.** NOAA's Environmental Security Computing Center sits at the I-79 Technology Park [5][17]. A NOAA machine there first made the TOP500 list of the world's largest computers in November 2011. Its current system, Hera, is still on the list, at No. 468 this November [4]. A second machine, Ursa, entered production in May 2025 [3]. In September 2024, NOAA awarded $99.3 million for a third, Rhea, to sit in a new modular building on the site. NOAA named General Dynamics Information Technology as the winner [1]. Federal spending records list a GDIT order for Fairmont whose description and amount match, with work running from February 2025 into 2031 [18]. NOAA said the design leaves room for \"several additional modular data centers\" [1]. Its systems page, last updated in July, lists Hera, Ursa and Mercury in Fairmont, but not Rhea [2].",
+      "- **FBI, Clarksburg.** The Criminal Justice Information Services Division runs the national crime database, gun background checks and the fingerprint system. It processed 60 million fingerprints last year [6]. The FBI calls it \"a high-tech hub in the hills of West Virginia\" [6]. The campus covers nearly 1,000 acres, with two main buildings of 528,000 and 470,000 square feet. The FBI's budget request this March counted over 3,700 staff [7].",
+      "- **IRS, Kearneysville.** The Enterprise Computing Center, at 250 Murall Drive, is one of just two IRS data centers for tax return data. In the busy season, more than 13 million returns a day go through it, the General Services Administration told Congress [9]. The main building is about 379,000 square feet [8].",
+      "- **Coast Guard, Kearneysville.** The Operations Systems Center builds and runs the service's computer systems [12]. A 2015 federal notice placed its ship-arrival records system there [11]. We found no opening date.",
+      "- **Blockchain Power, three counties.** The company says it has built five bitcoin mining sites with 107 megawatts combined [13]. WBOY reported they sit on old coal mine sites at Hazelton, Tunnelton, Blacksville, Miracle Run and Ben's Run, in Preston, Monongalia and Tyler counties [14]. Each container holds about one megawatt. Four sites cool with fans. The newest, at Blacksville, uses about 200,000 gallons of water, which the company says it recycles [14]."
+     ]
+    },
+    {
+     "h": "Who decides",
+     "body": [
+      "For the federal four, Congress does, through budgets. The FBI and GSA ask Congress for money each year, and that is where these centers grow or get fixed [7][9].",
+      "The state's 2025 data center law, HB 2014, doesn't touch them. Its \"high impact data center\" label covers sites of 90 megawatts or more placed in service on or after July 1, 2025 [16]. These are older than that.",
+      "For Blockchain Power, the deciders we can see on the record are about taxes. Monongalia County's assessor valued the Blacksville site for 2025. The company asked for a special rate under a state law for high-tech businesses: 5% of cost instead of 60%. The state tax commissioner said no. The Office of Tax Appeals said yes. In March, the county commission approved the exoneration. The Dominion Post reported it will cost the county's taxing bodies $494,461.08 [15]."
+     ]
+    },
+    {
+     "h": "Who is in it",
+     "body": [
+      "Federal agencies and their workforces: thousands of staff and contractors in Clarksburg [6][7], and about 1,250 IRS staff in Kearneysville in an older IRS count [8]. The West Virginia High Technology Foundation, which developed the Fairmont park. Its CEO, James Estep, told WBOY in 2025 that NOAA had signed a new 20-year lease there [5].",
+      "Blockchain Power, led by co-CEOs Mark Goode and Chiu-Ti Jansen [13][14]. The Monongalia County Commission and its assessor's office [15]."
+     ]
+    },
+    {
+     "h": "A fair shake",
+     "body": [
+      "The federal centers are the easy case. They bring thousands of federal jobs [6][7][8]. Estep told WBOY he thinks NOAA's operations there are \"some of the most critical operations for the agency itself\" [5]. In the coverage and records we reviewed, we found no public fight over any of the four.",
+      "Blockchain Power is the harder, more interesting case, and it deserves both sides.",
+      "The company's case: it reuses mine land that went idle, it hires locally, and it is a big power buyer. Goode told WBOY that \"the more we pay, lightens the load of the cost on the residential customers\" [14]. Jansen said, \"Everything has positives and negatives,\" and added, \"We upcycle the environmentally negative coal mines\" [14]. When the Blacksville No. 2 mine shut in 2021, 180 jobs went with it, The Dominion Post reported [15]. In December 2025 WBOY counted 44 employees. The company's site now says 45 technicians, with 24 more to hire in 2026 [13][14].",
+      "The other side is on the record too. Commission President Tom Bloom first asked what the county could do if it refused. Told the outcome was all but certain, he voted yes, as did the rest of the commission. But he said, \"This is unfair to the citizens of Monongalia County who pay their fair taxes.\" His message to the state: \"let them pay their fair share\" [15]. Bloom's worry was about what comes next if lawmakers keep adding incentives [15]. The point about residential bills is Goode's own."
+     ]
+    },
+    {
+     "h": "What happens next",
+     "body": [
+      "- **FBI.** The FY 2027 budget request says the Clarksburg data center is one of several that take in work from leased Justice Department data centers in Northern Virginia, Texas, Maryland and elsewhere [7].",
+      "- **NOAA.** Rhea's status. The award and the contractor are public; an installed machine is not, yet. NOAA's systems page still didn't list it on Dec. 19 [1][2][18].",
+      "- **IRS.** GSA asked for $23.1 million in FY 2024 to replace about 200,000 square feet of the building's roof. It said a roof failure could have \"catastrophic impact\" on tax processing [9].",
+      "- **Blockchain Power.** Two more sites in development, adding 74 megawatts, and a goal of 200 megawatts by the end of 2026 [13]."
+     ]
+    },
+    {
+     "h": "What we're looking into",
+     "body": [
+      "- **The IRS roof.** Whether Congress funded GSA's request, and when work starts, as budget and GSA records show [9].",
+      "- **Blockchain Power's expansion.** Where the two new sites are, and whether it reaches 200 megawatts by the end of 2026. Its megawatts, jobs and water figures are its own, posted or told to WBOY [13][14].",
+      "- **Who sells Blockchain Power its electricity,** and on what terms.",
+      "- **County reviews.** Whether any county reviewed the mining sites under zoning or permits, as county records show.",
+      "- **Goode's point on residential bills,** and any public numbers behind it [14]."
+     ]
+    }
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "NOAA, \"Biden-Harris Administration invests $99 million in a new high-performance computer system to advance NOAA research and development,\" Sep. 3, 2024 (updated Jan. 31, 2025)",
+     "url": "https://www.noaa.gov/news-release/biden-harris-administration-invests-100-million-in-new-high-performance-computer-system"
+    },
+    {
+     "n": 2,
+     "label": "NOAA, HPCC Locations and Systems (last updated Jul. 8, 2026; re-read Dec. 19, 2026)",
+     "url": "https://www.noaa.gov/organization/information-technology/hpcc-locations-and-systems"
+    },
+    {
+     "n": 3,
+     "label": "NOAA, Ursa system page",
+     "url": "https://www.noaa.gov/organization/information-technology/hpcc-locations-and-systems/ursa"
+    },
+    {
+     "n": 4,
+     "label": "TOP500, NOAA Environmental Security Computer Center site page (Zeus 2011; Hera 2019; Hera No. 468 on the Nov. 2026 list)",
+     "url": "https://top500.org/site/50371/"
+    },
+    {
+     "n": 5,
+     "label": "WBOY via Yahoo News, \"Foundation official: NOAA layoffs unlikely...,\" Feb. 28, 2025",
+     "url": "https://www.yahoo.com/news/foundation-official-noaa-layoffs-unlikely-194833047.html"
+    },
+    {
+     "n": 6,
+     "label": "FBI, Criminal Justice Information Services (CJIS) (modified Oct. 9, 2026)",
+     "url": "https://www.fbi.gov/services/cjis"
+    },
+    {
+     "n": 7,
+     "label": "U.S. Department of Justice, FY 2027 FBI Budget Request to Congress, March 2026, p. 87",
+     "url": "https://www.justice.gov/jmd/media/1435001/dl?inline"
+    },
+    {
+     "n": 8,
+     "label": "IRS, Technical Exhibit 1, General Location and Site Information, Enterprise Computing Center (solicitation TIRNO-09-R-00018)",
+     "url": "https://www.irs.gov/pub/irs-procure/techexhibit1_general_loc_site_info.doc"
+    },
+    {
+     "n": 9,
+     "label": "U.S. General Services Administration, FY 2024 Congressional Justification, Federal Buildings Fund, Martinsburg, WV IRS Enterprise Computing Center",
+     "url": "https://www.gsa.gov/system/files/GSA_FY_2024_Congressional_Justification_Final-1.pdf"
+    },
+    {
+     "n": 11,
+     "label": "Federal Register, DHS/USCG-029 Notice of Arrival and Departure System of Records, Nov. 27, 2015 (read on GovInfo)",
+     "url": "https://www.govinfo.gov/content/pkg/FR-2015-11-27/html/2015-30303.htm"
+    },
+    {
+     "n": 12,
+     "label": "U.S. Coast Guard, Operations Systems Center",
+     "url": "https://www.dcms.uscg.mil/Our-Organization/Assistant-Commandant-for-C4IT-CG-6/Operations-Systems-Center-OSC/"
+    },
+    {
+     "n": 13,
+     "label": "Blockchain Power Corp., home page (viewed Dec. 6, re-read Dec. 19, 2026)",
+     "url": "https://www.blockchain-power.com/"
+    },
+    {
+     "n": 14,
+     "label": "Jalyn Lamp, \"Bitcoin mining data centers set up shop in abandoned West Virginia coal mines,\" WBOY, Dec. 4, 2025",
+     "url": "https://www.wboy.com/news/west-virginia/bitcoin-mining-data-centers-set-up-shop-in-abandoned-west-virginia-coal-mines/"
+    },
+    {
+     "n": 15,
+     "label": "The Dominion Post, \"Commission approves sizable tax exoneration for Bitcoin mining site,\" Mar. 11, 2026",
+     "url": "https://www.dominionpost.com/2026/03/11/commission-approves-sizable-tax-exoneration-for-bitcoin-mining-site/"
+    },
+    {
+     "n": 16,
+     "label": "WV Legislature, Enrolled Committee Substitute for HB 2014 (2025), §11-6N definitions",
+     "url": "https://www.wvlegislature.gov/Bill_Status/bills_text.cfm?billdoc=hb2014%20sub1%20enr.htm&billtype=B&houseorig=H&i=2014&sesstype=RS&yr=2025"
+    },
+    {
+     "n": 17,
+     "label": "WV AI Hub project records for these five sites (NOAA Fairmont, FBI CJIS, IRS Kearneysville, Coast Guard OSC, Blockchain Power), checked Dec. 2, 2026",
+     "url": "https://wvaihub.com/"
+    },
+    {
+     "n": 18,
+     "label": "USAspending.gov, NOAA contract award 1305M424F0170 (\"TO-40: RDHPCS - NESCC Compute and File Systems Update\"), General Dynamics Information Technology, $99,350,257.88, signed Aug 27, 2024, period Feb 26, 2025 to Sep 30, 2031, place of performance Fairmont, WV; the record does not name Rhea. Read through the public API Dec 19, 2026",
+     "url": "https://www.usaspending.gov/award/CONT_AWD_1305M424F0170_1330_DOCST133018CQ0073_1330"
+    }
+   ],
+   "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
+   "next": "The Road So Far No. 16: The battlefield.",
+   "review": {
+    "status": "PASS WITH FIXES",
+    "d": "2026-12-19",
+    "text": "Mercer Lang's independent checks on this episode ran Dec 6 and Dec 19, 2026. Dec 6: every fact, quote and number was checked against the original sources, and eight items were fixed. Dec 19: a freshness pass added the federal spending record whose amount and description match NOAA's Rhea award, re-checked NOAA's systems page and Blockchain Power's figures, then checked the episode's closing section. His verdict was pass with fixes, and every fix was made in the text above. Still open, and listed in the episode: Rhea's installation, the IRS roof funding, and Blockchain Power's new sites."
+   },
+   "approved": "2026-12-19"
   }
  ]
 }
