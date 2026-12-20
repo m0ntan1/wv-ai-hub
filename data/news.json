@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T12:33:39Z",
+ "updated": "2026-12-20T19:23:32Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -98,6 +98,19 @@
    "via": "wvpb",
    "seen": "2026-12-19T00:38:44Z",
    "story": "west-virginia-supreme-court-appeal-filed-in-gas-plant-charge"
+  },
+  {
+   "id": "550000-wv-customers-appealed-to-wv-supreme-court-ar-aa2jtw83",
+   "d": "2026-12-18T19:48:08Z",
+   "title": "PSC decision to increase utilities for $550,000 WV customers appealed to WV Supreme Court",
+   "url": "https://www.msn.com/en-us/news/other/psc-decision-to-increase-utilities-for-550000-wv-customers-appealed-to-wv-supreme-court/ar-AA2jTw83",
+   "source": "WCHS on MSN",
+   "summary": "A PSC decision would require 550,000 utility customers to pay $515 million for a power plant in Monongalia County to power data centers and would increase bills for \"the entire northern part of West ...",
+   "projects": [],
+   "energy": true,
+   "via": "bing-psc",
+   "seen": "2026-12-20T19:23:32Z",
+   "story": "550000-wv-customers-appealed-to-wv-supreme-court-ar-aa2jtw83"
   },
   {
    "id": "vx2rzne8zow5mwddjdkrwn09wdnzjqtrpdlr5suy4unbpzgvdumnznndyx3y",
@@ -5431,7 +5444,7 @@
    "projects": [],
    "via": "gnews-gazette",
    "seen": "2026-11-06T15:12:47Z",
-   "story": "tlljthlnefh5ck1juwpxn2fpmhj0ymjuexz1r0nhxzjyovrobmpks28tq2zn"
+   "story": "ouy0rutzbxh4ynu5bkt5t2t1awqywfhsamp5tlg3dnnycehrtmjus1bhy2l3"
   },
   {
    "id": "lic-service-commission-makes-power-rule-a-goal-not-a-mandate",
@@ -5472,18 +5485,6 @@
    "via": "bing-nscale",
    "seen": "2026-11-03T13:03:33Z",
    "story": "-45-billion-ai-deal-nvidia-could-be-a-big-winner-ar-aa2fgcva"
-  },
-  {
-   "id": "tlljthlnefh5ck1juwpxn2fpmhj0ymjuexz1r0nhxzjyovrobmpks28tq2zn",
-   "d": "2026-10-20T08:45:00Z",
-   "title": "Election 2026: State senate candidates share thoughts on school funding, data centers",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOTDJvVGI4WHZwV2RWWWRlZ2l2TXc0ckJqelBRZUdBeVh1N2xLbjNfYWlhZkxuaWpYd3pkWjRpeDZRaTA1bjVyX1RFQ3l6aFFJS19RUjZyTUNRU3NkZk8tc1lVVkEtNF92VG5USGNPdUZOVlB3NkpRTTZZQnZUam1IOEtVRzhINjhXMHFjd0sxTEh0Uk0wbUYxS0JuMzJLZDNIMFd4SG82Zm8xTlJBTEFWc3Y0eWY5dFdDNlNpTENXNmM2QlRpd2E1cnZSblBlVkZzenRUSDB4aGdCTlljTHlNeFh5ck1jUWpxN2FpMHJ0YmJueXZ1R0NHXzJyOVRObmpKS28tQ2Zn?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-herald",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "tlljthlnefh5ck1juwpxn2fpmhj0ymjuexz1r0nhxzjyovrobmpks28tq2zn"
   }
  ]
 }
