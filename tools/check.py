@@ -407,6 +407,21 @@ if fp.exists():
     except Exception as ex:
         err(f'data/filings.json: cannot parse ({ex})')
 
+# ---------------------------------------------------------------- rulebook wording (newsdesk/checks.json, shared with the voicing tool)
+try: RULES = json.loads((ROOT / 'newsdesk' / 'checks.json').read_text())
+except Exception as ex: RULES = {}; err(f'newsdesk/checks.json: cannot parse ({ex})')
+def wording(w, d, page, script_path):
+    """E-07: no spoken "quote" markers. E-08: gaps are "what we're looking into". Each applies from the day the editor set it."""
+    script = ''
+    if script_path and script_path.exists(): script = re.split(r'^---\s*$', script_path.read_text(), maxsplit=1, flags=re.M)[0]
+    for key, texts in (('quoteMarkers', {'spoken script': script}), ('gapWording', {'page': page, 'spoken script': script})):
+        rule = RULES.get(key)
+        if not rule or not d or d < rule['from']: continue
+        for where, text in texts.items():
+            for pat in rule['patterns']:
+                for m in re.finditer(pat, text, re.I):
+                    err(f'{w}: {where} says "{m.group(0).strip()}" (rulebook {rule["rule"]}): …{" ".join(text[max(0, m.start() - 40):m.end() + 40].split())}…')
+
 rp = ROOT / 'data' / 'reads.json'
 if rp.exists():
     try:
@@ -442,6 +457,7 @@ if rp.exists():
             for cn in r.get('counties', []):  # optional: which counties an episode is about (content suggestions)
                 if cn not in COUNTIES: err(f'{w}: unknown county {cn!r}')
             if r.get('audio') and not (ROOT / r['audio']).exists(): err(f'{w}: audio file {r["audio"]} is missing')
+            wording(w, r.get('d'), text, ROOT / 'audio' / 'rook' / f'{r.get("id")}.script.md')
     except Exception as ex:
         err(f'data/reads.json: cannot parse ({ex})')
 
@@ -467,6 +483,8 @@ if sp_.exists():
                 sc = ROOT / x['audio'].replace('.mp3', '.script.md')
                 if not sc.exists(): warn(f'{w}: no spoken script beside the audio, so no transcript')
                 elif 'synthetic voice' not in sc.read_text().split('\n## ', 2)[1]: err(f'{w}: the first spoken section must say "synthetic voice" (Apple 1.11)')
+            wording(w, x.get('d'), ' '.join([text] + [str(b.get('title', '')) for b in x.get('blocks', [])]),
+                    ROOT / x['audio'].replace('.mp3', '.script.md') if x.get('audio') else None)
             for pid in x.get('projects', []):
                 if pid not in PIDS | EXTRA: err(f'{w}: unknown project {pid!r}')
             for cn in x.get('counties', []):

@@ -1,0 +1,28 @@
+{
+ "about": "Numbers and word lists the tools read, so a rule lives in one place. Rules: newsdesk/rules/. What each check does: newsdesk/checks.md.",
+ "audio": {
+  "creditLimitDailyRead": 7000,
+  "creditsPerChar": 0.45
+ },
+ "quoteMarkers": {
+  "rule": "E-07",
+  "from": "2026-12-20",
+  "patterns": [
+   "\\bend[ -]?quote\\b",
+   "\\bunquote\\b",
+   "\\bclose[ -]quote\\b",
+   "\\bquote\\s*[,:]",
+   "[,:]\\s*quote\\b",
+   "\\bquote\\s+[\"\u201c]"
+  ]
+ },
+ "gapWording": {
+  "rule": "E-08",
+  "from": "2026-12-19",
+  "patterns": [
+   "\\bwhat we (can[\u2019']?t|cannot) confirm\\b",
+   "\\b(we|i) (can[\u2019']?t|cannot|could not|couldn[\u2019']?t) confirm\\b",
+   "\\b(we|i) (didn[\u2019']?t|did not|haven[\u2019']?t|have not) (read|open|opened)\\b"
+  ]
+ }
+}
