@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T21:27:20Z",
+ "updated": "2026-12-20T05:15:44Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -422,6 +422,21 @@
    "story": "west-virginia-supreme-court-appeal-filed-in-gas-plant-charge"
   },
   {
+   "id": "marl-line-article-3ee0efc6-93d7-41d2-98c6-cefad2e9ced5-html",
+   "d": "2026-12-17T18:31:00Z",
+   "title": "Our view | PSC should snarl MARL line",
+   "url": "https://www.times-news.com/opinion/editorials/our-view-psc-should-snarl-marl-line/article_3ee0efc6-93d7-41d2-98c6-cefad2e9ced5.html",
+   "source": "Times-News",
+   "summary": "The West Virginia Public Service Commission should do what’s best for West Virginia communities and deny NextEra Energy’s MidAtlantic Resiliency Link transmission line project, which proposes to take ...",
+   "projects": [
+    "marl"
+   ],
+   "energy": true,
+   "via": "bing-psc",
+   "seen": "2026-12-20T05:15:44Z",
+   "story": "marl-line-article-3ee0efc6-93d7-41d2-98c6-cefad2e9ced5-html"
+  },
+  {
    "id": "dwrhpsv0hiwxvgbzvdedytafhwr3dybhjowvdfymjtb3losjf2cm96vwuzqq",
    "d": "2026-12-17T17:30:00Z",
    "title": "Ohio, West Virginia join multistate complaint seeking PJM governance reforms",
@@ -517,6 +532,18 @@
    "via": "gnews-wvnews",
    "seen": "2026-12-17T00:18:05Z",
    "story": "17-west-virginia-joins-other-states-in-complaint-against-pjm"
+  },
+  {
+   "id": "ote-on-a-2-year-pause-in-data-center-development-ar-aa2jft4q",
+   "d": "2026-12-16T03:27:00Z",
+   "title": "West Virginia residents push for public vote on a 2-year pause in data center development",
+   "url": "https://www.msn.com/en-us/news/other/west-virginia-residents-push-for-public-vote-on-a-2-year-pause-in-data-center-development/ar-AA2jFt4q",
+   "source": "The Cool Down on MSN",
+   "summary": "Trucks leaving the property have caused mud to accumulate on county roads.",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-20T05:15:44Z",
+   "story": "ote-on-a-2-year-pause-in-data-center-development-ar-aa2jft4q"
   },
   {
    "id": "t2mxrzm5r3njr3ztcmtrauwwx3fhqzlyaep6m0vvn3jsuwjttkp6xzjzcejr",
@@ -891,6 +918,20 @@
    ],
    "via": "bing-dc",
    "seen": "2026-12-11T23:41:50Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "rticles-anthropic-data-center-provider-nscale-211200379-html",
+   "d": "2026-12-11T13:12:00Z",
+   "title": "Anthropic data center provider Nscale pauses $69B West Virginia project",
+   "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-data-center-provider-nscale-211200379.html",
+   "source": "Yahoo Finance",
+   "summary": "Nscale, a full-stack AI cloud platform, began winding down construction Wednesday at its $69 billion Monarch Compute Campus in Mason County, West Virginia, due to issues with project financing, ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-20T05:15:44Z",
    "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
   },
   {
@@ -2899,6 +2940,19 @@
    "via": "bing-valleylink",
    "seen": "2026-11-24T23:56:41Z",
    "story": "news-article-0b7eef60-3243-4068-9db5-7739c4671e6a-html"
+  },
+  {
+   "id": "articles-firstenergy-utilities-approval-2-5b-172649446-html",
+   "d": "2026-11-24T09:26:00Z",
+   "title": "FirstEnergy utilities get approval for $2.5B gas plant in West Virginia",
+   "url": "https://finance.yahoo.com/energy/articles/firstenergy-utilities-approval-2-5b-172649446.html",
+   "source": "Yahoo Finance",
+   "summary": "Consumer advocates and environmental groups opposed the project, citing concerns over load growth projections and shifting of project risk to ratepayers.",
+   "projects": [],
+   "energy": true,
+   "via": "bing-psc",
+   "seen": "2026-12-20T05:15:44Z",
+   "story": "articles-firstenergy-utilities-approval-2-5b-172649446-html"
   },
   {
    "id": "wtglrnkroal9pwtjkqw9ns3zhwe9ocmvndhblluj1mlhsrexryluzbv9iee4",
@@ -5430,46 +5484,6 @@
    "via": "gnews-herald",
    "seen": "2026-11-06T15:12:47Z",
    "story": "tlljthlnefh5ck1juwpxn2fpmhj0ymjuexz1r0nhxzjyovrobmpks28tq2zn"
-  },
-  {
-   "id": "econd-multibillion-dollar-deal-source-tells-cnbc-ar-aa2fersu",
-   "d": "2026-10-20T07:12:38Z",
-   "title": "Anthropic in talks with neocloud Nscale over second multibillion-dollar deal, source tells CNBC",
-   "url": "https://www.msn.com/en-us/money/markets/anthropic-in-talks-with-neocloud-nscale-over-second-multibillion-dollar-deal-source-tells-cnbc/ar-AA2fERsU",
-   "source": "CNBC on MSN",
-   "summary": "Anthropic and Nscale previously inked a similar deal for a data center on the same site in the U.S.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-05T11:07:12Z",
-   "story": "econd-multibillion-dollar-deal-source-tells-cnbc-ar-aa2fersu"
-  },
-  {
-   "id": "technology-anthropic-45b-nscale-expansion-microsoft-site",
-   "d": "2026-10-20T07:07:00Z",
-   "title": "Anthropic may double down on the site Microsoft walked away from",
-   "url": "https://www.thestreet.com/technology/anthropic-45b-nscale-expansion-microsoft-site",
-   "source": "TheStreet",
-   "summary": "Microsoft Corp. (MSFT) walked away this summer from Monarch, a planned data center campus in Mason County, West Virginia, Bloomberg reported. The software giant had signed a letter of intent for the ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-30T00:25:44Z",
-   "story": "technology-anthropic-45b-nscale-expansion-microsoft-site"
-  },
-  {
-   "id": "dm5aaljnoevfwhl0ugdkzugzb0rnajhns1oynkd5zggyrtdwofnktu1qt21n",
-   "d": "2026-10-20T07:00:00Z",
-   "title": "Is a data center worth $90M a year for schools? Mason County will soon decide",
-   "url": "https://news.google.com/rss/articles/CBMihgJBVV95cUxNa3F0SGpDTERaaGtfOXhGWmdJX3pkRHh4WFZSM3B1a0hKc0l3T3BCS2kwQ0RjWVN4T2hvN0R2WjhKUmJUZFhXazY5VDR0N1Q4dWh5Q3RoOXJDcWhSNmRjS1lOZEowQUktdUltd1lSVlExVmkzUkxyMHlNNDI2ZWpSdDE0bFpRMlRubGdQZl9UTDcxMlNTOW4tY3V3bTJoNWtZenVndkw3ZWphd0hIc09UUVJ5UDN2YWh4VFBLNWYzekx4THNob0NwdGNlendrZzRVdXppYVNaa003dm5aalJnOEVfWHl0UGdkZUgzb0RNajhnS1oyNkd5ZGgyRTdWOFNKTU1qT21n?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-gazette",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "dm5aaljnoevfwhl0ugdkzugzb0rnajhns1oynkd5zggyrtdwofnktu1qt21n"
   }
  ]
 }
