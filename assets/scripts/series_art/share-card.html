@@ -1,0 +1,59 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400..700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:var(--W);height:var(--H);overflow:hidden}
+body{background:#0a0a0a;color:#f2f2f2;font-family:'DM Sans',sans-serif;position:relative}
+.bg{position:absolute;inset:0;background:radial-gradient(ellipse at 80% 85%,rgba(140,196,255,.14),transparent 55%),radial-gradient(ellipse at 10% 5%,rgba(140,196,255,.07),transparent 45%),linear-gradient(#0d0d0f,#070708)}
+.grid{position:absolute;inset:0;opacity:.06;background-image:linear-gradient(#8cc4ff 1px,transparent 1px),linear-gradient(90deg,#8cc4ff 1px,transparent 1px);background-size:40px 40px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 80%)}
+.wrap{position:absolute;inset:0;padding:var(--pad);display:flex;flex-direction:column;justify-content:space-between}
+.top{display:flex;justify-content:space-between;align-items:center}
+.word{font-weight:700;letter-spacing:.14em;font-size:var(--wm)}
+.word b{color:#8CC4FF}
+.pill{display:inline-flex;align-items:center;gap:.5em;border:1px solid rgba(140,196,255,.45);color:#8CC4FF;border-radius:999px;padding:.35em .9em;font-size:var(--k);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
+.pill .dot{width:.55em;height:.55em;border-radius:50%;background:#8CC4FF;box-shadow:0 0 10px #8CC4FF}
+.kick{font-size:var(--k);letter-spacing:.22em;text-transform:uppercase;color:#a9a9ad;font-weight:600;margin-bottom:.6em}
+h1{font-family:'Instrument Serif',serif;font-weight:400;font-size:var(--h1);line-height:.92;letter-spacing:-.01em}
+h1 i{color:#8CC4FF}
+.sub{font-size:var(--s);color:#c9c9cc;line-height:1.32;margin-top:.7em;max-width:var(--subw);text-wrap:pretty}
+.road{position:relative;margin-top:calc(var(--rg) + 3.4em)}
+.line{position:absolute;left:0;right:0;top:calc(var(--dot)/2 - 1px);height:2px;background:linear-gradient(90deg,rgba(140,196,255,.25),rgba(140,196,255,.7))}
+.dots{display:flex;justify-content:space-between;position:relative}
+.dots span{width:var(--dot);height:var(--dot);border-radius:50%;background:#0b0b0d;border:2px solid #8CC4FF}
+.dots span.f{background:#8CC4FF;box-shadow:0 0 12px rgba(140,196,255,.7)}
+.parts{position:relative;height:2.9em;margin-top:.7em;font-size:var(--pt);color:#a9a9ad;letter-spacing:.06em;text-transform:uppercase;font-weight:600}
+.parts div{position:absolute;top:0;white-space:nowrap;border-left:1px solid rgba(140,196,255,.35);padding-left:.45em;line-height:1.25}
+.parts b{display:block;color:#f2f2f2;font-weight:700}
+.parts div.up{top:calc(-2.9em - var(--dot) - .9em);height:2.6em}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;font-size:var(--f)}
+.stats{color:#c9c9cc;letter-spacing:.02em}
+.stats b{color:#f2f2f2}
+.url{color:#8CC4FF;font-weight:700;font-size:calc(var(--f)*1.25);letter-spacing:.02em}
+.ai{font-size:calc(var(--f)*.78);color:#8a8a8f;margin-top:.35em}
+</style></head><body>
+<div class="bg"></div><div class="grid"></div>
+<div class="wrap">
+ <div class="top"><div class="word">WV <b>AI</b> HUB</div><div class="pill"><span class="dot"></span>Complete series</div></div>
+ <div>
+  <div class="kick">A 21-episode audio series</div>
+  <h1>The Road <i>So Far</i></h1>
+  <div class="sub">West Virginia's data center buildout from the beginning: the law, the places, the fights and the players. Every episode sourced to the public record.</div>
+  <div class="road"><div class="line"></div><div class="dots" id="dots"></div>
+   <div class="parts" id="parts"></div>
+  </div>
+ </div>
+ <div class="foot">
+  <div><div class="stats"><b>21 episodes</b> · 4 parts · about 4½ hours</div><div class="ai">Written and voiced with AI. Approved by a human editor.</div></div>
+  <div class="url">wvaihub.com/series</div>
+ </div>
+</div>
+<script>
+const L=new URLSearchParams(location.search).get('l');
+const S={og:{W:'1200px',H:'630px',pad:'44px 60px 40px',wm:'30px',k:'15px',h1:'100px',s:'22px',subw:'860px',rg:'10px',dot:'16px',pt:'13px',f:'20px'},
+ sq:{W:'1080px',H:'1080px',pad:'72px 72px 64px',wm:'38px',k:'19px',h1:'146px',s:'31px',subw:'900px',rg:'40px',dot:'22px',pt:'16px',f:'25px'},
+ v:{W:'1080px',H:'1350px',pad:'84px 72px 72px',wm:'40px',k:'20px',h1:'168px',s:'34px',subw:'920px',rg:'64px',dot:'24px',pt:'17px',f:'26px'}}[L];
+for(const k in S) document.documentElement.style.setProperty('--'+k,S[k]);
+const P=[[0,'Part I','The law'],[2,'Part II','The ground · 13 episodes'],[15,'Part III','The battlefield',1],[16,'Part IV','The players']];
+document.getElementById('parts').innerHTML=P.map(([i,a,b,u])=>`<div class="${u?'up':''}" style="left:calc((100% - var(--dot))*${i}/20 + var(--dot)/2)"><b>${a}</b>${b}</div>`).join('');
+document.getElementById('dots').innerHTML=Array.from({length:21},(_,i)=>`<span class="${i==20?'f':''}"></span>`).join('');
+</script></body></html>

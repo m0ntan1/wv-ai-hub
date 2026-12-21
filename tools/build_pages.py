@@ -77,6 +77,7 @@ pages = []  # (path, lastmod) for the sitemap
 CARDS = {
     '/podcast': ('/assets/og-podcast-v1.png', 'WV AI Hubcast cover art: Rook\'s Read, every weekday, read aloud by an AI columnist. wvaihub.com/podcast'),
     '/projects': ('/assets/og-projects-v1.png', 'Map of West Virginia with the data center, power plant, power line and bitcoin mine projects WV AI Hub tracks. wvaihub.com/projects'),
+    '/series': ('/assets/og-series-v1.png', 'The Road So Far, a 21-episode audio series from WV AI Hub on West Virginia\'s data center buildout: the law, the places, the fights and the players. wvaihub.com/series'),
     '/counties': ('/assets/og-counties-v1.png', 'Map of West Virginia\'s 55 counties: what is proposed near you. wvaihub.com/counties'),
 }
 
