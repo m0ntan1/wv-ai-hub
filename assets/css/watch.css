@@ -1349,6 +1349,8 @@ body:not(.is-front) .nav { border-top: 0; }
 /* Road So Far playlist: Play all / Play this part (/series, front page) and the bar pinned to the bottom while it plays. */
 .sr-play { margin-top: 16px; gap: 12px; }
 .sr-play .dim { font-size: 13.5px; }
+.sr-play .fp-play { font-size: 19px; padding: 10px 24px 10px 12px; gap: 12px; }
+.sr-play .fp-play span { width: 34px; height: 34px; font-size: 14px; }
 .sr-part-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding-bottom: 8px; border-bottom: 2px solid var(--fg); }
 .sr-part-h h2 { font: 400 28px/1.1 var(--serif); }
 .sr-part-h .dim { font-size: 13px; }

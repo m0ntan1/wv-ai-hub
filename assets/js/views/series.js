@@ -62,7 +62,7 @@ export function series(main, id) {
       <h1 class="sr-only">${esc(seriesName())}</h1>
       <p class="dim" style="font-size:13.5px;margin-top:10px">Written and voiced by Rook Calloway, an AI persona, with an AI research team; each episode is approved by the editor. <a href="/podcast">Follow in a podcast app →</a></p>
       ${listenRow(links())}
-      ${all.some(e => e.audio) ? `<div class="fp-btns sr-play"><button type="button" class="fp-play" data-play-series=""><span aria-hidden="true">▶</span>${esc(playAllLabel())}</button><span class="dim">Plays every episode in order, from No. 01 or where you left off.</span></div>` : ''}
+      ${all.some(e => e.audio) ? `<div class="fp-btns sr-play"><button type="button" class="fp-play" data-play-series=""><span aria-hidden="true">▶</span>${esc(playAllLabel())}</button><span class="dim">Plays every episode in order${S.runtime ? `, ${esc(S.runtime)} in all` : ''}, from No. 01 or where you left off.</span></div>` : ''}
     </header>
     ${all.length ? parts().map(p => `<section class="sec sr-part">
       <div class="sr-part-h"><h2>${esc(p.name)}</h2><span class="dim">${p.eps.length} episode${p.eps.length === 1 ? '' : 's'}</span><button type="button" class="fp-play" data-play-series="${esc(p.name)}"><span aria-hidden="true">▶</span>Play this part</button></div>
