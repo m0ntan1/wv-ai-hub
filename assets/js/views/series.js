@@ -61,7 +61,7 @@ export function series(main, id) {
       <div class="kicker">Series · ${all.length} ${all.length === 1 ? 'episode' : 'episodes'}</div>
       <h1 class="sr-only">${esc(seriesName())}</h1>
       <p class="dim" style="font-size:13.5px;margin-top:10px">Written and voiced by Rook Calloway, an AI persona, with an AI research team; each episode is approved by the editor. <a href="/podcast">Follow in a podcast app →</a></p>
-      ${listenRow(links())}
+      <div class="sr-listen">${listenRow(links())}</div>
       ${all.some(e => e.audio) ? `<div class="fp-btns sr-play"><button type="button" class="fp-play" data-play-series=""><span aria-hidden="true">▶</span>${esc(playAllLabel())}</button><span class="dim">Plays every episode in order${S.runtime ? `, ${esc(S.runtime)} in all` : ''}, from No. 01 or where you left off.</span></div>` : ''}
     </header>
     ${all.length ? parts().map(p => `<section class="sec sr-part">
