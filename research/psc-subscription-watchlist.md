@@ -18,7 +18,7 @@ Your existing "Maidsville / Fort Martin CPCN" subscription already delivers thes
 | 26-0108-E-CN | Fort Martin / "Maidsville Energy Center": 1,200 MW gas + 70 MW solar (Mon Power / Potomac Edison) | Final order Nov 17, 2026. Two petitions for reconsideration logged Nov 30; responses Dec 9 and Dec 10, and three groups asked Dec 10 to cancel or delay the surcharge |
 | 25-0450-E-GI | PJM capacity market / AEP "Fixed Resource Requirement" investigation | Staff recommendation ~Dec 29, 2026 |
 | 25-0857-E-IRP | Mon Power / Potomac Edison long-term resource plan | Supplemental data logged Dec 2 and Dec 7, 2026. Updated IRP due Dec 1, 2028 |
-| FP Valley Link 26A | Valley Link 765 kV pre-filing protest file | In the "Group2" subscription; protest letters logged Dec 3, 4, 8, 10 and 11, 2026 |
+| FP Valley Link 26A | Valley Link 765 kV pre-filing protest file | In the "Group2" subscription; protest letters logged Dec 3, 4, 8, 10, 11, 14, 16 and 18, 2026 |
 | R39 Mountaineer Gas 26D, 26E | Mountaineer Gas special contracts (R39) | Seen Dec 3, 2026 in a new "Case type" subscription: both reviewed and removed from the open docket. Purpose not stated in the digest; no docket card |
 | 26-0802-E-CN-PW | Potomac Edison: Parr Run to Junction 138 kV line rebuild (Mineral, Hampshire) | Seen Dec 7, 2026 in the "Case type" subscription (Final Staff Memo). Docket card drafted Dec 14 for the editor's call |
 | 26-0965-E-CN | AEP: Darrah-Barnett 69 kV rebuild (Cabell) | Seen Dec 7, 2026 (Initial Staff Memo). Docket card since Dec 8 |
