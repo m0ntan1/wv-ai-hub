@@ -137,7 +137,8 @@
    "energy": true,
    "via": "wowk",
    "seen": "2026-12-19T09:23:08Z",
-   "story": "r-offers-space-for-mason-county-government-after-office-fire"
+   "story": "r-offers-space-for-mason-county-government-after-office-fire",
+   "q": "incident story (appalachian power)"
   },
   {
    "id": "al-to-the-state-supreme-court-to-stop-utility-bill-surcharge",
@@ -1322,7 +1323,8 @@
    "energy": true,
    "via": "wvpb",
    "seen": "2026-12-11T05:57:21Z",
-   "story": "story-energy-environment-coal-mine-idled-due-to-fire-again"
+   "story": "story-energy-environment-coal-mine-idled-due-to-fire-again",
+   "q": "incident story (coal mine)"
   },
   {
    "id": "irginia-ai-data-center-halt-jolts-gold-rush-town-ar-aa2jjhke",
@@ -2226,34 +2228,8 @@
    "energy": true,
    "via": "gnews-wvnews",
    "seen": "2026-12-09T05:54:12Z",
-   "story": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday"
-  },
-  {
-   "id": "nxzzpt1rfouhkeehrv0xpotnlencyqjztqnq5x2dtsi15zjn3ck1numhocu0",
-   "d": "2026-12-08T15:43:06Z",
-   "title": "Kentucky Coal Miner Killed in Underground Mining Accident in Logan County, West Virginia",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPQXkwNTRraFlsSi02MFM0TmlCSm5WcmJUWEZoci1HaEpXd1VWcEljQWRKZkhVMDNnMVAxT2tMWjcyLTEyOGJGWnpycmNWaENpTk5zNFVWZDI0WFNYV29mUnMwQjhFdUhEN0FCbVdzTE1Cb1JkNTF3d1JiZkJoUnR4ZjQtX3pTcFZYTVg4X09GVENxVHR6dG9UbE9QemJuSkpIMEJ3WncxdzRoZjlrRGpFTWV6UG9GZ0N6ZktIUGJabnYzZTlyWk1NXzZPT1RfOUhKeEhRV0xpOTNLencyQjZtQnQ5X2dtSi15ZjN3ck1NUmhOcU0?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "energy": true,
-   "via": "gnews-wvnews",
-   "seen": "2026-12-08T18:42:59Z",
-   "story": "-kentucky-miner-dies-following-accident-at-logan-county-mine"
-  },
-  {
-   "id": "west-virginia-1-worker-left-dead-after-incident-at-coal-mine",
-   "d": "2026-12-08T14:29:49Z",
-   "title": "Fatal mining accident in West Virginia: 1 worker left dead after incident at coal mine",
-   "url": "https://www.wtrf.com/news/fatal-mining-accident-in-west-virginia-1-worker-left-dead-after-incident-at-coal-mine/",
-   "source": "WTRF 7",
-   "by": "Mary Kate McNamee",
-   "summary": "CHARLESTON, W.Va. (WTRF) - Governor Patrick Morrisey issued the following statement following the death of Nicholas Kelly Mills, 42, of Tomahawk, Kentucky, who lost his life Monday night in a mining accident at the Lynn Branch No. 2 mine in Logan County. “Denise and I are deeply ",
-   "projects": [],
-   "energy": true,
-   "via": "wtrf",
-   "seen": "2026-12-08T18:42:59Z",
-   "story": "west-virginia-1-worker-left-dead-after-incident-at-coal-mine"
+   "story": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday",
+   "q": "incident story (mon power)"
   },
   {
    "id": "an-power-provides-status-report-on-black-diamond-acquisition",
@@ -2320,7 +2296,8 @@
    "energy": true,
    "via": "metronews",
    "seen": "2026-12-08T04:28:01Z",
-   "story": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday"
+   "story": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday",
+   "q": "incident story (mon power)"
   },
   {
    "id": "z3pgtmrvemxkthduuxfuvdzkcejjafdvtmhmc241neywm2vfwfrnx3r3skl3",

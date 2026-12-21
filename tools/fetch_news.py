@@ -137,10 +137,12 @@ def questionable(title, summary, projects=()):
     """Why an item that passed the filters may still be off the beat (rulebook D-08), or None. It is kept either way:
     the reason goes in its 'q' field and tools/check.py lists it, so the editor is asked after it posts."""
     t, s = low(title), low(title + ' ' + summary)
-    if projects or any(m in s for m in MATCH) or Q_BEAT.search(title): return None
+    if projects or any(m in s for m in MATCH): return None
     hits = [m for m in ENERGY if m in s]
-    if any(m in t for m in hits): return None
-    if Q_INC.search(title): return 'incident story; the beat term is only in the summary (' + ', '.join(hits) + ')'
+    # An accident, outage or weather story is asked about even when its headline carries a beat word
+    # ("Coal Miner Killed in Underground Mining Accident" slipped past the first version, Dec 21 2026).
+    if Q_INC.search(title): return 'incident story (' + (', '.join(hits) or 'no energy term') + ')'
+    if Q_BEAT.search(title) or any(m in t for m in hits): return None
     if hits and all(h in Q_WEAK for h in hits): return 'only a passing mention (' + ', '.join(hits) + ')'
     return None
 HOST_NAMES = {f['url'].split('/')[2].replace('www.', ''): f['name'] for f in CFG['feeds']}
