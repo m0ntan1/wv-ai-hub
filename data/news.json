@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:23:32Z",
+ "updated": "2026-12-21T00:29:17Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -946,6 +946,19 @@
    "via": "bing-dc",
    "seen": "2026-12-20T05:15:44Z",
    "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
+   "id": "big-manufacturers-ask-to-buy-electricity-on-the-open-market",
+   "d": "2026-12-11T12:54:00Z",
+   "title": "As power costs climb, West Virginia’s big manufacturers ask to buy electricity on the open market",
+   "url": "https://www.mybuckhannon.com/as-power-costs-climb-west-virginias-big-manufacturers-ask-to-buy-electricity-on-the-open-market/",
+   "source": "My Buckhannon",
+   "summary": "Consumer advocates warn the Energy Freedom and Fairness Act could leave residential customers paying more for new power plants and lines, especially as more are built for data centers.",
+   "projects": [],
+   "energy": true,
+   "via": "bing-wvrates",
+   "seen": "2026-12-21T00:29:17Z",
+   "story": "big-manufacturers-ask-to-buy-electricity-on-the-open-market"
   },
   {
    "id": "z0prlupnogjeuevin25kuxdhz2fvmentywtxuunkwemzoxnjrhfveujqbmc1",
@@ -2199,6 +2212,19 @@
    "via": "metronews",
    "seen": "2026-12-08T18:42:59Z",
    "story": "an-power-provides-status-report-on-black-diamond-acquisition"
+  },
+  {
+   "id": "on-power-electric-bills-e1092fcf-5846-4cdf-9ae6-9bdebd66bee9",
+   "d": "2026-12-08T14:21:00Z",
+   "title": "West Virginia Families Set To Pay For Unbuilt Gas Plant As Trump Team Eyes Loan",
+   "url": "https://ijr.com/discover/article/west-virginia-maidsville-gas-plant-federal-loan-mon-power-electric-bills-e1092fcf-5846-4cdf-9ae6-9bdebd66bee9",
+   "source": "Independent Journal Review",
+   "summary": "The Trump administration is weighing a federal loan for a West Virginia gas plant that customers are set to help finance before it runs.",
+   "projects": [],
+   "energy": true,
+   "via": "bing-wvrates",
+   "seen": "2026-12-21T00:29:17Z",
+   "story": "on-power-electric-bills-e1092fcf-5846-4cdf-9ae6-9bdebd66bee9"
   },
   {
    "id": "-kentucky-miner-dies-following-accident-at-logan-county-mine",
@@ -5457,34 +5483,6 @@
    "via": "wvwatch",
    "seen": "2026-11-03T13:03:33Z",
    "story": "lic-service-commission-makes-power-rule-a-goal-not-a-mandate"
-  },
-  {
-   "id": "erns-surrounding-proposed-mason-county-microgrid-ar-aa2fhby6",
-   "d": "2026-10-20T18:40:56Z",
-   "title": "WVDEP holds meeting on air quality concerns surrounding proposed Mason County microgrid",
-   "url": "https://www.msn.com/en-us/news/other/wvdep-holds-meeting-on-air-quality-concerns-surrounding-proposed-mason-county-microgrid/ar-AA2fHby6",
-   "source": "WOWK-TV on MSN",
-   "summary": "MASON COUNTY, W.Va. (WOWK) – The microgrid that would power three data centers on the Monarch Campus in Mason County and its emissions were the topic of conversation Tuesday night. The West Virginia ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-microgrid",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "erns-surrounding-proposed-mason-county-microgrid-ar-aa2fhby6"
-  },
-  {
-   "id": "-45-billion-ai-deal-nvidia-could-be-a-big-winner-ar-aa2fgcva",
-   "d": "2026-10-20T13:24:01Z",
-   "title": "Anthropic Is in Talks for Another $45 Billion AI Deal. Nvidia Could Be a Big Winner.",
-   "url": "https://www.msn.com/en-us/news/other/anthropic-is-in-talks-for-another-45-billion-ai-deal-nvidia-could-be-a-big-winner/ar-AA2fGCVA",
-   "source": "The Motley Fool on MSN",
-   "summary": "Anthropic’s proposed $45 billion Nscale expansion could help fuel its growth, but it also adds another enormous bill ahead of its anticipated IPO.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "-45-billion-ai-deal-nvidia-could-be-a-big-winner-ar-aa2fgcva"
   }
  ]
 }
