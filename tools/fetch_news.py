@@ -131,6 +131,18 @@ def projects_of(t):
     s = low(t)
     return [pid for pid, words in CFG['projects'].items()
             if any(w in s for w in words) and (pid not in NEEDS or any(n in s for n in NEEDS[pid]))]
+Q = CFG.get('question', {})
+Q_WEAK, Q_INC, Q_BEAT = set(Q.get('weak', [])), re.compile(Q.get('incident', r'$^'), re.I), re.compile(Q.get('titleBeat', r'$^'), re.I)
+def questionable(title, summary, projects=()):
+    """Why an item that passed the filters may still be off the beat (rulebook D-08), or None. It is kept either way:
+    the reason goes in its 'q' field and tools/check.py lists it, so the editor is asked after it posts."""
+    t, s = low(title), low(title + ' ' + summary)
+    if projects or any(m in s for m in MATCH) or Q_BEAT.search(title): return None
+    hits = [m for m in ENERGY if m in s]
+    if any(m in t for m in hits): return None
+    if Q_INC.search(title): return 'incident story; the beat term is only in the summary (' + ', '.join(hits) + ')'
+    if hits and all(h in Q_WEAK for h in hits): return 'only a passing mention (' + ', '.join(hits) + ')'
+    return None
 HOST_NAMES = {f['url'].split('/')[2].replace('www.', ''): f['name'] for f in CFG['feeds']}
 def outlet_for(url, given):
     host = urllib.parse.urlparse(url).netloc.replace('www.', '')
@@ -183,6 +195,8 @@ for src_list, search in ((CFG['feeds'], False), (CFG['searches'], True)):
                    'd': d.strftime('%Y-%m-%dT%H:%M:%SZ'), 'title': it['title'], 'url': url,
                    'source': outlet_for(url, it['outlet'] or f['name']), **({'by': it['by']} if it.get('by') and not search else {}), 'summary': it['summary'][:280],
                    'projects': projects_of(blob), **({'energy': True} if energy_of(blob) else {}), 'via': f['id'], 'seen': now.strftime('%Y-%m-%dT%H:%M:%SZ')}
+            why = questionable(it['title'], it['summary'], rec['projects'])
+            if why: rec['q'] = why
             by_url[url] = rec; seen_titles.add(nt); added.append(rec); kept += 1
         report.append(f"ok   {f['id']}: {len(got)} items, {kept} new")
 
@@ -211,16 +225,25 @@ cutoff = now - dt.timedelta(days=KEEP_DAYS)
 items = [i for i in by_url.values() if dt.datetime.fromisoformat(i['d'].replace('Z', '+00:00')) >= cutoff and not blocked(i['url'], i['title'], i.get('summary', ''))]
 items.sort(key=lambda i: i['d'], reverse=True)
 items = cluster(items[:MAX_ITEMS])
+# Scan what is posted, too: an older item (or one judged before the word lists changed) gets its question now.
+q_from, rescanned = now - dt.timedelta(days=Q.get('days', 14)), 0
+for i in items:
+    if 'q' in i or i.get('qOk') or dt.datetime.fromisoformat(i['d'].replace('Z', '+00:00')) < q_from: continue
+    why = questionable(i['title'], i.get('summary', ''), i.get('projects', ()))
+    if why: i['q'] = why; rescanned += 1
 print('\n'.join(report))
 print(f'{len(added)} new, {len(items)} total')
 for a in sorted(added, key=lambda i: i['d'], reverse=True)[:40]:
     print(f"  + {a['d'][:10]} {a['source'][:22]:22} {'E ' if a.get('energy') else '  '}{a['title'][:90]}  {a['projects']}")
 stories = len({i['story'] for i in items})
 print(f'{stories} stories after grouping duplicate coverage')
+asked = [a for a in added if a.get('q')]
+for a in asked: print(f"  ? {a['source'][:22]:22} {a['title'][:80]}  [{a['q']}]")
+if asked or rescanned: print(f'{len(asked)} new and {rescanned} already posted item(s) marked for the editor\'s eye (q); tools/check.py lists them')
 gh = __import__('os').environ.get('GITHUB_OUTPUT')
 if gh:
     with open(gh, 'a') as fh: fh.write(f'new={len(added)}\n')
-changed = added or len(items) != len(old['items']) or any(i.get('story') != old_story.get(i['url']) for i in items)
+changed = added or rescanned or len(items) != len(old['items']) or any(i.get('story') != old_story.get(i['url']) for i in items)
 if not args.dry_run and changed:
     sources = sorted({f['name'] for f in CFG['feeds']} | {'Bing News search'})
     OUT.write_text(json.dumps({'updated': now.strftime('%Y-%m-%dT%H:%M:%SZ'), 'sources': sources, 'items': items}, indent=1, ensure_ascii=False) + '\n')

@@ -15,4 +15,5 @@ Headlines and company filings, collected by code. No drafting, no summaries of o
 
 1. Read each outlet's feed and the filings index.
 2. Keep on-beat items; block sections and patterns on the shared list.
-3. Commit to the site.
+3. Mark thin matches with the reason; they stay up and are raised to the editor as a question.
+4. Commit to the site.
