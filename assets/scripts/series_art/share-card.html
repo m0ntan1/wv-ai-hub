@@ -8,7 +8,7 @@ body{background:#0a0a0a;color:#f2f2f2;font-family:'DM Sans',sans-serif;position:
 .grid{position:absolute;inset:0;opacity:.06;background-image:linear-gradient(#8cc4ff 1px,transparent 1px),linear-gradient(90deg,#8cc4ff 1px,transparent 1px);background-size:40px 40px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 80%)}
 .wrap{position:absolute;inset:0;padding:var(--pad);display:flex;flex-direction:column;justify-content:space-between}
 .top{display:flex;justify-content:space-between;align-items:center}
-.word{font-weight:700;letter-spacing:.14em;font-size:var(--wm)}
+.word{font-weight:700;letter-spacing:.12em;font-size:var(--wm);line-height:1}
 .word b{color:#8CC4FF}
 .pill{display:inline-flex;align-items:center;gap:.5em;border:1px solid rgba(140,196,255,.45);color:#8CC4FF;border-radius:999px;padding:.35em .9em;font-size:var(--k);font-weight:600;letter-spacing:.08em;text-transform:uppercase}
 .pill .dot{width:.55em;height:.55em;border-radius:50%;background:#8CC4FF;box-shadow:0 0 10px #8CC4FF}
@@ -49,9 +49,9 @@ h1 i{color:#8CC4FF}
 </div>
 <script>
 const L=new URLSearchParams(location.search).get('l');
-const S={og:{W:'1200px',H:'630px',pad:'44px 60px 40px',wm:'30px',k:'15px',h1:'100px',s:'22px',subw:'860px',rg:'10px',dot:'16px',pt:'13px',f:'20px'},
- sq:{W:'1080px',H:'1080px',pad:'72px 72px 64px',wm:'38px',k:'19px',h1:'146px',s:'31px',subw:'900px',rg:'40px',dot:'22px',pt:'16px',f:'25px'},
- v:{W:'1080px',H:'1350px',pad:'84px 72px 72px',wm:'40px',k:'20px',h1:'168px',s:'34px',subw:'920px',rg:'64px',dot:'24px',pt:'17px',f:'26px'}}[L];
+const S={og:{W:'1200px',H:'630px',pad:'44px 60px 40px',wm:'46px',k:'15px',h1:'100px',s:'22px',subw:'860px',rg:'10px',dot:'16px',pt:'13px',f:'20px'},
+ sq:{W:'1080px',H:'1080px',pad:'72px 72px 64px',wm:'60px',k:'19px',h1:'146px',s:'31px',subw:'900px',rg:'40px',dot:'22px',pt:'16px',f:'25px'},
+ v:{W:'1080px',H:'1350px',pad:'84px 72px 72px',wm:'66px',k:'20px',h1:'168px',s:'34px',subw:'920px',rg:'64px',dot:'24px',pt:'17px',f:'26px'}}[L];
 for(const k in S) document.documentElement.style.setProperty('--'+k,S[k]);
 const P=[[0,'Part I','The law'],[2,'Part II','The ground · 13 episodes'],[15,'Part III','The battlefield',1],[16,'Part IV','The players']];
 document.getElementById('parts').innerHTML=P.map(([i,a,b,u])=>`<div class="${u?'up':''}" style="left:calc((100% - var(--dot))*${i}/20 + var(--dot)/2)"><b>${a}</b>${b}</div>`).join('');
