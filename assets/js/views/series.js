@@ -56,14 +56,13 @@ export function series(main, id) {
     return epTitle(e);
   }
   main.innerHTML = `<div class="wrap" style="max-width:900px">
-    <img class="sr-hero" src="/assets/series-hero-v1.webp" width="1800" height="720" alt="Map of West Virginia's counties. The counties this series covers are lit and joined by one road that runs from the northern panhandle, down the Ohio River, across the southern coalfields, up through the middle and out the eastern panhandle." style="display:block;width:100%;height:auto;margin-top:24px;border:1px solid var(--rule)">
+    <img class="sr-hero" src="/assets/series-hero-v2.webp" width="2400" height="1260" alt="WV AI Hub. Complete series. A 21-episode audio series: The Road So Far. West Virginia's data center buildout from the beginning: the law, the places, the fights and the players. Every episode sourced to the public record. Part I, The Law; Part II, The Ground, 13 episodes; Part III, The Battlefield; Part IV, The Players. 21 episodes, 4 parts, about four and a half hours. Written and voiced with AI. Approved by a human editor." style="display:block;width:100%;height:auto;margin-top:24px;border:1px solid var(--rule)">
     <header style="padding-top:28px">
       <div class="kicker">Series · ${all.length} ${all.length === 1 ? 'episode' : 'episodes'}</div>
-      <h1 class="page-h">${esc(seriesName())}</h1>
-      <p class="lede">${esc(S.blurb || '')}</p>
+      <h1 class="sr-only">${esc(seriesName())}</h1>
       <p class="dim" style="font-size:13.5px;margin-top:10px">Written and voiced by Rook Calloway, an AI persona, with an AI research team; each episode is approved by the editor. <a href="/podcast">Follow in a podcast app →</a></p>
-      ${listenRow(links())}
-      ${all.some(e => e.audio) ? `<div class="fp-btns sr-play"><button type="button" class="fp-play" data-play-series=""><span aria-hidden="true">▶</span>${esc(playAllLabel())}</button><span class="dim">Plays every episode in order, from No. 01 or where you left off.</span></div>` : ''}
+      <div class="sr-listen">${listenRow(links())}</div>
+      ${all.some(e => e.audio) ? `<div class="fp-btns sr-play"><button type="button" class="fp-play" data-play-series=""><span aria-hidden="true">▶</span>${esc(playAllLabel())}</button><span class="dim">Plays every episode in order${S.runtime ? `, ${esc(S.runtime)} in all` : ''}, from No. 01 or where you left off.</span></div>` : ''}
     </header>
     ${all.length ? parts().map(p => `<section class="sec sr-part">
       <div class="sr-part-h"><h2>${esc(p.name)}</h2><span class="dim">${p.eps.length} episode${p.eps.length === 1 ? '' : 's'}</span><button type="button" class="fp-play" data-play-series="${esc(p.name)}"><span aria-hidden="true">▶</span>Play this part</button></div>

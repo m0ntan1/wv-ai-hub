@@ -1349,6 +1349,18 @@ body:not(.is-front) .nav { border-top: 0; }
 /* Road So Far playlist: Play all / Play this part (/series, front page) and the bar pinned to the bottom while it plays. */
 .sr-play { margin-top: 16px; gap: 12px; }
 .sr-play .dim { font-size: 13.5px; }
+.sr-play .fp-play { font-size: 19px; padding: 10px 24px 10px 12px; gap: 12px; }
+.sr-play .fp-play span { width: 34px; height: 34px; font-size: 14px; }
+/* /series header: podcast links on two centered rows (first three, then the rest), Play all centered under them.
+   Sizes shrink with the screen; the first row (Apple's badge) never goes below 30px tall, Apple's minimum. */
+.sr-listen .ls-row { justify-content: center; gap: 4px 5px; }
+.sr-listen .ls-row::before { content: ''; flex-basis: 100%; order: 1; }
+.sr-listen .ls-row > :nth-child(n+4) { order: 2; }
+.sr-listen .ls-badge img, .sr-listen .ls-btn { height: clamp(30px, 7.6vw, 40px); }
+.sr-listen .ls-row > :nth-child(n+4) img, .sr-listen .ls-row > .ls-btn:nth-child(n+4) { height: clamp(26px, 7.6vw, 40px); }
+.sr-listen .ls-btn { font-size: clamp(10.5px, 3vw, 15px); padding: 0 .55em; }
+.sr-listen .ls-btn small { font-size: .68em; }
+.sr-play { flex-direction: column; align-items: center; text-align: center; }
 .sr-part-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; padding-bottom: 8px; border-bottom: 2px solid var(--fg); }
 .sr-part-h h2 { font: 400 28px/1.1 var(--serif); }
 .sr-part-h .dim { font-size: 13px; }
