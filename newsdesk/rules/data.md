@@ -14,7 +14,7 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 | D-05 | Connections are documented | Checker requires a source on each; audit |
 | D-06 | Status labels are ours | Checker; audit |
 | D-07 | Stale is wrong | Checker ages every record |
-| D-08 | Off-beat items stay off | Fetcher and checker share one block list |
+| D-08 | Off-beat items stay off | Fetcher and checker share one block list; thin matches are raised to the editor |
 
 ### D-01  No claim without a source
 
@@ -90,8 +90,8 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 
 | | |
 |---|---|
-| **Rule** | Obituaries and other items that only match a keyword are blocked by the outlet's own section label and by shape. |
+| **Rule** | Obituaries and other items that only match a keyword are blocked by the outlet's own section label and by shape. An item that passes on a thin match is kept, marked, and raised to the editor after it posts. |
 | **Why** | Private people, off the beat. |
 | **Applies** | News feed |
-| **Enforced** | Fetcher and checker share one block list |
-| **Decision** | fix, Dec 19, 2026 |
+| **Enforced** | Fetcher and checker share one block list. The fetcher marks thin matches; the checker lists them for 14 days until the editor keeps or removes each |
+| **Decision** | fix, Dec 19, 2026; L-044 |

@@ -331,6 +331,8 @@ if news_path.exists():
             _blob = i.get('title', '') + ' ' + i.get('summary', '')
             if any(b.lower() in (i.get('url', '') + ' ' + _blob).lower() for b in _block) or any(re.search(p, i.get('summary', '')) or re.search(p, _blob) for p in _block_pats):
                 err(f'{w}: matches the news block list, likely an obituary or other off-beat item ("{i.get("title", "")[:50]}"); remove it (block, blockSections and blockPatterns in data/news-sources.json keep new ones out)')
+            if i.get('q') and not i.get('qOk') and str(i.get('d', ''))[:10] >= (datetime.date.fromisoformat(TODAY) - datetime.timedelta(days=_src.get('question', {}).get('days', 14))).isoformat():
+                warn(f'{w}: is this on the beat? {i["q"]}: "{i.get("title", "")[:70]}" ({i.get("source")}). Editor: keep it (set "qOk": true) or remove it (add part of its URL to "block" in data/news-sources.json). Rulebook D-08.')
             if str(i.get('title', '')).rstrip().endswith(':'): warn(f'{w}: headline is only a label ("{i["title"]}"); fetch_news.py should have joined its subtitle')
         upd = NEWS.get('updated', '')[:10]
         if upd and upd <= TODAY and (datetime.date.fromisoformat(TODAY) - datetime.date.fromisoformat(upd)).days > 7:
