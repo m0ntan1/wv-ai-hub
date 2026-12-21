@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T10:49:31Z",
+ "updated": "2026-12-21T21:09:08Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,88 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "ture-collapsed-at-mason-county-data-center-before-work-pause",
+   "d": "2026-12-21T20:36:58Z",
+   "title": "Part Of Structure Collapsed At Mason County Data Center Before Work Pause",
+   "url": "https://wvpublic.org/story/energy-environment/part-of-structure-collapsed-at-mason-county-data-center-before-work-pause/",
+   "source": "WV Public Broadcasting",
+   "by": "Chris Schulz",
+   "summary": "A structure under construction at a Mason County data center site experienced a partial collapse before an ongoing work pause. The post Part Of Structure Collapsed At Mason County Data Center Before Work Pause appeared first on West Virginia Public Broadcasting .",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wvpb",
+   "seen": "2026-12-21T21:09:08Z",
+   "story": "ture-collapsed-at-mason-county-data-center-before-work-pause"
+  },
+  {
+   "id": "smx1axnlclf5a2ndslhoqi0zqkziy1rxulvqu3jncmhivglueudrb2hmrkuw",
+   "d": "2026-12-21T12:53:00Z",
+   "title": "Nscale data center project in West Virginia reportedly damaged before construction pause",
+   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxPSGFnM0diQWowRVVBX2Jva0lXcWFZdnp3VW9JcE02OWk2TzVhbGtLZTNpdWZnSXVTWnp3bkR5aF9icVcxOWFQY0oxdGxEVmVxaTRjejlTUi1kSXQwU3cwVWs0UzhhZzRQQ1FxOTV5dXhqalpmUFhYSi13ZG5aTVFIdFpsY3pHbENMQm8wTnJEbUFob29BRDN1NUc2TW9yNjBEQVRncWZCblZ0SFYtM2cwTkJGajRyY01yc1JLR2hlTGZLbWJLTmxuQ2RvVkxjLTUwWnROZDBOSmx1aXNLclF5a2NDSlhOQi0zQkZiY1RxUlVqU3JncmhIVGlueUdrb2hmRkUw?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-21T21:09:08Z",
+   "story": "smx1axnlclf5a2ndslhoqi0zqkziy1rxulvqu3jncmhivglueudrb2hmrkuw"
+  },
+  {
+   "id": "s-economic-potentials-from-construction-of-transmission-line",
+   "d": "2026-12-21T04:00:00Z",
+   "title": "Valley Link says transmission line through Central Virginia could have hundreds of millions of dollars in economic impact",
+   "url": "https://cardinalnews.org/2026/12/21/valley-link-unveils-economic-potentials-from-construction-of-transmission-line/",
+   "source": "Cardinal News",
+   "summary": "The hypothetical projects cited in the company’s report would need more than a new source of electricity to become reality, but the joint venture said the power line, which has generated ...",
+   "projects": [
+    "valleylink"
+   ],
+   "energy": true,
+   "via": "bing-valleylink",
+   "seen": "2026-12-21T21:09:08Z",
+   "story": "s-economic-potentials-from-construction-of-transmission-line"
+  },
+  {
+   "id": "pers-to-build-in-alabama-louisiana-west-virginia-ar-aa2k3grl",
+   "d": "2026-12-21T03:52:10Z",
+   "title": "Trump urges data center developers to build in Alabama, Louisiana, West Virginia",
+   "url": "https://www.msn.com/en-us/news/other/trump-urges-data-center-developers-to-build-in-alabama-louisiana-west-virginia/ar-AA2k3grL",
+   "source": "Seeking Alpha on MSN",
+   "summary": "U.S. President Donald Trump urged data center developers to consider building facilities in Alabama, Louisiana and West Virginia, saying the states are seeking new business. \"Anybody looking to build ...",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-21T21:09:08Z",
+   "story": "trump-data-centers-alabama-louisiana-west-virginia"
+  },
+  {
+   "id": "trump-data-centers-alabama-louisiana-west-virginia",
+   "d": "2026-12-21T03:35:00Z",
+   "title": "Trump urges data center developers to invest in Alabama, Louisiana and West Virginia",
+   "url": "https://cryptobriefing.com/trump-data-centers-alabama-louisiana-west-virginia/",
+   "source": "Crypto Briefing",
+   "summary": "Trump urged data center developers to contact officials in Alabama, Louisiana and West Virginia as his administration pushes to keep AI at home.",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-21T21:09:08Z",
+   "story": "trump-data-centers-alabama-louisiana-west-virginia"
+  },
+  {
+   "id": "at-west-virginia-data-centre-site-for-anthropic-ar-aa2k2piy",
+   "d": "2026-12-21T03:18:53Z",
+   "title": "Nscale Investigates Partial Structural Collapse at West Virginia Data Centre Site for Anthropic",
+   "url": "https://www.msn.com/en-us/science/earth-science/nscale-investigates-partial-structural-collapse-at-west-virginia-data-centre-site-for-anthropic/ar-AA2k2pIY",
+   "source": "InvestorsHub on MSN",
+   "summary": "A steel framework partially collapsed at a data centre construction site in West Virginia being developed by Nscale, an artificial intelligence infrastructure company backed by Nvidia (NASDAQ:NVDA), ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-21T21:09:08Z",
+   "story": "enter-collapse-damages-west-virginia-site-for-anthropic-tldr"
+  },
   {
    "id": "ingles-out-three-states-for-data-center-development-12844895",
    "d": "2026-12-21T01:02:00Z",
@@ -82,6 +164,20 @@
    "story": "content-ac56e6f7-6a0a-4a51-a34d-f51168271509"
   },
   {
+   "id": "rch-compute-campus-suffered-partial-building-collapse-report",
+   "d": "2026-12-20T16:00:00Z",
+   "title": "Nscale's paused Monarch Compute Campus suffered partial structural collapse",
+   "url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/",
+   "source": "DatacenterDynamics",
+   "summary": "Nscale’s flagship Monarch Compute Campus in West Virginia reportedly suffered a partial building collapse days before the data center project was paused. The FT has obtained drone footage that appears ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-21T21:09:08Z",
+   "story": "content-ac56e6f7-6a0a-4a51-a34d-f51168271509"
+  },
+  {
    "id": "enter-collapse-damages-west-virginia-site-for-anthropic-tldr",
    "d": "2026-12-20T14:50:00Z",
    "title": "Nscale data center collapse damages West Virginia site for Anthropic",
@@ -108,6 +204,20 @@
    "via": "observer",
    "seen": "2026-12-19T21:27:20Z",
    "story": "governors-ask-for-changes-to-pjm-interconnection-governance"
+  },
+  {
+   "id": "zjnxfidg1nrmnlour3tezmbmn1ag1nztd0tmrjvm04sff5vho0ehfbnmhqqq",
+   "d": "2026-12-19T08:00:33Z",
+   "title": "Coal miner from Elkview found dead in Rolling Thunder mine in Nicholas County",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOS0ZfSEtGdWo0MnN6cFhuWEJjTzBMWkpyQjd4OWlrRTExeFo5Qk95WE8wUVdPQnhVVzN0MmZ2WXZvZldNRUhyTWpfZXBtTzlZdTllck5CMnJHc045dzNlQzFKc09xQTN0cTdqTWlnTENiSm1Gc0FmdDNBc0dGSHEzYnhDU3BzTUd1TlY5WlJGUHpfQkhSSGRIaGVoZzVPMG03UTI1akxDajc5ei03RFR3RDFVTC1NUy1zeENrbzNWOWItVm1TTThoUXNfLVRNUDU3SWkwSldLcEJsTWxoNlJ1dHNZZFh1SDZjNXFidG1nRmNlOUR3TEZMbmN1aG1nZTd0TmRJVm04SFF5VHo0eHFBNmhQQQ?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-gazette",
+   "seen": "2026-12-21T21:09:08Z",
+   "q": "incident story (coal mine)",
+   "story": "zjnxfidg1nrmnlour3tezmbmn1ag1nztd0tmrjvm04sff5vho0ehfbnmhqqq"
   },
   {
    "id": "operations-hub-for-mason-county-government-staff-after-fire",
@@ -2283,6 +2393,20 @@
    "via": "gnews-gazette",
    "seen": "2026-12-08T18:42:59Z",
    "story": "dpeudywmdsa241nfl2oc1ymfjpquhjbwprve9px0k4zulxnkfqt184dg8ycw"
+  },
+  {
+   "id": "2mzdybxdvcwvou2nvsu5vtunxu1i1budoy3q4agzdc0llx3dmtkr6wghzdda",
+   "d": "2026-12-08T08:00:00Z",
+   "title": "Morrisey hails state certifications for two Mason County data center projects",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNSENQRmxmbVZCZE4wWEdNMGQ3VVNsU2ljTFhpSDRlRXRmbmdoZTE2a0RTRXhkS2Z5ekFRWExwVDI1dXU1MFYwOWR1UnFkdlFFSndUS3JzUUdaY1JTWEV3NVZCek9NMmVDTEhnU3BRY2FvQWYyQjd1bHNBel9xRnhuR2ZiZ3FSUVdpRktqYkVvcjR1NzFrcmZ6b250aVBucE9DQV8zYkkxaGRTUU01d0RQRDEtWllKSGI5alkwSjYwUWMzaFE5ZDJPY1lnbTJFcjB2MzdYbXdVcWVoU2NVSU5vTUNxU1I1bUdoY3Q4aGZDc0lLX3dMTkR6WGhZdDA?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-herald",
+   "seen": "2026-12-21T21:09:08Z",
+   "story": "2mzdybxdvcwvou2nvsu5vtunxu1i1budoy3q4agzdc0llx3dmtkr6wghzdda"
   },
   {
    "id": "ower-planning-power-outage-wednesday-for-downtown-morgantown",
@@ -5379,66 +5503,6 @@
    "via": "gnews-gazette",
    "seen": "2026-11-06T15:12:47Z",
    "story": "jycerdyxbkbndsbvi4vxvoei1jt1lqwmkwoff2wejkdvu0tffhdgrkr05qsq"
-  },
-  {
-   "id": "lyq3zxnho0s0joz25vwtzbn3vmuflqnmlfee0zmlhptdy0u0zjnhlhckq0zw",
-   "d": "2026-10-22T17:22:00Z",
-   "title": "West Virginia agriculture commissioner urges data centers to avoid farmland",
-   "url": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxNRTZpQzRMSHhfbUx3V3VnOE5BTXdSNkFKOEFjelVsTkRuQzh5Y1haNXVTUEptWDF5dmJNQ1NqSEFYeWFTTEFlc2dMZ1RvNHhuSi1TTnhMWmx2WldoM3VBZHd2QXJDVDZPNUJmQmlxYzJNSXZ6aTNNYnlsODVkcjR2R3VTLXhIbDR6cEhjOVJ0OXZpNmZaRW9UOVdLWjczaGw1TnFvUks0dTB4Q3VWSkFfRDBqci1PMDNlekRsTFprQVhfejE4eHlYQ3ZxNHo0S0JOZ25vWTZBN3VMUFlQNmlFeE0zMlhPTDY0U0ZjNHlhckQ0Zw?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "west-virginia-data-centers-farmland-protection"
-  },
-  {
-   "id": "west-virginia-data-centers-farmland-protection",
-   "d": "2026-10-22T16:18:00Z",
-   "title": "West Virginia agriculture commissioner warns data centers could threaten valuable farmland",
-   "url": "https://wvexplorer.com/west-virginia-data-centers-farmland-protection/",
-   "source": "wvexplorer",
-   "summary": "West Virginia's agriculture commissioner warns that massive data centers and new transmission lines could threaten valuable farmland as development expands.",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-05T20:04:00Z",
-   "story": "west-virginia-data-centers-farmland-protection"
-  },
-  {
-   "id": "m2xcwmw3blvozzrgnfj4mtmywun3vu5vouxzvvr0d01hcxo0rmwzbmyyszfv",
-   "d": "2026-10-22T07:00:00Z",
-   "title": "Health concerns aired during meeting on Mason data center permit request",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOUGJJUkZOZjA4MGZ2NlJfcG1KMkNjSUFMdmhiSGd3ZnJkUmxNMm1VQXVQT0VjWG1PaUkzU1Z6c3FGenpJRzNxVVdTS1c3dUVnZUpaUTk4S1VHUXVkak9vcnhPT2phTUFaeTQ3c0dKdnRZaERhcmlmUkJfQUJJOTE5ZUdPLVpOYkJHVEstRFU0cjk4TDBWaGNOZ2tEVUFzaUpzUXRlZUpzNzZpdnJZTUJVR2wxMlFBU1FBNEpMX0tqVTNQTW9GQTR2dVh3MUxJT09oeHM2bTN6eVlwOThmTDBQM2xCWmw3blVOZzRGNFJ4MTMyWUN3VU5VOUxZVVR0d01HcXo0RmwzbmYySzFV?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-gazette",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "m2xcwmw3blvozzrgnfj4mtmywun3vu5vouxzvvr0d01hcxo0rmwzbmyyszfv"
-  },
-  {
-   "id": "mxvupiz19mnkp5aerzmtvmt2c1blnmnk95rfjty2p1wwjvs2liukrjtdhjtq",
-   "d": "2026-10-22T07:00:00Z",
-   "title": "Ukraine's strikes on Russian data centers disrupt key services and derail AI research",
-   "url": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNcGVhNXFoYlhnWDhWc25SLWFnVV8tZHVTUXhmWFVtSUZpTVc1TnlrSU9VRDJhMWZGZGo5bEFGQlRKeHk5T1UtLTlwSjBYMUJDRTV5SkVEc3lJZHBiQ3AtaG45ZXN3VzRfQ0EtN0M3UmlDdWVhZ1lwa2I4TjZCd01CQlBmYUotNENacldYTlhBMU9HaTNzTjI4TGh5TzRfZzYtaDZaMmpBUmljcGlXMk5CaHNicWczSzhzM1IxdnBveldkeGcyR0x0LXAxZlhmaHZFZ3UwZVF2UXdhMDMxVUpiZ19MNkp5aERZMTVmT2c1blNmNk95RFJtY2p1WWJvS2liUkRJTDhjTQ?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-gazette",
-   "seen": "2026-11-12T00:49:17Z",
-   "story": "mxvupiz19mnkp5aerzmtvmt2c1blnmnk95rfjty2p1wwjvs2liukrjtdhjtq"
-  },
-  {
-   "id": "video-west-virginia-gov-highlights-key-175742696-html",
-   "d": "2026-10-21T10:57:00Z",
-   "title": "West Virginia gov highlights the 'key' to growth from AI buildout: 'We must get it right'",
-   "url": "https://finance.yahoo.com/video/west-virginia-gov-highlights-key-175742696.html",
-   "source": "Yahoo Finance",
-   "summary": "Governor Patrick Morrisey discusses West Virginia's rapid emergence as a hyperscale technology and data center hub. He outlines the state's plan to meet the massive energy demands of artificial ...",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "video-west-virginia-gov-highlights-key-175742696-html"
   }
  ]
 }
