@@ -1,5 +1,17 @@
 [
  {
+  "d": "2026-12-21",
+  "t": "The State Treasurer's October tax analysis is the primary record for the estimate that Monarch and Tamarack together would add nearly $231.2 million a year in Mason County property tax once fully built.",
+  "project": "monarch",
+  "src": "https://wvtreasury.gov/Portals/wvtreasury/Content/Research/WVSTODataCenterAnalysisMason.pdf"
+ },
+ {
+  "d": "2026-12-21",
+  "t": "DEP's Nov 19 notice still sets the virtual hearing on Monarch's Putnam County pipeline stormwater permit (WVR312808) for 6 p.m. Dec 22; written comments close 5 p.m. Jan 4.",
+  "project": "monarch",
+  "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40835"
+ },
+ {
   "d": "2026-12-18",
   "t": "Three groups appealed the Fort Martin construction surcharge to the WV Supreme Court of Appeals on Dec 17, citing new Federal Power Act Section 229; they do not challenge the plant's certificate.",
   "project": "fortmartin",

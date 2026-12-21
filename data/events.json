@@ -1223,7 +1223,7 @@
   "sources": [
    {
     "label": "DEP public notice LMD-182-2026 (Nov 19, 2026), DEP notice archive",
-    "url": "https://apps.dep.wv.gov/listserv/"
+    "url": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40835"
    }
   ]
  },
