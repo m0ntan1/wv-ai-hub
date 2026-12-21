@@ -226,6 +226,12 @@
     "src": "https://www.wsaz.com/2026/12/09/work-temporarily-pausing-stages-data-center-site/",
     "reviewBy": "2027-04-01",
     "reviewWhy": "The first quarter of 2027 has ended; check whether the financing closed and work resumed."
+   },
+   {
+    "d": "2026-10",
+    "t": "A State Treasurer tax-impact analysis for Mason County puts Monarch's total taxable value at $12.48 billion, on a $64.9 billion first-phase investment that includes on-site power generation. With Tamarack, it estimates nearly $231.2 million a year in added property tax once both are fully built, including about $90 million for Mason County Schools and $47.5 million for the County Commission. It says final investment numbers are still in flux.",
+    "kind": "money",
+    "src": "https://wvtreasury.gov/Portals/wvtreasury/Content/Research/WVSTODataCenterAnalysisMason.pdf"
    }
   ],
   "sources": [
@@ -444,6 +450,12 @@
     "next": true,
     "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingApplicationSearchPage.cfm",
     "verify": "Start dates are the developer's estimates in DEP's application file. To open it: DEP's public application search, Search by Permit \"WVR113632\", open the application, then its attachments list."
+   },
+   {
+    "d": "2026-10",
+    "t": "A State Treasurer tax-impact analysis for Mason County puts Tamarack's total taxable value at $3.925 billion, on a $12 billion investment. With Monarch, it estimates nearly $231.2 million a year in added property tax once both are fully built. It says final investment numbers are still in flux.",
+    "kind": "money",
+    "src": "https://wvtreasury.gov/Portals/wvtreasury/Content/Research/WVSTODataCenterAnalysisMason.pdf"
    }
   ],
   "sources": [

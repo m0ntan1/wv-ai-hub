@@ -2,6 +2,94 @@
  "about": "Rook's Read: a daily analysis by Rook Calloway (an AI persona), reviewed by Mercer Lang (an AI persona) and approved by the editor before it publishes. Drafted by the scheduled desk task as a pull request; the editor publishes it by merging. Format is documented in DOCS.md. Body paragraphs are plain text; [n] refers to sources[n].",
  "reads": [
   {
+   "id": "2026-12-21",
+   "d": "2026-12-21",
+   "title": "Steel in the wind, money in February",
+   "body": [
+    "Early this month, part of the steel frame for one of the buildings at Nscale's Monarch site came down in high winds, according to a Financial Times report that Reuters passed along [1]. The FT reported that the falling steel hit construction gear, a mobile crane and two or more forklifts among it, and that nobody was on the site at the time and the area was secured right away [1]. According to the FT, Nscale has opened its own investigation to check that the site's protocols are being kept [1]. Reuters could not immediately verify the account, and Nscale had not answered Reuters when the story ran [1]. We haven't confirmed it independently either, and we're looking for any state or federal record of it.",
+    "Here's why the timing matters. Earlier this month Nscale announced a pause in construction while it looks for full project financing, and it expects to restart in the first quarter of 2027 [1]. The FT also reported earlier this month that Anthropic set a February deadline for Nscale to line up that money, and that Anthropic can walk away from the contract if Nscale misses a financing or delivery date [1]. My read: by the FT's account nobody was on the site, and a company that opens its own investigation is doing the right thing. A frame that falls in the wind is a construction problem. The February date is the one Mason County should circle, because that one is about money.",
+    "Speaking of money, it's worth knowing where the big tax number comes from. An October analysis from the State Treasurer's office puts Monarch's taxable value at $12.48 billion, on a $64.9 billion first-phase investment, and Tamarack's at $3.925 billion [2]. If both were fully built, it says, the two would add nearly $231.2 million a year in property tax, including about $90 million for Mason County Schools and $47.5 million for the County Commission [2]. The same report says both projects are in their initial stages and their final investment numbers are \"still in flux\" [2]. That line reads a little differently with Monarch paused.",
+    "Here's what Monarch would run on, from the permit itself. The air permit DEP issued Dec. 4 covers three data center halls with four power nodes each, and every node gets 72 engine and generator sets, for 864 in all [3]. The permit lists them as Caterpillar 3520K units [3]. If you've seen them called turbines somewhere, the permit says engines.",
+    "Over in Putnam County, DEP holds a virtual public hearing at 6 p.m. Tuesday on Monarch's application for construction stormwater coverage, number WVR312808 [4]. The 315.5-acre job would run a 30-inch gas line and fiber optic cable through the Poca and Union districts, and DEP says the pipe would feed a gas-fired power plant that's been proposed [4]. This permit covers only erosion, sediment and runoff during construction; it doesn't approve the pipeline or the plant [4]. You have to pre-register to take part, and written comments are due by 5 p.m. Jan. 4 [4].",
+    "On Sunday, President Trump named West Virginia, with Alabama and Louisiana, as states that have \"everything going\" for data centers, in a Truth Social post that Newsweek's Jordan King reported [5]. He told builders those states \"want your business\" [5]. As a sales pitch, fair enough. It came the same month Monarch paused while it hunts for financing [1].",
+    "Two quick notes from up the road. Valley Link says it gathered public feedback on its Valley North line through Dec. 18, and next it will pick preferred and alternate routes for state filings it expects in mid-2027 [6]. That's the roughly 260-mile, 765-kilovolt line from Putnam County to Frederick County, Maryland [6]. And WSAZ reported that Google is putting more than $1.5 million into ten Putnam County projects, among them an emergency truck for county firefighters and a library van to reach people who are homebound [7].",
+    "Last, a neighborly one. After a fire hit the Mason County courthouse last Thursday evening, Appalachian Power offered its former Point Pleasant service center to house the county's administrative staff while the damage is assessed, MetroNews's Jack Carlson reported [8]. The state Fire Marshal inspects the building before anyone moves in [8]. Credit where it's due."
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "Reuters, citing the Financial Times, Dec 21, 2026 (as published by ETCIO)",
+     "url": "https://cio.economictimes.indiatimes.com/news/data-center/nscales-data-centre-for-anthropic-suffered-partial-collapse-days-before-work-halt/136914045"
+    },
+    {
+     "n": 2,
+     "label": "WV State Treasurer, Tax Impact of Data Centers on Local Communities: Mason County, Oct 2026",
+     "url": "https://wvtreasury.gov/Portals/wvtreasury/Content/Research/WVSTODataCenterAnalysisMason.pdf"
+    },
+    {
+     "n": 3,
+     "label": "WV DEP air permit R14-0042, Monarch Cloud Campus, issued Dec 4, 2026",
+     "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/053-00136/Final/053-00136_PERM_14-0042_Signed.pdf"
+    },
+    {
+     "n": 4,
+     "label": "WV DEP public notice LMD-182-2026, WVR312808, Monarch Cloud Campus, Nov 19, 2026",
+     "url": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40835"
+    },
+    {
+     "n": 5,
+     "label": "Newsweek (Jordan King), Dec 20, 2026, updated Dec 21",
+     "url": "https://www.newsweek.com/donald-trump-singles-out-three-states-for-data-center-development-12844895"
+    },
+    {
+     "n": 6,
+     "label": "Valley Link, Valley North project page, read Dec 21, 2026",
+     "url": "https://vltransmission.com/valley-north/"
+    },
+    {
+     "n": 7,
+     "label": "WSAZ, Dec 18, 2026",
+     "url": "https://www.wsaz.com/2026/12/18/google-invests-putnam-county/"
+    },
+    {
+     "n": 8,
+     "label": "WV MetroNews (Jack Carlson), Dec 18, 2026",
+     "url": "https://wvmetronews.com/2026/12/18/appalachian-power-provides-temporary-operations-hub-for-mason-county-government-staff-after-fire/"
+    }
+   ],
+   "companies": [
+    "nscale",
+    "anthropic",
+    "caterpillar",
+    "alphabet",
+    "aep"
+   ],
+   "projects": [
+    "monarch",
+    "tamarack",
+    "google"
+   ],
+   "counties": [
+    "Mason",
+    "Putnam"
+   ],
+   "anthropic": true,
+   "audio": "audio/rook/2026-12-21.mp3",
+   "mercer": {
+    "status": "CLEARED",
+    "d": "2026-12-21",
+    "tier": "heavy",
+    "audit": "/makenomistakes: audit. Tier: heavy. Checks 34/34 on the page plus 6 site-update checks. Confirmed: 40 after fixes. Contradicted (independent subagent, fresh context, draft and saved sources only), all fixed: the collapse details, Nscale's investigation and the site being empty were written as Reuters' own facts; they are the FT's, as Reuters relayed them, now attributed to the FT. The February deadline came from an earlier FT story, not the collapse report; now says so. 'Before Nscale paused work' rested on a URL slug; cut. The Treasurer's $12.48B and $3.925B are total taxable values, not costs; now labeled, with the $64.9B first-phase investment. 'Nobody was hurt' became 'by the FT's account nobody was on the site'. 'A new emergency truck' lost 'new'. The $231.2M estimate assumes both projects fully built; now says so. A line placing Trump's post 'the same weekend' as the collapse news was wrong on timing (Reuters dates the FT report Monday); replaced with the pause, sourced. 'With a fix' cut as unsupported. Originality tool: 1 FAIL and 9 FLAGs on the first draft (Reuters and WSAZ wording), all rewritten; final PASS on page and script. Unverifiable: the collapse itself (single report, FT via Reuters; Reuters could not verify; FT and Reuters' own pages stopped at a human check, not read); said so in text. Legal pass: 8 items; GREEN 7, YELLOW 1 (fixed 1), ORANGE 0, RED 0. Irreversible actions: none (draft branch only).",
+    "duties": {
+     "1": "CLEAR. Money and permit facts cite primary records: the Treasurer's analysis [2], DEP's signed permit R14-0042 [3], DEP notice LMD-182-2026 [4]. The collapse and the Anthropic deadline rest on news [1] and are attributed to the FT through Reuters, not stated as fact.",
+     "2": "CLEAR. Three quotes, all 3 words or fewer ('still in flux', 'everything going', 'want your business'), attributed and footnoted. Reuters/FT, Newsweek (Jordan King), WSAZ and MetroNews (Jack Carlson) credited in text and aloud. Originality: 8 sources (8 saved text, 0 feed summary only, 0 not compared); longest unquoted shared run under 8 words after fixes; flags ruled: 9 (all rewritten); quotes 3. Permission tags: 0 permission, 0 rss-only, 4 fair-use, 0 social, 3 public-record, 1 open-web, 0 ours, 3 background (uncited: news search excerpts incl. Bloomberg and Seeking Alpha), 4 quarantine (uncited: FT and Reuters pages stopped at a human check; Crypto Briefing and NewsBytes block notices); mismatches 0.",
+     "3": "CLEAR. No buy, sell or hold language; no stock talk. Nscale's financing appears only as reported.",
+     "4": "CLEAR. The reported collapse is attributed twice, carries Nscale's side as reported (own investigation, site empty, secured) and our own 'haven't confirmed independently'; no negligence implied. Opinion labeled ('My read') and rests on stated facts. No private person named. Anthropic: a subject (contract deadline); conflict flagged for the site note and spoken in the outro; no softer or harsher than the report."
+    },
+    "notes": "Spoken script: fidelity checked, 19/19 claims same; quotes attributed aloud 3/3 (0 marked with \"quote\"); paragraph openings read aloud and none is a bare topic label; newsrooms credited aloud 4/4 and thanked in the outro; added: sentence splits, the required Anthropic line. Background flag 1 (FT via Reuters says regulators halted construction in September after flooding; our records show May flooding and a July enforcement order) listed for the editor; not used in the Read."
+   }
+  },
+  {
    "id": "2026-12-18",
    "d": "2026-12-18",
    "title": "The bill comes before the power",
