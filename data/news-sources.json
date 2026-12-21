@@ -455,5 +455,27 @@
   "gas and oil association",
   "mountain valley pipeline",
   "gas pipeline"
- ]
+ ],
+ "question": {
+  "note": "Items that reach News on a thin match get a 'q' field saying why, so the editor is asked after posting (rulebook D-08). Nothing is removed by this list. To remove an item, add part of its URL to 'block'. To keep it, set 'qOk': true on the item.",
+  "weak": [
+   "mon power",
+   "monongahela power",
+   "potomac edison",
+   "appalachian power",
+   "wheeling power",
+   "dominion energy",
+   "firstenergy",
+   "natural gas",
+   "public service commission",
+   "power plant",
+   "power plants",
+   "power station",
+   "pjm",
+   "coal mine"
+  ],
+  "incident": "\\b(fire|fires|crash|crashes|wreck|outage|outages|storm|winds|shooting|arrest|arrested|killed|dies|dead|injured|rescue|missing|stolen|theft|scam|recall|training|parade|festival)\\b",
+  "titleBeat": "\\b(surcharge|ratepayers?|utility|utilities|electric|grid|rates?|energy center|pipeline|coal|power plants?|gas plant|psc|commission)\\b",
+  "days": 14
+ }
 }

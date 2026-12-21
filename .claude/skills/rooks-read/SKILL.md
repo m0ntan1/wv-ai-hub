@@ -272,7 +272,7 @@ The editor reads this on a phone between 9 and 10 AM and aims to have the Read l
 2. **The PR:** link, the Read's title, Mercer's outcome, word count, audio yes or no and its length.
 3. **Site updates in the PR:** count by project, one line each.
 4. **Blocking on you:** what has to happen before it goes live (merge; listen to a `needs_ear_check` section; close a replaced pull request).
-5. **Verify or decide today:** LEAD rows and FLAGs worth a look, "Needs your call" items from this pull request and the swarm report (deduped), proposed health-read changes. "None" when empty.
+5. **Verify or decide today:** LEAD rows and FLAGs worth a look, each "is this on the beat?" warning from `tools/check.py` (rulebook D-08: headline, outlet, the reason, and "keep or remove?"), "Needs your call" items from this pull request and the swarm report (deduped), proposed health-read changes. "None" when empty.
 
 Last line: `Firecrawl: <n> of 50`.
 

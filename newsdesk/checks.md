@@ -24,6 +24,7 @@ Rules enforced by code have not slipped. Rules held by habit are where every rep
 | D-07 Stale is wrong | Records past their re-check window (10 days active, 30 people) | Site checker | Warns |
 | D-07 | A forward-looking line past its review date | Site checker | Warns |
 | D-08 Off-beat items | Section labels and death-notice patterns, one shared list | News fetcher and site checker | Blocks, then fails |
+| D-08 Thin matches | An item with no project, no core beat term and only a passing or incident mention is marked with the reason after it posts | News fetcher and site checker | Warns until the editor keeps or removes it |
 | D-03 Leads live in the data | Lists tracker rows whose next-check date has come | Follow-ups script | Lists |
 | A-01 Say it is synthetic | First spoken section must say so | Voicing tool and site checker | Refuses to voice; fails |
 | A-03 Estimate first | Dry run prints a credit estimate and spends nothing | Voicing tool | n/a |
