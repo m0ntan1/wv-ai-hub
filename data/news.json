@@ -681,7 +681,8 @@
    "via": "intelligencer",
    "seen": "2026-12-15T12:04:22Z",
    "story": "-5-million-in-grant-funding-awarded-for-sammis-redevelopment",
-   "q": "only a passing mention (power plant)"
+   "q": "only a passing mention (power plant)",
+   "qOk": true
   },
   {
    "id": "-articles-datacenter-financing-gone-elon-musk-113520317-html",
@@ -2280,21 +2281,6 @@
    "via": "bing-wvrates",
    "seen": "2026-12-21T00:29:17Z",
    "story": "on-power-electric-bills-e1092fcf-5846-4cdf-9ae6-9bdebd66bee9"
-  },
-  {
-   "id": "-kentucky-miner-dies-following-accident-at-logan-county-mine",
-   "d": "2026-12-08T14:13:35Z",
-   "title": "Kentucky miner dies following accident at Logan County mine",
-   "url": "https://www.wowktv.com/news/kentucky-miner-dies-following-accident-at-logan-county-mine/",
-   "source": "WOWK 13",
-   "by": "Keith Conner",
-   "summary": "LOGAN COUNTY, W.Va. (WOWK) - A Kentucky miner is dead following an accident at a West Virginia coal mine. The coal mining company, Alpha Resources, says Nicholas K. \"Kelly\" Mills, 42, of Tomahawk, Kentucky, died after being struck by a piece of rock at the Lynn Branch Mine in Log",
-   "projects": [],
-   "energy": true,
-   "via": "wowk",
-   "seen": "2026-12-08T18:42:59Z",
-   "story": "-kentucky-miner-dies-following-accident-at-logan-county-mine",
-   "q": "incident story; the beat term is only in the summary (coal mine)"
   },
   {
    "id": "xnwkxwhbgbvlcykfanhlqugvksej2nel4n3owqy1mdu96vghtsgvfwurxmgc",
