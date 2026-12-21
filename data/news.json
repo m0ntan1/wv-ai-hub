@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T00:29:17Z",
+ "updated": "2026-12-21T10:49:31Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,74 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "ingles-out-three-states-for-data-center-development-12844895",
+   "d": "2026-12-21T01:02:00Z",
+   "title": "Donald Trump Singles Out Three States for Data Center Development",
+   "url": "https://www.newsweek.com/donald-trump-singles-out-three-states-for-data-center-development-12844895",
+   "source": "Newsweek",
+   "summary": "President Donald Trump has singled out Alabama, Louisiana and West Virginia as states that have \"everything going\" for data center development.",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-21T10:49:31Z",
+   "story": "ingles-out-three-states-for-data-center-development-12844895"
+  },
+  {
+   "id": "ic-suffered-partial-collapse-days-before-work-halt-136914045",
+   "d": "2026-12-21T01:00:00Z",
+   "title": "Nscale's data centre for Anthropic suffered partial collapse days before work halt",
+   "url": "https://cio.economictimes.indiatimes.com/news/data-center/nscales-data-centre-for-anthropic-suffered-partial-collapse-days-before-work-halt/136914045",
+   "source": "ET CIO",
+   "summary": "Nscale’s West Virginia data centre site suffered a partial steel-framework collapse during December winds, damaging equipment. No workers were present, and the site was secured immediately. Nscale is ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-21T10:49:31Z",
+   "story": "content-ac56e6f7-6a0a-4a51-a34d-f51168271509"
+  },
+  {
+   "id": "nscale-data-center-work-stoppage-collapse-report",
+   "d": "2026-12-20T21:10:00Z",
+   "title": "Report ties Nscale data center work stoppage to financing delays, company confirms",
+   "url": "https://cryptobriefing.com/nscale-data-center-work-stoppage-collapse-report/",
+   "source": "Crypto Briefing",
+   "summary": "A report links a work stoppage at an Nscale data center to a structural collapse. Nscale says no failures occurred and cites financing instead.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-21T10:49:31Z",
+   "story": "nscale-data-center-work-stoppage-collapse-report"
+  },
+  {
+   "id": "content-ac56e6f7-6a0a-4a51-a34d-f51168271509",
+   "d": "2026-12-20T16:00:00Z",
+   "title": "Nscale’s $45bn data centre suffered partial collapse days before work halt",
+   "url": "https://www.ft.com/content/ac56e6f7-6a0a-4a51-a34d-f51168271509?syn-25a6b1a6=1",
+   "source": "Financial Times",
+   "summary": "The collapse is the latest in a string of problems at the West Virginia development. After repeated failures led stormwater to breach fencing and flood barriers at the site, regulators issued Nscale ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-21T10:49:31Z",
+   "story": "content-ac56e6f7-6a0a-4a51-a34d-f51168271509"
+  },
+  {
+   "id": "enter-collapse-damages-west-virginia-site-for-anthropic-tldr",
+   "d": "2026-12-20T14:50:00Z",
+   "title": "Nscale data center collapse damages West Virginia site for Anthropic",
+   "url": "https://www.newsbytesapp.com/news/business/nscale-data-center-collapse-damages-west-virginia-site-for-anthropic/tldr",
+   "source": "NewsBytes",
+   "summary": "Nvidia-backed Nscale experienced a partial structural collapse at its West Virginia data centre for Anthropic, just days before pausing construction to secure project financing.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-21T10:49:31Z",
+   "story": "enter-collapse-damages-west-virginia-site-for-anthropic-tldr"
+  },
   {
    "id": "governors-ask-for-changes-to-pjm-interconnection-governance",
    "d": "2026-12-19T20:24:04Z",
@@ -5420,69 +5488,6 @@
    "via": "bing-dc",
    "seen": "2026-11-03T13:03:33Z",
    "story": "video-west-virginia-gov-highlights-key-175742696-html"
-  },
-  {
-   "id": "see1uunb3qlzavlrnnllvdey0dfltx1njm3qxznlmv2h0d284neficw5undi",
-   "d": "2026-10-21T09:04:03Z",
-   "title": "DEP permit bids detail significant Mason County data center environmental impacts",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPb0hNR3MzUHlJdlVwM1d4ZHo5LXRNNlRhQ2hCSk9xbG5qbW9vbGhJRzNIVnE2bWwtNnU1Wk5hZUVpcWJIVUJsdF9sRmJwU01QTGZubkMyOFF1YWtKSnd3MlE5Y0FncTFqalh0TmNRWExiMUpkdzRrQTNPd3VROFpaSzZhd0tTcEZRWEhnNEFfaF9uWkkzbUtILVZEaVlhUmtUbTdBNjY2Z04wRF9SMDJ2bkZ0X3NSRXJqdjhOZHJiOFh3WUZCNk5ZZEY5QlJWVDhSeE1UUnB3QlZaVlRnNllvdEY0dFltX1NJM3QxZnlMV2h0d284NEFIcW5uNDI?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [
-    "monarch"
-   ],
-   "via": "gnews-herald",
-   "seen": "2026-12-19T00:38:44Z",
-   "story": "see1uunb3qlzavlrnnllvdey0dfltx1njm3qxznlmv2h0d284neficw5undi"
-  },
-  {
-   "id": "dkqkw3ddlesfzmdmc2al9nv2n0wthksgx2rxmyuun1rmlmy25mnhzmtflvqq",
-   "d": "2026-10-21T07:00:00Z",
-   "title": "PSC OKs utility suggestions, scaled-back rules prioritizing coal-fired plant use",
-   "url": "https://news.google.com/rss/articles/CBMilgJBVV95cUxNczR1cVg4Nzd6RjZ6cC1RT1Jic28wYkZqWjNUZElGUzNTMzFTWFZVeFBIT0lOZl9vdVp2aEVETVREU0VxeWhSOEhfSDVxZWttakk1Rm5nTjBDRENZb3hUdF92S0hhUGlqQ1kxa2s5MG5uRHF5dnEzWVBNYTRLNFlLaHFnUF9OUHlTUmROVWpGU1FJVW41dWpLYl95ZVlNbHJWUk9mLXdrRy1hczdkeGNCcy1ZVjNiZmpxVkFBc280Z3pFLUlkSGk5ekR2Zm1DNTdwcFBxMXU4cC15akd3NTdPY0JIb3VVT3hTZ1dKQkw3dDlESFZMdmc2al9NV2N0WThKSGx2RXMyUUN1RmlmY25MNHZMTFlVQQ?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "energy": true,
-   "via": "gnews-gazette",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "dkqkw3ddlesfzmdmc2al9nv2n0wthksgx2rxmyuun1rmlmy25mnhzmtflvqq"
-  },
-  {
-   "id": "fnffkexntzghra0tgzlzvrg1mv1lwdffbui1fx3bosddrducwaefcvgliq2k",
-   "d": "2026-10-21T07:00:00Z",
-   "title": "State, data center developer scramble to save rare Mason County chestnut grove",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNRWJ3WDNuenZDbDV5LV91ZGFVX1pkYUlQM3lsMUMzaG15elFRVE4weVY1S0pNYWJfS242eGI2VDhsT1Y3RWFYTzBLZ3VBOV93NloxUVdCaTZxS2JpQ3E0MVBuSlF2anFqTGpIOGRRZUU4UmY3ekVlUG9mU19iM18ySTd4RkxDd1U5YVlaMXVHXzRPa3g5ZF9tZmwzZmhzb0h5NWFPcU9HVHo2YnQ5MXFYNHY5T2VfXzJZcERFVEk1bFBEOXl5SkpULWlHRHY1SEdGOFh6c3BRR1QtUW5FNFFKeXNtZGhRa0tGZlZVRG1MV1lWdFFBUi1FX3BoSDdRdUcwaEFCVGlIQ2k?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-gazette",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "fnffkexntzghra0tgzlzvrg1mv1lwdffbui1fx3bosddrducwaefcvgliq2k"
-  },
-  {
-   "id": "ouy0rutzbxh4ynu5bkt5t2t1awqywfhsamp5tlg3dnnycehrtmjus1bhy2l3",
-   "d": "2026-10-21T07:00:00Z",
-   "title": "Election 2026: Akers & Dasaro in District 55 talk data centers, school funding",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOSkI4SHdKaWR2V1k3MjRkeF9feklTR2dMd2lRcG9JVFZFaTlnXzhJcUd1M3BlTVhIa2pWZnozTHdXZDJsNTRrNl9vay1tc21WamM2QVIyaXh5c3dRRnYxQkNXcjBubDZrTkxURnhPM3ZKcDFJRUhVNFkyMTN3elFtVUFKSGFQVXJuWDEzclJPWU1GRFUzRmZ0cWtoR1FEbHI3S2dyWndiQkhRVjUxa2pOQXVEaUVIaTVudWd5aWFmVjJiS2xpM0FuUDRjOUY0RUtzbXh4YnU5bkt5T2t1aWQyWFhSamp5Tlg3dnNycEhrTmJuS1BHY2l3?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-gazette",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "ouy0rutzbxh4ynu5bkt5t2t1awqywfhsamp5tlg3dnnycehrtmjus1bhy2l3"
-  },
-  {
-   "id": "lic-service-commission-makes-power-rule-a-goal-not-a-mandate",
-   "d": "2026-10-20T19:13:38Z",
-   "title": "West Virginia Public Service Commission makes power rule a goal, not a mandate",
-   "url": "https://westvirginiawatch.com/2026/10/20/west-virginia-public-service-commission-makes-power-rule-a-goal-not-a-mandate/",
-   "source": "West Virginia Watch",
-   "summary": "Just in time for the winter, West Virginia regulators have tweaked a rule tucked away in the state’s controversial data center law, possibly avoiding hikes in electricity bills.",
-   "projects": [],
-   "via": "wvwatch",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "lic-service-commission-makes-power-rule-a-goal-not-a-mandate"
   }
  ]
 }
