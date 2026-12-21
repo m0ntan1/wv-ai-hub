@@ -598,6 +598,12 @@
     "src": "https://wvmetronews.com/2026/12/09/appalachian-power-holds-open-house-in-putnam-county-on-manilla-ridge-transmission-project/"
    },
    {
+    "d": "2026-12-17",
+    "t": "WSAZ reports that more than $1.5 million in Google community investments will go to 10 projects in Putnam County, from athletic upgrades at Buffalo High School to an emergency response truck for the county fire service and local food pantries.",
+    "kind": "community",
+    "src": "https://www.wsaz.com/2026/12/18/google-invests-putnam-county/"
+   },
+   {
     "t": "DEP preliminary determination and public comment period on air permit application R13-3782 (none posted yet).",
     "kind": "permit",
     "next": true,
@@ -1438,7 +1444,7 @@
     "url": "https://res.cloudinary.com/jll-global-sandbox/image/upload/v1755553007/MyListing/public/prod/property-875565/hog-lick-appalachian-mega-site-data-center-08-13-2025.pdf"
    }
   ],
-  "checked": "2026-12-10"
+  "checked": "2026-12-21"
  },
  {
   "id": "warwood",
@@ -2747,7 +2753,7 @@
    }
   ],
   "verify": "A secondary registry says the PSC extended the siting certificate to start by Apr 2029; we have not opened the PSC order.",
-  "checked": "2026-12-10",
+  "checked": "2026-12-21",
   "loc": {
    "label": "DEP air permit notice, Mountain State Clean Energy, 1375 Fort Martin Rd (latitude/longitude)",
    "url": "https://apps.dep.wv.gov/listserv/"

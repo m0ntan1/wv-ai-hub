@@ -1,9 +1,9 @@
 {
  "checked": "2026-11-03",
- "updated": "2026-12-17",
+ "updated": "2026-12-21",
  "summary": {
   "ok": 207,
-  "psc": 13,
+  "psc": 14,
   "verify": 10
  },
  "rows": [
@@ -2944,6 +2944,18 @@
    ],
    "method": [
     "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "PSC hearing: Darrah-Barnett line rebuild (Huntington)",
+   "status": "psc",
+   "note": "Checked Dec 21, 2026 against the PSC's emailed docket notice for Dec 17, 2026, which lists the procedural order's schedule: hearing Apr 26-27, 2027; companies' direct testimony Jan 26; other direct testimony Mar 26; rebuttal Apr 8. The PSC site refused our reads, so we have not opened the order itself.",
+   "urls": [
+    "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676214&NotType=WebDocket"
+   ],
+   "method": [
+    "psc-notice"
    ]
   }
  ],
