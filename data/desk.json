@@ -12,6 +12,17 @@
   "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40835"
  },
  {
+  "d": "2026-12-17",
+  "t": "Google community investments of more than $1.5 million are headed to 10 projects in Putnam County, WSAZ reports, including athletic upgrades at Buffalo High School, an emergency response truck for the county fire service, a library delivery van, job training, small businesses and food pantries.",
+  "project": "google",
+  "src": "https://www.wsaz.com/2026/12/18/google-invests-putnam-county/"
+ },
+ {
+  "d": "2026-12-17",
+  "t": "West Virginia joins 12 other states and the District of Columbia in a complaint at the Federal Energy Regulatory Commission asking for a bigger state role in how PJM is run, including how its board is chosen, West Virginia Watch (Henry Culvyhouse) reports. The states also ask FERC to deny a package of proposals from PJM that they say won't address their concerns.",
+  "src": "https://westvirginiawatch.com/2026/12/17/west-virginia-joins-other-states-in-complaint-against-pjm/"
+ },
+ {
   "d": "2026-12-18",
   "t": "Three groups appealed the Fort Martin construction surcharge to the WV Supreme Court of Appeals on Dec 17, citing new Federal Power Act Section 229; they do not challenge the plant's certificate.",
   "project": "fortmartin",
@@ -22,17 +33,6 @@
   "t": "A Sep 25 DEP notice shows Monarch Cloud Campus applied for State Waters Permits SWP-26-0002 and SWP-26-0003 for Data Centers No. 2 and No. 3 in Point Pleasant; no final DEP action found.",
   "project": "monarch",
   "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40652"
- },
- {
-  "d": "2026-12-17",
-  "t": "Google community investments of more than $1.5 million are headed to 10 projects in Putnam County, WSAZ reports, including athletic upgrades at Buffalo High School, an emergency response truck for the county fire service, a library delivery van, job training, small businesses and food pantries.",
-  "project": "google",
-  "src": "https://www.wsaz.com/2026/12/18/google-invests-putnam-county/"
- },
- {
-  "d": "2026-12-17",
-  "t": "West Virginia joins 12 other states and the District of Columbia in a complaint at the Federal Energy Regulatory Commission asking for a bigger state role in how PJM is run, including how its board is chosen, West Virginia Watch (Henry Culvyhouse) reports. The states also ask FERC to deny a package of proposals from PJM that they say won't address their concerns.",
-  "src": "https://westvirginiawatch.com/2026/12/17/west-virginia-joins-other-states-in-complaint-against-pjm/"
  },
  {
   "d": "2026-12-17",
