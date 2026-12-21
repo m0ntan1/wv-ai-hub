@@ -56,6 +56,7 @@ export function series(main, id) {
     return epTitle(e);
   }
   main.innerHTML = `<div class="wrap" style="max-width:900px">
+    <img class="sr-hero" src="/assets/series-hero-v1.webp" width="1800" height="720" alt="Map of West Virginia's counties. The counties this series covers are lit and joined by one road that runs from the northern panhandle, down the Ohio River, across the southern coalfields, up through the middle and out the eastern panhandle." style="display:block;width:100%;height:auto;margin-top:24px;border:1px solid var(--rule)">
     <header style="padding-top:28px">
       <div class="kicker">Series · ${all.length} ${all.length === 1 ? 'episode' : 'episodes'}</div>
       <h1 class="page-h">${esc(seriesName())}</h1>
