@@ -1696,8 +1696,8 @@
    }
   ],
   "latest": {
-   "d": "Dec 17, 2026",
-   "t": "Three groups (Citizen Action Group, Solar United Neighbors, Energy Efficient WV) appeal the surcharge, not the certificate, to the WV Supreme Court of Appeals (WV MetroNews, WV News). Reconsideration petitions from the Coal Association and UMWA, and from WVEUG, remain pending at the PSC."
+   "d": "Dec 21, 2026",
+   "t": "Mon Power and Potomac Edison ask the PSC to reject the three groups' requests to drop or delay the surcharge as untimely reconsideration, and say the groups should not have appealed (Supreme Court of Appeals Case No. 26-776, as the companies' filing cites it) before the PSC rules on the WVEUG and Coal Association/UMWA petitions. The filing says those petitions had not been ruled on as of Dec 21."
   },
   "history": [
    {
@@ -1778,6 +1778,12 @@
     "t": "West Virginia Citizen Action Group, Solar United Neighbors and Energy Efficient West Virginia appeal the Nov 17 order to the WV Supreme Court of Appeals. They challenge the construction surcharge and its six-month review schedule, not the certificate, citing new Federal Power Act Section 229. Their brief, as WV News reports it, puts an average household at $1.18 a month at first, rising to $14.30 by 2031.",
     "kind": "court",
     "src": "https://www.wvnews.com/news/wvnews/groups-appeal-surcharge-for-monongalia-county-data-center-power-plant-that-could-add-14-a/article_415ce417-4b09-4ab2-8d7b-f7f38ab42bf5.html"
+   },
+   {
+    "d": "2026-12-21",
+    "t": "Mon Power and Potomac Edison ask the PSC to reject the CAG/SUN/EEWV requests to drop or delay the generation-project surcharge, or change its review schedule, as late reconsideration requests. The filing notes WVEUG's request to move the surcharge start from Mar 1 to Apr 1, 2027, which the companies oppose, and cites the groups' Supreme Court of Appeals petition as Case No. 26-776 (Dec 17, 2026).",
+    "kind": "psc",
+    "src": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676387&NotType=WebDocket"
    },
    {
     "d": "2026-12-31",

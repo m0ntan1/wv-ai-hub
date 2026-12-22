@@ -2,6 +2,90 @@
  "about": "Rook's Read: a daily analysis by Rook Calloway (an AI persona), reviewed by Mercer Lang (an AI persona) and approved by the editor before it publishes. Drafted by the scheduled desk task as a pull request; the editor publishes it by merging. Format is documented in DOCS.md. Body paragraphs are plain text; [n] refers to sources[n].",
  "reads": [
   {
+   "id": "2026-12-22",
+   "d": "2026-12-22",
+   "title": "A fight over the calendar at Fort Martin",
+   "body": [
+    "A new paper in the Fort Martin gas plant case is about a date, not a power plant. On Monday, Mon Power and Potomac Edison asked the Public Service Commission to turn down a request from three groups, Solar United Neighbors, West Virginia Citizen Action Group and Energy Efficient West Virginia, to drop or delay the surcharge the commission approved in its Nov. 17 order, or to slow the schedule for reviewing it [1][8]. The companies say those are really late petitions for reconsideration, which the rules required by Nov. 30 [1]. The groups' side, as MetroNews's Jack Carlson reported when they appealed last week: they say the surcharge has families paying for data center customers who haven't committed to coming to West Virginia [8].",
+    "The groups filed under a different rule, one for modifying an order rather than reconsidering it [1]. As the companies quote it, that rule lets the commission \"change the date when they shall take effect\" [1]. The companies argue it is meant for clerical fixes, and that the groups want more than a new date: an open-ended delay, resting on their argument that the surcharge will be overturned on appeal [1]. Here's my read: both sides have a point. The rule does mention dates, and an indefinite hold is not a date.",
+    "The filing also puts a number on that appeal. In a footnote, the companies cite the groups' petition to the state Supreme Court of Appeals as Case No. 26-776, filed Dec. 17 [1]. We're looking for the court's own docket entry to match it. The companies say the groups shouldn't have gone to the court until the PSC rules on two pending petitions for reconsideration, one from the West Virginia Energy Users Group and one from the Coal Association and the United Mine Workers [1]. The Energy Users Group asked to push the surcharge's start back one month, to April 1, 2027 from March 1, and the companies oppose that too [1]. So until the commission rules, March 1 is the date on the table, about ten weeks out [1]. My read: this is a fight over a calendar, and the calendar decides when the first dollar shows up on a Mon Power or Potomac Edison bill.",
+    "Down in Mason County, West Virginia Public Broadcasting added to the Monarch story Monday [2]. The Financial Times reported it first, with drone images of fallen steel [2][3]. A source familiar with the campus confirmed to WVPB that part of a building's steel frame gave way in high winds early this month, that the site was empty and nobody was hurt, and that an investigation is under way [2]. The same source told WVPB the collapse played no part in the choice to pause work [2]. Data Center Dynamics' Matthew Gooding, citing people familiar with the matter, reported that the wind brought down two bays of an overhead steel trestle [3]. Beyond those images, the account rests on unnamed people, and we haven't confirmed it independently. We're still looking for a state or federal record of it.",
+    "Over in Putnam County, tonight's the night. DEP's virtual hearing on Monarch Cloud Campus's application for construction stormwater coverage for its 30-inch gas line, number WVR312808, starts at 6 p.m., and you have to pre-register [4]. Written comments close at 5 p.m. Jan. 4 [4]. DEP's public-notice list for Monday and Tuesday holds four unrelated notices and nothing that moves the date [5].",
+    "In Wood County, the state Economic Development Authority approved the first loan under the new Mountain State Ready shell-building program: $4,875,007 toward a 50,000-square-foot building at the Polymer Alliance Zone Technology Park, a $6,365,007 project in all [6]. The governor's office names no tenant, says the park has had several inquiries, and targets completion in December 2027 [6]. The release calls it an industrial shell building and doesn't mention data centers [6]. One thing I like about it: whoever moves in must commit to paying at least 120 percent of the county's median wage [6]. That promise is written into the program, which is where promises ought to live.",
+    "Last, a number to hold loosely. WV News reported Monday on research from SIGNAL+POWER, a company that supplies power cords to data centers, ranking West Virginia first in the country for its data center pipeline compared with what's already running [7]. By the company's count the state has four operating data centers, one under construction and 94 announced, a pipeline 23.8 times its current size [7]. My read: consider who's counting, a company in the electrical supply business. And announced isn't built. Monarch, which Data Center Dynamics calls Nscale's largest project, is paused while Nscale looks for financing [3]."
+   ],
+   "sources": [
+    {
+     "n": 1,
+     "label": "PSC Case 26-0108-E-CN, Mon Power and Potomac Edison response to CAG/SUN/EEWV (CaseActivityID 676387), Dec 21, 2026",
+     "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676387&NotType=WebDocket"
+    },
+    {
+     "n": 2,
+     "label": "West Virginia Public Broadcasting, Dec 21, 2026",
+     "url": "https://wvpublic.org/story/energy-environment/part-of-structure-collapsed-at-mason-county-data-center-before-work-pause/"
+    },
+    {
+     "n": 3,
+     "label": "Data Center Dynamics (Matthew Gooding), Dec 21, 2026",
+     "url": "https://www.datacenterdynamics.com/en/news/nscales-paused-monarch-compute-campus-suffered-partial-building-collapse-report/"
+    },
+    {
+     "n": 4,
+     "label": "WV DEP public notice LMD-182-2026, WVR312808, Monarch Cloud Campus, Nov 19, 2026",
+     "url": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40835"
+    },
+    {
+     "n": 5,
+     "label": "WV DEP public notice archive, Dec 21-22, 2026",
+     "url": "https://apps.dep.wv.gov/listserv/api.cfc?method=searchArchive&query=&startDate=2026-12-21&endDate=2026-12-22&listID=1&offset=0&count=50"
+    },
+    {
+     "n": 6,
+     "label": "Office of the Governor, Mountain State Ready shell building loan release, Dec 21, 2026",
+     "url": "https://governor.wv.gov/article/governor-morrisey-announces-first-project-under-mountain-state-ready-shell-building-loan"
+    },
+    {
+     "n": 7,
+     "label": "WV News (staff report), Dec 21, 2026",
+     "url": "https://www.wvnews.com/news/wvnews/west-virginia-ranks-no-1-in-u-s-for-proportional-data-center-development-pipeline-new/article_a1d09a81-921c-471d-a6a9-a4fa1ba45dea.html"
+    },
+    {
+     "n": 8,
+     "label": "WV MetroNews (Jack Carlson), Dec 17, 2026",
+     "url": "https://wvmetronews.com/2026/12/17/appeal-filed-to-state-supreme-court-over-ratepayer-surcharges-on-fort-martin-power-station-project/"
+    }
+   ],
+   "companies": [
+    "nscale"
+   ],
+   "projects": [
+    "fortmartin",
+    "monarch"
+   ],
+   "counties": [
+    "Monongalia",
+    "Mason",
+    "Putnam",
+    "Wood"
+   ],
+   "anthropic": false,
+   "audio": "audio/rook/2026-12-22.mp3",
+   "mercer": {
+    "status": "CLEARED",
+    "d": "2026-12-22",
+    "tier": "heavy",
+    "audit": "/makenomistakes: audit. Tier: heavy. Independent subagent pass on the first draft: 65 items, 48 confirmed, 2 contradicted (FT origin uncredited, 'permit' for an application), 10 unverifiable (Fort Martin and group names not in [1], 'lawyers', byline not in saved text, 'isn't a data center', and others), 3 missing markers. All fixed: added [8] (MetroNews, plant and group names, groups' side), FT credited, 'application', byline confirmed in the page markup, markers added, data-center line now cites the release. Re-check after fixes: every factual sentence CONFIRMED against its cited source. Contradicted: 0. Unverifiable: 0 left in the text (expansions of WVEUG and WVCA/UMWA are standard names). Irreversible actions: none (draft only).",
+    "duties": {
+     "1": "CLEAR. Legal and procedural claims cite the PSC filing itself [1]; the hearing cites DEP's notice [4] and archive [5]; the loan cites the governor's release [6]. News carries only what outlets reported, attributed. Appeal number framed as the companies' citation; court docket not seen.",
+     "2": "CLEAR. One quote, 8 words, from the PSC filing, attributed aloud. FT, WVPB, DCD, MetroNews and WV News credited on page and aloud. WV News used only for text shown before its subscriber block (S-03). Originality: 8 sources (8 saved text, 0 feed summary only, 0 not compared); longest unquoted shared run 10 words; flags ruled: group names (proper names), 'one month to April 1 2027 from March 1' (dates), '120 percent of the county's median wage' (program term); quotes 1. Permission tags: 0 permission, 0 rss-only, 4 fair-use, 0 social, 4 public-record, 0 open-web, 0 ours, 1 background (uncited), 1 quarantine (uncited); mismatches 0.",
+     "3": "CLEAR. No directive language; no price talk.",
+     "4": "CLEAR. No wrongdoing imputed. The collapse account is attributed to WVPB's and DCD's unnamed sources and flagged as unconfirmed. Both sides of the surcharge fight given in their own filed or reported words. 'Consider who's counting' is labeled opinion and rests on the stated fact that SIGNAL+POWER sells electrical supplies. No private person named. Anthropic not a subject."
+    },
+    "notes": "Swarm 2026-12-22: lead (Fort Martin filing 676387) re-opened today. Monarch collapse held off the site per the swarm's [EDITOR CALL]; in the Read only as attributed reporting. MARL not mentioned. Spoken script: fidelity checked, 22/22 claims same; quotes attributed aloud 1/1 (0 marked with \"quote\"); paragraph openings read aloud and none is a bare topic label; newsrooms credited aloud 5/5 (FT, WVPB, DCD, MetroNews, WV News) and the four linked ones thanked in the outro; added: sentence splits, \"Here's the groups' side.\" Audio exit 3: p4 (0.861) and p5 (0.850) need an ear check, no quotes missed; both are number-heavy sections."
+   }
+  },
+  {
    "id": "2026-12-21",
    "d": "2026-12-21",
    "title": "Steel in the wind, money in February",
