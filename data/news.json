@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T21:09:08Z",
+ "updated": "2026-12-22T02:43:33Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -28,6 +28,18 @@
  ],
  "items": [
   {
+   "id": "la2w4ctviav8xdddpmc1zovvvs211ukpywgo3vlbhqmtrcjltrnzjyv8xufu",
+   "d": "2026-12-21T21:12:00Z",
+   "title": "West Virginia ranks No. 1 in U.S. for proportional data center development pipeline, new study finds",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOZk16S3pncl9WWENIQ3hDdEo5LTkxaG1NYkxleEF4aTR6NnhxRHlzWDhUbW10Z3NiRFNOVUhFemlOWHVGV2QwUkF0bDNfVlpNWHhOdUxoT0FNaWpTWEZjX3ZDZFIzejlZWnkycmg2SkEyM3h4ZDJrQXYyYUI4WTJKek5QS0F2VHlnaldydklCeDB3MUVSYTVuVzZpRU5CdUgyZ1J0N2JpNlM0S3VXbnQzWDY3QU1ickFXbTM3TnZHNkFjWmhkWjBweDBjcEpMQ1p6V05La2w4cTViaV8xdDdPMC1zOVVVS211UkpyWGo3VlBhQmtrcjlTRnZJYV8xUFU?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-22T02:43:33Z",
+   "story": "la2w4ctviav8xdddpmc1zovvvs211ukpywgo3vlbhqmtrcjltrnzjyv8xufu"
+  },
+  {
    "id": "ture-collapsed-at-mason-county-data-center-before-work-pause",
    "d": "2026-12-21T20:36:58Z",
    "title": "Part Of Structure Collapsed At Mason County Data Center Before Work Pause",
@@ -41,6 +53,20 @@
    "via": "wvpb",
    "seen": "2026-12-21T21:09:08Z",
    "story": "ture-collapsed-at-mason-county-data-center-before-work-pause"
+  },
+  {
+   "id": "money-the-detail-missing-from-nscales-45b-pause-ar-aa2k4kkw",
+   "d": "2026-12-21T16:00:00Z",
+   "title": "The detail missing from Nscale's $45B pause",
+   "url": "https://www.msn.com/en-us/news/money/the-detail-missing-from-nscales-45b-pause/ar-AA2k4KKw",
+   "source": "TheStreet on MSN",
+   "summary": "Nscale blamed financing when it paused its $45 billion Anthropic project. Its own filings show why a missing detail about the site matters.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-22T02:43:33Z",
+   "story": "money-the-detail-missing-from-nscales-45b-pause-ar-aa2k4kkw"
   },
   {
    "id": "smx1axnlclf5a2ndslhoqi0zqkziy1rxulvqu3jncmhivglueudrb2hmrkuw",
@@ -5479,30 +5505,6 @@
    "via": "gnews-herald",
    "seen": "2026-11-07T17:46:01Z",
    "story": "3s1doelu5mlnfn0jnagpczxy3ohdez1o0be03te9ov3ntatbyuy1hzgrnt3c"
-  },
-  {
-   "id": "l-concerns-article-c3a4d229-37c1-425e-b2bf-e49a02a19373-html",
-   "d": "2026-10-23T06:30:00Z",
-   "title": "West Virginia officials weigh data center growth against farmland, local concerns",
-   "url": "https://www.wvnews.com/news/wvnews/west-virginia-officials-weigh-data-center-growth-against-farmland-local-concerns/article_c3a4d229-37c1-425e-b2bf-e49a02a19373.html",
-   "source": "WV News",
-   "summary": "As West Virginia pursues billions of dollars in data center investments, state and local officials have called for protections for farmland, clearer communication with communities and assurances ...",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-04T01:27:29Z",
-   "story": "l-concerns-article-c3a4d229-37c1-425e-b2bf-e49a02a19373-html"
-  },
-  {
-   "id": "jycerdyxbkbndsbvi4vxvoei1jt1lqwmkwoff2wejkdvu0tffhdgrkr05qsq",
-   "d": "2026-10-23T04:30:00Z",
-   "title": "Gazette-Mail editorial: Sadly, no incentive to fix WV data center rules",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOX2Uzbm1ZZktGZjhZZDdqUFJvVzJzMDVzd0FhcUx2TmRTSXNJenVQQnVHNUZVc0tzcEh6MW9QX3E4RmlibnRaR29fVlItdWRqcG1Qd2QyeWwwU004Y3NYSVhReGtCZjhCbFFndWt3S1lZU2J4UzE2b3JYN1ozNm9ZZVF5ajJXcE8wa2JKNzAzTTZOd2ZtMjl1TkRSbDA0ZExXSGo3TW5PTEE5V1pEV2ExSm1BWklDejRieWRSNkM5Q1R6OUZZSUszS1hjd0IwZjJycERDYXBkbndSbVI4VXVoei1JT1lqWmkwOFF2WEJkdVU0TFFHdGRKR05qSQ?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-gazette",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "jycerdyxbkbndsbvi4vxvoei1jt1lqwmkwoff2wejkdvu0tffhdgrkr05qsq"
   }
  ]
 }
