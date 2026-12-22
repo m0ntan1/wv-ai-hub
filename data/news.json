@@ -246,20 +246,6 @@
    "story": "governors-ask-for-changes-to-pjm-interconnection-governance"
   },
   {
-   "id": "zjnxfidg1nrmnlour3tezmbmn1ag1nztd0tmrjvm04sff5vho0ehfbnmhqqq",
-   "d": "2026-12-19T08:00:33Z",
-   "title": "Coal miner from Elkview found dead in Rolling Thunder mine in Nicholas County",
-   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxOS0ZfSEtGdWo0MnN6cFhuWEJjTzBMWkpyQjd4OWlrRTExeFo5Qk95WE8wUVdPQnhVVzN0MmZ2WXZvZldNRUhyTWpfZXBtTzlZdTllck5CMnJHc045dzNlQzFKc09xQTN0cTdqTWlnTENiSm1Gc0FmdDNBc0dGSHEzYnhDU3BzTUd1TlY5WlJGUHpfQkhSSGRIaGVoZzVPMG03UTI1akxDajc5ei03RFR3RDFVTC1NUy1zeENrbzNWOWItVm1TTThoUXNfLVRNUDU3SWkwSldLcEJsTWxoNlJ1dHNZZFh1SDZjNXFidG1nRmNlOUR3TEZMbmN1aG1nZTd0TmRJVm04SFF5VHo0eHFBNmhQQQ?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "energy": true,
-   "via": "gnews-gazette",
-   "seen": "2026-12-21T21:09:08Z",
-   "q": "incident story (coal mine)",
-   "story": "zjnxfidg1nrmnlour3tezmbmn1ag1nztd0tmrjvm04sff5vho0ehfbnmhqqq"
-  },
-  {
    "id": "operations-hub-for-mason-county-government-staff-after-fire",
    "d": "2026-12-19T02:38:03Z",
    "title": "Appalachian Power provides temporary operations hub for Mason County government staff after fire",
@@ -274,21 +260,6 @@
    "via": "metronews",
    "seen": "2026-12-19T09:23:08Z",
    "story": "r-offers-space-for-mason-county-government-after-office-fire"
-  },
-  {
-   "id": "r-offers-space-for-mason-county-government-after-office-fire",
-   "d": "2026-12-19T02:20:24Z",
-   "title": "Appalachian Power offers space for Mason County government after office fire",
-   "url": "https://www.wowktv.com/news/west-virginia/mason-county-wv/appalachian-power-offers-space-for-mason-county-government-after-office-fire/",
-   "source": "WOWK 13",
-   "by": "Christian Meffert",
-   "summary": "Previous Video Coverage: Mason County figuring out next steps after courthouse fire CHARLESTON, W.Va. (WOWK) — The Appalachian Power Company (APCo) is offering the Mason County government a new office space to operate out of after a Thursday fire damaged the county courthouse bui",
-   "projects": [],
-   "energy": true,
-   "via": "wowk",
-   "seen": "2026-12-19T09:23:08Z",
-   "story": "r-offers-space-for-mason-county-government-after-office-fire",
-   "q": "incident story (appalachian power)"
   },
   {
    "id": "al-to-the-state-supreme-court-to-stop-utility-bill-surcharge",
@@ -1474,7 +1445,8 @@
    "via": "wvpb",
    "seen": "2026-12-11T05:57:21Z",
    "story": "story-energy-environment-coal-mine-idled-due-to-fire-again",
-   "q": "incident story (coal mine)"
+   "q": "incident story (coal mine)",
+   "qOk": true
   },
   {
    "id": "irginia-ai-data-center-halt-jolts-gold-rush-town-ar-aa2jjhke",
@@ -2368,20 +2340,6 @@
    "story": "dpeudywmdsa241nfl2oc1ymfjpquhjbwprve9px0k4zulxnkfqt184dg8ycw"
   },
   {
-   "id": "tslc5nflunnrobdu2x3g2mjdxbxrjag1pv25kngfqstfsm2hqzgf0r3pxbky",
-   "d": "2026-12-08T19:15:00Z",
-   "title": "Planned Mon Power outage to affect nearly 1,900 downtown Morgantown customers Wednesday",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxQdzB5eE1Qam0tWHlCLW5rYjZBLWN1aTNoMlYtYmlUYnRWZzByaVR3dUF5MXJfaXhDX0N3bmM4Wl9lTkhJUWJtZVhaUFM5WDRzOF96NVdWUmhNYTJKMUdKR0xhbm1RZTIwOG5XSkJTY0kzalBMOHVtMjJaWDZHZFlTUDJVeFZ3Q2h1cWNhXzJwYVJrS0hvdmhROWJSQkpWSkY1Y19BOC1zTzNwMmpvclc3Znh4QU5NWXJtODlQT2o1QmZxRFRsWkFjejIyb0ctWmR4X1BFRjJhQjFrTlZBUjVaMkJLYW90cmltSlc5NFluNnRobDU2X3g2MjdxbXRJaG1PV25KNGFqSTFsM2hQZGF0R3pxbkY?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "energy": true,
-   "via": "gnews-wvnews",
-   "seen": "2026-12-09T05:54:12Z",
-   "story": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday",
-   "q": "incident story (mon power)"
-  },
-  {
    "id": "an-power-provides-status-report-on-black-diamond-acquisition",
    "d": "2026-12-08T14:27:49Z",
    "title": "Appalachian Power provides status report on Black Diamond acquisition",
@@ -2447,21 +2405,6 @@
    "via": "gnews-herald",
    "seen": "2026-12-21T21:09:08Z",
    "story": "2mzdybxdvcwvou2nvsu5vtunxu1i1budoy3q4agzdc0llx3dmtkr6wghzdda"
-  },
-  {
-   "id": "ower-planning-power-outage-wednesday-for-downtown-morgantown",
-   "d": "2026-12-07T19:57:48Z",
-   "title": "Mon Power planning power outage Wednesday for downtown Morgantown",
-   "url": "https://wvmetronews.com/2026/12/07/mon-power-planning-power-outage-wednesday-for-downtown-morgantown/",
-   "source": "WV MetroNews",
-   "by": "Mike Nolting",
-   "summary": "Eight-hour outage scheduled to begin at 8 a.m. The post Mon Power planning power outage Wednesday for downtown Morgantown appeared first on WV MetroNews .",
-   "projects": [],
-   "energy": true,
-   "via": "metronews",
-   "seen": "2026-12-08T04:28:01Z",
-   "story": "2026-12-04-downtown-morgantown-to-be-without-power-wednesday",
-   "q": "incident story (mon power)"
   },
   {
    "id": "z3pgtmrvemxkthduuxfuvdzkcejjafdvtmhmc241neywm2vfwfrnx3r3skl3",
