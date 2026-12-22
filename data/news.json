@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T10:26:24Z",
+ "updated": "2026-12-22T19:26:33Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,87 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "qdc0wu2gzauplz2c4szlwy0ptrm13uhflqnn2z21ht25xtmfzwepczxdulwc",
+   "d": "2026-12-22T18:38:00Z",
+   "title": "Nscale’s Monarch Compute Campus — aerial",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPT0tuVFJMcXZQT2pSaVJJOGVOYnVnOTd3VnhfUHFhZkFsa3owMFVWMTgyRWdzUWZIdFdBQy1tbUotRW1tT2FqNmNYa2hac1l1eDZESlBHbm5ucHE3dVhUeEw3dEVGcDQzWFYzVXhtY0dLaVZSZUQtMHc1SHowdVZ1ZzBwUkRVQ3pGTkFqdC0wU2gzaUplZ2c4SzlWY0ptRm13UHFLQnN2Z21hT25XTmFZWEpCZXdULWc?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-gazette",
+   "seen": "2026-12-22T19:26:33Z",
+   "story": "content-ac56e6f7-6a0a-4a51-a34d-f51168271509"
+  },
+  {
+   "id": "y-energy-environment-umwa-opposes-state-50-by-50-energy-plan",
+   "d": "2026-12-22T17:50:54Z",
+   "title": "UMWA Opposes State 50 By 50 Energy Plan",
+   "url": "https://wvpublic.org/story/energy-environment/umwa-opposes-state-50-by-50-energy-plan/",
+   "source": "WV Public Broadcasting",
+   "by": "Eric Douglas",
+   "summary": "The United Mine Workers of America has come out against the West Virginia Department of Energy's new 50 by 50 energy plan. The post UMWA Opposes State 50 By 50 Energy Plan appeared first on West Virginia Public Broadcasting .",
+   "projects": [],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-22T19:26:33Z",
+   "story": "y-energy-environment-umwa-opposes-state-50-by-50-energy-plan"
+  },
+  {
+   "id": "0awfhuzkxmwnzmexoyxdtzwnmwmvredjsvhzttzfittzzs0y3sy1noe9nc2s",
+   "d": "2026-12-22T15:47:00Z",
+   "title": "UMWA president warns West Virginia's 50-by-50 energy plan threatens coal jobs",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOMGwxMzJIUndrNUl0a2ozaHNmdmhRLWNJdVdwRldwcmdZa19ZMnRUeGlPdEhxdVNjd1pNUXVHZl8wdTdCLWJLR2hNaUNRRHRJYnZYSzY2UEJrNVhjSk44aU9SbDI5akFRX2ZNdzhSNHdtWk44Ny00M3FPZENSMXQ5ekhPbURaX0RJN1lZYVhUUng1R0x5SjBkWG9rY2locFBZRmVvblFJS2hyV2dDM2RDaF9MVzhLM0E0cUZvVk5wLURtVUVadUs0aWFHUzkxMWNZMExoYXdtZWNMWmVReDJsVHZTTzFiTTZzS0Y3Sy1nOE9Nc2s?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-22T19:26:33Z",
+   "story": "0awfhuzkxmwnzmexoyxdtzwnmwmvredjsvhzttzfittzzs0y3sy1noe9nc2s"
+  },
+  {
+   "id": "ge-site-selection-across-river-valley-and-upland-mark-5mkgjc",
+   "d": "2026-12-22T09:08:00Z",
+   "title": "West Virginia Data Center Site Screening Report: Analyst-Reviewed Parcel, Terrain, Utility and Environmental Records for Early-Stage Site Selection Across River-Valley and ...",
+   "url": "https://markets.businessinsider.com/news-release/2026/12/22/3426316/28124/en/west-virginia-data-center-site-screening-report-analyst-reviewed-parcel-terrain-utility-and-environmental-records-for-early-stage-site-selection-across-river-valley-and-upland-mark-5mkgjc",
+   "source": "Markets Insider",
+   "summary": "(GLOBE NEWSWIRE) -- \"West Virginia Data Center Site Screening Report\" has been added to ResearchAndMarkets.com's offering. The report provides developers, investors, infrastructure funds and real ...",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-22T19:26:33Z",
+   "story": "ge-site-selection-across-river-valley-and-upland-mark-5mkgjc"
+  },
+  {
+   "id": "r-collapses-during-high-winds-in-shocking-structural-failure",
+   "d": "2026-12-22T08:34:00Z",
+   "title": "$45 Billion AI Data Center Collapses During High Winds in Shocking Structural Failure",
+   "url": "https://www.gadgetreview.com/45-billion-ai-data-center-collapses-during-high-winds-in-shocking-structural-failure",
+   "source": "Gadget Review",
+   "summary": "Nscale's Monarch Compute Campus steel collapsed in high winds before financing was secured, putting a reported $45 billion Anthropic compute deal at risk.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-22T19:26:33Z",
+   "story": "r-collapses-during-high-winds-in-shocking-structural-failure"
+  },
+  {
+   "id": "dly-collapsed-before-west-virginia-project-pause-ar-aa2k7rh7",
+   "d": "2026-12-22T04:02:56Z",
+   "title": "Nscale steel frame reportedly collapsed before West Virginia project pause",
+   "url": "https://www.msn.com/en-us/money/technology/nscale-steel-frame-reportedly-collapsed-before-west-virginia-project-pause/ar-AA2k7rH7",
+   "source": "Aerospace and Mechanical Insider on MSN",
+   "summary": "Part of a building’s steel frame at Nscale’s Monarch Compute Campus in West Virginia collapsed in high winds in early December, damaging a mobile crane and at least two forklifts, the Financial Times ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-22T19:26:33Z",
+   "story": "smx1axnlclf5a2ndslhoqi0zqkziy1rxulvqu3jncmhivglueudrb2hmrkuw"
+  },
   {
    "id": "news-nscale-probes-collapse-west-virginia-094928524-html",
    "d": "2026-12-22T01:48:00Z",
@@ -259,7 +340,7 @@
    "energy": true,
    "via": "metronews",
    "seen": "2026-12-19T09:23:08Z",
-   "story": "r-offers-space-for-mason-county-government-after-office-fire"
+   "story": "operations-hub-for-mason-county-government-staff-after-fire"
   },
   {
    "id": "al-to-the-state-supreme-court-to-stop-utility-bill-surcharge",
@@ -5424,32 +5505,6 @@
    "via": "bing-dc",
    "seen": "2026-11-03T13:03:33Z",
    "story": "2026-10-25-politics-data-center-powerline-fight"
-  },
-  {
-   "id": "lrtv6t25fthfvoxpmzmvdueltv1hvrvjjyuw1ndd2cutxzjlyzvntvjewukk",
-   "d": "2026-10-25T07:00:00Z",
-   "title": "Point Pleasant data center to have 3 buildings, almost 1,000 generators",
-   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOOWhmSXdrSkYyRkQ4T05DeTdBVnlPMmc1cEpyZ2xhYllsUGJpUW8xQjEyMHZGZC03Nmp5U2pzVGNFSjZWNUM2UVFfR2psdnhLZW9aWms5YWdLVTg5V0V0WWd6LVZKOUxJSzFlRFU2bktiNkVqSFI3LWZXSzQzUHMxRnJEaVFYT0Rjeklob2loaHhyMmxiS2NJaWs0b3Jjc1lua3l3X1E1M3VzVmllNWpSSEw1SEIwRU8wMGUwSmtPNmEzNFlNNnJLRTV6T25FTHFVOXpMZmVDUElTV1hvRVJJYUw1NDd2cUtxZjlyZVNTVjEwUkk?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [
-    "monarch"
-   ],
-   "via": "gnews-herald",
-   "seen": "2026-11-20T02:23:33Z",
-   "story": "lrtv6t25fthfvoxpmzmvdueltv1hvrvjjyuw1ndd2cutxzjlyzvntvjewukk"
-  },
-  {
-   "id": "-consent-as-proposed-data-centers-raise-concerns-ar-aa2fzueq",
-   "d": "2026-10-24T16:23:01Z",
-   "title": "West Virginia group urges public consent as proposed data centers raise concerns",
-   "url": "https://www.msn.com/en-us/news/other/west-virginia-group-urges-public-consent-as-proposed-data-centers-raise-concerns/ar-AA2fZUEQ",
-   "source": "WTOV on MSN",
-   "summary": "As proposed data centers move into West Virginia, residents are organizing to learn more about the projects and press for a greater say in what gets built in th ...",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-04T01:27:29Z",
-   "story": "-consent-as-proposed-data-centers-raise-concerns-ar-aa2fzueq"
   }
  ]
 }
