@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T01:28:04Z",
+ "updated": "2026-12-23T10:22:05Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,48 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "0zr0xuwhjpt2vuu1c0nvbkv1plmeftqwprsw54m2t4wlvqqlbgbwfgotfmsa",
+   "d": "2026-12-23T05:00:00Z",
+   "title": "Rick Collins: WV data center bill must be revisited (Opinion)",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNNnJHSTYzNWZtYmdWbERDbWlucHZvUmF0ZDdjX3FOVktlcHZteWtzNzlBdlBmcXpVUjFuY2pyUlpXWHdfc052dmFMSy1hVE1sZmVuSG1fTXEyUHhFN2ExcU5iN3dZbnp3SjUyTmNWeUl1TmpIUEFJN25pcHBGUEc2U0NvV2t6TEpmT2dqcXVIUDlnc3dxblFmYzMtZVlDcFNfc0EwTm5qMGxCcVFhV3JtcWJuZDZQNzF5T2Z5RjAyRmhURXFYV21ZRm1mdU0zR0xuWHJpT2VuU1c0NVBkV1plMEFtQWprSW54M2t4WlVQQlBGbWFGOTFmSA?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-gazette",
+   "seen": "2026-12-23T10:22:05Z",
+   "story": "0zr0xuwhjpt2vuu1c0nvbkv1plmeftqwprsw54m2t4wlvqqlbgbwfgotfmsa"
+  },
+  {
+   "id": "st-virginia-energy-outlook-says-it-doesnt-do-enough-for-coal",
+   "d": "2026-12-23T03:46:05Z",
+   "title": "Mine workers union blasts West Virginia energy outlook, says it doesn’t do enough for coal",
+   "url": "https://wvmetronews.com/2026/12/22/mine-workers-union-blasts-west-virginia-energy-outlook-says-it-doesnt-do-enough-for-coal/",
+   "source": "WV MetroNews",
+   "by": "Brad McElhinny",
+   "summary": "The mine workers union contends the plan does not do enough to support the coal industry into the future. The post Mine workers union blasts West Virginia energy outlook, says it doesn’t do enough for coal appeared first on WV MetroNews .",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-23T10:22:05Z",
+   "story": "st-virginia-energy-outlook-says-it-doesnt-do-enough-for-coal"
+  },
+  {
+   "id": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause",
+   "d": "2026-12-23T01:56:26Z",
+   "title": "WVDEP confirms structural collapse at Monarch site prior to Nscale pause",
+   "url": "https://www.wowktv.com/news/west-virginia/mason-county-wv/wvdep-confirms-structural-collapse-at-monarch-site-prior-to-nscale-pause/",
+   "source": "WOWK 13",
+   "by": "Maddy Sperling",
+   "summary": "MASON COUNTY, W.Va. (WOWK) -- The West Virginia Department of Environmental Protection (WVDEP) confirmed that a structural collapse incident occurred leading up to Nscale's \"ramp down\" of construction over financing. The WVDEP held a public comment hearing Tuesday night on a prop",
+   "projects": [
+    "monarch"
+   ],
+   "energy": true,
+   "via": "wowk",
+   "seen": "2026-12-23T10:22:05Z",
+   "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
+  },
   {
    "id": "qdc0wu2gzauplz2c4szlwy0ptrm13uhflqnn2z21ht25xtmfzwepczxdulwc",
    "d": "2026-12-22T18:38:00Z",
@@ -81,6 +123,19 @@
    "story": "articles-immediately-contact-trump-pitches-3-233007541-html"
   },
   {
+   "id": "deral-regulators-for-more-say-in-how-pjm-runs-the-power-grid",
+   "d": "2026-12-22T12:53:00Z",
+   "title": "13 states and D.C. ask federal regulators for more say in how PJM runs the power grid",
+   "url": "https://www.mybuckhannon.com/13-states-and-d-c-ask-federal-regulators-for-more-say-in-how-pjm-runs-the-power-grid/",
+   "source": "My Buckhannon",
+   "summary": "States have no formal role in choosing PJM’s board, according to Gov. Patrick Morrisey’s office. The regional grid operator serves about 67 million people, including West Virginians.",
+   "projects": [],
+   "energy": true,
+   "via": "bing-pjm",
+   "seen": "2026-12-23T10:22:05Z",
+   "story": "deral-regulators-for-more-say-in-how-pjm-runs-the-power-grid"
+  },
+  {
    "id": "ge-site-selection-across-river-valley-and-upland-mark-5mkgjc",
    "d": "2026-12-22T09:08:00Z",
    "title": "West Virginia Data Center Site Screening Report: Analyst-Reviewed Parcel, Terrain, Utility and Environmental Records for Early-Stage Site Selection Across River-Valley and ...",
@@ -104,7 +159,7 @@
    ],
    "via": "bing-dc",
    "seen": "2026-12-22T19:26:33Z",
-   "story": "enter-collapse-damages-west-virginia-site-for-anthropic-tldr"
+   "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
   },
   {
    "id": "news-us-articles-groups-ask-w-va-supreme-144600768-html",
@@ -131,7 +186,7 @@
    "projects": [],
    "via": "bing-dc",
    "seen": "2026-12-23T01:28:04Z",
-   "story": "enter-collapse-damages-west-virginia-site-for-anthropic-tldr"
+   "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
   },
   {
    "id": "dly-collapsed-before-west-virginia-project-pause-ar-aa2k7rh7",
@@ -159,7 +214,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-12-22T10:26:24Z",
-   "story": "enter-collapse-damages-west-virginia-site-for-anthropic-tldr"
+   "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
   },
   {
    "id": "la2w4ctviav8xdddpmc1zovvvs211ukpywgo3vlbhqmtrcjltrnzjyv8xufu",
@@ -267,7 +322,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-12-21T21:09:08Z",
-   "story": "enter-collapse-damages-west-virginia-site-for-anthropic-tldr"
+   "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
   },
   {
    "id": "ingles-out-three-states-for-data-center-development-12844895",
@@ -349,7 +404,7 @@
    ],
    "via": "bing-dc",
    "seen": "2026-12-21T10:49:31Z",
-   "story": "enter-collapse-damages-west-virginia-site-for-anthropic-tldr"
+   "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
   },
   {
    "id": "governors-ask-for-changes-to-pjm-interconnection-governance",
@@ -5447,60 +5502,6 @@
    "via": "gnews-wvnews",
    "seen": "2026-11-07T00:58:13Z",
    "story": "sfbqyxvuugqzvja3utrkq2vtethfx2c3yvdnr3diznrrnwnncm5anhpkr1f4"
-  },
-  {
-   "id": "2026-10-28-data-center-opposition",
-   "d": "2026-10-28T15:34:59Z",
-   "title": "West Virginia groups and local governments demand data center oversight. The state is continuing to develop them anyway.",
-   "url": "https://mountainstatespotlight.org/2026/10/28/data-center-opposition/",
-   "source": "Mountain State Spotlight",
-   "summary": "West Virginia’s extractive history with developers worries residents as the state signs data center deals with companies West Virginia groups and local governments demand data center oversight. The state is continuing to develop them anyway. appeared first on Mountain State Spotl",
-   "projects": [],
-   "via": "spotlight",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "2026-10-28-data-center-opposition",
-   "by": "Josephine Johnson"
-  },
-  {
-   "id": "rty-and-rate-impacts-of-grid-expansion-through-west-virginia",
-   "d": "2026-10-27T17:00:00Z",
-   "title": "PSC questions local property and rate impacts of grid expansion through West Virginia",
-   "url": "https://www.newsandsentinel.com/news/local-news/2026/10/psc-questions-local-property-and-rate-impacts-of-grid-expansion-through-west-virginia/",
-   "source": "News and Sentinel",
-   "summary": "Two out of the three members of the West Virginia Public Service Commission questioned the necessity of proposed 500 kilovolt electric transmission line through parts of the state during the second ...",
-   "projects": [],
-   "energy": true,
-   "via": "bing-wvrates",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "rty-and-rate-impacts-of-grid-expansion-through-west-virginia"
-  },
-  {
-   "id": "rfvwzwalpuzxjubvrhtvlysxy1vvffnkntamnozmliund0cfu5re5xy1ppoa",
-   "d": "2026-10-27T15:17:00Z",
-   "title": "PJM official confirms plans for additional 765-kV transmission line through West Virginia",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPWnJIN3dHRmVhZ25yamYxUGhNTTNoRDV0alUydTRaTjVSUkdZWWZ2ZE5oSDBKZUtnTDVrcUI5d2NUWnNjc01mNkRTWkhYaVJ0QktsYkFTNW5TOVJWaGRxTG1uTFRKWDg1VkV6bGhWczRuOFpkRERSS2VjcVM3dGZBeWZzUVdxVjFvVVpxS2FTN1Z3Tm92Mjg1dTlJREZOVmtuRHJHclA4UnhOa0luYUdaclZGZDBsRHdlQ1ZRc0N2Z2dnVzk4dFdVSjM1Z1BtT0p1QVdaajd2VjRFVWZwalpUZXJubVRHTVlYSXY1VVFFNkNTamNoZmlIUnd0cFU5RE5XY1pPOA?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "energy": true,
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "rfvwzwalpuzxjubvrhtvlysxy1vvffnkntamnozmliund0cfu5re5xy1ppoa"
-  },
-  {
-   "id": "y-north-jefferson-county-opponents-question-power-line-plans",
-   "d": "2026-10-27T13:06:00Z",
-   "title": "Who benefits from Valley North? Jefferson County opponents question power line plans",
-   "url": "https://www.mybuckhannon.com/who-benefits-from-valley-north-jefferson-county-opponents-question-power-line-plans/",
-   "source": "My Buckhannon",
-   "summary": "In Jefferson County, Valley North’s proposed transmission line route has sparked a familiar debate over land, resources and who ultimately holds the power.",
-   "projects": [
-    "valleylink"
-   ],
-   "energy": true,
-   "via": "bing-valleylink",
-   "seen": "2026-11-10T07:27:48Z",
-   "story": "y-north-jefferson-county-opponents-question-power-line-plans"
   }
  ]
 }
