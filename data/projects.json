@@ -40,8 +40,8 @@
    }
   ],
   "latest": {
-   "d": "Dec 17, 2026",
-   "t": "Gov. Morrisey tells WSAZ that Nscale calls the pause a \"temporary blip\"; he puts idled workers at 600 to 700 and says the company has not guaranteed its first-quarter 2027 financing timeline. Nscale's pause, announced Dec 9, continues while it seeks financing; WV News reported Dec 15 that Nvidia is in talks to back it, with no agreement announced."
+   "d": "Dec 21, 2026",
+   "t": "An investor's proposed securities class action against Caterpillar, filed in Dallas federal court, points to Dec 9, when Nscale's Monarch pause was reported, Courthouse News reports; the outlet notes Caterpillar's 2 GW generator deal for the campus. The complaint's claims are untested."
   },
   "history": [
    {
@@ -213,6 +213,12 @@
     "src": "https://www.wsaz.com/2026/12/17/wsaz-investigates-gov-morrisey-says-nscale-told-him-data-center-pause-is-temporary-blip/"
    },
    {
+    "d": "2026-12-21",
+    "t": "An investor files a proposed securities class action against Caterpillar and several of its executives in Dallas federal court, Courthouse News reports. The complaint points to Dec 9, when Nscale's Monarch construction pause was reported; Courthouse News notes Caterpillar's deal to supply two gigawatts of gas generator sets for Monarch. The claims are untested; Caterpillar had not responded when the story ran.",
+    "kind": "court",
+    "src": "https://www.courthousenews.com/investor-accuses-caterpillar-of-inflating-data-center-demand"
+   },
+   {
     "t": "Building 2: whether Nscale and Anthropic announce an agreement. By our count the 60-day negotiating window ran out around Nov 28 unless both sides extended it; if it lapsed, Nscale is free to contract Building 2 with someone else.",
     "kind": "company",
     "next": true,
@@ -312,7 +318,7 @@
     "url": "https://x.com/nscale/status/2131408540271050883"
    }
   ],
-  "checked": "2026-12-21",
+  "checked": "2026-12-23",
   "scale": {
    "n": 864,
    "unit": "reciprocating gas engines",

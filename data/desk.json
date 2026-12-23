@@ -1,5 +1,11 @@
 [
  {
+  "d": "2026-12-23",
+  "t": "Courthouse News reports that an investor's securities class action against Caterpillar, filed Dec 21 in Dallas federal court, points to Dec 9, when Nscale's Monarch pause was reported; the outlet notes Caterpillar's two-gigawatt generator deal for the campus. The complaint's claims are untested.",
+  "project": "monarch",
+  "src": "https://www.courthousenews.com/investor-accuses-caterpillar-of-inflating-data-center-demand"
+ },
+ {
   "d": "2026-12-22",
   "t": "In a Dec 21 PSC filing, Mon Power and Potomac Edison ask the commission to reject three groups' requests to drop or delay the Fort Martin surcharge as late reconsideration, and cite the groups' state Supreme Court appeal as Case No. 26-776.",
   "project": "fortmartin",
