@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:22:05Z",
+ "updated": "2026-12-23T19:06:05Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,91 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "hearing-scheduled-for-mason-county-data-center-water-permit",
+   "d": "2026-12-23T18:50:03Z",
+   "title": "Public Hearing Scheduled For Mason County Data Center Water Permit",
+   "url": "https://wvpublic.org/story/energy-environment/public-hearing-scheduled-for-mason-county-data-center-water-permit/",
+   "source": "WV Public Broadcasting",
+   "by": "Chris Schulz",
+   "summary": "The virtual hearing is scheduled for 6 p.m. on Monday, Jan. 4 and preregistration is required. The post Public Hearing Scheduled For Mason County Data Center Water Permit appeared first on West Virginia Public Broadcasting .",
+   "projects": [
+    "monarch"
+   ],
+   "via": "wvpb",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "hearing-scheduled-for-mason-county-data-center-water-permit"
+  },
+  {
+   "id": "ry-energy-environment-pjm-energy-auction-falls-short-of-goal",
+   "d": "2026-12-23T17:38:19Z",
+   "title": "PJM Energy Auction Falls Short Of Goal",
+   "url": "https://wvpublic.org/story/energy-environment/pjm-energy-auction-falls-short-of-goal/",
+   "source": "WV Public Broadcasting",
+   "by": "Eric Douglas",
+   "summary": "In an auction for power delivery in the 2029/2030 fiscal year held by PJM, prices remain high. But the amount of power available to the grid was 13% below the target amount, or a 16-gigawatt shortfall. The post PJM Energy Auction Falls Short Of Goal appeared first on West Virgini",
+   "projects": [],
+   "energy": true,
+   "via": "wvpb",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "ry-energy-environment-pjm-energy-auction-falls-short-of-goal"
+  },
+  {
+   "id": "12-23-psc-staff-recommends-ok-of-hope-gas-rate-hike-request",
+   "d": "2026-12-23T17:16:40Z",
+   "title": "PSC staff recommends OK of Hope Gas rate hike request",
+   "url": "https://www.dominionpost.com/2026/12/23/psc-staff-recommends-ok-of-hope-gas-rate-hike-request/",
+   "source": "The Dominion Post",
+   "by": "David Beard",
+   "summary": "MORGANTOWN – Hope Gas residential customers could see their gas rates increase just over $8 per month if the Public Service Commission approves a staff recommendation. Hope submitted its 2026 Purchased Gas Adjustment (PGA) case, which accounts for Hope’s costs to buy the gas it d",
+   "projects": [],
+   "energy": true,
+   "via": "dompost",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "12-23-psc-staff-recommends-ok-of-hope-gas-rate-hike-request"
+  },
+  {
+   "id": "to-delay-surcharge-for-maidsville-energy-center-construction",
+   "d": "2026-12-23T16:36:13Z",
+   "title": "Mon Power/Potomac Edison oppose coalition request to delay surcharge for Maidsville Energy Center construction",
+   "url": "https://www.dominionpost.com/2026/12/23/mon-power-potomac-edison-oppose-coalition-request-to-delay-surcharge-for-maidsville-energy-center-construction/",
+   "source": "The Dominion Post",
+   "by": "David Beard",
+   "summary": "MORGANTOWN – FirstEnergy sisters Mon Power and Potomac Edison have filed their response to a request by three groups for the Public Service Commission to either cancel a Generation Projects Surcharge for the companies to impose during construction of the Maidsville Energy Center ",
+   "projects": [],
+   "energy": true,
+   "via": "dompost",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "to-delay-surcharge-for-maidsville-energy-center-construction"
+  },
+  {
+   "id": "trestle-collapse-at-monarch-compute-campus-data-center-site",
+   "d": "2026-12-23T14:36:32Z",
+   "title": "Investigation underway after overhead steel trestle collapse at Monarch Compute Campus data center site",
+   "url": "https://wvmetronews.com/2026/12/23/investigation-underway-after-overhead-steel-trestle-collapse-at-monarch-compute-campus-data-center-site/",
+   "source": "WV MetroNews",
+   "by": "Jeff Jenkins",
+   "summary": "Source says there was no one at the site at the time. The post Investigation underway after overhead steel trestle collapse at Monarch Compute Campus data center site appeared first on WV MetroNews .",
+   "projects": [
+    "monarch"
+   ],
+   "via": "metronews",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
+  },
+  {
+   "id": "pnzxdrmlvtuvizmg9runlzswlmbkfxvvltuvr1vtjvzdm5ef9ldfrlsjbycg",
+   "d": "2026-12-23T14:00:00Z",
+   "title": "Global energy disruptions bring uneven benefits to West Virginia’s coal and natural gas industries",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOYTBQYk9OSkM1SUl1SzFzZEJpU2c1VklXWm1SQUNXd0t1OHFGQ3JiekJTMEgzY0RDTm03Z2J3eWx4bjBTY3FrZGdULXZTYU5ndElXbGhkNXh1aHJQbmFCc0dmMEg3S2h4NEotLTcxbGxCbDc2cmtlcG5XbExqQjhBdkM5c1ZTTmZKNF9FWldBUFpSQm5xbnFSTC1LbVhGVXJlZjNpRGluU1R1VDk2TkRoQUhxNXczZHY1OGVtWVpmZlhMZWh3QmtjX3RWa0pjaFRlZXdwRzF1aHB5RFNxTUZibTlGbUpNZXdRMlVTUVIzMG9RUnlZSWlmbkFxVVltUVR1VTJvZDM5eF9LdFRlSjBycg?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "pnzxdrmlvtuvizmg9runlzswlmbkfxvvltuvr1vtjvzdm5ef9ldfrlsjbycg"
+  },
   {
    "id": "0zr0xuwhjpt2vuu1c0nvbkv1plmeftqwprsw54m2t4wlvqqlbgbwfgotfmsa",
    "d": "2026-12-23T05:00:00Z",
@@ -70,6 +155,31 @@
    "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
   },
   {
+   "id": "dg5cttfqvfvzqxlxt2xmx0ditlk4agl5qmlucfe5a0plejzomll4elj2ngxb",
+   "d": "2026-12-22T21:38:00Z",
+   "title": "PJM Capacity Auction Underscores Urgent Need for New Electricity Supply",
+   "url": "https://news.google.com/rss/articles/CBMikgJBVV95cUxORHN3ak1PcXE5Q3M4UDBRdGRicmdEQ0pXbG9fN094Q1o3VzcwVmtidVR3OEtSYVZIaG9MWHh3Z0FPVWJkbXNIUFU0ZVhUcVRvY1ZZb3ZzRGtBbVlQZEc5NlFadk5qeDhJUndsakxkaGFqWFlHYzlnQXVHVk1pQ1JsV3YzLThNUGV3N2xRYk1KTGY5R2JxeG16Nk5KR0RnTnVaZE5KWmFNRS1vX2JkcEpWQnp4RFdiRzZVNF9FTTVDdUxZMnhHUm05eWg1bHJ1eExLaGwtQXd1b3NSeFNrbEczQnUxTkxkdG5CTTFqVFVZQXlxT2xMX0dITlk4aGl5QmlUcFE5a0plejZoMll4elJ2NGxB?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-herald",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "dg5cttfqvfvzqxlxt2xmx0ditlk4agl5qmlucfe5a0plejzomll4elj2ngxb"
+  },
+  {
+   "id": "nhby1jbkjzawg2oezdtgdurgh6sdawdkxxswfpduhmeljsvmtjelr6mtfsqq",
+   "d": "2026-12-22T21:30:00Z",
+   "title": "WhiteFiber Announces Funding of $200 Million Initial Term Loan from Stonepeak Credit for NC-1 Data Center",
+   "url": "https://news.google.com/rss/articles/CBMirgJBVV95cUxNTE4wYVk3RnpQRXhKU1NySy02WmtGNzMwa2VaS0d6VGpsQnJLeGNUMnBmTkE5N0JVdmdtZEExNnctVEVQSTd2YngxaTRSMGF2aXA2Z3Z0a2NxNlB4c2NjcXplVFd0R0lGeGNwUDZqQVdWaXZfdG9XTG01UmdFb2ZnVGpBRWFSNmpORFd2UDRkS1E0dUFDZmowek85RzlJU1ZaNjByclhVODhkOC1MSmhlN2d0V1RoUHZlcHlRR2FId2hJeXJkYi1GanhEZEVWYWZreG81Vm5kOE5ZQ1ZlU1ZIY3p3RmxDWnRPUjRoQ3JZbmJFb0c3Y3dYb0xKZFBNNFVKWmNHby1jbkJZaWg2OEZDTGduRGh6SDAwdkxxSWFPdUhmelJSVmtjelR6MTFSQQ?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-herald",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "nhby1jbkjzawg2oezdtgdurgh6sdawdkxxswfpduhmeljsvmtjelr6mtfsqq"
+  },
+  {
    "id": "qdc0wu2gzauplz2c4szlwy0ptrm13uhflqnn2z21ht25xtmfzwepczxdulwc",
    "d": "2026-12-22T18:38:00Z",
    "title": "Nscale’s Monarch Compute Campus — aerial",
@@ -98,6 +208,20 @@
    "story": "y-energy-environment-umwa-opposes-state-50-by-50-energy-plan"
   },
   {
+   "id": "210054",
+   "d": "2026-12-22T16:01:00Z",
+   "title": "Application For A Certificate Of Public Convenience And Necessity To Provide Resold Interexchange Telecommunications Services – 26-1062-T-CN",
+   "url": "https://wvdn.com/210054/",
+   "source": "wvdn",
+   "summary": "PUBLIC SERVICE COMMISSIONOF WEST VIRGINIACHARLESTON Entered by the Public Service Commission of West Virginia, in the City of Charleston on this the 10th day of026. Case No. 26-1062-T-CN GRASSHOPPER ...",
+   "projects": [],
+   "energy": true,
+   "via": "bing-psc",
+   "seen": "2026-12-23T19:06:05Z",
+   "q": "only a passing mention (public service commission)",
+   "story": "210054"
+  },
+  {
    "id": "0awfhuzkxmwnzmexoyxdtzwnmwmvredjsvhzttzfittzzs0y3sy1noe9nc2s",
    "d": "2026-12-22T15:47:00Z",
    "title": "UMWA president warns West Virginia's 50-by-50 energy plan threatens coal jobs",
@@ -108,7 +232,7 @@
    "energy": true,
    "via": "gnews-wvnews",
    "seen": "2026-12-22T19:26:33Z",
-   "story": "0awfhuzkxmwnzmexoyxdtzwnmwmvredjsvhzttzfittzzs0y3sy1noe9nc2s"
+   "story": "sident-brian-sanson-on-west-virginias-50-by-50-energy-policy"
   },
   {
    "id": "articles-immediately-contact-trump-pitches-3-233007541-html",
@@ -162,6 +286,19 @@
    "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
   },
   {
+   "id": "sident-brian-sanson-on-west-virginias-50-by-50-energy-policy",
+   "d": "2026-12-22T07:40:00Z",
+   "title": "Statement from UMWA International President Brian Sanson on West Virginia’s “50 by 50” Energy Policy",
+   "url": "https://umwa.org/news-media/press/statement-from-umwa-international-president-brian-sanson-on-west-virginias-50-by-50-energy-policy/",
+   "source": "United Mine Workers of America",
+   "summary": "FOR IMMEDIATE RELEASE December 22, 2026 Statement from UMWA International President Brian Sanson on West Virginia’s “50 by 50” Energy Policy [Triangle, Va.] – United Mine Workers of America (UMWA) ...",
+   "projects": [],
+   "energy": true,
+   "via": "bing-umwa",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "sident-brian-sanson-on-west-virginias-50-by-50-energy-policy"
+  },
+  {
    "id": "news-us-articles-groups-ask-w-va-supreme-144600768-html",
    "d": "2026-12-22T06:46:00Z",
    "title": "Groups ask W.Va. Supreme Court to overrule PSC's Fort Martin rate hike",
@@ -200,7 +337,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-12-22T19:26:33Z",
-   "story": "smx1axnlclf5a2ndslhoqi0zqkziy1rxulvqu3jncmhivglueudrb2hmrkuw"
+   "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
   },
   {
    "id": "news-nscale-probes-collapse-west-virginia-094928524-html",
@@ -269,7 +406,7 @@
    ],
    "via": "gnews-wvnews",
    "seen": "2026-12-21T21:09:08Z",
-   "story": "smx1axnlclf5a2ndslhoqi0zqkziy1rxulvqu3jncmhivglueudrb2hmrkuw"
+   "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
   },
   {
    "id": "s-economic-potentials-from-construction-of-transmission-line",
@@ -322,6 +459,20 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-12-21T21:09:08Z",
+   "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
+  },
+  {
+   "id": "nscales-wv-site-hit-by-steel-collapse-before-anthropic-pause",
+   "d": "2026-12-21T02:59:00Z",
+   "title": "Nscale's WV site hit by steel collapse before Anthropic pause",
+   "url": "https://aiweekly.co/alerts/nscales-wv-site-hit-by-steel-collapse-before-anthropic-pause",
+   "source": "aiweekly",
+   "summary": "Part of a steel frame erected at Nscale's Monarch Compute Campus in Mason County, West Virginia came down in high winds in early December, damaging ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-23T19:06:05Z",
    "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
   },
   {
@@ -732,6 +883,19 @@
    "story": "17-west-virginia-joins-other-states-in-complaint-against-pjm"
   },
   {
+   "id": "8-w-v-public-service-commission-recommends-denial-of-project",
+   "d": "2026-12-17T21:47:00Z",
+   "title": "W.V. PUBLIC SERVICE COMMISSION RECOMMENDS DENIAL OF PROJECT",
+   "url": "https://www.forevercumberland.com/2026/12/18/w-v-public-service-commission-recommends-denial-of-project/",
+   "source": "forevercumberland",
+   "summary": "The West Virginia Public Service Commission staff has recommended that a controversial power line project be denied. The so-called “MARL” project would have cut across northeastern West Virginia. It ...",
+   "projects": [],
+   "energy": true,
+   "via": "bing-psc",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "8-w-v-public-service-commission-recommends-denial-of-project"
+  },
+  {
    "id": "17-west-virginia-joins-other-states-in-complaint-against-pjm",
    "d": "2026-12-17T21:03:15Z",
    "title": "West Virginia joins other states in complaint against PJM",
@@ -982,6 +1146,20 @@
    "qOk": true
   },
   {
+   "id": "nscale-pauses-anthropic-ai-campus-5513",
+   "d": "2026-12-15T04:08:00Z",
+   "title": "Nscale Pauses Construction at West Virginia AI Campus Tied to Anthropic’s $45 Billion Computing Deal",
+   "url": "https://mx.ibtimes.com/nscale-pauses-anthropic-ai-campus-5513",
+   "source": "International Business Times",
+   "summary": "Nscale began a managed pause in construction at its Monarch AI campus in West Virginia on Dec. 9, saying financing for the Anthropic-linked project remains unsecured. The company expects funding to ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-microgrid",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "nscale-pauses-anthropic-ai-campus-5513"
+  },
+  {
    "id": "-articles-datacenter-financing-gone-elon-musk-113520317-html",
    "d": "2026-12-15T03:35:00Z",
    "title": "‘Datacenter Financing Is Gone’: Elon Musk Just Issued a Stark New Warning. What That Means for Anthropic Stock as Nscale Pauses West Virginia Plans.",
@@ -1076,6 +1254,21 @@
    "via": "gnews-herald",
    "seen": "2026-12-15T12:04:22Z",
    "story": "ftgz2agwzz254zhnrb2gzuk9nbernwlldszdutzjouzbuzzz2q2hfyy1omfe"
+  },
+  {
+   "id": "state-supreme-court-appeal-of-fort-martin-gas-plant-approval",
+   "d": "2026-12-13T17:07:00Z",
+   "title": "Advocacy groups plan state Supreme Court appeal of Fort Martin gas plant approval",
+   "url": "https://www.mybuckhannon.com/advocacy-groups-plan-state-supreme-court-appeal-of-fort-martin-gas-plant-approval/",
+   "source": "My Buckhannon",
+   "summary": "Three groups asked regulators to hold off on the plant's added charges on Mon Power and Potomac Edison bills, set to begin March 1, 2027, until the high court rules.",
+   "projects": [
+    "fortmartin"
+   ],
+   "energy": true,
+   "via": "bing-fortmartin",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "-consumer-groups-to-ask-wv-supreme-court-to-review-gas-plant"
   },
   {
    "id": "rts-of-plans-to-sell-monarch-compute-campus-in-west-virginia",
@@ -1410,6 +1603,20 @@
    "story": "tqudfwrejcmxpkvgkwwtjjyvrqzvhhodbuotr6efjhq2jysvrldwpit1oxsg"
   },
   {
+   "id": "data-center-for-anthropic-because-the-money-is-not-there-yet",
+   "d": "2026-12-11T07:40:00Z",
+   "title": "Nscale Pauses Its West Virginia Data Center for Anthropic Because the Money Is Not There Yet",
+   "url": "https://energynewsbeat.co/ai/nscale-pauses-its-west-virginia-data-center-for-anthropic-because-the-money-is-not-there-yet/",
+   "source": "energynewsbeat.co",
+   "summary": "Nscale says work resumes when financing closes, expected in the first quarter of 2027. By ENB math, its filing puts the first building and its chips at $31 billion to $32.5 billion, against an ...",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-dc",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
+  },
+  {
    "id": "-caterpillar-stock-plunges-8-as-an-ai-data-center-hits-pause",
    "d": "2026-12-11T07:08:00Z",
    "title": "Caterpillar Stock Plunges 8% as an AI Data Center Hits Pause",
@@ -1517,7 +1724,7 @@
    ],
    "via": "wowk",
    "seen": "2026-12-11T05:57:21Z",
-   "story": "mason-county-wv-sen-capito-morrisey-weigh-in-on-nscale-pause"
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
   },
   {
    "id": "ilding-monarch-is-more-important-than-what-happens-to-nscale",
@@ -2233,6 +2440,20 @@
    "via": "bing-ridgeline",
    "seen": "2026-12-18T05:34:08Z",
    "story": "-result-in-no-jobs-plummeting-home-values-according-to-study"
+  },
+  {
+   "id": "panies-show-4639796-nscale-west-virginia-ai-campus-financing",
+   "d": "2026-12-09T17:39:00Z",
+   "title": "Nscale pauses West Virginia AI campus work as financing delays weigh on expansion",
+   "url": "https://tradersunion.com/news/companies/show/4639796-nscale-west-virginia-ai-campus-financing/",
+   "source": "tradersunion",
+   "summary": "Nscale has paused work at its West Virginia AI campus while seeking financing, highlighting growing pressure on debt-backed data center expansion plans.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-23T19:06:05Z",
+   "story": "0-nscale-pauses-anthropic-data-center-amid-cash-crunch-video"
   },
   {
    "id": "at-west-virginia-ai-campus-over-financing-delays-ar-aa2jefmb",
@@ -5190,7 +5411,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-03T21:04:18Z",
-   "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
+   "story": "support-for-nscale-s-deal-with-anthropic-126103001890-1-html"
   },
   {
    "id": "reak-ai-mega-project-behind-nscale-s-50b-ipo-20261101-p61abv",
@@ -5204,7 +5425,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "content-ee86c4b6-1fe4-467e-8f18-9c08df288aff"
+   "story": "reak-ai-mega-project-behind-nscale-s-50b-ipo-20261101-p61abv"
   },
   {
    "id": "news-nvidia-nscale-anthropic-data-centre-debt-guarantee",
@@ -5218,7 +5439,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
+   "story": "support-for-nscale-s-deal-with-anthropic-126103001890-1-html"
   },
   {
    "id": "1-nx-s1-5992790-data-centers-west-virginia-skiing-dark-skies",
@@ -5272,7 +5493,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-27T12:41:03Z",
-   "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
+   "story": "support-for-nscale-s-deal-with-anthropic-126103001890-1-html"
   },
   {
    "id": "nia-expands-data-center-footprint-with-streamlined-approvals",
@@ -5285,223 +5506,6 @@
    "via": "bing-dc",
    "seen": "2026-11-03T13:51:28Z",
    "story": "nia-expands-data-center-footprint-with-streamlined-approvals"
-  },
-  {
-   "id": "l-third-rail-west-virginia-is-grabbing-it-anyway-ar-aa2gqind",
-   "d": "2026-10-30T08:14:00Z",
-   "title": "Data centers are a political third rail. West Virginia is grabbing it anyway.",
-   "url": "https://www.msn.com/en-us/news/other/data-centers-are-a-political-third-rail-west-virginia-is-grabbing-it-anyway/ar-AA2gqiNd",
-   "source": "MarketWatch on MSN",
-   "summary": "West Virginia wants more data centers, even as other states slam the brakes on them.",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "l-third-rail-west-virginia-is-grabbing-it-anyway-ar-aa2gqind"
-  },
-  {
-   "id": "cles-nvidia-weighs-billions-guarantees-nscale-130018460-html",
-   "d": "2026-10-30T06:01:00Z",
-   "title": "Nvidia Weighs Billions in Guarantees for Nscale AI Project",
-   "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-weighs-billions-guarantees-nscale-130018460.html",
-   "source": "Yahoo Finance",
-   "summary": "Nvidia is reportedly considering credit guarantees supporting an Anthropic data center being developed by Nscale in West Virginia.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
-  },
-  {
-   "id": "it-guarantee-for-nscale-data-center-project-in-west-virginia",
-   "d": "2026-10-30T03:23:00Z",
-   "title": "NVIDIA Considers Credit Guarantee for Nscale Data Center Project in West Virginia",
-   "url": "https://www.kucoin.com/news/flash/nvidia-considers-credit-guarantee-for-nscale-data-center-project-in-west-virginia",
-   "source": "kucoin",
-   "summary": "IT Home, October 30 news, according to Bloomberg, sources familiar with the matter say NVIDIA is discussing providing a credit guarantee for a ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-dc",
-   "seen": "2026-11-04T01:27:29Z",
-   "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
-  },
-  {
-   "id": "discusses-guarantees-for-planned-nscale-data-center-3d14bff8",
-   "d": "2026-10-29T22:12:00Z",
-   "title": "Nvidia Weighs Multibillion Credit Guarantees for Nscale AI Campus",
-   "url": "https://ijr.com/discover/nvidia-discusses-guarantees-for-planned-nscale-data-center-3d14bff8",
-   "source": "Independent Journal Review",
-   "summary": "Nvidia is in talks to provide several billion dollars in credit guarantees for Nscale's West Virginia AI data centers, tied to Anthropic's $45 billion compute deal. · 11 sources across the spectrum on ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
-  },
-  {
-   "id": "antees-for-nscale-s-anthropic-data-center-report-ar-aa2gotne",
-   "d": "2026-10-29T22:02:44Z",
-   "title": "Nvidia weighs billions in credit guarantees for Nscale’s Anthropic data center - report",
-   "url": "https://www.msn.com/en-us/news/other/nvidia-weighs-billions-in-credit-guarantees-for-nscale-s-anthropic-data-center-report/ar-AA2gotNe",
-   "source": "Seeking Alpha on MSN",
-   "summary": "Nvidia (NVDA) is in talks to provide potentially billions of dollars in credit guarantees for a data center project operated by Nscale (NSCL) that Anthropic (ANT) plans to use, Bloomberg reported, ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
-  },
-  {
-   "id": "content-ee86c4b6-1fe4-467e-8f18-9c08df288aff",
-   "d": "2026-10-29T22:00:00Z",
-   "title": "Inside the make-or-break AI mega-project behind Nscale’s $35bn IPO",
-   "url": "https://www.ft.com/content/ee86c4b6-1fe4-467e-8f18-9c08df288aff?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "summary": "Nvidia-backed neocloud bets on West Virginia data centre campus hit by construction issues, local opposition and financing risks ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-20T02:23:33Z",
-   "story": "content-ee86c4b6-1fe4-467e-8f18-9c08df288aff"
-  },
-  {
-   "id": "ales-deal-with-anthropic-the-information-reports-ar-aa2gmss0",
-   "d": "2026-10-29T18:26:07Z",
-   "title": "Nvidia in talks to give credit support for Nscale's deal with Anthropic, The Information reports",
-   "url": "https://www.msn.com/en-ca/news/other/nvidia-in-talks-to-give-credit-support-for-nscales-deal-with-anthropic-the-information-reports/ar-AA2gmSs0",
-   "source": "Reuters on MSN",
-   "summary": "Oct 29 (Reuters) - Nvidia is in talks to offer AI cloud provider Nscale billions of dollars in credit guarantees to support debt funding for a data center earmarked for Anthropic, The Information ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
-  },
-  {
-   "id": "ers-raise-more-land-agent-concerns-question-need-for-project",
-   "d": "2026-10-29T17:16:00Z",
-   "title": "MARL interveners raise more land agent concerns, question need for project",
-   "url": "https://wvmetronews.com/2026/10/29/marl-interveners-raise-more-land-agent-concerns-question-need-for-project/",
-   "source": "WV MetroNews",
-   "summary": "CHARLESTON, W.Va. — Thursday testimony at state Public Service Commission’s evidentiary hearing for the Mid Atlantic Resiliency Link (MARL) focused on the Group West Virginians Against Transmission ...",
-   "projects": [
-    "marl"
-   ],
-   "energy": true,
-   "via": "bing-marl",
-   "seen": "2026-12-19T00:38:44Z",
-   "story": "ers-raise-more-land-agent-concerns-question-need-for-project"
-  },
-  {
-   "id": "nvidia-credit-support-nscale-anthropic-deal",
-   "d": "2026-10-29T15:50:00Z",
-   "title": "Nvidia in talks to back Nscale’s new cloud computing deal with Anthropic",
-   "url": "https://cryptobriefing.com/nvidia-credit-support-nscale-anthropic-deal/",
-   "source": "Crypto Briefing",
-   "summary": "Nvidia is discussing billions in credit support for a potential $45 billion Nscale deal with Anthropic for another 460 MW in West Virginia.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
-  },
-  {
-   "id": "nvidia-credit-guarantees-nscale-data-center",
-   "d": "2026-10-29T15:47:00Z",
-   "title": "Nvidia in talks to back billions in debt for Nscale data center expansion",
-   "url": "https://cryptobriefing.com/nvidia-credit-guarantees-nscale-data-center/",
-   "source": "Crypto Briefing",
-   "summary": "Nvidia is discussing billions in credit guarantees for Nscale's debt to build a 460-megawatt data center, deepening ties with the UK neocloud.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
-  },
-  {
-   "id": "-us-articles-west-virginia-law-shuts-counties-192300961-html",
-   "d": "2026-10-29T12:23:00Z",
-   "title": "West Virginia law shuts counties out of data center decisions as residents protest rumored project",
-   "url": "https://www.yahoo.com/news/us/articles/west-virginia-law-shuts-counties-192300961.html",
-   "source": "Yahoo",
-   "summary": "Monroe County Commissioners said they have no detailed information about any proposed data center. In February, however, they said state officials visited the county with a company interested in such ...",
-   "projects": [
-    "monroe"
-   ],
-   "via": "bing-dc",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "-us-articles-west-virginia-law-shuts-counties-192300961-html"
-  },
-  {
-   "id": "-data-centers-campbell-county-appomattox-county-october-2026",
-   "d": "2026-10-29T11:55:00Z",
-   "title": "Valley Link aims to meet growing energy demand, but farmers fear losing family land",
-   "url": "https://wset.com/news/local/valley-link-aims-to-meet-growing-energy-demand-but-farmers-fear-losing-family-land-power-electricity-data-centers-campbell-county-appomattox-county-october-2026",
-   "source": "WSET",
-   "summary": "As electricity demand grows to support data centers and other needs, a proposed billion-dollar transmission line is raising concerns.",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "bing-valleylink",
-   "seen": "2026-11-03T21:04:18Z",
-   "story": "-data-centers-campbell-county-appomattox-county-october-2026"
-  },
-  {
-   "id": "concerns-help-democratic-women-win-in-deep-red-west-virginia",
-   "d": "2026-10-29T10:00:22Z",
-   "title": "Can data center concerns help Democratic women win in deep-red West Virginia?",
-   "url": "https://westvirginiawatch.com/2026/10/29/can-data-center-concerns-help-democratic-women-win-in-deep-red-west-virginia/",
-   "source": "West Virginia Watch",
-   "summary": "This story was originally reported by Amanda Becker of The 19th. Meet Amanda and read more of their reporting on gender, politics and policy. EASTERN PANHANDLE, W.Va. — Over and over on a recent October Saturday, Jenny Thacker explained to voters in West Virginia’s Eastern Panhan",
-   "projects": [],
-   "via": "wvwatch",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "concerns-help-democratic-women-win-in-deep-red-west-virginia"
-  },
-  {
-   "id": "ta-centers-article-59e8c4c0-a253-46e2-9bea-14e39f5b263b-html",
-   "d": "2026-10-29T09:30:00Z",
-   "title": "'Tip of the spear': Nucor Steel WV plans fall completion; driven by GM, data centers",
-   "url": "https://www.wvgazettemail.com/business/tip-of-the-spear-nucor-steel-wv-plans-fall-completion-driven-by-gm-data-centers/article_59e8c4c0-a253-46e2-9bea-14e39f5b263b.html",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gazette",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ta-centers-article-59e8c4c0-a253-46e2-9bea-14e39f5b263b-html"
-  },
-  {
-   "id": "es-firstenergy-data-center-pipeline-increases-130002357-html",
-   "d": "2026-10-29T06:00:00Z",
-   "title": "FirstEnergy data center pipeline increases to 26 GW in Q3",
-   "url": "https://finance.yahoo.com/energy/articles/firstenergy-data-center-pipeline-increases-130002357.html",
-   "source": "Yahoo Finance",
-   "summary": "Two FirstEnergy utilities reserved combined cycle turbines for a 1.2-GW data center-focused project in West Virginia and issued a solicitation for an additional 3 GW, company officials said.",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-05T11:07:12Z",
-   "story": "es-firstenergy-data-center-pipeline-increases-130002357-html"
-  },
-  {
-   "id": "sfbqyxvuugqzvja3utrkq2vtethfx2c3yvdnr3diznrrnwnncm5anhpkr1f4",
-   "d": "2026-10-28T19:39:00Z",
-   "title": "WVU economist projects $135 million economic impact from MARL in West Virginia",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPUFAxNjhXU21HRHZvZDRTcUo5c2pveVY0ZU5kcXRReXN4N1ZkSVVuYzRGVzFqeDg4cml4bDlVSkpvc3E2WEh4WGd2dnJOR1FMcVhRZHZHQ1ZQRFoxd2U1aXU4MU90U2JLS0xUdzV2aVp5VWV4X201WWk1ZElKVFh1NkwwTUJDYnpJa2lVeEItcjJ5SGl0TXg3X241TVNibG1rQkFIWTJLS3VsNVM0UXpzRkNNN0w0aHJVdy1TbWFLbjhNMzZ5Rm5SSFBQYXVUUGQzVjA3UTRkQ2VTeThfX2c3YVdnR3dIZnRRNWNncm5aNHpKR1F4?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [
-    "marl"
-   ],
-   "via": "gnews-wvnews",
-   "seen": "2026-11-07T00:58:13Z",
-   "story": "sfbqyxvuugqzvja3utrkq2vtethfx2c3yvdnr3diznrrnwnncm5anhpkr1f4"
   }
  ]
 }
