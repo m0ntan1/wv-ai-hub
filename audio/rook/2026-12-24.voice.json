@@ -1,0 +1,123 @@
+{
+ "id": "2026-12-24",
+ "model": "eleven_v4",
+ "voice_id": "u1vKrnJxYEQ6x1XJDwJt",
+ "script": "audio/rook/2026-12-24.script.md",
+ "characters": 5376,
+ "duration_s": 372.5,
+ "sections": [
+  {
+   "section": "intro",
+   "chars": 148,
+   "takes": 1,
+   "match": 0.889,
+   "missed_quotes": []
+  },
+  {
+   "section": "p0",
+   "chars": 979,
+   "takes": 1,
+   "match": 0.754,
+   "missed_quotes": []
+  },
+  {
+   "section": "p1a",
+   "chars": 538,
+   "takes": 1,
+   "match": 0.841,
+   "missed_quotes": []
+  },
+  {
+   "section": "p1b",
+   "chars": 735,
+   "takes": 1,
+   "match": 0.879,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2",
+   "chars": 896,
+   "takes": 1,
+   "match": 0.905,
+   "missed_quotes": []
+  },
+  {
+   "section": "p3",
+   "chars": 771,
+   "takes": 1,
+   "match": 0.911,
+   "missed_quotes": []
+  },
+  {
+   "section": "p4",
+   "chars": 611,
+   "takes": 1,
+   "match": 0.874,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5",
+   "chars": 318,
+   "takes": 1,
+   "match": 0.819,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "chars": 380,
+   "takes": 1,
+   "match": 0.946,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [
+  {
+   "section": "intro",
+   "match": 0.889,
+   "missed_quotes": []
+  },
+  {
+   "section": "p0",
+   "match": 0.754,
+   "missed_quotes": []
+  },
+  {
+   "section": "p1a",
+   "match": 0.841,
+   "missed_quotes": []
+  },
+  {
+   "section": "p1b",
+   "match": 0.879,
+   "missed_quotes": []
+  },
+  {
+   "section": "p4",
+   "match": 0.874,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5",
+   "match": 0.819,
+   "missed_quotes": []
+  }
+ ],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 2.33,
+  "intro_bass": 7.83,
+  "song_offset": 5.55,
+  "outro_music_in": 338.6,
+  "outro_bass": 367.3,
+  "outro_loops": 3,
+  "length": 372.5,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "estimate": 2419,
+ "credit_limit": 7000,
+ "retakes_allowed": 0,
+ "limit_stops": [],
+ "credits_used": 2292,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}
