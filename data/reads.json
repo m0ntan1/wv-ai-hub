@@ -68,7 +68,7 @@
     "Putnam"
    ],
    "anthropic": false,
-   "audio": null,
+   "audio": "audio/rook/2026-12-23.mp3",
    "mercer": {
     "status": "CLEARED",
     "d": "2026-12-23",
@@ -80,7 +80,7 @@
      "3": "CLEAR. No directive language. The share move is reported as the outlet's fact, with no prediction.",
      "4": "CLEAR. The accusation against Caterpillar is quoted as reported, with the company's non-response and a line that the claims are untested. The plaintiff and the hearing's private speakers are not named. The collapse details stay attributed to an unnamed source. Opinion is labeled. Anthropic is not a subject."
     },
-    "notes": "Swarm 2026-12-23 intake: one row on the site (Monarch, the Caterpillar suit, re-opened today). The Monarch collapse stays in the Read as attributed reporting only; a site line is still the editor's call (swarm report, Needs your call 1). PJM planning numbers for Tamarack and Putnam are LEAD rows and stay out. MARL not mentioned. Spoken script: fidelity checked, 27/27 claims same; quotes attributed aloud 13/13 (0 marked with \"quote\"); paragraph openings read aloud and none is a bare topic label; newsrooms credited aloud 5/5 (WCHS, WOWK, Courthouse News, MetroNews, WVPB) and thanked in the outro; added: sentence splits, one transition (\"Some at the hearing pushed back.\"). Audio: not voiced; the voice service's monthly quota ran out partway through (30 credits left), so the script waits for the editor."
+    "notes": "Swarm 2026-12-23 intake: one row on the site (Monarch, the Caterpillar suit, re-opened today). The Monarch collapse stays in the Read as attributed reporting only; a site line is still the editor's call (swarm report, Needs your call 1). PJM planning numbers for Tamarack and Putnam are LEAD rows and stay out. MARL not mentioned. Spoken script: fidelity checked, 27/27 claims same; quotes attributed aloud 13/13 (0 marked with \"quote\"); paragraph openings read aloud and none is a bare topic label; newsrooms credited aloud 5/5 (WCHS, WOWK, Courthouse News, MetroNews, WVPB) and thanked in the outro; added: sentence splits, one transition (\"Some at the hearing pushed back.\"). Audio: voiced Dec 23 evening after the editor topped up the voice account; 6:35, one take per section, 2,229 credits (estimate 2,523). The morning attempt stopped on quota after 5 sections (about 1,280 credits by estimate), so the job total is about 3,500 of 7,000. Ear check: p0, p2a, p2b, p5, outro (transcript match 0.84 to 0.89, no quotes missed)."
    }
   },
   {
