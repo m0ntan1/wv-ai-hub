@@ -1,0 +1,118 @@
+{
+ "id": "2026-12-23",
+ "model": "eleven_v4",
+ "voice_id": "u1vKrnJxYEQ6x1XJDwJt",
+ "script": "audio/rook/2026-12-23.script.md",
+ "characters": 5606,
+ "duration_s": 395.2,
+ "sections": [
+  {
+   "section": "intro",
+   "chars": 141,
+   "takes": 1,
+   "match": 0.936,
+   "missed_quotes": []
+  },
+  {
+   "section": "p0",
+   "chars": 657,
+   "takes": 1,
+   "match": 0.885,
+   "missed_quotes": []
+  },
+  {
+   "section": "p1",
+   "chars": 789,
+   "takes": 1,
+   "match": 0.911,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2a",
+   "chars": 730,
+   "takes": 1,
+   "match": 0.88,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2b",
+   "chars": 532,
+   "takes": 1,
+   "match": 0.888,
+   "missed_quotes": []
+  },
+  {
+   "section": "p3",
+   "chars": 1085,
+   "takes": 1,
+   "match": 0.931,
+   "missed_quotes": []
+  },
+  {
+   "section": "p4",
+   "chars": 947,
+   "takes": 1,
+   "match": 0.962,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5",
+   "chars": 329,
+   "takes": 1,
+   "match": 0.844,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "chars": 396,
+   "takes": 1,
+   "match": 0.882,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [
+  {
+   "section": "p0",
+   "match": 0.885,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2a",
+   "match": 0.88,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2b",
+   "match": 0.888,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5",
+   "match": 0.844,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "match": 0.882,
+   "missed_quotes": []
+  }
+ ],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 2.31,
+  "intro_bass": 7.81,
+  "song_offset": 5.55,
+  "outro_music_in": 357.96,
+  "outro_bass": 389.98,
+  "outro_loops": 3,
+  "length": 395.18,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "estimate": 2523,
+ "credit_limit": 7000,
+ "retakes_allowed": 0,
+ "limit_stops": [],
+ "credits_used": 2229,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}
