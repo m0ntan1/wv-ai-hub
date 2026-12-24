@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T19:06:05Z",
+ "updated": "2026-12-24T01:32:36Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "for-philippis-22-million-reservoir-project-to-begin-in-2027",
+   "d": "2026-12-23T23:52:36Z",
+   "title": "Construction for Philippi's $22-million reservoir project to begin in 2027",
+   "url": "https://www.wboy.com/news/barbour/construction-for-philippis-22-million-reservoir-project-to-begin-in-2027/",
+   "source": "WBOY 12",
+   "by": "Alex Wilson",
+   "summary": "PHILLIPI, W.Va. (WBOY) — The City of Philippi announced that it has officially closed financing for its long-awaited reservoir project. The $22 million project will bring an approximately 80-acre reservoir and raw water transmission line to Barbour County. According to a release ",
+   "projects": [],
+   "energy": true,
+   "via": "wboy",
+   "seen": "2026-12-24T01:32:36Z",
+   "story": "for-philippis-22-million-reservoir-project-to-begin-in-2027"
+  },
   {
    "id": "hearing-scheduled-for-mason-county-data-center-water-permit",
    "d": "2026-12-23T18:50:03Z",
@@ -83,6 +97,33 @@
    "via": "dompost",
    "seen": "2026-12-23T19:06:05Z",
    "story": "to-delay-surcharge-for-maidsville-energy-center-construction"
+  },
+  {
+   "id": "ata-center-frame-crumples-in-wind-could-it-happen-in-wyoming",
+   "d": "2026-12-23T16:05:00Z",
+   "title": "Why Wind Won’t Crumple Wyoming Data Centers Like It Did In West Virginia",
+   "url": "https://cowboystatedaily.com/2026/12/23/west-virginia-data-center-frame-crumples-in-wind-could-it-happen-in-wyoming/",
+   "source": "Cowboy State Daily",
+   "summary": "Wind crumpled a $45 billion West Virginia data center this month, crushing a crane and forklifts on an unoccupied site. In Cheyenne, strict 115 mph ...",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-24T01:32:36Z",
+   "story": "ata-center-frame-crumples-in-wind-could-it-happen-in-wyoming"
+  },
+  {
+   "id": "ssion-line-article-5c92eb9a-8f2f-53e2-bee2-3ef01a720c22-html",
+   "d": "2026-12-23T15:00:00Z",
+   "title": "Frederick supervisors send letter to Valley Link opposing transmission line",
+   "url": "https://www.winchesterstar.com/winchester_star/frederick-supervisors-send-letter-to-valley-link-opposing-transmission-line/article_5c92eb9a-8f2f-53e2-bee2-3ef01a720c22.html",
+   "source": "The Winchester Star",
+   "summary": "The Frederick County Board of Supervisors expressed their opposition to the proposed 765-kilovolt (kV) Valley North transmission line in a letter sent to Valley Link Transmission LLC on Friday.",
+   "projects": [
+    "valleylink"
+   ],
+   "energy": true,
+   "via": "bing-valleylink",
+   "seen": "2026-12-24T01:32:36Z",
+   "story": "s-economic-potentials-from-construction-of-transmission-line"
   },
   {
    "id": "trestle-collapse-at-monarch-compute-campus-data-center-site",
@@ -260,6 +301,18 @@
    "story": "deral-regulators-for-more-say-in-how-pjm-runs-the-power-grid"
   },
   {
+   "id": "ates-he-wants-data-center-builders-to-call-first-ar-aa2k87ml",
+   "d": "2026-12-22T09:33:43Z",
+   "title": "Trump names three states he wants data center builders to call first",
+   "url": "https://www.msn.com/en-us/money/general/trump-names-three-states-he-wants-data-center-builders-to-call-first/ar-AA2k87ml",
+   "source": "Idaho Public Press on MSN",
+   "summary": "President Trump urged data center developers to contact Alabama, Louisiana and West Virginia in a Truth Social post, part of a broader push to keep AI infrastru ...",
+   "projects": [],
+   "via": "bing-microgrid",
+   "seen": "2026-12-24T01:32:36Z",
+   "story": "ates-he-wants-data-center-builders-to-call-first-ar-aa2k87ml"
+  },
+  {
    "id": "ge-site-selection-across-river-valley-and-upland-mark-5mkgjc",
    "d": "2026-12-22T09:08:00Z",
    "title": "West Virginia Data Center Site Screening Report: Analyst-Reviewed Parcel, Terrain, Utility and Environmental Records for Early-Stage Site Selection Across River-Valley and ...",
@@ -352,6 +405,18 @@
    "via": "bing-nscale",
    "seen": "2026-12-22T10:26:24Z",
    "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
+  },
+  {
+   "id": "pers-to-call-alabama-louisiana-and-west-virginia-ar-aa2k6jsa",
+   "d": "2026-12-22T00:12:49Z",
+   "title": "Trump tells data center developers to call Alabama, Louisiana and West Virginia",
+   "url": "https://www.msn.com/en-us/money/general/trump-tells-data-center-developers-to-call-alabama-louisiana-and-west-virginia/ar-AA2k6jSA",
+   "source": "Idaho Learning News on MSN",
+   "summary": "President Trump named three states as prime spots for data center growth in a Truth Social post. Here's what he said and why Alabama, Louisiana and West Virgini ...",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-24T01:32:36Z",
+   "story": "trump-data-centers-alabama-louisiana-west-virginia"
   },
   {
    "id": "la2w4ctviav8xdddpmc1zovvvs211ukpywgo3vlbhqmtrcjltrnzjyv8xufu",
@@ -5411,7 +5476,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-03T21:04:18Z",
-   "story": "support-for-nscale-s-deal-with-anthropic-126103001890-1-html"
+   "story": "news-nvidia-nscale-anthropic-data-centre-debt-guarantee"
   },
   {
    "id": "reak-ai-mega-project-behind-nscale-s-50b-ipo-20261101-p61abv",
@@ -5439,73 +5504,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-03T13:03:33Z",
-   "story": "support-for-nscale-s-deal-with-anthropic-126103001890-1-html"
-  },
-  {
-   "id": "1-nx-s1-5992790-data-centers-west-virginia-skiing-dark-skies",
-   "d": "2026-10-31T03:00:00Z",
-   "title": "Plans for a data center threaten scenic wilderness and dark skies in West Virginia",
-   "url": "https://www.npr.org/2026/10/31/nx-s1-5992790/data-centers-west-virginia-skiing-dark-skies",
-   "source": "NPR",
-   "summary": "Residents are fighting back against plans for a project that would span thousands of acres near the Monongahela National Forest and popular outdoor recreation, ski areas and dark sky sites.",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "1-nx-s1-5992790-data-centers-west-virginia-skiing-dark-skies"
-  },
-  {
-   "id": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia",
-   "d": "2026-10-30T18:20:00Z",
-   "title": "Nvidia weighs playing the cosigner for Nscale’s AI data center in West Virginia",
-   "url": "https://techcrunch.com/2026/10/30/nvidia-weighs-playing-the-cosigner-for-nscales-ai-data-center-in-west-virginia/",
-   "source": "TechCrunch",
-   "summary": "When investors get nervous about AI spending, it helps to have the chipmaker that sells the chips offer to cosign the loan.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-dc",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "ing-the-cosigner-for-nscales-ai-data-center-in-west-virginia"
-  },
-  {
-   "id": "zuzvuc0kzdwg2ddfztdm4s1jhcwmxr1zum28yq1zqc1vfwuvprhiwwdu5oxi",
-   "d": "2026-10-30T14:51:00Z",
-   "title": "'The enemy is my fellow citizens': Preston landowner speaks out against MARL project",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxNVTdDQ2EtUXI3azlLdmlwaURKa3RidHJPdTEzTDI4NFdLLXlZaEJad2luTE1KMGl4YnotQ1FfYUhNTW5vaFJsbnJEXzVfUlhJcG92bTh6b2VNWkV2ZmJDanhLclF1cWZ6MjZuQ3FEdF9BeW9ObUpMRHgzdDdCem96TnpVM1gzbjJTSk9qTmlZOExUODh0R1p3V3FJTzF4RE5qNEdYNGhZRmV1VWZoX255dG9uUWZyejZGdWcwSjBqMUhGbWMwT0tuZTNVY1phbEFFMzM0XzNBYXZoYjMzUzVUc0kzdWg2dDFZTDM4S1JHcWMxR1ZuM28yQ1Zqc1VFWUVPRHIwWDU5OXI?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [
-    "marl"
-   ],
-   "via": "gnews-wvnews",
-   "seen": "2026-11-10T17:07:08Z",
-   "story": "zuzvuc0kzdwg2ddfztdm4s1jhcwmxr1zum28yq1zqc1vfwuvprhiwwdu5oxi"
-  },
-  {
-   "id": "support-for-nscale-s-deal-with-anthropic-126103001890-1-html",
-   "d": "2026-10-30T09:52:00Z",
-   "title": "Nvidia in talks to give credit support for Nscale's deal with Anthropic",
-   "url": "https://www.business-standard.com/technology/tech-news/nvidia-in-talks-to-give-credit-support-for-nscale-s-deal-with-anthropic-126103001890_1.html",
-   "source": "Business Standard",
-   "summary": "Nvidia is reportedly considering billions of dollars in credit guarantees to help Nscale finance a West Virginia AI data centre for Anthropic, though the deal has not been finalised.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-27T12:41:03Z",
-   "story": "support-for-nscale-s-deal-with-anthropic-126103001890-1-html"
-  },
-  {
-   "id": "nia-expands-data-center-footprint-with-streamlined-approvals",
-   "d": "2026-10-30T08:18:00Z",
-   "title": "West Virginia expands data center footprint with streamlined approvals",
-   "url": "https://cryptobriefing.com/west-virginia-expands-data-center-footprint-with-streamlined-approvals/",
-   "source": "Crypto Briefing",
-   "summary": "West Virginia expands its data center footprint with streamlined approvals. Louisiana data center moratorium by December 2026 at 4.1% YES.",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-03T13:51:28Z",
-   "story": "nia-expands-data-center-footprint-with-streamlined-approvals"
+   "story": "news-nvidia-nscale-anthropic-data-centre-debt-guarantee"
   }
  ]
 }
