@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T01:32:36Z",
+ "updated": "2026-12-24T10:37:08Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -299,6 +299,20 @@
    "via": "bing-pjm",
    "seen": "2026-12-23T10:22:05Z",
    "story": "deral-regulators-for-more-say-in-how-pjm-runs-the-power-grid"
+  },
+  {
+   "id": "oubled-data-center-for-anthropic-suffers-structural-collapse",
+   "d": "2026-12-22T12:42:00Z",
+   "title": "Structural Collapse At $45B Data Center Deepens Troubles For Neocloud Nscale",
+   "url": "https://www.bisnow.com/news/national/data-center-development/nscale-s-troubled-data-center-for-anthropic-suffers-structural-collapse",
+   "source": "Bisnow",
+   "summary": "The collapse on the construction project, which was paused due to financing issues, added another setback for the Nvidia-backed neocloud firm.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-24T10:37:08Z",
+   "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
   },
   {
    "id": "ates-he-wants-data-center-builders-to-call-first-ar-aa2k87ml",
@@ -5254,7 +5268,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-05T20:04:00Z",
-   "story": "nvidia-credit-guarantees-nscale-west-virginia"
+   "story": "-nscales-monarch-compute-campus-project-for-anthropic-report"
   },
   {
    "id": "y-ai-articles-microsoft-just-walked-away-huge-171341855-html",
@@ -5476,7 +5490,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-03T21:04:18Z",
-   "story": "news-nvidia-nscale-anthropic-data-centre-debt-guarantee"
+   "story": "-nscales-monarch-compute-campus-project-for-anthropic-report"
   },
   {
    "id": "reak-ai-mega-project-behind-nscale-s-50b-ipo-20261101-p61abv",
@@ -5491,20 +5505,6 @@
    "via": "bing-nscale",
    "seen": "2026-11-03T13:03:33Z",
    "story": "reak-ai-mega-project-behind-nscale-s-50b-ipo-20261101-p61abv"
-  },
-  {
-   "id": "news-nvidia-nscale-anthropic-data-centre-debt-guarantee",
-   "d": "2026-10-31T03:23:00Z",
-   "title": "Nvidia in talks to guarantee debt for Nscale’s Anthropic data centre",
-   "url": "https://thenextweb.com/news/nvidia-nscale-anthropic-data-centre-debt-guarantee",
-   "source": "The Next Web",
-   "summary": "Nvidia is in talks to guarantee billions in debt for Nscale’s Anthropic data centre. Anthropic can walk away if funding misses a deadline.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "news-nvidia-nscale-anthropic-data-centre-debt-guarantee"
   }
  ]
 }
