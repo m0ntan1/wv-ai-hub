@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T10:37:08Z",
+ "updated": "2026-12-24T18:54:38Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -152,6 +152,22 @@
    "via": "gnews-wvnews",
    "seen": "2026-12-23T19:06:05Z",
    "story": "pnzxdrmlvtuvizmg9runlzswlmbkfxvvltuvr1vtjvzdm5ef9ldfrlsjbycg"
+  },
+  {
+   "id": "p-special-report-the-gamble-of-building",
+   "d": "2026-12-23T11:02:05Z",
+   "title": "SPECIAL REPORT: The Gamble of Building Valley North",
+   "url": "https://valleynorthrecord.substack.com/p/special-report-the-gamble-of-building",
+   "source": "Valley North Record",
+   "by": "Valley North Record",
+   "summary": "America has decades of experience operating 765-kV transmission lines. Building them is another story.",
+   "projects": [
+    "valleylink"
+   ],
+   "energy": true,
+   "via": "valleynorth",
+   "seen": "2026-12-24T18:54:38Z",
+   "story": "p-special-report-the-gamble-of-building"
   },
   {
    "id": "0zr0xuwhjpt2vuu1c0nvbkv1plmeftqwprsw54m2t4wlvqqlbgbwfgotfmsa",
@@ -5491,20 +5507,6 @@
    "via": "bing-nscale",
    "seen": "2026-11-03T21:04:18Z",
    "story": "-nscales-monarch-compute-campus-project-for-anthropic-report"
-  },
-  {
-   "id": "reak-ai-mega-project-behind-nscale-s-50b-ipo-20261101-p61abv",
-   "d": "2026-11-01T08:00:00Z",
-   "title": "Inside the make-or-break AI mega-project behind Nscale’s $50b IPO",
-   "url": "https://www.afr.com/technology/inside-the-make-or-break-ai-mega-project-behind-nscale-s-50b-ipo-20261101-p61abv",
-   "source": "Australian Financial Review",
-   "summary": "The Nvidia-backed neocloud’s bet on a West Virginia data centre campus has been hit by construction issues, local opposition and financing risks.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "reak-ai-mega-project-behind-nscale-s-50b-ipo-20261101-p61abv"
   }
  ]
 }
