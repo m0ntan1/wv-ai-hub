@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T01:25:40Z",
+ "updated": "2026-12-25T10:45:20Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,18 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "and-70-of-americans-want-nothing-built-near-them-ar-aa2kio5l",
+   "d": "2026-12-24T20:42:03Z",
+   "title": "Trump tells data center developers to call these 3 states, and 70% of Americans want nothing built near them",
+   "url": "https://www.msn.com/en-us/news/other/trump-tells-data-center-developers-to-call-these-3-states-and-70-of-americans-want-nothing-built-near-them/ar-AA2kiO5L",
+   "source": "Idaho Public Press on MSN",
+   "summary": "President Trump urged data center developers to look at Alabama, Louisiana and West Virginia in a Truth Social post. Here's what's already being built there.",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-25T10:45:20Z",
+   "story": "and-70-of-americans-want-nothing-built-near-them-ar-aa2kio5l"
+  },
   {
    "id": "for-philippis-22-million-reservoir-project-to-begin-in-2027",
    "d": "2026-12-23T23:52:36Z",
@@ -5284,7 +5296,7 @@
    ],
    "via": "bing-nscale",
    "seen": "2026-11-05T20:04:00Z",
-   "story": "-nscales-monarch-compute-campus-project-for-anthropic-report"
+   "story": "nvidia-credit-guarantees-nscale-west-virginia"
   },
   {
    "id": "y-ai-articles-microsoft-just-walked-away-huge-171341855-html",
@@ -5493,20 +5505,6 @@
    "via": "bing-marl",
    "seen": "2026-12-19T00:38:44Z",
    "story": "ident-says-article-a89f4539-3e97-41ca-bc7e-161beece0719-html"
-  },
-  {
-   "id": "-nscales-monarch-compute-campus-project-for-anthropic-report",
-   "d": "2026-11-01T16:01:00Z",
-   "title": "Nvidia in talks to backstop Nscale's Monarch Compute Campus project for Anthropic - report",
-   "url": "https://www.datacenterdynamics.com/en/news/nvidia-in-talks-to-backstop-nscales-monarch-compute-campus-project-for-anthropic-report/",
-   "source": "Datacenter Dynamics",
-   "summary": "Nvidia is said to be in talks to provide financial backing to Nscale for its 460MW data center project being developed for Anthropic. As per a report from The Information, citing people with knowledge ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-03T21:04:18Z",
-   "story": "-nscales-monarch-compute-campus-project-for-anthropic-report"
   }
  ]
 }
