@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T01:18:09Z",
+ "updated": "2026-12-26T10:15:02Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "wvrwqnlyzuqymfhvbhdvmxjob3ptuldxnc13mldzx05nnfaty1beq3nwu1jh",
+   "d": "2026-12-26T10:00:00Z",
+   "title": "VIDEO: Aerial view of Nscale’s Monarch Compute Campus in Mason County",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPQmp3RmVKOUFDQVVTUjNNdG8wTnFPRlZXWHFCNko1TGtObkhhNklmNzJMOEtzcVFqRWI2VGNid2xlQjZTU1FGSzg1UklreTFncVdldXctRFVKaDl0U1g3NFh4N2p4bXZHc2JKdDNURnhzbTFuMk9Sd3JiLXMzZ3I5QmhLdGFrSWN2ancyRjhYSHVuU0M4WmVHbGp4QS1LQ0tCcjU1eU1ybTk2RFVOMDIyNHdnWXh3b2gyNTVCbWxhbGc3Zmp0dkdySGVIYlNZVFhlN01SWVRwQnlyZUQyMFhVbHdvMXJOb3ptUldXNC13MldZX05NNFAtY1BEQ3NwU1JH?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-gazette",
+   "seen": "2026-12-26T10:15:02Z",
+   "story": "wvrwqnlyzuqymfhvbhdvmxjob3ptuldxnc13mldzx05nnfaty1beq3nwu1jh"
+  },
   {
    "id": "contact-alabama-louisiana-and-west-virginia-now-ar-aa2kixep",
    "d": "2026-12-25T05:36:18Z",
@@ -5487,21 +5501,6 @@
    "via": "wvwatch",
    "seen": "2026-11-06T15:12:47Z",
    "story": "against-west-virginia-coal-safety-officials-over-silica-dust"
-  },
-  {
-   "id": "94qllmnkxoujczdhgyvnpvykvfrth0vtlqotjjm0d0lvj5bdljlw5fmzkteq",
-   "d": "2026-11-02T14:15:00Z",
-   "title": "WV PSC wraps up MARL transmission line hearings early; decision expected in March",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNZEVmb2xIYjJ3QU9QRzdrQXQzZVFCeEJWc0gybmVKUlZuZjh1Q3QycHg4dUU3VGduWG5nNGpFQ3RqN0tOWlpZSkdodW1DeVN0V3o2VFM5Y3ZXOFliRW5fSml4ZlVsLVE4eXM2SmxuU2ZETVYyZ01iOTY2em5Ualk1TWpxSGdkYUllVWFLVE05dTJSWGVjSlU4b1dVMkNLZ0ozOHhVemEzclpFYS1KMnFoRXJCZjJOM2NZaTJPUFBYLUNETGtDZFd6WFN4Ql94QllMNkxOUjczdHgyVnpVYkVFRTh0VTlQOTJJM0d0LVJ5bDlJLW5FMzkteQ?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [
-    "marl"
-   ],
-   "energy": true,
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "94qllmnkxoujczdhgyvnpvykvfrth0vtlqotjjm0d0lvj5bdljlw5fmzkteq"
   }
  ]
 }
