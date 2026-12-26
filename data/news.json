@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T18:48:24Z",
+ "updated": "2026-12-26T01:18:09Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,18 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "contact-alabama-louisiana-and-west-virginia-now-ar-aa2kixep",
+   "d": "2026-12-25T05:36:18Z",
+   "title": "Trump tells data center developers to contact Alabama, Louisiana, and West Virginia now",
+   "url": "https://www.msn.com/en-us/news/other/trump-tells-data-center-developers-to-contact-alabama-louisiana-and-west-virginia-now/ar-AA2kiXep",
+   "source": "Idaho Learning News on MSN",
+   "summary": "President Trump urged developers to build AI data centers in Alabama, Louisiana, and West Virginia, three red states already drawing billions in tech investment ...",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-26T01:18:09Z",
+   "story": "trump-data-centers-alabama-louisiana-west-virginia"
+  },
   {
    "id": "and-70-of-americans-want-nothing-built-near-them-ar-aa2kio5l",
    "d": "2026-12-24T20:42:03Z",
@@ -5490,21 +5502,6 @@
    "via": "gnews-wvnews",
    "seen": "2026-11-06T15:12:47Z",
    "story": "94qllmnkxoujczdhgyvnpvykvfrth0vtlqotjjm0d0lvj5bdljlw5fmzkteq"
-  },
-  {
-   "id": "ident-says-article-a89f4539-3e97-41ca-bc7e-161beece0719-html",
-   "d": "2026-11-02T12:51:00Z",
-   "title": "Landowners emerge as strongest voices in PSC MARL hearings, WATI president says",
-   "url": "https://www.wvnews.com/news/wvnews/landowners-emerge-as-strongest-voices-in-psc-marl-hearings-wati-president-says/article_a89f4539-3e97-41ca-bc7e-161beece0719.html",
-   "source": "WV News",
-   "summary": "CHARLESTON, W.Va. — West Virginia landowners who challenged NextEra Energy’s proposed Mid-Atlantic Resiliency Link transmission line brought some of the most pointed questions and testimony to the Pub ...",
-   "projects": [
-    "marl"
-   ],
-   "energy": true,
-   "via": "bing-marl",
-   "seen": "2026-12-19T00:38:44Z",
-   "story": "ident-says-article-a89f4539-3e97-41ca-bc7e-161beece0719-html"
   }
  ]
 }
