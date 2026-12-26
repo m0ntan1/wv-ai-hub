@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T10:15:02Z",
+ "updated": "2026-12-26T17:44:08Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -40,6 +40,20 @@
    "via": "gnews-gazette",
    "seen": "2026-12-26T10:15:02Z",
    "story": "wvrwqnlyzuqymfhvbhdvmxjob3ptuldxnc13mldzx05nnfaty1beq3nwu1jh"
+  },
+  {
+   "id": "qr1zoy1qtsnzbmlvmstjxm3jjwxbnsmo0bngtu2lzvc1stwnesgswdwxwt00",
+   "d": "2026-12-26T10:00:00Z",
+   "title": "Nscale environmental, economic red flags piling up from WV's big data center bet",
+   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxNa0ZhVW1MUzlWRWtKWC02VExrU2J4MTV0NW9xNkxYcEQwd2NSWGlmdHlQR0lmdU5aWURsejVtOC1qSzhqQjFMQUV5dE5JV2RsM19kNzRyc3lEWlczMWdiMHVncnRDNmNsMkpqREx3a3BxOUlHWU1oajhPT0tVaVdLc3ZhQ2hscEEzeVFMWlYwaG56VWc4UXNTVjRIRm8zTGM1MndGUno4aDZsajdVaXk0VXpzUU1zWUpZUHpjdUZNUkh3MnF0TjNpSUFtZHN1Y3lyU25mX25HQmwtdXlaRjRudHNnWldycGVQR1ZOY1QtSnZBMlVmSTJXM3JjWXBNSmo0bngtU2lzVC1sTWNESGswdWxwT00?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [
+    "monarch"
+   ],
+   "via": "gnews-gazette",
+   "seen": "2026-12-26T17:44:08Z",
+   "story": "qr1zoy1qtsnzbmlvmstjxm3jjwxbnsmo0bngtu2lzvc1stwnesgswdwxwt00"
   },
   {
    "id": "contact-alabama-louisiana-and-west-virginia-now-ar-aa2kixep",
@@ -5488,19 +5502,6 @@
    "via": "wboy",
    "seen": "2026-11-03T13:03:33Z",
    "story": "our-protesters-in-barbour-county-gather-to-block-valley-link"
-  },
-  {
-   "id": "against-west-virginia-coal-safety-officials-over-silica-dust",
-   "d": "2026-11-02T18:06:49Z",
-   "title": "Miners file case against West Virginia coal safety officials over silica dust",
-   "url": "https://westvirginiawatch.com/2026/11/02/miners-file-case-against-west-virginia-coal-safety-officials-over-silica-dust/",
-   "source": "West Virginia Watch",
-   "summary": "The United Mine Workers of America and 52 miners have filed a lawsuit against the state Board of Coal Mine Health and Safety, asking it pass a limit on the amount of silica dust being produced in coal mines.",
-   "projects": [],
-   "energy": true,
-   "via": "wvwatch",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "against-west-virginia-coal-safety-officials-over-silica-dust"
   }
  ]
 }
