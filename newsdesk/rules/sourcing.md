@@ -15,6 +15,7 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 | S-06 | Credit | Source ledger; audit |
 | S-07 | Background corroboration | Background flags log |
 | S-08 | Reference lists as a map | Habit |
+| S-09 | Read the whole document | Coverage receipt; audit spot check |
 
 ### S-01  Gather fully, grade at the end
 
@@ -95,3 +96,13 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 | **Applies** | Research |
 | **Enforced** | Habit |
 | **Decision** | L-020 |
+
+### S-09  Read the whole document
+
+| | |
+|---|---|
+| **Rule** | A document we report from is read in full: the complete file is fetched, every page's text is taken, and a page with no text layer is read as an image. Long documents are read in sections, with notes on each. Every findings file opens with a coverage receipt: total pages, pages read, pages read as images, pages skipped and why. Anything short of every page is flagged at the top. The auditor then quotes one line chosen at random from the back half of the document. |
+| **Why** | A long filing can be cut short without any sign that pages were missed. "I think we could miss a lot. How can we make sure you read complete docs?" Editor, Dec 27, 2026. |
+| **Applies** | Every read of a filing, order, permit, report or other document that findings or published work rest on |
+| **Enforced** | Audit fails findings with no receipt, an unexplained gap, or a spot-check line that is not in the document |
+| **Decision** | L-045 |

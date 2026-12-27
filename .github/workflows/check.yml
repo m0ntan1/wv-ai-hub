@@ -17,5 +17,5 @@ jobs:
       - run: python3 -I tools/build_feeds.py
       - run: python3 -I tools/build_pages.py
       - run: python3 -I tools/build_follow.py
-      - name: Published files up to date?
+      - name: Published files drift (report only; rebuilt on deploy)
         run: git diff --stat -- calendar.ics assets/qr assets/sitemap.xml

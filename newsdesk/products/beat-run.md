@@ -5,7 +5,7 @@ The morning sweep of public records by beat, then an independent review that gra
 | | |
 |---|---|
 | **When** | Weekdays, 7 AM and 8 AM Eastern |
-| **Rules** | S-01 to S-07, D-02, D-03, P-01, P-06 |
+| **Rules** | S-01 to S-07, S-09, D-02, D-03, P-01, P-06 |
 | **Checked by** | Audit fails a finding that rests on a background source. Follow-ups script lists what is due. |
 | **How-to** | The private annex (run mechanics live there) |
 | **Templates** | [run note](../templates/run-note.md) |
