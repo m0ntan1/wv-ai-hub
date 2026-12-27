@@ -1,10 +1,10 @@
 {
  "checked": "2026-11-03",
- "updated": "2026-12-21",
+ "updated": "2026-12-27",
  "summary": {
-  "ok": 207,
+  "ok": 209,
   "psc": 14,
-  "verify": 10
+  "verify": 8
  },
  "rows": [
   {
@@ -2411,9 +2411,10 @@
   {
    "sec": "event",
    "title": "Fort Martin: first construction and cost update",
-   "status": "verify",
-   "note": "Checked Dec 17, 2026. WDTV reports the companies must update the commission on construction and costs starting in January 2027. We have not opened the Nov 17 order, so the day shown is approximate.",
+   "status": "ok",
+   "note": "Checked Dec 27, 2026 in the PSC's Nov 17 order, read in full: the companies must update the commission on construction progress and costs with their Jan 31 annual filings (pp 36, 46).",
    "urls": [
+    "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307",
     "https://www.wdtv.com/2026/11/17/west-virginia-psc-approves-natural-gas-plant-mon-county-three-solar-projects/"
    ],
    "method": [
@@ -2487,9 +2488,10 @@
   {
    "sec": "event",
    "title": "Fort Martin: construction-period surcharge set to start",
-   "status": "verify",
-   "note": "Checked Dec 17, 2026. The three groups' Dec 10 filing says the surcharge takes effect Mar 1, 2027. That is their description of the Nov 17 order, which we have not opened.",
+   "status": "ok",
+   "note": "Checked Dec 27, 2026 in the PSC's Nov 17 order, read in full: first surcharge increments effective Mar 1, 2027 (p 45). The three groups' Dec 10 filing says the same.",
    "urls": [
+    "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307",
     "https://wvpublic.org/wp-content/uploads/2026/12/CAG-SUN-EEWV-Response-to-Recon-and-Appl.-to-Modify-Effective-Date-clean.pdf",
     "https://www.dominionpost.com/2026/12/10/psc-hears-from-maidsville-energy-center-supporters-and-three-groups-planning-lawsuit-over-planned-surcharge/"
    ],
@@ -2502,8 +2504,9 @@
    "sec": "event",
    "title": "Fort Martin: first surcharge filing due",
    "status": "ok",
-   "note": "Date from WV News's account of the opening brief; order not opened.",
+   "note": "Checked Dec 27, 2026 in the PSC's Nov 17 order, read in full: first filing no later than Jan 31, 2027, notice within seven days (pp 45-46). The order's p 45 also says \"on or before December 1, 2026\" in the same paragraph.",
    "urls": [
+    "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307",
     "https://www.wvnews.com/news/wvnews/groups-appeal-surcharge-for-monongalia-county-data-center-power-plant-that-could-add-14-a/article_415ce417-4b09-4ab2-8d7b-f7f38ab42bf5.html",
     "https://wvmetronews.com/2026/12/17/appeal-filed-to-state-supreme-court-over-ratepayer-surcharges-on-fort-martin-power-station-project/"
    ],

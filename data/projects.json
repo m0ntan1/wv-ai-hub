@@ -1693,8 +1693,8 @@
    },
    {
     "k": "PSC",
-    "v": "Case 26-0108-E-CN. Hearings Jul 15–16. Initial briefs Aug 28, reply briefs Sep 14. Approved Nov 17, 2026, with a customer surcharge the companies estimate starts at about $1.18 a month (0.9%) for residential customers. Construction and cost updates to the PSC start January 2027; at least 30 days' notice before construction.",
-    "verify": "Approval terms are from WDTV and MetroNews; we have not opened the order. The two outlets describe the surcharge differently (financing costs vs. construction and service costs). Confirm from the PSC notice."
+    "v": "Case 26-0108-E-CN. Public comment hearing Jul 15, evidentiary hearing Jul 16–17. Initial briefs Aug 28, reply briefs Sep 14. Approved Nov 17, 2026, with a Generation Projects surcharge set from actual construction-work-in-progress balances and updated every six months; the companies estimate it starts at about $1.18 a month (0.9%) for residential customers. First surcharge filing due Jan 31, 2027, with rates from Mar 1, 2027; construction and cost updates come with each Jan 31 filing. The companies say the surcharge also runs after the plant is in service until new base rates; WVEUG says the order covers construction only.",
+    "verify": "Read in full in the PSC's Nov 17 order (46 pages; pp 2, 36, 45-46) on Dec 27, 2026. The order's ordering paragraphs also say the first surcharge is filed \"on or before December 1, 2026\" (p 45), next to the Jan 31, 2027 filing date; we report Jan 31, which the order uses for the first filing and its notice schedule. The dispute over the post-in-service period is from the companies' Dec 10 response to WVEUG and WVEUG's Nov 30 petition."
    },
    {
     "k": "Parties",
@@ -1753,7 +1753,7 @@
     "t": "PSC approves the gas plant and three solar projects (Valley Point near Albright, Davis, Wylie Ridge in Weirton; $182M combined), with a customer surcharge estimated at about $1.18 a month to start.",
     "kind": "psc",
     "src": "https://www.wdtv.com/2026/11/17/west-virginia-psc-approves-natural-gas-plant-mon-county-three-solar-projects/",
-    "verify": "The PSC's Nov 17 notice confirms the certificate, the 1,200 MW plant, 70 MW of solar, and the surcharge. The $182M and $1.18 a month figures come from news reports; we have not opened the order."
+    "verify": "Confirmed in the PSC's Nov 17 order, read in full Dec 27, 2026: the certificate, the 1,200 MW plant, 70 MW of solar, $182M for the solar projects, and the $1.18 a month figure, which is the companies' own estimate (order p 2)."
    },
    {
     "d": "2026-11-19",
@@ -2069,8 +2069,8 @@
   "counties": [
    "Grant"
   ],
-  "lat": 39.186,
-  "lng": -79.267,
+  "lat": 39.184231,
+  "lng": -79.26795,
   "developer": "Dominion Energy (Virginia Electric and Power Company, d/b/a Dominion Energy Virginia).",
   "facts": [
    {
@@ -2089,7 +2089,7 @@
    {
     "k": "Permits",
     "v": "DEP air permit application R14-0043, dated July 24, 2026. Commercial startup is planned \"on or about\" 2033. The application lists two 4,000,000-gallon fuel oil tanks for the turbines. No PSC filing has been reported.",
-    "verify": "We have not seen a DEP draft permit, public notice or comment period for R14-0043. Check the DEP DAQ notice page."
+    "verify": "The application (read in full Dec 27, 2026) includes Dominion's own newspaper notice opening a 30-day comment window from its publication date (p 239); the copy leaves the date blank, and we have not found the published ad. DEP has not posted a draft permit. The application describes a 190-acre property (p 13); the 130 acres comes from Dominion and the governor."
    },
    {
     "k": "Jobs",
