@@ -8,7 +8,7 @@ Which rules are enforced by code, which by the audit, and which only by habit. V
 | Enforced by | Count |
 |---|---|
 | Code, today | 17 rules, and the book itself |
-| Audit only | 16 rules |
+| Audit only | 17 rules |
 | Habit only | 5 rules |
 | To build | 0 checks |
 
@@ -45,11 +45,11 @@ Rules enforced by code have not slipped. Rules held by habit are where every rep
 
 Nothing is waiting. B1 to B7 were built Dec 20, 2026. The limits, dates and word lists live in [`checks.json`](checks.json), which both tools read.
 
-One step in the automated run still needs work: the "published files are up to date" step reports but never fails.
+The "published files" step in the automated run is a report only: those files are rebuilt on every deploy, so a difference there is expected and does not fail the run.
 
 ## Held by the audit
 
-E-01, E-02 (outside the feed), E-03, E-06 (claims; quotes are checked by code), S-01, S-03, S-04, S-05, S-06, P-01, P-02, P-03, P-04, P-06, D-02, D-05. The audit lists the rule numbers it checked in every report.
+E-01, E-02 (outside the feed), E-03, E-06 (claims; quotes are checked by code), S-01, S-03, S-04, S-05, S-06, S-09, P-01, P-02, P-03, P-04, P-06, D-02, D-05. The audit lists the rule numbers it checked in every report.
 
 ## Held by habit
 

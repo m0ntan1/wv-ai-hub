@@ -36,6 +36,8 @@ Re-check every number, path, name, command result, and outside fact against its 
 
 "I could not check this" is a finding, not a blank.
 
+When the work rests on a document read, apply S-09: confirm the coverage receipt, then run the back-half spot check.
+
 ## Step 3b: Originality (when the work draws on someone else's writing)
 
 Work built from other people's reporting carries one more load-bearing claim: that the words are ours. Check it like any other claim, against the source.
