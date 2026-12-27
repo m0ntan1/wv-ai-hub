@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T05:57:26Z",
+ "updated": "2026-12-27T13:33:41Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -759,6 +759,19 @@
    "energy": true,
    "via": "bing-psc",
    "seen": "2026-12-20T19:23:32Z",
+   "story": "550000-wv-customers-appealed-to-wv-supreme-court-ar-aa2jtw83"
+  },
+  {
+   "id": "for-550k-customers-appealed-to-wva-supreme-court-ar-aa2jtw83",
+   "d": "2026-12-18T19:48:08Z",
+   "title": "PSC decision to increase utility bills for 550K customers appealed to WVa. Supreme Court",
+   "url": "https://www.msn.com/en-us/money/general/psc-decision-to-increase-utility-bills-for-550k-customers-appealed-to-wva-supreme-court/ar-AA2jTw83",
+   "source": "WCHS on MSN",
+   "summary": "A PSC decision would require 550,000 utility customers to pay $515 million for a power plant in Monongalia County to power data centers and would increase bills for the entire northern part of West ...",
+   "projects": [],
+   "energy": true,
+   "via": "bing-psc",
+   "seen": "2026-12-27T13:33:41Z",
    "story": "550000-wv-customers-appealed-to-wv-supreme-court-ar-aa2jtw83"
   },
   {
@@ -5488,20 +5501,6 @@
    "via": "wdtv",
    "seen": "2026-11-03T13:03:33Z",
    "story": "nty-landowners-oppose-proposed-valley-link-transmission-line"
-  },
-  {
-   "id": "our-protesters-in-barbour-county-gather-to-block-valley-link",
-   "d": "2026-11-02T23:12:32Z",
-   "title": "Protesters in Barbour County gather to 'Block Valley Link'",
-   "url": "https://www.wboy.com/news/barbour/protesters-in-barbour-county-gather-to-block-valley-link/",
-   "source": "WBOY 12",
-   "summary": "On Monday afternoon, some Barbour County residents gathered at the county courthouse to protest the upcoming Valley Link project.",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "wboy",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "our-protesters-in-barbour-county-gather-to-block-valley-link"
   }
  ]
 }
