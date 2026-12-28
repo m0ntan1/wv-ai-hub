@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:48:40Z",
+ "updated": "2026-12-28T22:38:47Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,60 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "lfoc1vczdpathoawlkzmnuwuwxbjb4zhryd0f2qxlhm1jodum0tfqzeguxvq",
+   "d": "2026-12-28T21:50:00Z",
+   "title": "What the Data Center Boom Means for West Virginia and Virginia Homes",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQX0U5UldITlludFdHX0lJU1Q0QmRXS0k0NkxQbXNucVlMcG1Na0JQa0w0clFLYkZsWWFxaVJUQ0xNU3lDLWR0LTMtb3dkWUltbTZaRkw1TUROcHo1d0xIMWxvU1pPWTVzQ28tenJEWE1VOFhJMnRSUEc2M3V6NGRXdlBManRJbV95NHVnbUFGT0M2N2xTNDRIM0Y5aW51S1ZqSEFIQ0hRT0tDWW96R29jSHRSbWZQMk5vV0NMWEctWi1ET0VWbGg0RS1MTURLc2lFOC1VczdpaThOaWlKZmNUWUwxbjB4ZHRyd0F2QXlHM1JodUM0TFQzeGUxVQ?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-gazette",
+   "seen": "2026-12-28T22:38:47Z",
+   "story": "lfoc1vczdpathoawlkzmnuwuwxbjb4zhryd0f2qxlhm1jodum0tfqzeguxvq"
+  },
+  {
+   "id": "2026-12-28-opposition-group-awaits-marl-decision-from-psc",
+   "d": "2026-12-28T19:07:23Z",
+   "title": "Opposition group awaits MARL decision from PSC",
+   "url": "https://wvmetronews.com/2026/12/28/opposition-group-awaits-marl-decision-from-psc/",
+   "source": "WV MetroNews",
+   "by": "Mike Nolting",
+   "summary": "Commission has until March 6 to allow transmission project to move forward or not. The post Opposition group awaits MARL decision from PSC appeared first on WV MetroNews .",
+   "projects": [
+    "marl"
+   ],
+   "via": "metronews",
+   "seen": "2026-12-28T22:38:47Z",
+   "story": "2026-12-28-opposition-group-awaits-marl-decision-from-psc"
+  },
+  {
+   "id": "n-power-customers-without-electricity-following-winter-storm",
+   "d": "2026-12-28T18:43:27Z",
+   "title": "Work on restoring power in WV expected to take days: Mon Power",
+   "url": "https://www.wboy.com/pendleton/91-of-pendleton-county-mon-power-customers-without-electricity-following-winter-storm/",
+   "source": "WBOY 12",
+   "by": "McKenna Galloway",
+   "summary": "More than 5,000 Mon Power customers in Pendleton County are without power Monday after strong winds and heavy snow impacted the area.",
+   "projects": [],
+   "energy": true,
+   "via": "wboy",
+   "seen": "2026-12-28T22:38:47Z",
+   "story": "n-power-customers-without-electricity-following-winter-storm"
+  },
+  {
+   "id": "umtj6rvhbcllwzjaznvz1rzfxc2xmwjhur2nwt3dsyxjktfjlcxpbtnrbags",
+   "d": "2026-12-28T06:57:50Z",
+   "title": "Decision to idle Pinnacle coal mine in WV was reversed, Cliffs Natural Resources says — The State Journal",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPb2NXTlZCd1BnYjV5SnljSTQ2ejhPR0Z0Vmt0OTVBV29zSnIyM0hjbDFYWjNqNGU3MlVtQndyR3RHVjZOc21zalJjel85QXByakVxY0pkV3hjaTh3QWh4b3JiUF9qV255MWJ3ZURrd2xaN2toVWZuNGJpVlFHc0t0S1dhVmxaOWg4RkNBdEsxVXhCY0FoVXBUMTJ6RVhBcllwZjAzNVZ1RzFxc2xmWjhuR2NwT3dSYXJKTFJLcXpBTnRBaGs?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-28T22:38:47Z",
+   "story": "umtj6rvhbcllwzjaznvz1rzfxc2xmwjhur2nwt3dsyxjktfjlcxpbtnrbags"
+  },
   {
    "id": "flov9mmjvmunhkqk1yyvk3qkfsuuvzuwfplthwne9kbmpqmjbgzxf0t0zboa",
    "d": "2026-12-28T06:23:40Z",
@@ -5441,46 +5495,6 @@
    "seen": "2026-11-06T01:36:43Z",
    "story": "2026-11-05-how-west-virginia-democrats-won",
    "by": "Josephine Johnson"
-  },
-  {
-   "id": "tucker-tucker-county-coal-mine-to-restart-operations-in-2027",
-   "d": "2026-11-05T20:49:15Z",
-   "title": "Tucker County coal mine to restart operations in 2027",
-   "url": "https://www.wboy.com/news/tucker/tucker-county-coal-mine-to-restart-operations-in-2027/",
-   "source": "WBOY 12",
-   "summary": "The operators of the Mettiki coal mine near Davis in Tucker County will restart operations next year, according to the CEO of Alliance Partners, the mine's operator.",
-   "projects": [],
-   "energy": true,
-   "via": "wboy",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "tucker-tucker-county-coal-mine-to-restart-operations-in-2027"
-  },
-  {
-   "id": "erconnection-prepared-for-winter-demand-even-as-demand-grows",
-   "d": "2026-11-05T20:15:13Z",
-   "title": "PJM Interconnection prepared for winter demand – even as demand grows",
-   "url": "https://www.dominionpost.com/2026/11/05/pjm-interconnection-prepared-for-winter-demand-even-as-demand-grows/",
-   "source": "The Dominion Post",
-   "summary": "MORGANTOWN – Regional electric grid operator PJM Interconnection said Thursday it’s ready for winter. It expects to have sufficient resources to meet demand under expected conditions, it said. But reserve margins continue to tighten as demand outpaces new power supplies. Reliable",
-   "projects": [],
-   "energy": true,
-   "via": "dompost",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "erconnection-prepared-for-winter-demand-even-as-demand-grows"
-  },
-  {
-   "id": "nvidia-credit-guarantees-nscale-west-virginia",
-   "d": "2026-11-05T11:53:00Z",
-   "title": "Nvidia weighs billions in credit guarantees for Nscale’s West Virginia AI campus",
-   "url": "https://cryptobriefing.com/nvidia-credit-guarantees-nscale-west-virginia/",
-   "source": "Crypto Briefing",
-   "summary": "Nvidia is in non-binding talks to guarantee billions in debt for Nscale's West Virginia AI campus, backed by Anthropic's $45 billion deal.",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-05T20:04:00Z",
-   "story": "nvidia-credit-guarantees-nscale-west-virginia"
   }
  ]
 }
