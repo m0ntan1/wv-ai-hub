@@ -4,7 +4,7 @@
  "voice_id": "u1vKrnJxYEQ6x1XJDwJt",
  "script": "audio/rook/2026-12-28.script.md",
  "characters": 4760,
- "duration_s": 328.2,
+ "duration_s": 326.3,
  "sections": [
   {
    "section": "intro",
@@ -59,7 +59,7 @@
    "section": "p5",
    "chars": 618,
    "takes": 1,
-   "match": 0.836,
+   "match": 0.804,
    "missed_quotes": []
   },
   {
@@ -83,7 +83,7 @@
   },
   {
    "section": "p5",
-   "match": 0.836,
+   "match": 0.804,
    "missed_quotes": []
   },
   {
@@ -95,19 +95,19 @@
  "music": {
   "lead": 0.0,
   "intro_cue": "Calloway",
-  "intro_music_in": 2.37,
-  "intro_bass": 7.87,
+  "intro_music_in": 2.17,
+  "intro_bass": 7.67,
   "song_offset": 5.55,
-  "outro_music_in": 295.41,
-  "outro_bass": 322.95,
-  "outro_loops": 3,
-  "length": 328.15,
+  "outro_music_in": 293.64,
+  "outro_bass": 321.12,
+  "outro_loops": 2,
+  "length": 326.32,
   "file": "assets/audio/music/rook-bed.flac"
  },
  "estimate": 2142,
  "credit_limit": 7000,
  "retakes_allowed": 0,
  "limit_stops": [],
- "credits_used": 2191,
+ "credits_used": 1741,
  "note": "credits_used is the account counter before and after; it can lag by a minute."
 }
