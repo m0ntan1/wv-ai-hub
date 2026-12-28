@@ -44,6 +44,12 @@
   "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40835"
  },
  {
+  "d": "2026-12-21",
+  "t": "Part of the steel frame for a building at Nscale's Monarch campus gave way in high winds in early December, before the work pause, WVPB reports. A source familiar with the site told WVPB no one was there, no one was hurt and an investigation is underway, and that the collapse had no bearing on the decision to pause construction.",
+  "project": "monarch",
+  "src": "https://wvpublic.org/story/energy-environment/part-of-structure-collapsed-at-mason-county-data-center-before-work-pause/"
+ },
+ {
   "d": "2026-12-20",
   "t": "In a Truth Social post, President Trump tells data center builders to \"immediately contact the appropriate people in Alabama, Louisiana, and West Virginia,\" Newsweek reports.",
   "src": "https://www.newsweek.com/donald-trump-singles-out-three-states-for-data-center-development-12844895"
