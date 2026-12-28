@@ -417,7 +417,13 @@
   {"id": "schneider", "name": "Schneider Electric", "tranche": "shovels", "group": "Electrical gear", "listing": "foreign", "ticker": "SU", "exchange": "Euronext Paris",
    "tie": "Power distribution and cooling for data centers.", "sources": [], "unknown": "Listed in France, so it does not file with the SEC.", "irUrl": "https://www.se.com/ww/en/about-us/investor-relations/", "health": {"status": "pending"}, "checked": "2026-12-16"},
   {"id": "trane", "name": "Trane Technologies", "tranche": "shovels", "group": "Cooling", "listing": "public", "ticker": "TT", "sec": {"cik": "0001466258"},
-   "tie": "Chillers and cooling systems.", "sources": [], "health": {"status": "stable", "why": "Revenue of $6.8 billion in the quarter ended Sep 30, 2026, up 18% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-10"},
+   "tie": "Chillers and cooling systems.", "sources": [{"label": "SEC: Trane 8-K (item 1.01), Dec 21, 2026", "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tt-20261219.htm"}],
+   "facts": [{"k": "Deal", "v": "On Dec 19, 2026, Trane agreed to buy Baltimore Aircoil Company from a unit of Amsted Industries for a base price of $6.75 billion in cash, subject to adjustments."}],
+   "factsAsOf": "From the 8-K filed Dec 21, 2026.",
+   "catalysts": [
+    {"t": "Closing of the Baltimore Aircoil purchase: it needs the antitrust (HSR) waiting period to end and other regulatory approvals. Either side may end the deal if it has not closed by Sep 18, 2027, a date that can stretch to Mar 18, 2028 in some cases", "src": {"label": "Trane 8-K, filed Dec 21, 2026", "url": "https://www.sec.gov/Archives/edgar/data/1466258/000162828026080525/tt-20261219.htm"}}
+   ],
+   "health": {"status": "stable", "why": "Revenue of $6.8 billion in the quarter ended Sep 30, 2026, up 18% from a year earlier, with a profit in each of the last four quarters.", "approved": "2026-11-03"}, "checked": "2026-12-28"},
   {"id": "daikin", "name": "Daikin", "tranche": "shovels", "group": "Cooling", "listing": "foreign", "ticker": "6367", "exchange": "Tokyo",
    "tie": "Cooling systems.", "sources": [], "unknown": "Listed in Japan, so it does not file with the SEC.", "irUrl": "https://www.daikin.com/investor", "health": {"status": "pending"}, "checked": "2026-12-16"},
   {"id": "quanta", "name": "Quanta Services", "tranche": "shovels", "group": "Construction and transmission", "listing": "public", "ticker": "PWR", "sec": {"cik": "0001050915"},

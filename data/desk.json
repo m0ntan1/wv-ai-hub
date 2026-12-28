@@ -6,10 +6,30 @@
   "src": "https://www.courthousenews.com/investor-accuses-caterpillar-of-inflating-data-center-demand"
  },
  {
+  "d": "2026-12-23",
+  "t": "PJM's capacity auction for the 2029/2030 delivery year came in 13% short of its target, a 16-gigawatt shortfall, WVPB reports: demand rose almost 6 gigawatts while only 1 gigawatt of new supply entered the market.",
+  "src": "https://wvpublic.org/story/energy-environment/pjm-energy-auction-falls-short-of-goal/"
+ },
+ {
+  "d": "2026-12-23",
+  "t": "New PSC case 26-1097-E-CN: AEP West Virginia Transmission and Appalachian Power apply to rebuild about 18 miles of the Tri-State-East Lynn 138-kV line in Wayne County. The companies estimate about $115 million and $0.02 a month for a residential customer using 1,000 kWh. The filing names no data center or large load.",
+  "src": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676550&NotType=WebDocket"
+ },
+ {
   "d": "2026-12-22",
   "t": "In a Dec 21 PSC filing, Mon Power and Potomac Edison ask the commission to reject three groups' requests to drop or delay the Fort Martin surcharge as late reconsideration, and cite the groups' state Supreme Court appeal as Case No. 26-776.",
   "project": "fortmartin",
   "src": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676387&NotType=WebDocket"
+ },
+ {
+  "d": "2026-12-22",
+  "t": "The United Mine Workers of America says the state Office of Energy's \"50 by 50\" plan leaves \"little room for coal\" and calls for \"taxpayer subsidies to build natural gas pipelines and massive transmission lines to serve out-of-state data centers,\" in a statement from its president, Brian Sanson.",
+  "src": "https://umwa.org/news-media/press/statement-from-umwa-international-president-brian-sanson-on-west-virginias-50-by-50-energy-policy"
+ },
+ {
+  "d": "2026-12-22",
+  "t": "In a Dec 21 PSC letter in the capacity-market case (25-0450-E-GI), WVEUG says Appalachian Power and Wheeling Power did not put numbers on the claimed benefits of supplying their own capacity, and asks the PSC to make them do so in their 2027 fuel-cost (ENEC) case. Staff's recommendation is due about Dec 29.",
+  "src": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676389&NotType=WebDocket"
  },
  {
   "d": "2026-12-21",
@@ -22,6 +42,17 @@
   "t": "DEP's Nov 19 notice still sets the virtual hearing on Monarch's Putnam County pipeline stormwater permit (WVR312808) for 6 p.m. Dec 22; written comments close 5 p.m. Jan 4.",
   "project": "monarch",
   "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40835"
+ },
+ {
+  "d": "2026-12-21",
+  "t": "Part of the steel frame for a building at Nscale's Monarch campus gave way in high winds in early December, before the work pause, WVPB reports. A source familiar with the site told WVPB no one was there, no one was hurt and an investigation is underway, and that the collapse had no bearing on the decision to pause construction.",
+  "project": "monarch",
+  "src": "https://wvpublic.org/story/energy-environment/part-of-structure-collapsed-at-mason-county-data-center-before-work-pause/"
+ },
+ {
+  "d": "2026-12-20",
+  "t": "In a Truth Social post, President Trump tells data center builders to \"immediately contact the appropriate people in Alabama, Louisiana, and West Virginia,\" Newsweek reports.",
+  "src": "https://www.newsweek.com/donald-trump-singles-out-three-states-for-data-center-development-12844895"
  },
  {
   "d": "2026-12-17",
