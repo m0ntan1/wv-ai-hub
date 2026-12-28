@@ -1,8 +1,8 @@
 {
  "checked": "2026-11-03",
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "summary": {
-  "ok": 209,
+  "ok": 210,
   "psc": 14,
   "verify": 8
  },
@@ -2959,6 +2959,19 @@
    ],
    "method": [
     "psc-notice"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "Legislative interim meetings, Jan 11-12",
+   "status": "ok",
+   "note": "Checked Dec 28, 2026 against the Legislature's interim schedule; no agendas posted yet.",
+   "urls": [
+    "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
+    "https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.cfm?day1=01/11/2027"
+   ],
+   "method": [
+    "page"
    ]
   }
  ],
