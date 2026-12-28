@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T01:18:47Z",
+ "updated": "2026-12-28T11:48:40Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,87 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "flov9mmjvmunhkqk1yyvk3qkfsuuvzuwfplthwne9kbmpqmjbgzxf0t0zboa",
+   "d": "2026-12-28T06:23:40Z",
+   "title": "Beckley Exhibition Coal Mine to host Halloween Haunted Mine starting this Friday",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNSzVzNG45dW4xZkk2UGUyd2dPaUNwQ1Jyc0xYWmJaTDdZQnl1UW5yVmlBSkVLN2ZLUm9BXzZxbE9XeTZQdkNSQnVlRUwyZERuNEtDWHRRcGs5bUpYV2tBOG9YV2pnT1VVd2pJVXk0NDdrMmlEbmV1UXNUYWhnU3M0ak5CZDFLOV9MMjVMUnhkQk1YYVk3QkFsUUVzUWFpLThwNE9kbmpQMjBGZXF0T0ZBOA?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-28T11:48:40Z",
+   "story": "flov9mmjvmunhkqk1yyvk3qkfsuuvzuwfplthwne9kbmpqmjbgzxf0t0zboa"
+  },
+  {
+   "id": "1pzxfnsmpncxriote2awdyckxvthhvtgg4ewoxsg1deni0dglosg5kamfacw",
+   "d": "2026-12-28T04:19:12Z",
+   "title": "Longview Power, LLC, Maidsville, WV",
+   "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5HZXp4VjhkR0NINlduYzRvcWtQdXJvQW1peDFFYmphQnMzbTVtMURPNHZkMGJ0bXNSeWEtaWNyeS05am1PZXFnSmpNcXRiOTE2aWdYckxVTHhvTGg4eWoxSG1DenI0dGloSG5kamFacw?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-28T11:48:40Z",
+   "story": "1pzxfnsmpncxriote2awdyckxvthhvtgg4ewoxsg1deni0dglosg5kamfacw"
+  },
+  {
+   "id": "rbgfpcevqz2fic0pybfbkluxwnklkumvklwj4ow1bve51rglpcflin2nxnmc",
+   "d": "2026-12-27T23:59:18Z",
+   "title": "Mingo County residents sue to stop Adams Fork Energy Project",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTVB6QzU4NFB1ZjNUTXBRb2NVRzFselFxZzhFRWVyUHFKVGJqSjJucFF1ZS1JNHNOaC1HQXNibXhYMlh6RGc2N09scElxUE1Ma1FMcEJkTUNNaTMxSlZDOEt3RTR4UzRzUktRbGFPcEVqZ2Fic0pYbFBkLUxwNklKUmVkLWJ4OW1BVE51RGlpcFliN2NxNmc?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [
+    "adams-tg"
+   ],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-28T11:48:40Z",
+   "story": "rbgfpcevqz2fic0pybfbkluxwnklkumvklwj4ow1bve51rglpcflin2nxnmc"
+  },
+  {
+   "id": "sbmhny1bjsnc5avnyvle1mhmyyzkyajz0ylnptddkturhsgrwa2nnahrhoue",
+   "d": "2026-12-27T23:17:02Z",
+   "title": "Valley Link Transmission line project draws public input at Kingwood open house — The Preston Journal",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNYnV4UFAxX2lBTHc1ZzBXTEQxUWhoWVpDWVRLUjc2Q3hXNWxaWHdDOWJlQzNFbFhPQ0k0d19jU2pLMUdqeGduU2dKc1hYQXN4YkF6N0I0b19BckNqX0JZLWp2VTBuM1E3WEZSbmhNY1BJSnc5aVNYVlE1MHMyYzkyajZ0YlNpTDdkTURHSGRWa2NnaHRHOUE?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [
+    "valleylink"
+   ],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-28T11:48:40Z",
+   "story": "sbmhny1bjsnc5avnyvle1mhmyyzkyajz0ylnptddkturhsgrwa2nnahrhoue"
+  },
+  {
+   "id": "vdltfns3gws25qzl82dgrotxplsjbqmdzaqk0ytzzjzepxmg02cephetzoqg",
+   "d": "2026-12-27T21:29:05Z",
+   "title": "West Virginia behind the curve in developing gas-fired power plants — The State Journal",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE53ZTdHdDZ3c1M5dXlUN0EtaUh6X1c5UEQ3X1o2ZE1jNTJ0ZHVDV1ZyZ1RTNUdaMVU5T3ZvUm1JNkVYbHBYUUx0bXRHVmVDLTFNS3gwS25QZl82dGRoTXplSjBqMDZaQk0yTzZjZEpXMG02cEpHeTZOQg?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-28T11:48:40Z",
+   "story": "vdltfns3gws25qzl82dgrotxplsjbqmdzaqk0ytzzjzepxmg02cephetzoqg"
+  },
+  {
+   "id": "zuhpte9cowjrt001sdi1offqaznqogdfvnpznkcwmjfbx3j6shhvakvxennn",
+   "d": "2026-12-27T21:01:15Z",
+   "title": "Mon Power opens new Webster County service center — The State Journal",
+   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQT09Ha2RzOHZPR2xvRjl4X21nN1Y4Wnc0Nl9VSk1mbU8xQUVNeVpoZGdzWm1GTUN4eEJjMEhzVS1aU3pKaVk3TVZGOEpFUlh2V1VMZXpqWERBOGhqYlVnTHlZMEpDTlVGMWxpWndoZUhPTE9COWJRT001SDI1OFFqazNQOGdFVnpzNkcwMjFBX3J6SHhvakVXenNn?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-28T11:48:40Z",
+   "story": "zuhpte9cowjrt001sdi1offqaznqogdfvnpznkcwmjfbx3j6shhvakvxennn"
+  },
   {
    "id": "virginia-campus-construction-after-steel-frame-collapse-tldr",
    "d": "2026-12-27T04:29:00Z",
@@ -104,6 +185,19 @@
    "via": "bing-dc",
    "seen": "2026-12-25T10:45:20Z",
    "story": "and-70-of-americans-want-nothing-built-near-them-ar-aa2kio5l"
+  },
+  {
+   "id": "ic-backlash-on-data-centers-transmission-lines-flock-cameras",
+   "d": "2026-12-24T09:30:00Z",
+   "title": "Looking Back: 2026 marked by public backlash on data centers, transmission lines, Flock cameras",
+   "url": "https://www.wvnews.com/article/looking-back-2026-marked-by-public-backlash-on-data-centers-transmission-lines-flock-cameras",
+   "source": "WV News",
+   "summary": "The residents of West Virginia are never afraid to make their opinions known, particularly when they believe strongly in — or against — a certain cause.",
+   "projects": [],
+   "energy": true,
+   "via": "bing-valleylink",
+   "seen": "2026-12-28T11:48:40Z",
+   "story": "ic-backlash-on-data-centers-transmission-lines-flock-cameras"
   },
   {
    "id": "for-philippis-22-million-reservoir-project-to-begin-in-2027",
@@ -445,6 +539,18 @@
    "via": "bing-dc",
    "seen": "2026-12-22T19:26:33Z",
    "story": "ms-structural-collapse-at-monarch-site-prior-to-nscale-pause"
+  },
+  {
+   "id": "obm1lszh0c1g0dko1d1pxsm1ox1lyohe4bdjrc1i2qm9qxzvultrfzmhuzhc",
+   "d": "2026-12-22T08:00:00Z",
+   "title": "Other states have adopted data center restrictions. What could West Virginia do? — The Jackson Herald",
+   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQejhkWE04WGgwR2VSVE5XelBvQzE2clYyTTVtTmxfcW5kQW1ZdkZ4bHJZaE9iNEdjS1dHQ2tQZVZXOXg4V2ZXeFp2LUY3ZUluOWxfdm8yQ2hTSWNXbnVEZGpXVDRZWWFfTVRISjc0d2lscl9SU09sLUVOZTE0amR1enhibnhwRGFtdFJnSFlObm1lSzh0c1g0dko1d1pxSm1oX1lyOHE4bDJRc1I2Qm9QXzVuLTRfZmhUZHc?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-wvnews",
+   "seen": "2026-12-28T11:48:40Z",
+   "story": "pbddoq0s3b09wqnbtsexhade0burenldzbxpmotdzukrzzuf5ykm4btdwr2c"
   },
   {
    "id": "sident-brian-sanson-on-west-virginias-50-by-50-energy-policy",
@@ -1219,6 +1325,19 @@
    "via": "bing-dc",
    "seen": "2026-12-17T22:13:44Z",
    "story": "ghs-sale-of-flagship-west-virginia-data-center-report-886217"
+  },
+  {
+   "id": "0zvzzumxpuzvy5qzbnc09im0lxx1lplxvgzmzpcxfqnklrouvimwf0b1hmzw",
+   "d": "2026-12-17T08:00:00Z",
+   "title": "Ohio, West Virginia join multistate complaint seeking PJM governance reforms — River Cities Register",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQYkpHVm9Hem1IWUw4R2RLemFITlVxZ0tVOXhlbWt2cXZzNDdISGhJWlA5ckdKMzlyYXVsRHlhel9vMllXNENrOHJqc080R2tuVkpsT3ctV3hYUEJjZ2h6U2VBejNwQ2JSSElfanFUU0RDVmdlWmZGUGkyZjVDNk9QSE9LRHd0UHktT00zVzZuMXpUZVY5QzBnc09IM0lXX1lPLXVGZmZPcXFqNklrOUViMWF0b1hMZw?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-28T11:48:40Z",
+   "story": "0zvzzumxpuzvy5qzbnc09im0lxx1lplxvgzmzpcxfqnklrouvimwf0b1hmzw"
   },
   {
    "id": "for-financing-here-s-what-that-means-for-nvidia-ar-aa2jkvye",
@@ -5376,130 +5495,6 @@
    "via": "bing-nscale",
    "seen": "2026-11-05T20:04:00Z",
    "story": "nvidia-credit-guarantees-nscale-west-virginia"
-  },
-  {
-   "id": "y-ai-articles-microsoft-just-walked-away-huge-171341855-html",
-   "d": "2026-11-05T09:13:00Z",
-   "title": "Microsoft Just Walked Away From a Huge AI Deal",
-   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-just-walked-away-huge-171341855.html",
-   "source": "Yahoo Finance",
-   "summary": "Microsoft previously pulled out of plans to anchor Nscale's flagship data-center project in Essex after power-connection delays pushed expected supply into the 2030s. Nscale is also developing a ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-29T07:39:05Z",
-   "story": "y-ai-articles-microsoft-just-walked-away-huge-171341855-html"
-  },
-  {
-   "id": "-deals-fresh-blow-to-nscale-s-35bn-ipo-ambitions-ar-aa2gp5yp",
-   "d": "2026-11-05T05:17:00Z",
-   "title": "Microsoft deals fresh blow to Nscale’s $35bn IPO ambitions",
-   "url": "https://www.msn.com/en-gb/news/other/microsoft-deals-fresh-blow-to-nscale-s-35bn-ipo-ambitions/ar-AA2gP5yP",
-   "source": "City A.M. on MSN",
-   "summary": "British AI darling Nscale has suffered another setback ahead of its planned $35bn (£26bn) stock market listing after Microsoft walked away from a potential data centre deal worth tens of billions of ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-05T20:04:00Z",
-   "story": "-deals-fresh-blow-to-nscale-s-35bn-ipo-ambitions-ar-aa2gp5yp"
-  },
-  {
-   "id": "les-microsoft-declines-nscale-texas-expansion-062524546-html",
-   "d": "2026-11-04T22:25:00Z",
-   "title": "Microsoft declines Nscale Texas expansion ahead of $35 bln IPO - report",
-   "url": "https://finance.yahoo.com/technology/ai/articles/microsoft-declines-nscale-texas-expansion-062524546.html",
-   "source": "Yahoo Finance",
-   "summary": "Microsoft has declined to expand its Texas data center lease with Nscale, the Financial Times reported on Thursday, a fresh setback for the British AI infrastructure firm as it prepares a roughly $35 ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-05T20:04:00Z",
-   "story": "les-microsoft-declines-nscale-texas-expansion-062524546-html"
-  },
-  {
-   "id": "content-668e6ef8-88a1-4bef-8664-8f495baf09f8",
-   "d": "2026-11-04T15:59:00Z",
-   "title": "Microsoft rejects multibillion-dollar AI deal with UK’s Nscale",
-   "url": "https://www.ft.com/content/668e6ef8-88a1-4bef-8664-8f495baf09f8?syn-25a6b1a6=1",
-   "source": "Financial Times",
-   "summary": "Fresh blow ahead of start-up’s IPO as tech giant turns down option to more than double Texas data centre contract ...",
-   "projects": [
-    "monarch"
-   ],
-   "via": "bing-nscale",
-   "seen": "2026-11-05T11:07:12Z",
-   "story": "content-668e6ef8-88a1-4bef-8664-8f495baf09f8"
-  },
-  {
-   "id": "articles-2546249-judge-oks-353m-bid-for-power-plant-in-ch-11",
-   "d": "2026-11-04T12:54:00Z",
-   "title": "Judge OKs $353M Bid For Power Plant In Ch. 11",
-   "url": "https://www.law360.com/bankruptcy-authority/articles/2546249/judge-oks-353m-bid-for-power-plant-in-ch-11",
-   "source": "Law360",
-   "summary": "A Delaware bankruptcy judge has given West Virginia coal plant operator Omnis Pleasants the go-ahead to accept an approximately $353 million baseline bid for its assets in an auction to be held next ...",
-   "projects": [],
-   "energy": true,
-   "via": "bing-coalplant",
-   "seen": "2026-11-11T17:14:54Z",
-   "story": "articles-2546249-judge-oks-353m-bid-for-power-plant-in-ch-11"
-  },
-  {
-   "id": "ginia-mason-county-wv-mason-county-passes-school-excess-levy",
-   "d": "2026-11-04T02:43:39Z",
-   "title": "Mason County passes school excess levy",
-   "url": "https://www.wowktv.com/news/west-virginia/mason-county-wv/mason-county-passes-school-excess-levy/",
-   "source": "WOWK 13",
-   "summary": "MASON COUNTY, W.Va. (WOWK) - The excess levy for Mason County Schools has passed at the polls, and schools could now see major tax revenue from two high-impact data centers coming to the county. According to the Mason County Clerk's office, the levy passed with 52.8% of the vote,",
-   "projects": [
-    "hb2014"
-   ],
-   "via": "wowk",
-   "seen": "2026-11-04T11:06:45Z",
-   "story": "ginia-mason-county-wv-mason-county-passes-school-excess-levy"
-  },
-  {
-   "id": "2026-11-03-marl-back-on-preston-county-agenda",
-   "d": "2026-11-03T21:33:52Z",
-   "title": "MARL back on Preston County agenda",
-   "url": "https://www.dominionpost.com/2026/11/03/marl-back-on-preston-county-agenda/",
-   "source": "The Dominion Post",
-   "summary": "KINGWOOD – The Mid-Atlantic Resiliency Link project was back on the County Commission agenda this week with commissioners working to put together and file a second resolution opposing the project. County Administrator Nathan Raybeck told commissioners he received an update from M",
-   "projects": [
-    "marl"
-   ],
-   "via": "dompost",
-   "seen": "2026-11-04T01:27:29Z",
-   "story": "2026-11-03-marl-back-on-preston-county-agenda"
-  },
-  {
-   "id": "ourist-destination-are-responding-to-data-center-development",
-   "d": "2026-11-03T18:15:08Z",
-   "title": "How Residents Of A W.Va. Tourist Destination Are Responding To Data Center Development",
-   "url": "https://wvpublic.org/story/energy-environment/how-residents-of-a-w-va-tourist-destination-are-responding-to-data-center-development/",
-   "source": "WV Public Broadcasting",
-   "by": "Mason Adams",
-   "summary": "Dan Parks has been reporting on data center development in Tucker County, West Virginia. Parks writes a Substack called Country Roads News, which covers a rural county that’s home to Dolly Sods, Canaan Valley, Blackwater Falls and about 6,700 people. Inside Appalachia Host Mason ",
-   "projects": [],
-   "via": "wvpb",
-   "seen": "2026-12-06T00:12:33Z",
-   "story": "ourist-destination-are-responding-to-data-center-development"
-  },
-  {
-   "id": "ine-pushed-article-308235f2-791f-4317-8c2f-580c8aa21d56-html",
-   "d": "2026-11-03T13:39:00Z",
-   "title": "Valley Link Cost Estimates Increase to $5.1B, Timeline Pushed",
-   "url": "https://www.loudounnow.com/news/valley-link-cost-estimates-increase-to-5-1b-timeline-pushed/article_308235f2-791f-4317-8c2f-580c8aa21d56.html",
-   "source": "Loudoun Now",
-   "summary": "The cost estimates for the Valley Link transmission lines planned to cross through northern Loudoun have nearly doubled since the electrical grid expansion was first commissioned by the regional power ...",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "bing-valleylink",
-   "seen": "2026-11-04T01:27:29Z",
-   "story": "ine-pushed-article-308235f2-791f-4317-8c2f-580c8aa21d56-html"
   }
  ]
 }
