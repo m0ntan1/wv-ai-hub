@@ -411,7 +411,7 @@
   "end": "2026-12-08",
   "type": "legislature",
   "title": "Legislative interim meetings",
-  "desc": "The last interim meetings before the 2027 session.",
+  "desc": "Interim meetings in December, ahead of the 2027 session.",
   "venue": "State Capitol",
   "county": "Statewide",
   "host": "WV Legislature",
@@ -506,7 +506,7 @@
   "approx": true,
   "type": "psc",
   "title": "PSC Staff recommendation on AEP's FRR status",
-  "desc": "Staff's recommendation on whether Appalachian Power and Wheeling Power keep supplying their own capacity (Fixed Resource Requirement) instead of buying in PJM's data-center-driven capacity auction. Due 60 days after the Oct 30 utility responses; Dec 29 is our count of those 60 days.",
+  "desc": "Staff's recommendation on whether Appalachian Power and Wheeling Power keep supplying their own capacity (Fixed Resource Requirement) instead of buying in PJM's data-center-driven capacity auction. The Commission's June 17, 2026 procedural order, as the PSC's activity list summarizes it, sets it 60 days after the companies' responses; the last came Oct 30, so Dec 29 is our count.",
   "county": "Statewide",
   "host": "PSC, Case 25-0450-E-GI",
   "project": "hb2014",
@@ -514,6 +514,34 @@
    {
     "label": "PSC docket",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=84852"
+   },
+   {
+    "label": "PSC activity list for Case 25-0450-E-GI (June 17 order summary)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/tblCaseActivitiesList.cfm?CaseID=84852"
+   }
+  ]
+ },
+ {
+  "id": "interims-jan",
+  "date": "2027-01-11",
+  "end": "2027-01-12",
+  "type": "legislature",
+  "title": "Legislative interim meetings, Jan 11-12",
+  "desc": "Joint interim committees meet before the 2027 session. The Legislature's schedule lists the Joint Committee on Energy and Public Works for 9 to 11 a.m. Jan 12 in the House Chamber, and the Legislative Rule-Making Review Committee for 4 to 5 p.m. Jan 12. No agendas were posted as of Dec 28.",
+  "venue": "State Capitol",
+  "address": "1900 Kanawha Blvd. E., Charleston, WV 25305",
+  "county": "Kanawha",
+  "host": "WV Legislature",
+  "how": "The Legislature says the schedule is subject to change; agendas are posted on its interim page.",
+  "project": "hb2014",
+  "sources": [
+   {
+    "label": "Legislature: Jan 11-12, 2027 interim schedule",
+    "url": "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027"
+   },
+   {
+    "label": "Legislature: Jan 11-12 agendas",
+    "url": "https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.cfm?day1=01/11/2027"
    }
   ]
  },
