@@ -41,11 +41,11 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 
 | | |
 |---|---|
-| **Rule** | Never pass a login, a paywall or a human check. Honor a direct no from an outlet or a person. Stop when a site says slow down. Stop when our own tools refuse. Subscriber outlets: only what shows before the block. |
+| **Rule** | Never pass a login, a paywall or a human check. Honor a direct no from an outlet or a person. Stop when a site says slow down. Stop when our own tools refuse. Subscriber outlets: text the page serves to our own request is background, for narrative only, never quoted or cited; headline and link with credit may be cited. Nothing tries to defeat a block. |
 | **Why** | Lawful, and how a good-faith actor behaves. |
 | **Applies** | Every run |
 | **Enforced** | Audit fails a run that crosses a stop |
-| **Decision** | L-009, L-024 |
+| **Decision** | L-009, L-024, L-046 |
 
 ### S-04  Personal sites need permission
 
