@@ -668,7 +668,7 @@
   "id": "fort-martin-intervenors",
   "group": "Companies & Counsel",
   "name": "Fort Martin intervenors",
-  "role": "WV Coal Association, Gas & Oil Association of WV, WV Manufacturers Association, WV Energy Users Group (WVEUG), Building & Construction Trades Council.",
+  "role": "Parties on the Dec 9, 2026 service list besides the companies, PSC Staff and the Consumer Advocate: WV Coal Association, United Mine Workers of America, Gas & Oil Association of WV, State Building & Construction Trades Council, WV Manufacturers Association, WV Energy Users Group (WVEUG), WV Chamber of Commerce, Sierra Club, Citizen Action Group / Solar United Neighbors / Energy Efficient WV, and Longview Power with Mountain State Clean Energy.",
   "projects": [
    "fortmartin"
   ],
@@ -676,9 +676,13 @@
    {
     "label": "PSC docket",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85785"
+   },
+   {
+    "label": "Gas and Oil Association / Building Trades reply, Dec 9, 2026 (certificate of service lists counsel of record)",
+    "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675826&NotType=WebDocket"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-28"
  },
  {
   "id": "utilities",
