@@ -643,7 +643,7 @@
      "body": [
       "- **Tamarack's dates** rest on one Gazette-Mail report. We haven't opened the plan; the DEP's document system requires a login.",
       "- **The Hope Gas line.** We found no Public Service Commission filing for it. Its length, route, whether the Monarch pipeline stormwater permit covers it, and whether it's finished (the March target was the end of 2026) are not confirmed.",
-      "- **Local votes.** The July 28 minutes record none. In September a commissioner told WSAZ the Commission had written lawmakers seeking HB 2014 changes [15]. The Commission's other 2026 minutes are scanned images we haven't read yet.",
+      "- **Local votes.** None on approving either campus, which the law leaves to the state. The Commission's 2026 minutes, read in full on Dec 27, do record two related votes. On June 25, in a special session, it voted unanimously to sell the old Mason County Airport property and an excess wooded fairgrounds tract to the Mason County Development Authority, which told it the land is needed for the Monarch Compute Campus [26]. On Aug 20 it voted to send lawmakers and the state Data Economy Office a letter asking to amend HB 2014 with a \"Local Siting Favorability Score for Housing and Farmland\" [27], the letter a commissioner described to WSAZ in September [15]. The July 28 special session recorded no vote.",
       "- **Building 2.** No deal, no lapse and no extension has been announced. We don't know which.",
       "- **Which law** keeps certification petitions secret. The Herald-Dispatch cites HB 2014; our site data cites a 2026 bill, HB 4983. We'll settle it.",
       "- **The pause:** how many workers it affects, and when work restarts. Nscale gave no count and no date. We haven't seen the final air permit.",
@@ -771,6 +771,16 @@
      "n": 25,
      "label": "Jeff Jenkins, \"Nscale temporarily pausing construction at sprawling Monarch Compute Campus as company seeks to finalize financing for data centers,\" MetroNews, Dec 9, 2026",
      "url": "https://wvmetronews.com/2026/12/09/nscale-temporarily-pausing-construction-at-sprawling-monarch-compute-campus-as-company-seeks-to-finalize-financing-for-data-centers/"
+    },
+    {
+     "n": 26,
+     "label": "Mason County Commission, minutes of the June 25, 2026 special session, with the two resolutions approving sale and transfer to the Mason County Development Authority (scanned; read by OCR Dec 27, 2026; pp 1-8)",
+     "url": "https://masoncountywv.gov/wp-content/uploads/2026/07/06-25-2026_Co_Comm_Minutes.pdf"
+    },
+    {
+     "n": 27,
+     "label": "Mason County Commission, minutes of Aug 20, 2026, with the attached letter dated July 28, 2026 (scanned; read by OCR Dec 27, 2026; pp 2, 7-9)",
+     "url": "https://masoncountywv.gov/wp-content/uploads/2026/08/08-20-2026_Co_Comm_Minutes.pdf"
     }
    ],
    "credits": "Researched by our internal research team: Declan Cross on the records, Mercer Lang checking our work, and Piper Combs keeping track of our sources. They are AI personas, as is Rook Calloway, who wrote and voiced this episode. A human editor approved it.",
@@ -1254,7 +1264,7 @@
     },
     {
      "n": 28,
-     "label": "PSC Case 26-0075-E-CN, \"Joint Reply Brief of Intervenors Monongalia County Commission, Preston County Commission, Hampshire County Commission, and Mineral County Commission,\" Dec. 4, 2026 (pages 1 to 2 of 33 read Dec. 7)",
+     "label": "PSC Case 26-0075-E-CN, \"Joint Reply Brief of Intervenors Monongalia County Commission, Preston County Commission, Hampshire County Commission, and Mineral County Commission,\" Dec. 4, 2026 (pages 1 to 2 of 33 read Dec. 7; all 33 read Dec. 27)",
      "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=675573"
     },
     {
@@ -2450,7 +2460,7 @@
     },
     {
      "n": 30,
-     "label": "Daniel W. Egnatoff, Direct Testimony for Commission Staff (DWE-D), filed Sep 8, 2026, Case 26-0075-E-CN, pp. 1, 28, 37-42 (hearing exhibit set, PSC docket); and J. Logan Mantz, Direct Testimony for the Hampshire County Commission (JLM-D), p. 5, citing Staff's August 2026 engineering memorandum. Case page",
+     "label": "Daniel W. Egnatoff, Direct Testimony for Commission Staff (DWE-D), filed Sep 8, 2026, Case 26-0075-E-CN, pp. 1, 28, 37-42 (hearing exhibit set, PSC docket); and J. Logan Mantz, Direct Testimony for the Hampshire County Commission (JLM-D), p. 4, citing Staff's August 2026 engineering memorandum. Case page",
      "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=85745"
     },
     {
@@ -4377,7 +4387,7 @@
     },
     {
      "n": 14,
-     "label": "Preston County Commission, minutes of Nov 9, 2026 (item C, MARL Project Resolution, roll call 3-0, with the signed resolution attached)",
+     "label": "Preston County Commission, minutes of Nov 9, 2026 (item C, MARL Project Resolution, roll call 3-0, p. 18). The minutes say the resolution is attached, but the posted file does not include it; its text is in Preston's Nov 10, 2026 filing in PSC Case 26-0075-E-CN",
      "url": "https://www.prestoncountywv.gov/AgendaCenter/ViewFile/Minutes/_11092026-143",
      "more": [
       "https://www.wboy.com/wp-content/uploads/sites/43/2026/11/SKM_4051i26110915520.pdf"

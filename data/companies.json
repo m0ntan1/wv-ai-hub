@@ -224,7 +224,7 @@
   {
    "id": "firstenergy", "name": "FirstEnergy (Mon Power, Potomac Edison)", "tranche": "companies", "listing": "public", "ticker": "FE",
    "sec": {"cik": "0001031296"}, "docket": ["frr"], "projects": ["fortmartin", "valleylink"], "node": "monpower",
-   "tie": "Its West Virginia utilities want to convert the Fort Martin coal plant to a $2.48 billion gas plant (PSC case 26-0108-E-CN). FirstEnergy is also a partner in the Valley Link 765 kV line.",
+   "tie": "Its West Virginia utilities won PSC approval on Nov 17, 2026 for a new $2.48 billion gas plant at the existing Fort Martin coal station (PSC case 26-0108-E-CN, reconsideration petitions pending). FirstEnergy is also a partner in the Valley Link 765 kV line.",
    "sources": [
     {"label": "WVPB: Fort Martin", "url": "https://wvpublic.org/story/energy-environment/application-to-convert-coal-fired-fort-martin-to-gas-submitted-to-psc/"},
     {"label": "Dominion Post: Valley Link", "url": "https://www.dominionpost.com/2026/09/16/psc-opens-case-file-for-valley-link-transmission-line-protests/"}

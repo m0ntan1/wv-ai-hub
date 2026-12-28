@@ -561,16 +561,17 @@
  {
   "id": "fm-update",
   "date": "2027-01-31",
-  "label": "Jan 2027",
-  "approx": true,
   "type": "psc",
   "title": "Fort Martin: first construction and cost update",
-  "desc": "Under the PSC's Nov 17, 2026 approval of Mon Power and Potomac Edison's 1,200 MW gas plant and solar projects, the companies must start updating the commission on construction and costs in January 2027 (Case 26-0108-E-CN).",
+  "desc": "Under the PSC's Nov 17, 2026 order approving Mon Power and Potomac Edison's 1,200 MW gas plant and solar projects, the companies must update the commission on construction progress and costs with their Jan 31 annual filings, starting Jan 31, 2027. The updates are filed as closed entries in the case and do not change the surcharge schedule (Case 26-0108-E-CN).",
   "county": "Statewide",
   "host": "PSC, Case 26-0108-E-CN",
   "project": "fortmartin",
-  "flag": "From WDTV's report of the order; we have not opened the order itself.",
   "sources": [
+   {
+    "label": "PSC, Case 26-0108-E-CN, Commission Order, Nov 17, 2026 (pp 36, 46)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307"
+   },
    {
     "label": "WDTV: PSC approval, Nov 17, 2026",
     "url": "https://www.wdtv.com/2026/11/17/west-virginia-psc-approves-natural-gas-plant-mon-county-three-solar-projects/"
@@ -1256,8 +1257,12 @@
   "host": "PSC, Case 26-0108-E-CN",
   "how": "Filed by the utilities. Read it on the PSC docket for Case 26-0108-E-CN.",
   "project": "fortmartin",
-  "flag": "The Jan 31 date and the response schedule come from WV News's account of the groups' opening brief, which describes the order; we have not opened the order itself.",
+  "flag": "The order's ordering paragraphs also say the first surcharge is filed \"on or before December 1, 2026\" (p 45), next to the Jan 31, 2027 filing they spell out; we show Jan 31.",
   "sources": [
+   {
+    "label": "PSC, Case 26-0108-E-CN, Commission Order, Nov 17, 2026 (pp 45-46)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307"
+   },
    {
     "label": "WV News (Staff Reports), Dec 18, 2026",
     "url": "https://www.wvnews.com/news/wvnews/groups-appeal-surcharge-for-monongalia-county-data-center-power-plant-that-could-add-14-a/article_415ce417-4b09-4ab2-8d7b-f7f38ab42bf5.html"
@@ -1273,11 +1278,15 @@
   "date": "2027-03-01",
   "type": "psc",
   "title": "Fort Martin: construction-period surcharge set to start",
-  "desc": "The Generation Projects Surcharge the PSC approved on Nov 17, 2026 for Mon Power and Potomac Edison's Fort Martin gas plant and solar projects, charged while they are built, starts Mar 1, 2027 under the Nov 17 order, according to three groups' Dec 10 PSC filing. The groups have asked the PSC to cancel or delay it while they appeal to the state Supreme Court of Appeals, and reconsideration petitions are pending (Case 26-0108-E-CN).",
+  "desc": "The Generation Projects Surcharge the PSC approved on Nov 17, 2026 for Mon Power and Potomac Edison's Fort Martin gas plant and solar projects, charged while they are built, starts Mar 1, 2027 under the Nov 17 order (p 45). The groups have asked the PSC to cancel or delay it while they appeal to the state Supreme Court of Appeals, and reconsideration petitions are pending (Case 26-0108-E-CN).",
   "county": "Statewide",
   "host": "PSC, Case 26-0108-E-CN",
   "project": "fortmartin",
   "sources": [
+   {
+    "label": "PSC, Case 26-0108-E-CN, Commission Order, Nov 17, 2026 (p 45)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=674307"
+   },
    {
     "label": "Citizen Action Group, Solar United Neighbors and Energy Efficient WV, PSC filing dated Dec 10, 2026 (copy posted by WVPB)",
     "url": "https://wvpublic.org/wp-content/uploads/2026/12/CAG-SUN-EEWV-Response-to-Recon-and-Appl.-to-Modify-Effective-Date-clean.pdf"
@@ -1290,8 +1299,7 @@
     "label": "WVPB (Eric Douglas), Dec 11, 2026",
     "url": "https://wvpublic.org/story/energy-environment/groups-ask-to-stop-energy-surcharge-on-first-energy-customers/"
    }
-  ],
-  "flag": "The Mar 1 date is from the three groups' own PSC filing, describing the Nov 17 order; we have not opened the order itself. WVPB says only \"as soon as March.\""
+  ]
  },
  {
   "id": "manilla-ridge-comments",
