@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T19:52:13Z",
+ "updated": "2026-12-28T01:18:47Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "virginia-campus-construction-after-steel-frame-collapse-tldr",
+   "d": "2026-12-27T04:29:00Z",
+   "title": "Nscale pauses West Virginia campus construction after steel frame collapse",
+   "url": "https://www.newsbytesapp.com/news/business/nscale-pauses-west-virginia-campus-construction-after-steel-frame-collapse/tldr",
+   "source": "NewsBytes",
+   "summary": "A West Virginia state agency confirmed a structural collapse at Nscale's data centre site for Anthropic, sparking AI funding crisis concerns and a warning from Elon Musk.",
+   "projects": [
+    "monarch"
+   ],
+   "via": "bing-nscale",
+   "seen": "2026-12-28T01:18:47Z",
+   "story": "virginia-campus-construction-after-steel-frame-collapse-tldr"
+  },
   {
    "id": "wvrwqnlyzuqymfhvbhdvmxjob3ptuldxnc13mldzx05nnfaty1beq3nwu1jh",
    "d": "2026-12-26T10:00:00Z",
@@ -65,6 +79,18 @@
    "projects": [],
    "via": "bing-dc",
    "seen": "2026-12-26T01:18:09Z",
+   "story": "trump-data-centers-alabama-louisiana-west-virginia"
+  },
+  {
+   "id": "ticles-trump-encourages-data-center-operators-120000382-html",
+   "d": "2026-12-25T04:00:00Z",
+   "title": "Trump encourages data center operators to build in red states like Louisiana, Alabama and West Virginia",
+   "url": "https://finance.yahoo.com/technology/ai/articles/trump-encourages-data-center-operators-120000382.html",
+   "source": "Yahoo Finance",
+   "summary": "President Donald Trump, for one, is a proud member of the pro-AI camp despite the stigmas surrounding the tech's development, and frequently touts, invests in and encourages AI innovation and adoption ...",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2026-12-28T01:18:47Z",
    "story": "trump-data-centers-alabama-louisiana-west-virginia"
   },
   {
@@ -5268,7 +5294,7 @@
    ],
    "via": "wsaz",
    "seen": "2026-11-06T11:04:07Z",
-   "story": "nty-landowners-oppose-proposed-valley-link-transmission-line"
+   "story": "60-mile-transmission-line-hear-from-kanawha-county-residents"
   },
   {
    "id": "valley-link-transmission-line-open-house-held-in-sissonville",
@@ -5282,7 +5308,7 @@
    ],
    "via": "wowk",
    "seen": "2026-11-06T11:04:07Z",
-   "story": "nty-landowners-oppose-proposed-valley-link-transmission-line"
+   "story": "60-mile-transmission-line-hear-from-kanawha-county-residents"
   },
   {
    "id": "60-mile-transmission-line-hear-from-kanawha-county-residents",
@@ -5474,33 +5500,6 @@
    "via": "bing-valleylink",
    "seen": "2026-11-04T01:27:29Z",
    "story": "ine-pushed-article-308235f2-791f-4317-8c2f-580c8aa21d56-html"
-  },
-  {
-   "id": "dzzntgcxthlvodnswud4cmrsclyxrfjwzhjlakpqm0vwn3f2q2uybdlyywcw",
-   "d": "2026-11-03T12:51:00Z",
-   "title": "New supply contract prompts restart of idled West Virginia coal mine",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOSzFleFo2Y2pXQjc2ZW43cjlIV25XUW92OUJQZWg2NThwWkE5dkhNXzBjd205UHNJQkJSaWVxcmxzblhjVTdJQ3hicG9mY0ZRQTRBeloxQmVJYU0tb3JPaUVOcG9nM1plT08tZVBQb2xiU3VtQnIxdGg5UkpPVmIyc2xzalBQb2RpenBDUjBBMXo0UVA2bmxTN04wUHdDZU5JNzd6RUlxU19Yb0FJSG1oNzFPSlZHLUtNaDlEdzZNTGcxTHlVODNSWUd4cmRsclYxRFJWZHJlakpqM0VWN3F2Q2UybDlyYWcw?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "energy": true,
-   "via": "gnews-wvnews",
-   "seen": "2026-11-06T15:12:47Z",
-   "story": "tucker-tucker-county-coal-mine-to-restart-operations-in-2027"
-  },
-  {
-   "id": "nty-landowners-oppose-proposed-valley-link-transmission-line",
-   "d": "2026-11-03T01:06:54Z",
-   "title": "Barbour County landowners oppose proposed Valley Link transmission line",
-   "url": "https://www.wdtv.com/2026/11/03/barbour-county-landowners-oppose-proposed-valley-link-transmission-line/",
-   "source": "WDTV 5",
-   "summary": "Barbour County landowners gathered Monday to voice opposition to the proposed Valley Link transmission line, saying their farms and livelihoods are at stake.",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "wdtv",
-   "seen": "2026-11-03T13:03:33Z",
-   "story": "nty-landowners-oppose-proposed-valley-link-transmission-line"
   }
  ]
 }
