@@ -184,6 +184,12 @@ def call(req, what):
 # "marrow", but "marl" as the one-syllable word (tested 2026-12-04: heard "Marl", 0.28 s).
 SAY = [
     (r'\bM-?A-?R-?L\b', 'marl'),   # the Mid-Atlantic Resiliency Link: locals say "marl" (rhymes with snarl), never M-A-R-L
+    # Appalachia and Appalachian: locals say app-uh-LATCH-uh and app-uh-LATCH-un, never LAY (editor, Dec 28, 2026:
+    # "fix all versions of the word"; decision L-047). The written form is hit or miss on eleven_v4 (Dec 28 test: 1 of 4
+    # takes of "Appalachian Power" said LAY, as did the Dec 28 Read's first one); the respellings measured LATCH every take.
+    # Speech-to-text still hears "Appalachia(n)", so the transcript check is unchanged. Covers -n, -ns, 's, any case.
+    (r'(?i)\bappalachian(s?)\b', r'Appalatchin\1'),
+    (r'(?i)\bappalachia\b', 'Appalatcha'),
 ]
 
 def spoken(text):
