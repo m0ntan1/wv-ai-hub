@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:38:47Z",
+ "updated": "2026-12-29T07:20:46Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -106,6 +106,20 @@
    "via": "gnews-wvnews",
    "seen": "2026-12-28T11:48:40Z",
    "story": "1pzxfnsmpncxriote2awdyckxvthhvtgg4ewoxsg1deni0dglosg5kamfacw"
+  },
+  {
+   "id": "vfewqktaum1tenvxwfb1dzfwtu1tb05wek5st3ztt29uugdywjzkm25megcw",
+   "d": "2026-12-28T02:09:36Z",
+   "title": "West Virginia Gov. Justice: Coal miner dies in accident Friday morning",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOTnF3c1JDUWU2d3FYZ2tsM2pKcDR4REdFbG9wUk9LV3VDUjI2aUhSQWxsbEVJWFI1bXRoX1A0WXcwMEpMSko1UmVjalRaYjVLcUFhOENPVGYzdXNVRzVQNEJtbWhZcnNHTWVDNDI3emFHcjBaVFEwQktaUm1tenVXWFB1dzFWTU1tb05Wek5ST3ZtT29UUGdyWjZKM25meGcw?oc=5",
+   "source": "WV News",
+   "summary": "",
+   "projects": [],
+   "energy": true,
+   "via": "gnews-wvnews",
+   "seen": "2026-12-29T07:20:46Z",
+   "q": "incident story (coal mine)",
+   "story": "vfewqktaum1tenvxwfb1dzfwtu1tb05wek5st3ztt29uugdywjzkm25megcw"
   },
   {
    "id": "rbgfpcevqz2fic0pybfbkluxwnklkumvklwj4ow1bve51rglpcflin2nxnmc",
@@ -5482,19 +5496,6 @@
    "via": "metronews",
    "seen": "2026-11-06T01:36:43Z",
    "story": "60-mile-transmission-line-hear-from-kanawha-county-residents"
-  },
-  {
-   "id": "2026-11-05-how-west-virginia-democrats-won",
-   "d": "2026-11-05T21:45:13Z",
-   "title": "Anger over data centers, insurance and education helped these Democrats win seats in West Virginia",
-   "url": "https://mountainstatespotlight.org/2026/11/05/how-west-virginia-democrats-won/",
-   "source": "Mountain State Spotlight",
-   "summary": "Democrats chipped away at the Republican majority gaining 12 seats in the House and 2 in the Senate. Anger over data centers, insurance and education helped these Democrats win seats in West Virginia appeared first on Mountain State Spotlight , West Virginia's civic newsroom.",
-   "projects": [],
-   "via": "spotlight",
-   "seen": "2026-11-06T01:36:43Z",
-   "story": "2026-11-05-how-west-virginia-democrats-won",
-   "by": "Josephine Johnson"
   }
  ]
 }
