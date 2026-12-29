@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:22:58Z",
+ "updated": "2026-12-29T23:45:36Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "ican-water-authorized-for-68-3m-investment-rates-to-increase",
+   "d": "2026-12-29T20:18:53Z",
+   "title": "West Virginia American Water authorized for $68.3M investment, rates to increase",
+   "url": "https://www.wowktv.com/news/west-virginia/west-virginia-american-water-authorized-for-68-3m-investment-rates-to-increase/",
+   "source": "WOWK 13",
+   "by": "Jessica Patterson",
+   "summary": "CHARLESTON, W.Va. (WOWK) - West Virginia American Water has been authorized to invest millions in improving water lines in 2027, but it will mean an increase in customers' rates. The Public Service Commission of West Virginia announced on Tuesday that it has approved the $68.3 mi",
+   "projects": [],
+   "energy": true,
+   "via": "wowk",
+   "seen": "2026-12-29T23:45:36Z",
+   "story": "ican-water-authorized-for-68-3m-investment-rates-to-increase"
+  },
   {
    "id": "pendleton-5000-still-without-power-in-pendleton-county",
    "d": "2026-12-29T15:57:28Z",
