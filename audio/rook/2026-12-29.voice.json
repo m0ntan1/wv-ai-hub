@@ -1,0 +1,135 @@
+{
+ "id": "2026-12-29",
+ "model": "eleven_v4",
+ "voice_id": "u1vKrnJxYEQ6x1XJDwJt",
+ "script": "audio/rook/2026-12-29.script.md",
+ "characters": 4841,
+ "duration_s": 329.5,
+ "sections": [
+  {
+   "section": "intro",
+   "chars": 136,
+   "takes": 1,
+   "match": 0.933,
+   "missed_quotes": []
+  },
+  {
+   "section": "p0",
+   "chars": 493,
+   "takes": 1,
+   "match": 0.846,
+   "missed_quotes": []
+  },
+  {
+   "section": "p1",
+   "chars": 540,
+   "takes": 1,
+   "match": 0.965,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2",
+   "chars": 552,
+   "takes": 1,
+   "match": 0.886,
+   "missed_quotes": []
+  },
+  {
+   "section": "p3",
+   "chars": 581,
+   "takes": 1,
+   "match": 0.873,
+   "missed_quotes": []
+  },
+  {
+   "section": "p4",
+   "chars": 441,
+   "takes": 1,
+   "match": 0.981,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5",
+   "chars": 560,
+   "takes": 1,
+   "match": 0.833,
+   "missed_quotes": []
+  },
+  {
+   "section": "p6",
+   "chars": 651,
+   "takes": 1,
+   "match": 0.854,
+   "missed_quotes": []
+  },
+  {
+   "section": "p7",
+   "chars": 553,
+   "takes": 1,
+   "match": 0.851,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "chars": 334,
+   "takes": 1,
+   "match": 0.857,
+   "missed_quotes": []
+  }
+ ],
+ "needs_ear_check": [
+  {
+   "section": "p0",
+   "match": 0.846,
+   "missed_quotes": []
+  },
+  {
+   "section": "p2",
+   "match": 0.886,
+   "missed_quotes": []
+  },
+  {
+   "section": "p3",
+   "match": 0.873,
+   "missed_quotes": []
+  },
+  {
+   "section": "p5",
+   "match": 0.833,
+   "missed_quotes": []
+  },
+  {
+   "section": "p6",
+   "match": 0.854,
+   "missed_quotes": []
+  },
+  {
+   "section": "p7",
+   "match": 0.851,
+   "missed_quotes": []
+  },
+  {
+   "section": "outro",
+   "match": 0.857,
+   "missed_quotes": []
+  }
+ ],
+ "music": {
+  "lead": 0.0,
+  "intro_cue": "Calloway",
+  "intro_music_in": 1.69,
+  "intro_bass": 7.19,
+  "song_offset": 5.55,
+  "outro_music_in": 297.74,
+  "outro_bass": 324.22,
+  "outro_loops": 2,
+  "length": 329.42,
+  "file": "assets/audio/music/rook-bed.flac"
+ },
+ "estimate": 2178,
+ "credit_limit": 7000,
+ "retakes_allowed": 0,
+ "limit_stops": [],
+ "credits_used": 1804,
+ "note": "credits_used is the account counter before and after; it can lag by a minute."
+}

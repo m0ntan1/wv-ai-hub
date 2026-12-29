@@ -1,5 +1,11 @@
 [
  {
+  "d": "2026-12-29",
+  "t": "The WV EDA's FY2026 financial statements say its Board amended the $62.5M Mountaineer Gigasystem, LLC commitment after changes in project scope: the $25M paid in October 2023 was forgiven and the other $37.5M de-obligated. The EDA calls it the only project so far to miss its performance metrics for full forgiveness.",
+  "project": "monarch",
+  "src": "https://eda.wv.gov/wp-content/uploads/2026/12/WVEDA-Financial-Statements-6-30-26.pdf"
+ },
+ {
   "d": "2026-12-23",
   "t": "Courthouse News reports that an investor's securities class action against Caterpillar, filed Dec 21 in Dallas federal court, points to Dec 9, when Nscale's Monarch pause was reported; the outlet notes Caterpillar's two-gigawatt generator deal for the campus. The complaint's claims are untested.",
   "project": "monarch",
