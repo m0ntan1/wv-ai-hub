@@ -190,6 +190,13 @@ SAY = [
     # Speech-to-text still hears "Appalachia(n)", so the transcript check is unchanged. Covers -n, -ns, 's, any case.
     (r'(?i)\bappalachian(s?)\b', r'Appalatchin\1'),
     (r'(?i)\bappalachia\b', 'Appalatcha'),
+    # Giga and every word built on it (Mountaineer GigaSystem, gigawatt, gigabit): a hard G and a short i, GIG-uh, like
+    # "gig" (editor, Dec 29, 2026: "Giga is mispronounced"; decision L-048). The written form is hit or miss on eleven_v4:
+    # in the Dec 29 Read two of three "Gigasystem"s measured GEE-ga and one GUY-ga. Speech-to-text hears every version
+    # as "GigaSystem", so the transcript check can't tell them apart; check by ear or with a first-vowel formant measure.
+    (r'(?i)\bgiga[- ]?system\b', 'Gigga-System'),
+    (r'\b[Gg]iga(?=watt|bit|byte|hertz|joule|ton|flop|scale|factory|\b)', lambda m: m.group()[0] + 'igga'),   # not "gigantic"
+    (r'\bGIGA([A-Z]*)\b', lambda m: 'Gigga' + m.group(1).lower()),
 ]
 
 def spoken(text):

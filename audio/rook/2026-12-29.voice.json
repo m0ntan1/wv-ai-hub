@@ -4,7 +4,7 @@
  "voice_id": "u1vKrnJxYEQ6x1XJDwJt",
  "script": "audio/rook/2026-12-29.script.md",
  "characters": 4841,
- "duration_s": 329.5,
+ "duration_s": 329.7,
  "sections": [
   {
    "section": "intro",
@@ -16,9 +16,10 @@
   {
    "section": "p0",
    "chars": 493,
-   "takes": 1,
-   "match": 0.846,
-   "missed_quotes": []
+   "takes": 2,
+   "match": 0.873,
+   "missed_quotes": [],
+   "revoiced": "2026-12-29"
   },
   {
    "section": "p1",
@@ -30,9 +31,10 @@
   {
    "section": "p2",
    "chars": 552,
-   "takes": 1,
+   "takes": 2,
    "match": 0.886,
-   "missed_quotes": []
+   "missed_quotes": [],
+   "revoiced": "2026-12-29"
   },
   {
    "section": "p3",
@@ -80,7 +82,7 @@
  "needs_ear_check": [
   {
    "section": "p0",
-   "match": 0.846,
+   "match": 0.873,
    "missed_quotes": []
   },
   {
@@ -131,5 +133,36 @@
  "retakes_allowed": 0,
  "limit_stops": [],
  "credits_used": 1804,
- "note": "credits_used is the account counter before and after; it can lag by a minute."
+ "note": "credits_used is the account counter before and after; it can lag by a minute.",
+ "revoice": {
+  "d": "2026-12-29",
+  "why": "Giga said hit or miss (editor: \"Giga is mispronounced\"); say-list entry added, decision L-048",
+  "sections": [
+   "p0",
+   "p2"
+  ],
+  "chars": 1045,
+  "splice": [
+   {
+    "section": "p0",
+    "cut": [
+     9.88,
+     41.78
+    ],
+    "old_s": 29.36,
+    "new_s": 29.35
+   },
+   {
+    "section": "p2",
+    "cut": [
+     75.1,
+     114.76
+    ],
+    "old_s": 36.92,
+    "new_s": 37.21
+   }
+  ],
+  "method": "one new take per section on eleven_v4 with the same neighbour context; cut at the gaps either side; loudness matched to the old take; the intro music tail re-rendered from the receipt plan and laid back under p0; 10 ms crossfades; re-encoded 96k mono",
+  "credits_note": "first run 1,804; pronunciation tests about 270; this re-voice 585 by the account counter (1,045 characters, plus transcripts); job total about 2,660 of 7,000"
+ }
 }
