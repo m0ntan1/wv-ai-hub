@@ -62,16 +62,22 @@
   ],
   "timeline": [
    {
-    "d": "2023",
-    "t": "The WV EDA approves a forgivable $62.5M loan to Fidelis subsidiary Mountaineer GigaSystem LLC for an earlier hydrogen plan on the site. $25M was paid out and the second tranche was waived.",
+    "d": "2023-08-16",
+    "t": "The WV EDA board gives final approval to a forgivable performance loan of up to $62.5M to Mountaineer GigaSystem LLC for large-scale hydrogen production in Mason County. The governor's request letter names the company a subsidiary of Fidelis New Energy.",
     "kind": "money",
-    "src": "https://www.wvgazettemail.com/news/energy_and_environment/new-permits-eyed-for-mason-co-data-center-tied-project-after-eight-figure-wv-support/article_6a2e5e86-a19e-442d-831c-24f1760bbf80.html"
+    "src": "https://eda.wv.gov/wp-content/uploads/2024/01/Mountaineer-GigaSystem-LLC-Final-Approval-8-16-2023-High-Impact.pdf"
+   },
+   {
+    "d": "2023-10",
+    "t": "The EDA pays out $25M of the Mountaineer Gigasystem commitment, per its FY2026 financial statements.",
+    "kind": "money",
+    "src": "https://eda.wv.gov/wp-content/uploads/2026/12/WVEDA-Financial-Statements-6-30-26.pdf"
    },
    {
     "d": "2026-03",
-    "t": "Nscale acquires AIPCorp (American Intelligence & Power Corp.), a Fidelis New Energy / 8090 Industries affiliate.",
+    "t": "Nscale acquires all of American Intelligence & Power Corp. (AIPCorp), which includes the Monarch campus, its S-1 says.",
     "kind": "company",
-    "src": "https://www.wvgazettemail.com/news/energy_and_environment/new-permits-eyed-for-mason-co-data-center-tied-project-after-eight-figure-wv-support/article_6a2e5e86-a19e-442d-831c-24f1760bbf80.html"
+    "src": "https://www.sec.gov/Archives/edgar/data/2110365/000119312526395475/ck0002110365-20260918.htm"
    },
    {
     "d": "2026-04-17",
