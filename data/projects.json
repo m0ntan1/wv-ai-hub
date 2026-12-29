@@ -233,6 +233,12 @@
     "src": "https://www.courthousenews.com/investor-accuses-caterpillar-of-inflating-data-center-demand"
    },
    {
+    "d": "2026-10-14",
+    "t": "The WV EDA's financial statements for the year ended June 30, 2026 (auditor's report dated Oct 14) say its Board amended the Mountaineer Gigasystem, LLC contract after \"substantial modifications in project scope\": the $25M disbursed in October 2023 became a forgiven obligation and the remaining $37.5M of the $62.5M commitment was de-obligated, leaving $0 committed. The EDA calls it the only project so far to miss the performance metrics for full forgiveness. The Board's vote date is not given, and the statements do not name Monarch.",
+    "kind": "money",
+    "src": "https://eda.wv.gov/wp-content/uploads/2026/12/WVEDA-Financial-Statements-6-30-26.pdf"
+   },
+   {
     "t": "Building 2: whether Nscale and Anthropic announce an agreement. By our count the 60-day negotiating window ran out around Nov 28 unless both sides extended it; if it lapsed, Nscale is free to contract Building 2 with someone else.",
     "kind": "company",
     "next": true,
