@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:45:36Z",
+ "updated": "2026-12-30T06:45:20Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -3431,6 +3431,21 @@
    "story": "news-business-nscale-postpones-ipo-to-q1-2027-2026-12"
   },
   {
+   "id": "le-valley-north-opponents-criticize-permitting-overhaul-bill",
+   "d": "2026-12-03T07:16:00Z",
+   "title": "Valley North opponents criticize permitting overhaul bill",
+   "url": "https://www.wvnews.com/article/valley-north-opponents-criticize-permitting-overhaul-bill",
+   "source": "WV News",
+   "summary": "A West Virginia coalition opposing a proposed 765-kilovolt transmission line across the state is criticizing members of the ...",
+   "projects": [
+    "valleylink"
+   ],
+   "energy": true,
+   "via": "bing-valleylink",
+   "seen": "2026-12-30T06:45:20Z",
+   "story": "le-valley-north-opponents-criticize-permitting-overhaul-bill"
+  },
+  {
    "id": "2026-12-03-695627",
    "d": "2026-12-03T05:17:32Z",
    "title": "Capito’s Permitting Bill is Long Overdue",
@@ -5482,21 +5497,7 @@
    ],
    "via": "wsaz",
    "seen": "2026-11-06T11:04:07Z",
-   "story": "valley-link-transmission-line-open-house-held-in-sissonville"
-  },
-  {
-   "id": "valley-link-transmission-line-open-house-held-in-sissonville",
-   "d": "2026-11-06T03:37:47Z",
-   "title": "Valley Link transmission line open house held in Sissonville",
-   "url": "https://www.wowktv.com/news/west-virginia/kanawha-county-wv/valley-link-transmission-line-open-house-held-in-sissonville/",
-   "source": "WOWK 13",
-   "summary": "SISSONVILLE, W.Va. (WOWK) — Valley Link hosted another open house at Sissonville Middle School Thursday, giving residents a chance to ask questions and voice concerns about the proposed Valley North transmission line project. The project would run a 250-mile transmission line fro",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "wowk",
-   "seen": "2026-11-06T11:04:07Z",
-   "story": "valley-link-transmission-line-open-house-held-in-sissonville"
+   "story": "2026-11-06-open-house-held-valley-link-north-project"
   }
  ]
 }
