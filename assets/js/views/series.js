@@ -40,6 +40,7 @@ export function series(main, id) {
         <h1 class="rr-title">${esc(e.title)}</h1>
         <div class="rr-by">By <a href="/desk/rook">Rook Calloway</a>${e.part ? ' · ' + esc(e.part) : ''}</div>
         ${e.audio ? `<audio class="rr-audio" controls preload="none" src="${esc(safeUrl(e.audio))}"><a href="${esc(safeUrl(e.audio))}">Listen (MP3)</a></audio><p class="rr-voice">Audio: Rook's voice is synthetic (ElevenLabs). Also on the WV AI Hubcast, in your podcast app:</p>${listenRow(links(), { small: true })}` : ''}
+        ${e.note ? `<p class="rr-disc"><b>Note, ${esc(fmtDate(e.note.d))}:</b> ${esc(e.note.text)}${e.note.url ? ` <a href="${esc(safeUrl(e.note.url))}" target="_blank" rel="noopener">${esc(e.note.label || 'Source')} ↗</a>` : ''}</p>` : ''}
         <div class="rr-body">${(e.blocks || []).map(b => blockHTML(e, b)).join('')}
           ${e.next ? `<p><b>Next:</b> ${esc(e.next)}</p>` : ''}</div>
         <h2 class="sr-h">Sources</h2>
