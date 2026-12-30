@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T17:07:12Z",
+ "updated": "2026-12-30T23:44:13Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -28,6 +28,48 @@
  ],
  "items": [
   {
+   "id": "d1hvceiwuno5z1hjbm1jbuxaznvfn1bzndzwv3rpykpztdvzaegzuevtyvbu",
+   "d": "2026-12-30T23:00:00Z",
+   "title": "Editorial: Data centers dominated 2026 WV business news",
+   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWHN1YmZfYUZRQ1pRTFlSX1RxaTBkT0tuWE5yWWxwWFZtNUh3aG91WWN0NlVvUFhOWDNZamx5NGhfQlFid2lpZkJERFdKdzlzYnFBSVREX2NDX3FCd3N1RkUyRFJ1MXloSlVwc1FCU0FjRVgwZmtCb3J5NU5xd0Jfc2N4TDFIdVJ0aUhrMGs0eGsxX0JrSjRCWTJ1eUZQZVJId0NwN2ZTT0dZQ1pQejVQd1hVcEIwUno5Z1hJbm1jbUxaZnVfN1BZNDZWV3RpYkpZTDVzaEgzUEVtYVBu?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-herald",
+   "seen": "2026-12-30T23:44:13Z",
+   "story": "d1hvceiwuno5z1hjbm1jbuxaznvfn1bzndzwv3rpykpztdvzaegzuevtyvbu"
+  },
+  {
+   "id": "d-in-2024-marion-county-accident-files-suit-in-federal-court",
+   "d": "2026-12-30T19:02:34Z",
+   "title": "Coal miner injured in 2024 Marion County accident files suit in federal court",
+   "url": "https://wvmetronews.com/2026/12/30/coal-miner-injured-in-2024-marion-county-accident-files-suit-in-federal-court/",
+   "source": "WV MetroNews",
+   "by": "Mike Nolting",
+   "summary": "Civil action against multiple companies. The post Coal miner injured in 2024 Marion County accident files suit in federal court appeared first on WV MetroNews .",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-30T23:44:13Z",
+   "q": "incident story (coal mine)",
+   "story": "d-in-2024-marion-county-accident-files-suit-in-federal-court"
+  },
+  {
+   "id": "ahontas-monroe-counties-as-mon-power-sends-in-reinforcements",
+   "d": "2026-12-30T18:36:12Z",
+   "title": "‘It looks like a war zone’ Storm damage widespread in Pocahontas, Monroe counties as Mon Power sends in reinforcements",
+   "url": "https://wvmetronews.com/2026/12/30/it-looks-like-a-war-zone-storm-damage-widespread-in-pocahontas-monroe-counties-as-mon-power-sends-in-reinforcements/",
+   "source": "WV MetroNews",
+   "by": "Jeff Jenkins",
+   "summary": "County officials where snow isn't unusual say this week's storm was unique. The post ‘It looks like a war zone’ Storm damage widespread in Pocahontas, Monroe counties as Mon Power sends in reinforcements appeared first on WV MetroNews .",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-30T23:44:13Z",
+   "q": "incident story (mon power)",
+   "story": "ahontas-monroe-counties-as-mon-power-sends-in-reinforcements"
+  },
+  {
    "id": "ican-water-authorized-for-68-3m-investment-rates-to-increase",
    "d": "2026-12-29T20:18:53Z",
    "title": "West Virginia American Water authorized for $68.3M investment, rates to increase",
@@ -55,6 +97,19 @@
    "seen": "2026-12-29T17:22:58Z",
    "q": "only a passing mention (mon power)",
    "story": "pendleton-5000-still-without-power-in-pendleton-county"
+  },
+  {
+   "id": "hike-for-west-virginia-water-to-cover-work-planned-for-2027",
+   "d": "2026-12-29T07:14:00Z",
+   "title": "PSC approves rate hike for West Virginia Water to cover work planned for 2027",
+   "url": "https://wvmetronews.com/2026/12/29/psc-approves-rate-hike-for-west-virginia-water-to-cover-work-planned-for-2027/",
+   "source": "WV MetroNews",
+   "summary": "CHARLESTON, W.Va. — The state Public Service Commission has authorized millions of dollars of work planned by West Virginia American Water Company for 2027 which will increase the monthly water bills ...",
+   "projects": [],
+   "energy": true,
+   "via": "bing-psc",
+   "seen": "2026-12-30T23:44:13Z",
+   "story": "hike-for-west-virginia-water-to-cover-work-planned-for-2027"
   },
   {
    "id": "lfoc1vczdpathoawlkzmnuwuwxbjb4zhryd0f2qxlhm1jodum0tfqzeguxvq",
@@ -1131,6 +1186,18 @@
    "via": "gnews-gazette",
    "seen": "2026-12-18T12:57:35Z",
    "story": "zvfndvvsczdzsejgaxpbqlfqc01yt0rqz09xrnf5n196qjd1zekydtezwerr"
+  },
+  {
+   "id": "h1bkw4vwttvi0zv3qxmwrmv2v5y0rorzextnq3q1zlchnay1rxsjdmlwm0uq",
+   "d": "2026-12-18T08:00:00Z",
+   "title": "Residents want 'meaningful voice,' share data center concerns with Putnam commissioners",
+   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPQXZ6Um05QXNDY1RSdmhmdHpNbkpKdmkxX2wzSXVTc1REOXdrSVBBb3Z0RUx4WkU5cXdrQzB5T0dBS0FkckJWWWZ0LXBGUFNDVGJKbzNZU0FMU3U3QTJsTGNoWC02cnduWl82dzdWV3A3S2liVTdKS3hvNjQ3LTEzSUpIdHR3NTY2SUZDTHZOQ2pMZlhIN19pWmx3MG9meEdvX0xsbWY2WFVKWEx2Y19zclZhYm9KX1hNQ1FVR0lwdmw2X1ZMOElnUm5FTTVMMFNpZ3V1WldWbGE3TTJ6UWNuOGxkZjh1bkw4VWttVi0zV3QxMWRmV2V5Y0RORzExTnQ3Q1ZLcHNaY1RxSjdmLWM0UQ?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-gazette",
+   "seen": "2026-12-30T23:44:13Z",
+   "story": "h1bkw4vwttvi0zv3qxmwrmv2v5y0rorzextnq3q1zlchnay1rxsjdmlwm0uq"
   },
   {
    "id": "2026-12-18-google-invests-putnam-county",
@@ -5433,71 +5500,6 @@
    "via": "gnews-gazette",
    "seen": "2026-11-07T17:46:01Z",
    "story": "matzfmnh4zmzptldnay1qytuyd2dvudvuoxnqbgqts2nvutmtwtbozniwcmm"
-  },
-  {
-   "id": "0n19qu1bqehbrv2phzi0wm084zexwx3jyu05rawo5znhcwxmtvg53rgxkuje",
-   "d": "2026-11-07T10:30:00Z",
-   "title": "Franklin Furnace residents raise Google data center concerns at Scioto commission meeting",
-   "url": "https://news.google.com/rss/articles/CBMilAJBVV95cUxPUmlnalZRSkN1a3pkUHU4ZlpxMndZV0JkbjVoeTBCMDkzdG1nc2VoTnoyVnlLNTltaWdYWlFGMWVHZk1IdGJ2S0tTVWZqVzdzc1Y4N0ZaTGpiV3pHZklzZDM1NnAyWWRqaTFkU2E4M2NOTDFfYWM2ZFpsMWU5UV8tQ1lpN0l3QVpFYXVlOTA1TmN2WW1jRk0xSXl2a0RPQVlrX3lJYkdOTUhLV2lnalU3LVZJYjZkOTIxZl82dEl4d3NWR1dBVDdrbjZNdUMxZmU5c0VkWE5ESDdXNEw1ZVRqZ2gtMktidkc0N19QU1BQeHBRV2pHZi0wM084ZExwX3JYU05RaWo5ZnhCWXMtVG53RGxkUjE?oc=5",
-   "source": "The Herald-Dispatch",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-herald",
-   "seen": "2026-11-07T17:46:01Z",
-   "story": "0n19qu1bqehbrv2phzi0wm084zexwx3jyu05rawo5znhcwxmtvg53rgxkuje"
-  },
-  {
-   "id": "-fire-training-held-in-clarksburg-for-local-first-responders",
-   "d": "2026-11-06T23:45:54Z",
-   "title": "Gas fire training held in Clarksburg for local first responders",
-   "url": "https://www.wboy.com/news/harrison/gas-fire-training-held-in-clarksburg-for-local-first-responders/",
-   "source": "WBOY 12",
-   "summary": "Hope Gas plans to continue hosting these hands-on safety sessions to support local emergency personnel and help prepare them for natural gas emergencies.",
-   "projects": [],
-   "energy": true,
-   "via": "wboy",
-   "seen": "2026-11-07T00:58:13Z",
-   "story": "-fire-training-held-in-clarksburg-for-local-first-responders"
-  },
-  {
-   "id": "q05dyl9nze9wd041txles1bmsjvcc2vqbtfgcepjq1fxvvnbmmlosmdcbgn3",
-   "d": "2026-11-06T19:16:00Z",
-   "title": "AI data centers took beating in midterms; a reckoning may be ahead for tech giants",
-   "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNejdBeGpPRjRRQnl3NDJDWU9FdEpmWkRWd0pYdmgwc2d4X2d5Y0xBdVpXbnI2bVFxa3ZaQ3dydzQ4cXJEMURKOGcyUk5wc29xM09aeHRGWDExSjM5MmlfX3VxbGZyUzBjcmMxbHFBdktTZzdsMF9xUVhiWm1mR2hUTnZsWmZCdFN6enJadU9YcFV0QU5pWUJnSWN6aUJfSG1WQy1jaG5lZjNxbzBrMkVzTk5IRE5Yb2NJaDZodlFacU94OWNwc2RZY254VGl2RlVYWXk4QjYzQ05DYl9NZE9wd041TXlES1BMSjVCc2VQbTFGcEpJQ1FxVVNBMmloSmdCbGN3?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-gazette",
-   "seen": "2026-11-07T00:58:13Z",
-   "story": "q05dyl9nze9wd041txles1bmsjvcc2vqbtfgcepjq1fxvvnbmmlosmdcbgn3"
-  },
-  {
-   "id": "4skhaa24xwel5zjzqsk1wmufha2rsn0notwq0by1uq2dyehjfykvimllmrf8",
-   "d": "2026-11-06T08:00:00Z",
-   "title": "Time to sell?: Mason County data center developer offers to buy neighbors' homes",
-   "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxPdVBMVEdsQWJTd094OVpIVHJYaHJoeHM2M1g0STNGOW9kQ2hoTkZIc0dNeHB3UmpzYTZWaEV4aldiMklKakVvNXJsSWRJMDE5X3FqN2lvd3g3N1BrY0lrNTlIbUQwRXJOc1JyRjcyTUxybUJQVHY4VVRaU0FQdmp5V2EwSlZPRHZRTVRJX0FGcmVYT1dTc2dHcTctRkk1SEdvUTNMbjd0VlhHR19yV1dBcFFBOUFyMU4tWWdYRE9Dc1ZZcndueU80aFV0UFlIRVpiYmxPUUhaTDdLY0F4Skhaa24xWEl5ZjZQSk1wMUFha2RsN0NoTWQ0by1uQ2dYeHJFYkViMllMRF8?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [
-    "monarch"
-   ],
-   "via": "gnews-gazette",
-   "seen": "2026-11-20T02:23:33Z",
-   "story": "4skhaa24xwel5zjzqsk1wmufha2rsn0notwq0by1uq2dyehjfykvimllmrf8"
-  },
-  {
-   "id": "2026-11-06-open-house-held-valley-link-north-project",
-   "d": "2026-11-06T03:49:27Z",
-   "title": "Open house held for Valley Link North project",
-   "url": "https://www.wsaz.com/2026/11/06/open-house-held-valley-link-north-project/",
-   "source": "WSAZ",
-   "summary": "The proposed project is a 260-mile, high-voltage transmission line spanning from the John Amos power plant in Putnam County all the way to Frederick County, Maryland.",
-   "projects": [
-    "valleylink"
-   ],
-   "via": "wsaz",
-   "seen": "2026-11-06T11:04:07Z",
-   "story": "2026-11-06-open-house-held-valley-link-north-project"
   }
  ]
 }
