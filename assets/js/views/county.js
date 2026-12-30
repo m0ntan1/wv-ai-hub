@@ -85,7 +85,7 @@ export function county(main, slugName) {
             ${upcoming.length ? `<ul>${upcoming.map(e => `<li><b>${esc(e.approx && e.label ? e.label : fmtDate(e.date, { year: false }))}${e.start ? ', ' + esc(timeRange(e)) : ''}</b>: ${esc(e.title)}${e.venue ? '. ' + esc(e.venue) : ''} ${vfy(e.flag)}</li>`).join('')}</ul>` : '<p>No dated events in the next 75 days.</p>'}
           </div>
           ${watch.length ? `<div class="sh-box"><h5>Watch for</h5><ul>${watch.map(w => `<li>${esc(w.t)}${w.d ? ` (${esc(fmtDate(w.d))})` : ''} ${vfy(w.verify)}</li>`).join('')}</ul></div>` : ''}
-          <div class="sh-box dash"><h5>Know the law</h5><p><b>HB 2014 (2025)</b> lets certified data centers skip county zoning and sends 30% of their property tax to the host county. <b>HB 4983 (2026)</b> keeps certification petitions confidential.</p></div>
+          <div class="sh-box dash"><h5>Know the law</h5><p><b>HB 2014 (2025)</b> lets certified data centers skip county zoning. It sends the host county 30% of the growth in their regular property tax; half goes to a state income tax fund. <b>HB 4983 (2026)</b> keeps certification petitions confidential.</p></div>
           <p class="mono" style="font-size:10.5px;line-height:1.5">Every line on this sheet is sourced at wvaihub.com/receipts. Items marked ⚠ VERIFY could not be confirmed against their source.</p>
         </div>
       </div>
