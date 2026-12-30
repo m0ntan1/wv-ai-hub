@@ -2,7 +2,7 @@
  "checked": "2026-11-03",
  "updated": "2026-12-28",
  "summary": {
-  "ok": 210,
+  "ok": 211,
   "psc": 14,
   "verify": 8
  },
@@ -2969,6 +2969,18 @@
    "urls": [
     "https://www.wvlegislature.gov/committees/interims/intcomsched.cfm?day1=01/11/2027",
     "https://www.wvlegislature.gov/committees/interims/intcomsched_agenda.cfm?day1=01/11/2027"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "DEP virtual hearing: Tamarack State Waters Permit SWP-26-0012 (Mason)",
+   "status": "ok",
+   "note": "DEP notice 40974 opened Dec 30, 2026.",
+   "urls": [
+    "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40974"
    ],
    "method": [
     "page"
