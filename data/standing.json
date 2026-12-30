@@ -199,7 +199,8 @@
   "projects": [
    "ridgeline",
    "mtstorm",
-   "valleylink"
+   "valleylink",
+   "catamount"
   ],
   "verify": "The county does not publish a schedule; this pattern is inferred from its posted agendas.",
   "url": "https://www.grantcountywv.org/agencies/agendas/CommissionAgendas.php",

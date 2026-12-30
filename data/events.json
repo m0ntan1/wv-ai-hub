@@ -502,15 +502,17 @@
  {
   "id": "frr-staff",
   "date": "2026-12-29",
-  "label": "~Dec 29",
-  "approx": true,
   "type": "psc",
-  "title": "PSC Staff recommendation on AEP's FRR status",
-  "desc": "Staff's recommendation on whether Appalachian Power and Wheeling Power keep supplying their own capacity (Fixed Resource Requirement) instead of buying in PJM's data-center-driven capacity auction. The Commission's June 17, 2026 procedural order, as the PSC's activity list summarizes it, sets it 60 days after the companies' responses; the last came Oct 30, so Dec 29 is our count.",
+  "title": "PSC Staff files its recommendation on AEP's FRR status",
+  "desc": "Staff recommended that Appalachian Power and Wheeling Power keep supplying their own capacity (Fixed Resource Requirement) and that Mon Power and Potomac Edison keep bidding in PJM's auction, until PJM's market reforms settle and load and capacity needs are more predictable.",
   "county": "Statewide",
   "host": "PSC, Case 25-0450-E-GI",
   "project": "hb2014",
   "sources": [
+   {
+    "label": "PSC Staff memo and comments, Dec 29, 2026",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676731&NotType=WebDocket"
+   },
    {
     "label": "PSC docket",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=84852"
@@ -1410,6 +1412,27 @@
    {
     "label": "PSC docket",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=86892"
+   }
+  ]
+ },
+ {
+  "id": "p-catamount-swp-hearing",
+  "date": "2027-01-29",
+  "start": "18:00",
+  "endt": "20:00",
+  "type": "hearing",
+  "title": "DEP virtual hearing: Catamount Wind State Waters Permit SWP-26-0010 (Grant)",
+  "desc": "Catamount Wind, LLC applied for a State Waters Permit for a 37-turbine wind facility near Bayard (up to 147.5 MW at the point of interconnection, 166 MW total capacity, power to PJM). The applicant's notice says it would permanently affect 2.130 acres of wetlands outside federal jurisdiction, which require mitigation. Written and hearing comments are due by 8 p.m. the same day.",
+  "county": "Grant",
+  "virtual": "Online (pre-registration required)",
+  "host": "WV DEP Division of Water and Waste Management, 401 Certification Program",
+  "project": "catamount",
+  "how": "Pre-register on DEP's form (forms.gle/pfsyxacKGJx3y53x5) or call DEP at 304-926-0499 ext. 41922.",
+  "flag": "From the applicant's legal notice; DEP's own email notice was not out as of Dec 30, 2026. The notice calls Jan 29 a Thursday; Jan 29, 2027 is a Friday. Confirm the date against DEP's notice.",
+  "sources": [
+   {
+    "label": "Catamount Wind, LLC legal notice, The Parsons Advocate (publication date Dec 30, 2026)",
+    "url": "https://parsonsadvocate.com/legals/public-notice/"
    }
   ]
  }

@@ -2868,5 +2868,69 @@
   ],
   "verify": "No action found since Jan 2024. Under HB 2014, a certified microgrid district may not need county rezoning, so a revived project could take another route.",
   "checked": "2026-12-14"
+ },
+ {
+  "id": "catamount",
+  "short": "Catamount Wind",
+  "name": "Catamount Wind Project",
+  "status": "proposed",
+  "place": "Grant Co. · near Bayard",
+  "counties": [
+   "Grant"
+  ],
+  "lat": 39.212,
+  "lng": -79.394,
+  "developer": "Catamount Wind, LLC (San Francisco).",
+  "facts": [
+   {
+    "k": "Scale",
+    "v": "37 wind turbines, up to 147.5 MW at the point of interconnection, 166 MW total capacity, selling into PJM."
+   },
+   {
+    "k": "Permits",
+    "v": "DEP State Waters Permit SWP-26-0010 applied for: 2.130 acres of wetlands outside federal jurisdiction, mitigation required. Virtual hearing Jan 29, 2027.",
+    "verify": "From the applicant's legal notice; DEP's own notice was not out as of Dec 30, 2026."
+   },
+   {
+    "k": "Why it's here",
+    "v": "Not a data center. New generation in the Mount Storm area, on the same grid that serves the state's data-center load."
+   }
+  ],
+  "latest": {
+   "d": "Dec 30, 2026",
+   "t": "Catamount Wind's legal notice says it has applied for DEP State Waters Permit SWP-26-0010 for 37 turbines (up to 147.5 MW at the point of interconnection), with a virtual hearing Jan 29, 2027."
+  },
+  "history": [
+   {
+    "d": "2026-12-30",
+    "status": "proposed",
+    "t": "Applicant's State Waters Permit notice published"
+   }
+  ],
+  "timeline": [
+   {
+    "d": "2026-12-30",
+    "t": "Catamount Wind, LLC's legal notice: it has applied for DEP State Waters Permit SWP-26-0010 for a 37-turbine wind facility (up to 147.5 MW at the point of interconnection, 166 MW total, power to PJM), permanently affecting 2.130 acres of wetlands outside federal jurisdiction.",
+    "kind": "permit",
+    "src": "https://parsonsadvocate.com/legals/public-notice/"
+   },
+   {
+    "t": "DEP's virtual hearing on SWP-26-0010 (Jan 29, 2027, 6-8 p.m.; comments due by 8 p.m. that day).",
+    "kind": "hearing",
+    "next": true,
+    "src": "https://parsonsadvocate.com/legals/public-notice/"
+   }
+  ],
+  "sources": [
+   {
+    "label": "Catamount Wind, LLC legal notice, The Parsons Advocate (publication date Dec 30, 2026)",
+    "url": "https://parsonsadvocate.com/legals/public-notice/"
+   }
+  ],
+  "checked": "2026-12-30",
+  "loc": {
+   "label": "Applicant's legal notice (project latitude/longitude 39.212436, -79.394132)",
+   "url": "https://parsonsadvocate.com/legals/public-notice/"
+  }
  }
 ]
