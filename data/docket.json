@@ -1081,7 +1081,7 @@
   "stage": "closed",
   "stamp": "Law · 2025",
   "tone": "dim",
-  "summary": "Creates High Impact Data Center (≥90 MW) certification and microgrid districts of up to 2,250 acres, and preempts county and city zoning. Host counties get 30% of the property-tax revenue. Signed by Gov. <strong>Patrick Morrisey</strong> on Apr 30, 2025.",
+  "summary": "Creates High Impact Data Center (≥90 MW) certification and microgrid districts of up to 2,250 acres, and preempts county and city zoning. Of the regular-levy property tax a certified data center adds above its starting value, 30% goes to the host county, 10% to all counties by population and 50% to a state income tax fund; excess levies, such as voter-approved school levies, stay with the bodies that set them. Signed by Gov. <strong>Patrick Morrisey</strong> on Apr 30, 2025.",
   "projects": [
    "hb2014"
   ],
@@ -1093,6 +1093,10 @@
     "url": "https://bills.wvlegislature.gov/bill/history/2025/rs/HB2014"
    },
    {
+    "label": "W. Va. Code §11-6N-4 (tax split on the regular-levy increment; excess levies to levying bodies)",
+    "url": "https://code.wvlegislature.gov/11-6N-4/"
+   },
+   {
     "label": "WVCBP (30% / local control)",
     "url": "https://wvpolicy.org/five-ways-hb-2014-harms-communities-local-governments-and-schools/"
    },
@@ -1101,7 +1105,7 @@
     "url": "https://nearbydatacenters.org/wv/"
    }
   ],
-  "checked": "2026-11-03"
+  "checked": "2026-12-30"
  },
  {
   "id": "hb4983",
