@@ -1276,6 +1276,26 @@
   ]
  },
  {
+  "id": "p-tamarack-swp-hearing",
+  "date": "2027-01-28",
+  "start": "18:00",
+  "endt": "20:00",
+  "type": "hearing",
+  "title": "DEP virtual hearing: Tamarack State Waters Permit SWP-26-0012 (Mason)",
+  "desc": "Tamarack Investment Holdings applied for a State Waters Permit for Project Tamarack in West Columbia. DEP's notice says the project will build four data center buildings, an electrical substation and a battery energy storage system, permanently affecting 0.265 acres of wetlands and 1,559 linear feet of streams outside federal jurisdiction, which require mitigation. Written and hearing comments are due by 8 p.m. the same day. Separate from the stormwater permit WVR113632 (hearing Jan 4).",
+  "county": "Mason",
+  "virtual": "Online (pre-registration required)",
+  "host": "WV DEP Division of Water and Waste Management, 401 Certification Program",
+  "project": "tamarack",
+  "how": "Pre-register on DEP's form (forms.gle/bHGTNe2iPDvpHq8RA), or email DEPCommunications@wv.gov or call 304-926-0499 ext. 41922. Written comments to WQScomments@wv.gov.",
+  "sources": [
+   {
+    "label": "WV DEP public notice, SWP-26-0012, Dec 29, 2026",
+    "url": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40974"
+   }
+  ]
+ },
+ {
   "id": "fm-surcharge-filing",
   "date": "2027-01-31",
   "type": "psc",

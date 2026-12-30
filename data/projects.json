@@ -426,8 +426,8 @@
    }
   ],
   "latest": {
-   "d": "Nov 11, 2026",
-   "t": "The developer's preliminary geotechnical report, filed with DEP for the stormwater permit (WVR113632), says the site is landslide-susceptible and more slides could occur during grading, with old underground mines beneath parts of it. The plan covers six building pads on 227 acres; its Nov 20 update estimates work from Dec 31, 2026 to Apr 5, 2029."
+   "d": "Dec 29, 2026",
+   "t": "DEP's notice for a second Tamarack permit, State Waters Permit SWP-26-0012, says the project will build four data center buildings, an electrical substation and a battery energy storage system, permanently affecting 0.265 acres of wetlands and 1,559 linear feet of streams (mitigation required). Virtual hearing Jan 28, 2027, 6-8 p.m.; comments due by 8 p.m. that day."
   },
   "history": [
    {
@@ -477,11 +477,23 @@
     "src": "https://www.wsaz.com/2026/09/04/total-shocker-residents-react-second-data-center-coming-mason-county/"
    },
    {
+    "d": "2026-12-29",
+    "t": "DEP opens a second permit for Tamarack: a State Waters Permit (SWP-26-0012). Its notice says the project will build four data center buildings, an electrical substation and a battery energy storage system, permanently affecting 0.265 acres of wetlands and 1,559 linear feet of streams outside federal jurisdiction, which require mitigation. Virtual hearing Jan 28, 2027, 6-8 p.m.; comments due by 8 p.m. that day.",
+    "kind": "permit",
+    "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40974"
+   },
+   {
     "t": "DEP action on the stormwater construction permit (hearing Jan 4, comments close Jan 14, 2027), and whether work starts on the estimated date: Dec 31, 2026 in the plan's Nov 20 update, Mar 1, 2027 on the application form.",
     "kind": "permit",
     "next": true,
     "src": "https://apps.dep.wv.gov/webapp/_dep/securearea/public_query/ePermittingApplicationSearchPage.cfm",
     "verify": "Start dates are the developer's estimates in DEP's application file. To open it: DEP's public application search, Search by Permit \"WVR113632\", open the application, then its attachments list."
+   },
+   {
+    "t": "DEP's virtual hearing on State Waters Permit SWP-26-0012 (Thursday, Jan 28, 2027, 6-8 p.m.; written and hearing comments due by 8 p.m. that day).",
+    "kind": "hearing",
+    "next": true,
+    "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40974"
    },
    {
     "d": "2026-10",
