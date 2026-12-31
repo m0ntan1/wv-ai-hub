@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T06:43:40Z",
+ "updated": "2026-12-31T17:18:56Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,18 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "k2u29yenixehpgem9uahu3nhrabwplae50uxv0s2vus0duseh2n3fquklnwq",
+   "d": "2026-12-31T10:45:00Z",
+   "title": "Business news in 2026: Data centers, food and steel",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRTRyVzRWTzhtOTZFckxEZ01pVGdmMGtzRnc5RVJTTmFoUC1zeElUUnJiQk5KTG1BVmlLNVAybF9Wd1RxZHQ5SF83U0dySEowMkVhYy1ub3JzTDVsOGFHY2ZRcXJjN2VlQ0xnVE1rUk9KQlAwZzBaZ2IyekRDYzE2YkJnbFhwS3F5aVJCVFlNTzZGTGYzUlh4dnFMdWtvdUpjRGJOcEtHOFZ1Rnk2U29YenIxeHpGem9UaHU3NHRabWpLaE50UXV0S2VuS0duSEh2N3FqUklNWQ?oc=5",
+   "source": "The Herald-Dispatch",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-herald",
+   "seen": "2026-12-31T17:18:56Z",
+   "story": "d1hvceiwuno5z1hjbm1jbuxaznvfn1bzndzwv3rpykpztdvzaegzuevtyvbu"
+  },
   {
    "id": "nning-construction-of-new-combined-cycle-plant-in-maidsville",
    "d": "2026-12-31T05:00:41Z",
@@ -97,6 +109,18 @@
    "via": "bing-psc",
    "seen": "2026-12-31T06:43:40Z",
    "story": "more-than-68-million-in-water-line-improvements-ar-aa2kdhce"
+  },
+  {
+   "id": "zm1hjeux4ynqwqlo2bunwmfrov0xnrc13znrms0drdjbibji0nmlevwrhvkk",
+   "d": "2026-12-30T14:11:00Z",
+   "title": "A proposal for an undersea data center came to a tiny Maine city. Its residents are saying no",
+   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNX0NHRW9nVXNraTlCN1B3UWQzSEZWMHBrbExiWmI0MkZiaURjc2xYQ3Z3RnQ1VHlVdkhDY29zQ0ZLY2RMdHh0ZndsZWxXc25qZjRtMjZHT2dneXh0V1ZqR2ZXRnhYd2FWbnpYSEM3cVRmdm91MUM1cEg3WGlSZ3BxelU0OWNCbkZPaDhrNUh3XzdHVVpPZUhudHl3a2NNZm40LTJNWHUza3N0eTBBV3huVzFLSEpfaGptejk2Z2tNVzBsOTB5Vlp3NWxsNGlTVmNlSDAzM1hJeUx4YnQwQlo2bUNwMFROV0xNRC13ZnRMS0drdjBIbjI0NmlEVWRhVkk?oc=5",
+   "source": "Charleston Gazette-Mail",
+   "summary": "",
+   "projects": [],
+   "via": "gnews-gazette",
+   "seen": "2026-12-31T17:18:56Z",
+   "story": "zm1hjeux4ynqwqlo2bunwmfrov0xnrc13znrms0drdjbibji0nmlevwrhvkk"
   },
   {
    "id": "ican-water-authorized-for-68-3m-investment-rates-to-increase",
@@ -5480,31 +5504,6 @@
    "via": "gnews-wvnews",
    "seen": "2026-11-09T22:28:28Z",
    "story": "ahc1zgdnovgxvnvwav9qqldruknmcexyluxvbgflohh4c2vwtmnkz2j3twnm"
-  },
-  {
-   "id": "rginia-quietly-certifies-massive-boone-county-ai-data-center",
-   "d": "2026-11-08T15:00:00Z",
-   "title": "West Virginia Quietly Certifies Massive Boone County AI Data Center",
-   "url": "https://hoodline.com/2026/11/west-virginia-quietly-certifies-massive-boone-county-ai-data-center/",
-   "source": "Hoodline",
-   "summary": "West Virginia's Department of Commerce certified a sprawling artificial-intelligence data center on a former surface mine north of Danville in Boone County without telling the public it had happened.",
-   "projects": [],
-   "via": "bing-dc",
-   "seen": "2026-11-10T17:07:08Z",
-   "story": "rginia-quietly-certifies-massive-boone-county-ai-data-center"
-  },
-  {
-   "id": "board-of-coal-mine-health-and-safety-over-silica-dust-limits",
-   "d": "2026-11-08T11:41:00Z",
-   "title": "UMWA files lawsuit with miners against State Board of Coal Mine Health and Safety over silica dust limits",
-   "url": "https://wajr.com/2026/11/08/umwa-files-lawsuit-with-miners-against-state-board-of-coal-mine-health-and-safety-over-silica-dust-limits/",
-   "source": "WAJR",
-   "summary": "OAK HILL, W.Va. — A lawsuit has been filed against the West Virginia Board of Coal Mine Health and Safety in an effort to have a standard set on the amount of silica dust allowed to be produced by ...",
-   "projects": [],
-   "energy": true,
-   "via": "bing-umwa",
-   "seen": "2026-11-09T11:45:31Z",
-   "story": "board-of-coal-mine-health-and-safety-over-silica-dust-limits"
   }
  ]
 }
