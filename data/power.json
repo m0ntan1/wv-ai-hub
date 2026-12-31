@@ -2,7 +2,7 @@
   "note": "Hand-typed from primary reports. PJM: Base Residual Auction reports (about twice a year). EIA: Electric Power Monthly Table 5.6.A (monthly). Update the numbers and 'checked' together.",
   "pjm": {
     "what": "What PJM's capacity auction pays power plants to be available, per megawatt per day, across the 13-state grid that includes West Virginia.",
-    "why": "Capacity costs are passed through to retail bills, so this is where data-center demand can reach what everyone pays.",
+    "why": "Capacity costs are passed through to retail bills, so this is where data-center demand can reach what everyone pays. On Dec 16, 2026, West Virginia joined other PJM states, D.C. and the states' utility regulators in a complaint at FERC over who controls PJM's board and rules (FERC Docket EL27-27-000); the states say each stalled set of reforms keeps costs of \"tens to hundreds of millions of dollars\" in place for years.",
     "unit": "$/MW-day",
     "rows": [
       { "year": "2024/25", "rto": 28.92 },
@@ -14,7 +14,9 @@
     "foot": "PJM's RTO-wide clearing price for each delivery year (June to May). A few constrained zones cleared higher in some years. The last three auctions hit a temporary price cap; PJM estimates the 2028/29 price would have been $554.72 without it.",
     "sources": [
       { "label": "PJM: 2028/29 auction report (Table 2)", "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf" },
-      { "label": "PJM: capacity market (RPM)", "url": "https://www.pjm.com/markets-and-operations/rpm" }
+      { "label": "PJM: capacity market (RPM)", "url": "https://www.pjm.com/markets-and-operations/rpm" },
+      { "label": "FERC: pending complaints (EL27-27-000, filed Dec 16, 2026)", "url": "https://www.ferc.gov/complaints/pending-complaints" },
+      { "label": "Complaint of the PJM States v. PJM, filed Dec 16, 2026 (party copy)", "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/governor/documents/complaint_of_pjmstatesexhibitpackage.pdf" }
     ],
     "checked": "2026-12-16"
   },
