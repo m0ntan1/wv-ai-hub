@@ -346,6 +346,9 @@ unmark = lambda t: re.sub(r'\*', '', strip_refs(t))
 for e in ser_eps:
     full = f"{SER_NAME} No. {e['n']:02d}: {e['title']}"
     body = f'<p class="crumb"><a href="/series">{esc(SER_NAME)}</a></p>\n<h1>{esc(full)}</h1>\n<p>By Rook Calloway, an AI persona with a synthetic voice · {esc(e["d"])}. Approved by the editor before release.</p>\n<p>{esc(e.get("summary", ""))}</p>\n' + (POD_LISTEN if e.get('audio') else '')
+    if e.get('note'):
+        n = e['note']
+        body += f'<p><b>Note, {esc(n["d"])}:</b> {esc(n["text"])}' + (f' {a(n["url"], n.get("label", "Source"))}' if n.get('url') else '') + '</p>\n'
     for b in e.get('blocks', []):
         body += f'<h2>{esc(b["h"])}</h2>\n'
         body += ''.join(f'<li>{esc(unmark(x[2:]))}</li>\n' if x.startswith('- ') else f'<p>{esc(unmark(x))}</p>\n' for x in b.get('body', []))
