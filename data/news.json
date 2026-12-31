@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T17:18:56Z",
+ "updated": "2026-12-31T23:42:16Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,20 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "1000-workers-to-power-restoration-efforts-helicopters-in-use",
+   "d": "2026-12-31T18:40:40Z",
+   "title": "Mon Power adds 1,000 workers to power restoration efforts; helicopters in use",
+   "url": "https://wvmetronews.com/2026/12/31/mon-power-adds-1000-workers-to-power-restoration-efforts-helicopters-in-use/",
+   "source": "WV MetroNews",
+   "by": "Jeff Jenkins",
+   "summary": "Aerial view will be taken of places still difficult to reach. The post Mon Power adds 1,000 workers to power restoration efforts; helicopters in use appeared first on WV MetroNews .",
+   "projects": [],
+   "energy": true,
+   "via": "metronews",
+   "seen": "2026-12-31T23:42:16Z",
+   "story": "1000-workers-to-power-restoration-efforts-helicopters-in-use"
+  },
   {
    "id": "k2u29yenixehpgem9uahu3nhrabwplae50uxv0s2vus0duseh2n3fquklnwq",
    "d": "2026-12-31T10:45:00Z",
@@ -850,6 +864,20 @@
    "via": "bing-dc",
    "seen": "2026-12-22T02:43:33Z",
    "story": "money-the-detail-missing-from-nscales-45b-pause-ar-aa2k4kkw"
+  },
+  {
+   "id": "ah-morgan-graduates-early-from-wvu-with-an-accounting-degree",
+   "d": "2026-12-21T12:55:00Z",
+   "title": "Beckley’s Jonah Morgan graduates early from WVU with an accounting degree",
+   "url": "https://www.mybuckhannon.com/beckleys-jonah-morgan-graduates-early-from-wvu-with-an-accounting-degree/",
+   "source": "My Buckhannon",
+   "summary": "Jonah Morgan is graduating a semester early after internships with the West Virginia Public Service Commission and Forvis Mazars. He plans to pursue a graduate degree in accounting.",
+   "projects": [],
+   "energy": true,
+   "via": "bing-psc",
+   "seen": "2026-12-31T23:42:16Z",
+   "q": "only a passing mention (public service commission)",
+   "story": "ah-morgan-graduates-early-from-wvu-with-an-accounting-degree"
   },
   {
    "id": "smx1axnlclf5a2ndslhoqi0zqkziy1rxulvqu3jncmhivglueudrb2hmrkuw",
@@ -5477,33 +5505,6 @@
    "via": "gnews-wvnews",
    "seen": "2026-11-09T22:28:28Z",
    "story": "tnhmsfa0zy1dyzq4zmhltjh4dtlqytngrwzyqvddz0z3zdfktmtioxpyrulh"
-  },
-  {
-   "id": "ngs-end-landowners-state-staff-question-transmission-project",
-   "d": "2026-11-09T16:02:47Z",
-   "title": "MARL hearings end as landowners, state staff question transmission project",
-   "url": "https://www.wdtv.com/2026/11/09/marl-hearings-end-landowners-state-staff-question-transmission-project/",
-   "source": "WDTV 5",
-   "summary": "Hearings on the proposed MidAtlantic Resiliency Link transmission line have ended, leaving West Virginia regulators to consider testimony about the project’s need, costs and effects on landowners.",
-   "projects": [
-    "marl"
-   ],
-   "energy": true,
-   "via": "wdtv",
-   "seen": "2026-11-09T22:28:28Z",
-   "story": "ngs-end-landowners-state-staff-question-transmission-project"
-  },
-  {
-   "id": "ahc1zgdnovgxvnvwav9qqldruknmcexyluxvbgflohh4c2vwtmnkz2j3twnm",
-   "d": "2026-11-09T13:07:00Z",
-   "title": "State certifies proposed $9.65 billion data center development in Boone County",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNa0R6T3pYQkZWQ3lFRUtvc0tmLU9UeTNMX1VUU01taTktTHdXTTlITkRPQmY1amZqR0o2UmJ3dGNLM0FsVTNSenJ2czFLTjVBRWR0b0FlTnZFR2I5bjI5aDNsYnk1UGpPYkRBVk52ZHFsVGxsbjJqUzVnWi1TT1RnRlQ3UjdMN1FfdDc3dFlxUlZWOW1rRWNtc2hLMVJZdG1DQ3dtZG4tUTBJRlluMWg3eERaYS1ESFdVVVhUeGNyZFRJNXpUdV9IaHc1ZGdNOVgxVnVWaV9QQldrUkNMcExyLUxVbGFlOHh4c2VWTmNkZ2J3TWNm?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-wvnews",
-   "seen": "2026-11-09T22:28:28Z",
-   "story": "ahc1zgdnovgxvnvwav9qqldruknmcexyluxvbgflohh4c2vwtmnkz2j3twnm"
   }
  ]
 }
