@@ -534,18 +534,19 @@
   "where": "Case 25-0450-E-GI",
   "case": "Case 25-0450-E-GI",
   "pscCaseId": 84852,
-  "status": "Staff rec. ~Dec 29",
+  "status": "Staff: keep FRR",
   "stage": "open",
-  "stamp": "Staff rec ~Dec 29",
+  "stamp": "Staff: keep FRR",
   "tone": "signal",
-  "summary": "Should Appalachian Power and Wheeling Power keep supplying their own capacity (Fixed Resource Requirement) instead of buying in PJM's auction, where data-center demand is pushing prices up? Under the Commission's June 17, 2026 procedural order, Mon Power responded Oct 22 and ApCo/WPCo Oct 30, and Staff's recommendation is due 60 days after the companies' responses. On Dec 21 counsel for WVEUG filed a letter responding to the companies' filings. It says PJM did not refile its proposed service for new large loads after FERC largely rejected it on Oct 9, so Mon Power and Potomac Edison's customers with new load should be treated like any other customers. It says ApCo and Wheeling Power's Oct 30 filing did not put numbers on the claimed benefits of their FRR status, and asks the Commission to require them, in their 2027 ENEC filing, to quantify those claimed benefits and answer its questions about the 3 GW of new gas-fired generation Appalachian Power announced for West Virginia. Intervenors: the Consumer Advocate and WVEUG.",
+  "summary": "Should Appalachian Power and Wheeling Power keep supplying their own capacity (Fixed Resource Requirement) instead of buying in PJM's auction, where data-center demand is pushing prices up? Under the Commission's June 17, 2026 procedural order, Mon Power responded Oct 22 and ApCo/WPCo Oct 30, and Staff's recommendation is due 60 days after the companies' responses. On Dec 21 counsel for WVEUG filed a letter responding to the companies' filings. It says PJM did not refile its proposed service for new large loads after FERC largely rejected it on Oct 9, so Mon Power and Potomac Edison's customers with new load should be treated like any other customers. It says ApCo and Wheeling Power's Oct 30 filing did not put numbers on the claimed benefits of their FRR status, and asks the Commission to require them, in their 2027 ENEC filing, to quantify those claimed benefits and answer its questions about the 3 GW of new gas-fired generation Appalachian Power announced for West Virginia. Intervenors: the Consumer Advocate and WVEUG. On Dec 29, 2026 Staff recommended that both companies keep their current choices for now: ApCo and WPCo stay under the FRR, and Mon Power and Potomac Edison keep bidding in PJM's auction, until PJM's market reforms settle and load and capacity needs are more predictable. Staff noted that a switch locks customers in for as long as eight years. The next window for ApCo/WPCo to leave the FRR is notice by March 1, 2027 (2030/2031 delivery year).",
   "projects": [
    "hb2014"
   ],
   "counties": [],
   "next": {
-   "t": "PSC Staff recommendation",
-   "d": "2026-12-29"
+   "t": "Responses to Staff's recommendation (the Commission's cover letter gives 10 days from Dec 29), then a Commission order",
+   "d": "2027-01-08",
+   "verify": "Jan 8 is our count of 10 days from Dec 29 under the cover letter to WVEUG's counsel."
   },
   "sources": [
    {
@@ -557,6 +558,10 @@
     "url": "http://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676389&NotType=WebDocket"
    },
    {
+    "label": "PSC Staff memo and comments, Dec 29, 2026 (read in full, 10 pages)",
+    "url": "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676731&NotType=WebDocket"
+   },
+   {
     "label": "Docket",
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=84852"
    },
@@ -565,8 +570,8 @@
     "url": "https://www.psc.state.wv.us/scripts/WebDocket/tblCaseActivitiesList.cfm?CaseID=84852"
    }
   ],
-  "verify": "The Dec 29 date is our count of 60 days from the Oct 30 response. The rule comes from the PSC activity list's summary of the June 17, 2026 procedural order; we have not opened the order itself. As of Dec 28, 2026 the activity list shows no Staff filing yet.",
-  "checked": "2026-12-29"
+  "verify": "The Jan 8 response date is our count of 10 days from the Dec 29 cover letter. Staff's memo confirms the June 17, 2026 order set Staff's filing 60 days after the companies' responses.",
+  "checked": "2026-12-30"
  },
  {
   "id": "irp",

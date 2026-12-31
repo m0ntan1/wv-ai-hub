@@ -2,7 +2,7 @@
  "checked": "2026-11-03",
  "updated": "2026-12-28",
  "summary": {
-  "ok": 211,
+  "ok": 213,
   "psc": 14,
   "verify": 8
  },
@@ -1717,6 +1717,18 @@
    ]
   },
   {
+   "sec": "project",
+   "title": "Catamount Wind Project",
+   "status": "ok",
+   "note": "Applicant's legal notice opened Dec 30, 2026.",
+   "urls": [
+    "https://parsonsadvocate.com/legals/public-notice/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
    "sec": "event",
    "title": "General Election Day",
    "status": "ok",
@@ -1947,10 +1959,11 @@
   },
   {
    "sec": "event",
-   "title": "PSC Staff recommendation on AEP's FRR status",
+   "title": "PSC Staff files its recommendation on AEP's FRR status",
    "status": "psc",
-   "note": "",
+   "note": "Staff memo opened Dec 30, 2026.",
    "urls": [
+    "https://www.psc.state.wv.us/scripts/WebDocket/ViewDocument.cfm?CaseActivityID=676731&NotType=WebDocket",
     "https://www.psc.state.wv.us/scripts/WebDocket/viewCaseForWebViewForm.cfm?CaseID=84852"
    ],
    "method": [
@@ -2981,6 +2994,18 @@
    "note": "DEP notice 40974 opened Dec 30, 2026.",
    "urls": [
     "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40974"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "DEP virtual hearing: Catamount Wind State Waters Permit SWP-26-0010 (Grant)",
+   "status": "ok",
+   "note": "Applicant's legal notice opened Dec 30, 2026.",
+   "urls": [
+    "https://parsonsadvocate.com/legals/public-notice/"
    ],
    "method": [
     "page"
