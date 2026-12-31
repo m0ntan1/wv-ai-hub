@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:44:13Z",
+ "updated": "2026-12-31T06:43:40Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,22 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "nning-construction-of-new-combined-cycle-plant-in-maidsville",
+   "d": "2026-12-31T05:00:41Z",
+   "title": "Mon Power, Potomac Edison planning construction of new combined-cycle plant in Maidsville",
+   "url": "https://www.dominionpost.com/2026/12/31/mon-power-potomac-edison-planning-construction-of-new-combined-cycle-plant-in-maidsville/",
+   "source": "The Dominion Post",
+   "by": "Candace Wolf",
+   "summary": "MORGANTOWN – FirstEnergy sisters Mon Power and Potomac Edison are preparing to build a 1,200 megawatt combined-cycle natural gas power plant next to their coal-fired Fort Martin plant in Maidsville. But opponents contend it’s not really needed. The companies have said it will ser",
+   "projects": [
+    "fortmartin"
+   ],
+   "energy": true,
+   "via": "dompost",
+   "seen": "2026-12-31T06:43:40Z",
+   "story": "nning-construction-of-new-combined-cycle-plant-in-maidsville"
+  },
   {
    "id": "d1hvceiwuno5z1hjbm1jbuxaznvfn1bzndzwv3rpykpztdvzaegzuevtyvbu",
    "d": "2026-12-30T23:00:00Z",
@@ -68,6 +84,19 @@
    "seen": "2026-12-30T23:44:13Z",
    "q": "incident story (mon power)",
    "story": "ahontas-monroe-counties-as-mon-power-sends-in-reinforcements"
+  },
+  {
+   "id": "more-than-68-million-in-water-line-improvements-ar-aa2kdhce",
+   "d": "2026-12-30T14:59:37Z",
+   "title": "Public Service Commission of West Virginia authorizes more than $68 million in water line improvements",
+   "url": "https://www.msn.com/en-us/news/other/public-service-commission-of-west-virginia-authorizes-more-than-68-million-in-water-line-improvements/ar-AA2kDHCE",
+   "source": "WVNS Bluefield on MSN",
+   "summary": "CHARLESTON, WV (WVNS) — West Virginia American Water Company was authorized by the Public Service Commission of West Virginia, to invest $68.3 million in water line improvements in 2027. According to ...",
+   "projects": [],
+   "energy": true,
+   "via": "bing-psc",
+   "seen": "2026-12-31T06:43:40Z",
+   "story": "more-than-68-million-in-water-line-improvements-ar-aa2kdhce"
   },
   {
    "id": "ican-water-authorized-for-68-3m-investment-rates-to-increase",
@@ -5476,31 +5505,6 @@
    "via": "bing-umwa",
    "seen": "2026-11-09T11:45:31Z",
    "story": "board-of-coal-mine-health-and-safety-over-silica-dust-limits"
-  },
-  {
-   "id": "sc-approves-settlement-to-mountaineer-gas-base-rate-increase",
-   "d": "2026-11-07T17:05:03Z",
-   "title": "PSC approves settlement to Mountaineer Gas’ base rate increase",
-   "url": "https://wvmetronews.com/2026/11/07/psc-approves-settlement-to-mountaineer-gas-base-rate-increase/",
-   "source": "WV MetroNews",
-   "summary": "Customers of Mountaineer Gas may notice a higher rate for service when December arrives. The state Public Service Commission has approved a settlement to the company’s latest rate case. The approved agreement allows for higher base rates which are expected to generate about $17.3",
-   "projects": [],
-   "energy": true,
-   "via": "metronews",
-   "seen": "2026-11-07T17:46:01Z",
-   "story": "sc-approves-settlement-to-mountaineer-gas-base-rate-increase"
-  },
-  {
-   "id": "matzfmnh4zmzptldnay1qytuyd2dvudvuoxnqbgqts2nvutmtwtbozniwcmm",
-   "d": "2026-11-07T11:00:00Z",
-   "title": "WV certified Boone County data center campus project without public announcement",
-   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNTWhPTWdCX2oxaXRmeWF6V3JWVXhlUU1rM1k5czR6eG15RFlMdVlWMUxzU3JDQk9fc3NGTmphTlhyY3dSa1o0bmxCYW9XLTBJSVN1Z1NHRy1saEdmMGJyTzdQaHctZG1qa1RHd3lVTGo1X21Bakgxa2V6YlVsQlJ5TlBMWTctVTdyN182MGZnZlNkMUtBU0tSek1iUlBYVTNBbk4zY21JaHZsRTFMVkFIQnJHY3hxSTFKZWdoT0pPS2dRRnAxZnVlVWdmLVJmNGRXYzYyczJkd3RpYk9vVHFwM2NMSkNDcjFYM0lMaTZFMnh4ZmZPTldNay1QYTUyd2dvUDVUOXNQbGQtS2NvUTMtWTBOZnIwcmM?oc=5",
-   "source": "Charleston Gazette-Mail",
-   "summary": "",
-   "projects": [],
-   "via": "gnews-gazette",
-   "seen": "2026-11-07T17:46:01Z",
-   "story": "matzfmnh4zmzptldnay1qytuyd2dvudvuoxnqbgqts2nvutmtwtbozniwcmm"
   }
  ]
 }
