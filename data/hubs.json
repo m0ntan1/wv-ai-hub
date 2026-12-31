@@ -1091,6 +1091,23 @@
   "major": false,
   "stories": [
    {
+    "title": "Form Energy applies to expand its Weirton plant's air permit.",
+    "html": "Form Factory 1, LLC, listed with Form Energy, Inc., is applying to DEP's Division of Air Quality to modify the air permit for its iron-air battery plant at 26 Iron Way, its notice in the Weirton Daily Times says. The change adds a larger cathode production line, with a dust collector and a thermal oxidizer, and updates its anode, cathode and assembly work. By the company's estimate, facility-wide potential emissions would rise 21.5 tons a year for volatile organic compounds, 7.2 for nitrogen oxides and 6.7 for carbon monoxide, with smaller increases for particulates and hazardous air pollutants. DEP takes written comments for at least 30 days from publication. It is an application, not a permit.",
+    "sources": [
+     {
+      "label": "Form Factory 1, LLC (Form Energy, Inc.), air permit application notice, Weirton Daily Times, Dec 24, 2026",
+      "url": "https://wvlegals.com/public-notice-37324/"
+     }
+    ],
+    "d": "2026-12-24",
+    "place": "weirton",
+    "county": "Hancock",
+    "region": "Northern Panhandle",
+    "topics": [
+     "energy"
+    ]
+   },
+   {
     "title": "Form Energy reportedly lands $1B battery deal for Google data center.",
     "html": "Form Energy's Weirton factory is set to build the iron-air batteries for a planned 300 MW / 30 GWh, 100-hour storage system, in a project with Xcel Energy, to help power a new Google data center in Minnesota. Tech Startups, citing The Information, reports a $1 billion commitment. The system is described as the largest battery ever announced by energy capacity, and WTRF reports it is Form's first deployment serving a data center. The plan still requires approval from the Minnesota Public Utilities Commission.",
     "sources": [

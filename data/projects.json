@@ -41,7 +41,7 @@
   ],
   "latest": {
    "d": "Dec 21, 2026",
-   "t": "An investor's proposed securities class action against Caterpillar, filed in Dallas federal court, points to Dec 9, when Nscale's Monarch pause was reported, Courthouse News reports; the outlet notes Caterpillar's 2 GW generator deal for the campus. The complaint's claims are untested."
+   "t": "An investor's proposed securities class action against Caterpillar, filed in Dallas federal court (No. 3:26-cv-04474-L, N.D. Tex., per the complaint published by Courthouse News), points to Dec 9, when Nscale's Monarch pause was reported, Courthouse News reports; the outlet notes Caterpillar's 2 GW generator deal for the campus. The complaint's claims are untested."
   },
   "history": [
    {
@@ -234,7 +234,7 @@
    },
    {
     "d": "2026-12-21",
-    "t": "An investor files a proposed securities class action against Caterpillar and several of its executives in Dallas federal court, Courthouse News reports. The complaint points to Dec 9, when Nscale's Monarch construction pause was reported; Courthouse News notes Caterpillar's deal to supply two gigawatts of gas generator sets for Monarch. The claims are untested; Caterpillar had not responded when the story ran.",
+    "t": "An investor files a proposed securities class action against Caterpillar and several of its executives in Dallas federal court (No. 3:26-cv-04474-L, N.D. Tex., per the complaint published by Courthouse News), Courthouse News reports. The complaint points to Dec 9, when Nscale's Monarch construction pause was reported; Courthouse News notes Caterpillar's deal to supply two gigawatts of gas generator sets for Monarch. The claims are untested; Caterpillar had not responded when the story ran.",
     "kind": "court",
     "src": "https://www.courthousenews.com/investor-accuses-caterpillar-of-inflating-data-center-demand"
    },
@@ -507,6 +507,14 @@
     "kind": "permit",
     "src": "https://documents.dep.wv.gov/AppEnhancer/",
     "verify": "DEP's AppEnhancer database, opened with the guest sign-in DEP prints in its Dec 29 notice (apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40974): application DWWM401CERTIFICATIONPROGRAM, application number SWP-26-0012. Read in full, 5 pages."
+   },
+   {
+    "d": "2027-01-05",
+    "t": "PJM's planning committee (TEAC) takes up AEP's proposed \"Spillman Solution\" for a customer that asked for 1,080 MW of new service in Mason County: a new Spillman 765/345 kV station cut into AEP's existing Gavin-Mountaineer 765 kV line, at an estimated $375 million, in service by Feb 28, 2029 (status: scoping). AEP's deck says the load starts at 96 MW in February 2029 and reaches 1,080 MW by September 2031. It is a proposal, not an approval.",
+    "kind": "company",
+    "next": true,
+    "src": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/teac/2027/20270105/20270105-item-06---aep-supplemental-projects---presentation.pdf",
+    "verify": "AEP's deck does not name the customer. No record we hold ties this request to Tamarack; the link is our assumption."
    }
   ],
   "sources": [

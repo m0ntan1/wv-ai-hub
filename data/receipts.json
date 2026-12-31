@@ -1,8 +1,8 @@
 {
  "checked": "2026-11-03",
- "updated": "2026-12-28",
+ "updated": "2026-12-31",
  "summary": {
-  "ok": 213,
+  "ok": 214,
   "psc": 14,
   "verify": 8
  },
@@ -499,6 +499,18 @@
    ],
    "method": [
     "extract",
+    "page"
+   ]
+  },
+  {
+   "sec": "hub:Weirton",
+   "title": "Form Energy applies to expand its Weirton plant's air permit.",
+   "status": "ok",
+   "note": "Checked Dec 31, 2026 against the applicant's published notice (WV Legals post 245440, held as R0221): applicant, address, cathode line with dust collector and thermal oxidizer, anode/cathode/assembly updates, VOC 21.5, NOx 7.2, CO 6.7 tpy, 30-day comment window. Worded as an application; no data-center tie drawn. Editor's call, Dec 31 (11a).",
+   "urls": [
+    "https://wvlegals.com/public-notice-37324/"
+   ],
+   "method": [
     "page"
    ]
   },

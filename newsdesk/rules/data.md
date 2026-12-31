@@ -70,11 +70,11 @@ Rule numbers match the [decision log](../decisions.md). "To build" marks a check
 
 | | |
 |---|---|
-| **Rule** | Labels like "contested" are editorial and say so. A label changes only with a dated, sourced event. |
+| **Rule** | Labels like "contested" are editorial and say so. A label changes only with a dated, sourced event. A status field in an agency's document database or index is metadata, not that event: a permit decision comes only from the agency's notice or the signed permit. |
 | **Why** | Keeps judgment visible. |
 | **Applies** | Projects, cases |
 | **Enforced** | Checker; audit |
-| **Decision** | house rule |
+| **Decision** | house rule; L-049 |
 
 ### D-07  Stale is wrong
 
