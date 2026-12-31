@@ -500,6 +500,13 @@
     "t": "A State Treasurer tax-impact analysis for Mason County puts Tamarack's total taxable value at $3.925 billion, on a $12 billion investment. With Monarch, it estimates nearly $231.2 million a year in added property tax once both are fully built. It says final investment numbers are still in flux.",
     "kind": "money",
     "src": "https://wvtreasury.gov/Portals/wvtreasury/Content/Research/WVSTODataCenterAnalysisMason.pdf"
+   },
+   {
+    "d": "2026-12-06",
+    "t": "Tamarack Investment Holdings signs its application to DEP for State Waters Permit SWP-26-0012: four data center buildings, an electrical substation and a battery energy storage system, permanently affecting 0.265 acres of wetland and 1,559 feet of intermittent stream, with mitigation credits. The stated purpose cites America's AI Action Plan, Executive Order 14318 and HB 2014. The form's digital signature lists the signer's organization as Starwood Capital Group.",
+    "kind": "permit",
+    "src": "https://documents.dep.wv.gov/AppEnhancer/",
+    "verify": "DEP's AppEnhancer database, opened with the guest sign-in DEP prints in its Dec 29 notice (apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40974): application DWWM401CERTIFICATIONPROGRAM, application number SWP-26-0012. Read in full, 5 pages."
    }
   ],
   "sources": [
@@ -532,7 +539,7 @@
     "url": "https://apps.dep.wv.gov/listserv/"
    }
   ],
-  "checked": "2026-12-17",
+  "checked": "2026-12-31",
   "redactions": [
    {
     "label": "Certification petition",
@@ -1876,7 +1883,7 @@
     "url": "https://www.dominionpost.com/2026/12/01/psc-asked-to-reconsider-ok-for-gas-fired-plant-at-fort-martin/"
    }
   ],
-  "checked": "2026-12-17",
+  "checked": "2026-12-31",
   "loc": {
    "label": "OpenStreetMap: Fort Martin Power Station",
    "url": "https://www.openstreetmap.org/search?query=Fort%20Martin%20Power%20Station"
