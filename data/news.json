@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:42:16Z",
+ "updated": "2027-01-01T07:10:22Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -404,6 +404,18 @@
    "via": "bing-valleylink",
    "seen": "2026-12-28T11:48:40Z",
    "story": "ic-backlash-on-data-centers-transmission-lines-flock-cameras"
+  },
+  {
+   "id": "hereandnow-2026-12-24-dark-sky-parks-data-centers",
+   "d": "2026-12-24T08:59:00Z",
+   "title": "Why astrophotographers are pushing back against a West Virginia data center",
+   "url": "https://www.wbur.org/hereandnow/2026/12/24/dark-sky-parks-data-centers",
+   "source": "WBUR",
+   "summary": "Astrophotographers in West Virginia are pushing back against a proposed data center that could bring light pollution to one of the darkest areas in the eastern United States. Reporter Julia Tilton ...",
+   "projects": [],
+   "via": "bing-dc",
+   "seen": "2027-01-01T07:10:22Z",
+   "story": "hereandnow-2026-12-24-dark-sky-parks-data-centers"
   },
   {
    "id": "for-philippis-22-million-reservoir-project-to-begin-in-2027",
@@ -5492,19 +5504,6 @@
    "via": "wboy",
    "seen": "2026-11-09T22:28:28Z",
    "story": "ton-county-commission-adopts-second-resolution-opposing-marl"
-  },
-  {
-   "id": "tnhmsfa0zy1dyzq4zmhltjh4dtlqytngrwzyqvddz0z3zdfktmtioxpyrulh",
-   "d": "2026-11-09T16:09:00Z",
-   "title": "West Virginia natural gas industry rep outlines 11 gigawatts in proposed power projects",
-   "url": "https://news.google.com/rss/articles/CBMijAJBVV95cUxOLTc4bjJvVXpaMjg3R3JfTUwxaFg3ajJPQ1Q3Zl9IY01wTFo4RVZGSHBlbW1CbDJJZndiRnFDZlkwSEFFYzl3dkpxeC15eTNCTU5qdmQxWWRWV3gxZ0FpejFfbmdlRnBCRWVHNmlidjNwaUtTY1hOc2xCcHNVcHByT2FTcGgxNXQ3MkU1cVpUSWJSU2lsOWgxUGRCZTJ3LU52Q2k5T0d0Nms1Y2g3LUI5NzBYRFg3am0zdTZRRlEzZ202QjZpRC11WklyOGtPN3ZYbjczakNCREEza0pON0pzTnhmSFA0Zy1DYzQ4ZmhlTjh4dTlQYTNGRWZYQVdDZ0Z3ZDFKTmtiOXpYRUlH?oc=5",
-   "source": "WV News",
-   "summary": "",
-   "projects": [],
-   "energy": true,
-   "via": "gnews-wvnews",
-   "seen": "2026-11-09T22:28:28Z",
-   "story": "tnhmsfa0zy1dyzq4zmhltjh4dtlqytngrwzyqvddz0z3zdfktmtioxpyrulh"
   }
  ]
 }
