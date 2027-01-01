@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:10:22Z",
+ "updated": "2027-01-01T17:34:53Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,21 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "s-us-articles-review-mon-power-potomac-edison-033400622-html",
+   "d": "2026-12-31T19:34:00Z",
+   "title": "YEAR IN REVIEW: Mon Power, Potomac Edison planning construction of new combined-cycle plant in Maidsville",
+   "url": "https://www.yahoo.com/news/us/articles/review-mon-power-potomac-edison-033400622.html",
+   "source": "Yahoo",
+   "summary": "FirstEnergy sisters Mon Power and Potomac Edison are preparing to build a 1, 200 megawatt combined-cycle natural gas power plant next to their coal-fired Fort Martin plant in ...",
+   "projects": [
+    "fortmartin"
+   ],
+   "energy": true,
+   "via": "bing-fortmartin",
+   "seen": "2027-01-01T17:34:53Z",
+   "story": "nning-construction-of-new-combined-cycle-plant-in-maidsville"
+  },
   {
    "id": "1000-workers-to-power-restoration-efforts-helicopters-in-use",
    "d": "2026-12-31T18:40:40Z",
@@ -5490,20 +5505,6 @@
    "via": "metronews",
    "seen": "2026-11-10T07:27:48Z",
    "story": "for-economic-development-beyond-data-centers-in-boone-county"
-  },
-  {
-   "id": "ton-county-commission-adopts-second-resolution-opposing-marl",
-   "d": "2026-11-09T22:21:29Z",
-   "title": "Preston County Commission adopts second resolution opposing MARL",
-   "url": "https://www.wboy.com/news/preston/preston-county-commission-adopts-second-resolution-opposing-marl/",
-   "source": "WBOY 12",
-   "summary": "The PSC is expected to make a decision concerning MARL in March of 2027.",
-   "projects": [
-    "marl"
-   ],
-   "via": "wboy",
-   "seen": "2026-11-09T22:28:28Z",
-   "story": "ton-county-commission-adopts-second-resolution-opposing-marl"
   }
  ]
 }
