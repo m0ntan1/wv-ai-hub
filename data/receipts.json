@@ -2,7 +2,7 @@
  "checked": "2026-11-03",
  "updated": "2026-12-31",
  "summary": {
-  "ok": 214,
+  "ok": 215,
   "psc": 14,
   "verify": 8
  },
@@ -3018,6 +3018,18 @@
    "note": "Applicant's legal notice opened Dec 30, 2026.",
    "urls": [
     "https://parsonsadvocate.com/legals/public-notice/"
+   ],
+   "method": [
+    "page"
+   ]
+  },
+  {
+   "sec": "event",
+   "title": "CPV Shay underground injection permit: comments and hearing requests close",
+   "status": "ok",
+   "note": "DEP notice 40980 (MF-11-26) opened Jan 1, 2027.",
+   "urls": [
+    "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40980"
    ],
    "method": [
     "page"

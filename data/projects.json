@@ -2678,8 +2678,8 @@
    }
   ],
   "latest": {
-   "d": "Aug 12, 2026",
-   "t": "CPV announces the EQT gas supply deal."
+   "d": "Dec 31, 2026",
+   "t": "DEP notices CPV Shay's Class 5 underground injection application for the administration building (comments to Jan 30). The same day, OPC Energy said the plant had signed on Dec 30 to sell its entire capacity to an unnamed hyperscaler's subsidiary."
   },
   "history": [
    {
@@ -2712,6 +2712,20 @@
     "t": "CPV signs a 10-year gas netback deal with EQT.",
     "kind": "money",
     "src": "https://cpv.com/2026/08/12/cpv-secures-10-year-gas-netback-with-eqt-to-supply-2-gw-cpv-shay-energy-center/"
+   },
+   {
+    "d": "2026-12-30",
+    "t": "OPC Energy, CPV's majority owner, says the plant signed a long-term agreement selling its entire capacity for about 11 years from commercial operation, which OPC expects in 2032, to a subsidiary of an unnamed investment-grade hyperscaler. OPC says the deal is an alternative to PJM's Reliability Backstop Procurement. The company's own statement; no West Virginia data center is named.",
+    "kind": "company",
+    "src": "https://mayafiles.tase.co.il/rpdf/1792001-1793000/P1792799-00.pdf",
+    "reviewBy": "2027-12-31",
+    "reviewWhy": "OPC expects financial close and construction start during 2027 and commercial operation in 2032."
+   },
+   {
+    "d": "2026-12-31",
+    "t": "DEP gives public notice (MF-11-26) of CPV Shay's application for a Class 5 Underground Injection Control permit, 1593-26-017: solely sanitary wastewater from the administration building to an approved subsurface distribution system. Comments and hearing requests through Jan 30, 2027.",
+    "kind": "permit",
+    "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40980"
    }
   ],
   "sources": [

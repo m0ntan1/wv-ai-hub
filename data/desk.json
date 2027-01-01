@@ -1,6 +1,18 @@
 [
  {
   "d": "2026-12-31",
+  "t": "DEP noticed the first CPV Shay water permit step we have seen, a Class 5 underground injection application (1593-26-017) for the administration building's sanitary wastewater; comments run to Jan 30.",
+  "project": "cpvshay",
+  "src": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40980"
+ },
+ {
+  "d": "2026-12-31",
+  "t": "OPC Energy told the Tel Aviv Stock Exchange that CPV Shay signed on Dec 30 to sell its entire capacity for about 11 years to a subsidiary of an unnamed investment-grade hyperscaler, in place of PJM's backstop procurement (company statement).",
+  "project": "cpvshay",
+  "src": "https://mayafiles.tase.co.il/rpdf/1792001-1793000/P1792799-00.pdf"
+ },
+ {
+  "d": "2026-12-31",
   "t": "Tamarack's own State Waters Permit application (SWP-26-0012, signed Dec 6, read in full on DEP's document database) gives its purpose as America's AI Action Plan, Executive Order 14318 and HB 2014; the form's digital signature lists Starwood Capital Group.",
   "project": "tamarack",
   "src": "https://documents.dep.wv.gov/AppEnhancer/"

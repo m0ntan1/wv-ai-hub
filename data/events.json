@@ -1435,5 +1435,22 @@
     "url": "https://parsonsadvocate.com/legals/public-notice/"
    }
   ]
+ },
+ {
+  "id": "p-cpvshay-uic-comments",
+  "date": "2027-01-30",
+  "type": "hearing",
+  "title": "CPV Shay underground injection permit: comments and hearing requests close",
+  "county": "Doddridge",
+  "host": "WV DEP Division of Water and Waste Management",
+  "project": "cpvshay",
+  "sources": [
+   {
+    "label": "WV DEP public notice MF-11-26, application 1593-26-017, Dec 31, 2026",
+    "url": "https://apps.dep.wv.gov/listserv/api.cfc?method=viewMessage&messageID=40980"
+   }
+  ],
+  "desc": "Class 5 Underground Injection Control permit application 1593-26-017 from CPV Shay, LLC, for solely sanitary wastewater from the plant's administration building to an approved subsurface distribution system. The comment period runs Dec 31, 2026 to Jan 30, 2027.",
+  "how": "Send written comments or a written hearing request to DEP's Division of Water and Waste Management as the notice directs, within 30 days of Dec 31."
  }
 ]
