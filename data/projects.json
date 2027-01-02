@@ -2665,7 +2665,7 @@
   "facts": [
    {
     "k": "Scale",
-    "v": "About 2,060–2,100 MW combined-cycle gas, about $3B, with carbon capture planned. Sells into the wholesale market rather than to a single utility."
+    "v": "About 2,060–2,100 MW combined-cycle gas, about $3B, with carbon capture planned. Built to sell into the wholesale market. OPC Energy, CPV's majority owner, now says the whole capacity is contracted for about 11 years from 2032 to a buyer it did not name (see the Dec 30, 2026 timeline item). That is a power contract, not a data center at the plant."
    },
    {
     "k": "Permits",
@@ -2675,11 +2675,15 @@
    {
     "k": "Fuel",
     "v": "Aug 2026: 10-year gas supply deal with EQT, priced off power sales (a \"netback\")."
+   },
+   {
+    "k": "Start-up",
+    "v": "Three dates are on the record, side by side: April 1, 2029 on DEP's list of open air applications (it matches the form in CPV's application); the second quarter of 2031 in the application's construction schedule, the date this site uses; and 2032 for commercial operation in OPC Energy's Dec 31, 2026 report."
    }
   ],
   "latest": {
    "d": "Dec 31, 2026",
-   "t": "DEP notices CPV Shay's Class 5 underground injection application for the administration building (comments to Jan 30). The same day, OPC Energy said the plant had signed on Dec 30 to sell its entire capacity to an unnamed hyperscaler's subsidiary."
+   "t": "DEP notices CPV Shay's Class 5 underground injection application for the administration building (comments to Jan 30). The same day, OPC Energy, CPV's majority owner, said the plant signed on Dec 30 to sell its entire capacity from 2032 to a subsidiary of a hyperscaler it did not name. It is a capacity contract, not a data center at the plant."
   },
   "history": [
    {
@@ -2715,7 +2719,7 @@
    },
    {
     "d": "2026-12-30",
-    "t": "OPC Energy, CPV's majority owner, says the plant signed a long-term agreement selling its entire capacity for about 11 years from commercial operation, which OPC expects in 2032, to a subsidiary of an unnamed investment-grade hyperscaler. OPC says the deal is an alternative to PJM's Reliability Backstop Procurement. The company's own statement; no West Virginia data center is named.",
+    "t": "OPC Energy, CPV's majority owner, says the plant signed a long-term agreement selling its entire capacity for about 11 years from commercial operation, which OPC expects in 2032, to a subsidiary of an unnamed investment-grade hyperscaler. OPC says the deal is an alternative to PJM's Reliability Backstop Procurement, with first-full-year revenue of about $265 million rising 2% a year, and financial close and construction start in 2027. These are the company's own statements, in its report to the Tel Aviv Stock Exchange and its news release. The buyer is not named, and no data center is named. It is a contract for the plant's capacity, not a data center on the site. OPC's 2032 date sits beside two earlier ones: April 2029 on DEP's air-application list and mid-2031 in the application's schedule.",
     "kind": "company",
     "src": "https://mayafiles.tase.co.il/rpdf/1792001-1793000/P1792799-00.pdf",
     "reviewBy": "2027-12-31",
@@ -2744,9 +2748,21 @@
    {
     "label": "News and Sentinel, Apr 2024",
     "url": "https://www.newsandsentinel.com/news/business/2024/04/west-virginia-officials-approve-construction-of-gas-turbine-power-plant/"
+   },
+   {
+    "label": "OPC Energy, immediate report to the Israel Securities Authority and Tel Aviv Stock Exchange, Dec 31, 2026 (English translation, 3 pages)",
+    "url": "https://mayafiles.tase.co.il/rpdf/1792001-1793000/P1792799-00.pdf"
+   },
+   {
+    "label": "OPC Energy news release, PR Newswire, Dec 31, 2026",
+    "url": "https://www.prnewswire.com/news-releases/opc-energys-us-subsidiary-cpv-enters-into-a-long-term-capacity-agreement-with-a-global-hyperscaler--------------------------------for-the-2-1-gw-shay-project-302977054.html"
+   },
+   {
+    "label": "WV DEP, NSR Permit Applications page (R14-0041: proposed start-up 4/1/2029)",
+    "url": "https://dep.wv.gov/daq/permitting/Pages/NSR-Permit-Applications.aspx"
    }
   ],
-  "checked": "2026-12-14",
+  "checked": "2027-01-02",
   "loc": {
    "label": "DEP air permit application R14-0041 (site latitude/longitude)",
    "url": "https://apps.dep.wv.gov/Documents/DAQ/NSRPermits/017-00190/Final/017-00190_APPL_R14-0041.pdf"

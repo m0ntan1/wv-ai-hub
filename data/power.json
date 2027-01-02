@@ -2,7 +2,7 @@
   "note": "Hand-typed from primary reports. PJM: Base Residual Auction reports (about twice a year). EIA: Electric Power Monthly Table 5.6.A (monthly). Update the numbers and 'checked' together.",
   "pjm": {
     "what": "What PJM's capacity auction pays power plants to be available, per megawatt per day, across the 13-state grid that includes West Virginia.",
-    "why": "Capacity costs are passed through to retail bills, so this is where data-center demand can reach what everyone pays. On Dec 16, 2026, West Virginia joined other PJM states, D.C. and the states' utility regulators in a complaint at FERC over who controls PJM's board and rules (FERC Docket EL27-27-000); the states say each stalled set of reforms keeps costs of \"tens to hundreds of millions of dollars\" in place for years.",
+    "why": "Capacity costs are passed through to retail bills, so this is where data-center demand can reach what everyone pays. On Dec 16, 2026, West Virginia joined other PJM states, D.C. and the states' utility regulators in a complaint at FERC over who controls PJM's board and rules (FERC Docket EL27-27-000); the states say each stalled set of reforms keeps costs of \"tens to hundreds of millions of dollars\" in place for years. PJM says FERC moved its answer date to Jan 29, 2027.",
     "unit": "$/MW-day",
     "rows": [
       { "year": "2024/25", "rto": 28.92 },
@@ -16,7 +16,8 @@
       { "label": "PJM: 2028/29 auction report (Table 2)", "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf" },
       { "label": "PJM: capacity market (RPM)", "url": "https://www.pjm.com/markets-and-operations/rpm" },
       { "label": "FERC: pending complaints (EL27-27-000, filed Dec 16, 2026)", "url": "https://www.ferc.gov/complaints/pending-complaints" },
-      { "label": "Complaint of the PJM States v. PJM, filed Dec 16, 2026 (party copy)", "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/governor/documents/complaint_of_pjmstatesexhibitpackage.pdf" }
+      { "label": "Complaint of the PJM States v. PJM, filed Dec 16, 2026 (party copy)", "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/governor/documents/complaint_of_pjmstatesexhibitpackage.pdf" },
+      { "label": "PJM filing at FERC, ER27-978-000, Dec 30, 2026 (PJM copy; its transmittal letter recounts FERC's Dec 29 grant moving PJM's EL27-27 answer to Jan 29, 2027)", "url": "https://www.pjm.com/pjmfiles/directory/etariff/FercDockets/10093/20261230%20er27-978-000.pdf" }
     ],
     "checked": "2026-12-16"
   },
