@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T23:49:58Z",
+ "updated": "2027-01-02T06:41:44Z",
  "sources": [
   "Bing News search",
   "Canary Media",
@@ -27,6 +27,21 @@
   "West Virginia Watch"
  ],
  "items": [
+  {
+   "id": "life-2027-01-no-7-tucker-data-center-opponents-seek-hearing",
+   "d": "2027-01-02T05:12:33Z",
+   "title": "No. 7: Tucker data center opponents seek hearing",
+   "url": "https://www.theintermountain.com/life/2027/01/no-7-tucker-data-center-opponents-seek-hearing/",
+   "source": "The Inter-Mountain",
+   "by": "Brad Johnson",
+   "summary": "Aug. 31 By Edgar Kelley Staff Writer DAVIS – A Tucker County grass-roots group of local citizens, along with two conservation groups, are asking for their concerns about a proposed data center to be heard in court, following the state Intermediate Court of Appeals’ issuing of two",
+   "projects": [
+    "ridgeline"
+   ],
+   "via": "intermountain",
+   "seen": "2027-01-02T06:41:44Z",
+   "story": "life-2027-01-no-7-tucker-data-center-opponents-seek-hearing"
+  },
   {
    "id": "s-us-articles-review-mon-power-potomac-edison-033400622-html",
    "d": "2026-12-31T19:34:00Z",
@@ -5493,18 +5508,6 @@
    "via": "gnews-herald",
    "seen": "2026-11-10T17:07:08Z",
    "story": "ctdxlfsc1qoe1emmz2dk9kaetqyu96u19rz2febunoze5ynxfpmwlncvd4zw"
-  },
-  {
-   "id": "for-economic-development-beyond-data-centers-in-boone-county",
-   "d": "2026-11-10T01:02:45Z",
-   "title": "Former state lawmaker hoping for economic development beyond data centers in Boone County",
-   "url": "https://wvmetronews.com/2026/11/09/former-state-lawmaker-hoping-for-economic-development-beyond-data-centers-in-boone-county/",
-   "source": "WV MetroNews",
-   "summary": "Dr. Ron Stollings calls for more investments beyond a proposed data center on the old Hobet mine. The post Former state lawmaker hoping for economic development beyond data centers in Boone County appeared first on WV MetroNews .",
-   "projects": [],
-   "via": "metronews",
-   "seen": "2026-11-10T07:27:48Z",
-   "story": "for-economic-development-beyond-data-centers-in-boone-county"
   }
  ]
 }
